@@ -1,0 +1,44 @@
+# Draft from automatic intake. Not published.
+# Editors: check the quote against the source, fill the card, move it to
+# content/promises/ (see content/README.md), or delete it.
+
+# The quote is source_span of sources/govuk-mod-launches-new-website-to-help-small-businesses-access-def.txt beside this file
+# (JavaScript string offsets). pnpm validate re-checks it character for character.
+
+draft: llm_intake
+intake_date: "2026-11-27"
+source:
+  id: govuk-mod-launches-new-website-to-help-small-businesses-access-def
+  kind: govuk_press_release
+  url: https://www.gov.uk/government/news/mod-launches-new-website-to-help-small-businesses-access-defence-industry-testing-ranges-for-innovative-new-kit
+  title: >-
+    MoD launches new website to help small businesses access Defence & industry testing ranges for
+    innovative new kit
+  date: "2026-11-27"
+  venue_label: Press release (Ministry of Defence)
+quote: >-
+  T&E Marketplace supports the MOD’s commitment to accelerate defence innovation – with the Defence
+  Office for Small Business Growth delivering 50% more spend on UK SMEs by 2028, ensuring growth
+  reaches every postcode.
+source_span: [2373, 2589]
+speaker:
+  name: HM Government
+  role: Ministry of Defence
+  party: null
+  member_id: null
+  actor_id: hm-government
+  check: segment # the source's own data (or the uploader) says this person spoke these words
+# Unverified suggestions from the language model. Editors confirm each one at the source.
+suggested:
+  policy_area: defence
+  who: UK small and medium-sized enterprises
+  how_much: 50% more spend on UK SMEs
+  when: by 2028
+  funded_by: null
+  deadline: null
+why: >-
+  Restates an earlier MOD commitment to increase defence spending with UK SMEs by 50% by 2028,
+  delivered through the Defence Office for Small Business Growth; editors should quote the original.
+confidence: 0.6
+model: claude-opus-5-5
+status: to_review

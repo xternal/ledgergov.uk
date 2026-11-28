@@ -1,0 +1,45 @@
+# Draft from automatic intake. Not published.
+# Editors: check the quote against the source, fill the card, move it to
+# content/promises/ (see content/README.md), or delete it.
+
+# The quote is source_span of sources/govuk-huge-trade-boost-for-northern-ireland-as-uk-eu-trade-deal-te.txt beside this file
+# (JavaScript string offsets). pnpm validate re-checks it character for character.
+
+draft: llm_intake
+intake_date: "2026-11-27"
+source:
+  id: govuk-huge-trade-boost-for-northern-ireland-as-uk-eu-trade-deal-te
+  kind: govuk_press_release
+  url: https://www.gov.uk/government/news/huge-trade-boost-for-northern-ireland-as-uk-eu-trade-deal-tears-down-90-of-checks-on-goods-from-great-britain
+  title: >-
+    Huge trade boost for Northern Ireland as UK-EU trade deal tears down 90% of checks on goods from
+    Great Britain
+  date: "2026-11-27"
+  venue_label: Press release (Department for Environment, Food & Rural Affairs)
+quote: >-
+  The most expensive and time-consuming checks – such as Export Health Certificates for animal
+  products which can cost businesses up to £200 each, and Phytosanitary certificates which are
+  typically over £150 – will disappear completely.
+source_span: [1031, 1265]
+speaker:
+  name: HM Government
+  role: Department for Environment, Food & Rural Affairs
+  party: null
+  member_id: null
+  actor_id: hm-government
+  check: segment # the source's own data (or the uploader) says this person spoke these words
+# Unverified suggestions from the language model. Editors confirm each one at the source.
+suggested:
+  policy_area: economic_affairs
+  who: >-
+    Businesses moving animal products and plants from Great Britain to Northern Ireland
+  how_much: null
+  when: once the new arrangements are fully in place
+  funded_by: null
+  deadline: null
+why: >-
+  Under the UK-EU food and drink (SPS) deal, Export Health Certificates and Phytosanitary
+  certificates will no longer be required for goods moving from Great Britain to Northern Ireland.
+confidence: 0.55
+model: claude-opus-5-5
+status: to_review

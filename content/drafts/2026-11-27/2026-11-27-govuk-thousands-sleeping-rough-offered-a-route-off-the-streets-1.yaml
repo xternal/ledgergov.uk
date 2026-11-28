@@ -1,0 +1,61 @@
+# Draft from automatic intake. Not published.
+# Editors: check the quote against the source, fill the card, move it to
+# content/promises/ (see content/README.md), or delete it.
+
+# The quote is source_span of sources/govuk-thousands-sleeping-rough-offered-a-route-off-the-streets.txt beside this file
+# (JavaScript string offsets). pnpm validate re-checks it character for character.
+
+draft: llm_intake
+intake_date: "2026-11-27"
+source:
+  id: govuk-thousands-sleeping-rough-offered-a-route-off-the-streets
+  kind: govuk_press_release
+  url: https://www.gov.uk/government/news/thousands-sleeping-rough-offered-a-route-off-the-streets
+  title: Thousands sleeping rough offered a route off the streets
+  date: "2026-11-27"
+  venue_label: Press release (Ministry of Housing, Communities and Local Government)
+quote: >-
+  The Prime Minister’s ambition is that everyone sleeping rough who needs it will be offered a route
+  off the street by Christmas.
+source_span: [2323, 2450]
+speaker:
+  name: HM Government
+  role: Ministry of Housing, Communities and Local Government
+  party: null
+  member_id: null
+  actor_id: hm-government
+  check: segment # the source's own data (or the uploader) says this person spoke these words
+# Unverified suggestions from the language model. Editors confirm each one at the source.
+suggested:
+  policy_area: housing_env
+  who: People sleeping rough
+  how_much: £874 million
+  when: By Christmas
+  funded_by: null
+  deadline: "2026-12-25"
+why: >-
+  Restates the Prime Minister's earlier commitment that everyone sleeping rough who needs it will be
+  offered a route off the street by Christmas 2026; editors should quote the original pledge.
+# The same speaker's other commitments in this source, folded into this draft so one source
+# gives one draft. Each quote is exactly its source_span too. Decide each one: a card of its own,
+# part of another card, or dropped.
+also:
+  - quote: >-
+      This will fund the delivery of over 1,000 longer-term settled accommodation units and the
+      intensive support that will help people with the most complex and long-term experiences of
+      rough sleeping.
+    source_span: [3180, 3376]
+    suggested:
+      policy_area: housing_env
+      who: People with the most complex and long-term experiences of rough sleeping
+      how_much: null
+      when: Over the next two years
+      funded_by: null
+      deadline: null
+    why: >-
+      Funding allocated over the next two years will deliver more than 1,000 longer-term settled
+      accommodation units for people with complex, long-term experiences of rough sleeping.
+    confidence: 0.6
+confidence: 0.7
+model: claude-opus-5-5
+status: to_review

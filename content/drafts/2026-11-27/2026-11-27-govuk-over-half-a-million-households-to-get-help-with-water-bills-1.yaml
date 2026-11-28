@@ -1,0 +1,43 @@
+# Draft from automatic intake. Not published.
+# Editors: check the quote against the source, fill the card, move it to
+# content/promises/ (see content/README.md), or delete it.
+
+# The quote is source_span of sources/govuk-over-half-a-million-households-to-get-help-with-water-bills.txt beside this file
+# (JavaScript string offsets). pnpm validate re-checks it character for character.
+
+draft: llm_intake
+intake_date: "2026-11-27"
+source:
+  id: govuk-over-half-a-million-households-to-get-help-with-water-bills
+  kind: govuk_press_release
+  url: https://www.gov.uk/government/news/over-half-a-million-households-to-get-help-with-water-bills
+  title: Over half a million households to get help with water bills
+  date: "2026-11-27"
+  venue_label: Press release (Department for Environment, Food & Rural Affairs)
+quote: >-
+  Now, water companies will use data from the Department for Work and Pensions to identify and
+  contact the 250,000 additional households who are missing out on support.
+source_span: [557, 723]
+speaker:
+  name: HM Government
+  role: Department for Environment, Food & Rural Affairs
+  party: null
+  member_id: null
+  actor_id: hm-government
+  check: segment # the source's own data (or the uploader) says this person spoke these words
+# Unverified suggestions from the language model. Editors confirm each one at the source.
+suggested:
+  policy_area: social_protection
+  who: >-
+    Vulnerable households eligible for WaterSure, including families with 3 or more children under
+    19 and people with medical conditions requiring more water usage
+  how_much: £428 a year off water bills
+  when: null
+  funded_by: null
+  deadline: null
+why: >-
+  Water companies will use DWP data to find and enrol up to 250,000 more eligible households in the
+  WaterSure bill-cap scheme, taking it to over half a million households.
+confidence: 0.7
+model: claude-opus-5-5
+status: to_review
