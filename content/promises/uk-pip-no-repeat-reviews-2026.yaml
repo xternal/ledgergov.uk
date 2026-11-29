@@ -1,0 +1,73 @@
+format: openpromises/1
+id: uk-pip-no-repeat-reviews-2026
+headline:
+  en: "No repeat reviews for lifelong conditions"
+actor_id: pat-mcfadden
+made_on: "2026-11-24"
+venue: parliament
+venue_label:
+  en: >-
+    Written ministerial statement
+area: social_protection
+status: promised
+status_note:
+  en: >-
+    The government’s first response to the final report of the Timms Review, which the statement
+    says makes the case for fundamental reform of Personal Independence Payment (PIP). It accepts
+    this recommendation “as a first step” and says wider reform will need engagement, design and
+    legislation. It gives no date and does not say how the change to award reviews will be made. The
+    card moves when the Department for Work and Pensions sets that out.
+responsible:
+  actor_id: hm-government
+origin: llm_intake
+sources:
+  - title: >-
+      Written ministerial statement HCWS501, 24 Nov 2026: Timms Review: Final Report
+    url: https://questions-statements.parliament.uk/written-statements/detail/2026-11-24/HCWS501
+  - title: >-
+      Department for Work and Pensions press release, 24 Nov 2026: Timms review recommends overhaul
+      of disability benefits system
+    url: https://www.gov.uk/government/news/timms-review-recommends-overhaul-of-disability-benefits-system
+  - title: >-
+      Hansard, House of Commons, 24 Nov 2026: Timms Review: Final Report (ministerial statement)
+    url: https://hansard.parliament.uk/Commons/2026-11-24/debates/C95D1B7E-B442-4839-9356-37DADA8245C5/TimmsReviewFinalReport
+versions:
+  - version: 1
+    text: >-
+      However, as a first step, in wider reform the Government will accept two specific
+      recommendations.
+
+      First, people whose health conditions are lifelong, progressive or unlikely to improve, where
+      there is clear evidence that their functional needs are unlikely to change or are likely to
+      worsen, they should not face repeated award reviews.
+    recorded_on: "2026-11-24"
+    source_url: https://questions-statements.parliament.uk/written-statements/detail/2026-11-24/HCWS501
+    quote_checked_on: "2026-11-29"
+    parameters:
+      who:
+        en: >-
+          People on PIP whose health conditions are lifelong, progressive or unlikely to improve
+      cost:
+        note:
+          en: >-
+            No cost has been published.
+      when:
+        en: >-
+          Not stated
+      funded_by: null
+events:
+  - date: "2026-11-24"
+    type: promised
+    text:
+      en: >-
+        The Work and Pensions Secretary accepts the Timms Review’s recommendation that people with
+        lifelong or progressive conditions should not face repeated award reviews
+replies: []
+reviews:
+  - by: AI Journalist
+    kind: automated
+    "on": "2026-11-29"
+    note:
+      en: >-
+        Quote checked word for word at the source; dates, figures and links checked against the
+        cited sources.
