@@ -1,0 +1,66 @@
+format: openpromises/1
+id: uk-financial-literacy-curriculum-2026
+headline:
+  en: "Teach inflation and compound interest"
+actor_id: hm-government
+made_on: "2026-11-22"
+venue: press_release
+venue_label:
+  en: >-
+    Press release (Department for Education)
+area: education
+status: promised
+status_note:
+  en: >-
+    The release says the reformed national curriculum, to be set out in the coming weeks, will have
+    pupils learn inflation, compound interest and diversification of risk, linking maths to money
+    topics in citizenship. A quote in the release from The Richmond Project says schools would teach
+    the new financial literacy curriculum from 2028; the government’s own text gives no start date,
+    so the card has no deadline. The card moves when the published curriculum shows these three
+    concepts.
+responsible:
+  actor_id: hm-government
+origin: llm_intake
+sources:
+  - title: >-
+      Department for Education press release, 22 Nov 2026: Pupils learn money skills for real life
+      in curriculum shake-up
+    url: https://www.gov.uk/government/news/pupils-learn-money-skills-for-real-life-in-curriculum-shake-up
+versions:
+  - version: 1
+    text: >-
+      As part of wholesale rewiring of the curriculum to be set out in the coming weeks, following
+      research from the Initiative for Financial Decision-Making, pupils will learn the “big three”
+      concepts of inflation, compound interest and diversification of risk, deliberately connecting
+      maths to real-life topics such as interest, mortgages and savings in citizenship.
+    recorded_on: "2026-11-22"
+    source_url: https://www.gov.uk/government/news/pupils-learn-money-skills-for-real-life-in-curriculum-shake-up
+    quote_checked_on: "2026-11-29"
+    parameters:
+      who:
+        en: >-
+          Pupils in primary and secondary schools that follow the national curriculum
+      cost:
+        note:
+          en: >-
+            No cost has been published.
+      when:
+        en: >-
+          Curriculum to be set out in the coming weeks; no start date given
+      funded_by: null
+events:
+  - date: "2026-11-22"
+    type: promised
+    text:
+      en: >-
+        The Department for Education says pupils will learn inflation, compound interest and
+        diversification of risk under the reformed national curriculum
+replies: []
+reviews:
+  - by: AI Journalist
+    kind: automated
+    "on": "2026-11-29"
+    note:
+      en: >-
+        Quote checked word for word at the source; dates, figures and links checked against the
+        cited sources.
