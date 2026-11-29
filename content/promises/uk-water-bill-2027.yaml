@@ -1,0 +1,68 @@
+format: openpromises/1
+id: uk-water-bill-2027
+headline:
+  en: "Bring in the Water Bill in 2027"
+actor_id: hm-government
+made_on: "2026-11-25"
+venue: press_release
+venue_label:
+  en: >-
+    Press release (Cabinet Office)
+area: housing_env
+status: promised
+status_note:
+  en: >-
+    The release reports remarks by the First Secretary of State on energy and water. It says the
+    Water Bill is “coming next year” without saying whether that means introduced or passed; the
+    card reads it as introduced in Parliament by 31 December 2027. The release does not list what
+    the Bill will contain. The card moves when the Bill is introduced.
+responsible:
+  actor_id: hm-government
+origin: llm_intake
+sources:
+  - title: >-
+      Cabinet Office press release, 25 Nov 2026: Government unveils shift towards public control of
+      vital utilities
+    url: https://www.gov.uk/government/news/government-unveils-shift-towards-public-control-of-vital-utilities
+versions:
+  - version: 1
+    text: >-
+      She affirmed the Government’s commitment to ensuring the whole of the water industry works in
+      the public interest, with the Water Bill coming next year.
+    recorded_on: "2026-11-25"
+    source_url: https://www.gov.uk/government/news/government-unveils-shift-towards-public-control-of-vital-utilities
+    quote_checked_on: "2026-11-29"
+    parameters:
+      who:
+        en: >-
+          Water customers; water companies
+      cost:
+        note:
+          en: >-
+            No cost has been published.
+      when:
+        en: >-
+          Next year (2027)
+      deadline: "2027-12-31"
+      funded_by: null
+events:
+  - date: "2026-11-25"
+    type: promised
+    text:
+      en: >-
+        The Cabinet Office says the First Secretary of State affirmed the government’s commitment on
+        the water industry, “with the Water Bill coming next year”
+  - date: "2027-12-31"
+    type: deadline
+    text:
+      en: >-
+        Water Bill due in 2027
+replies: []
+reviews:
+  - by: AI Journalist
+    kind: automated
+    "on": "2026-11-29"
+    note:
+      en: >-
+        Quote checked word for word at the source; dates, figures and links checked against the
+        cited sources.
