@@ -1,0 +1,70 @@
+format: openpromises/1
+id: uk-lords-retirement-age-80-2034
+headline:
+  en: "Peers to retire at 80 by 2034"
+actor_id: hm-government
+made_on: "2026-11-26"
+venue: press_release
+venue_label:
+  en: >-
+    Government Response to the Retirement and Participation Committee’s Report (Cabinet Office)
+area: general_services
+status: promised
+status_note:
+  en: >-
+    The government’s response to a House of Lords committee report, presented by the Leader of the
+    House of Lords. The promise is to bring forward a resolution inviting the House to agree the
+    retirement ages; the response says the approach relies on the cooperation of individual members
+    and party groups. “By 2034” is read as 31 December 2034. The card moves when the resolution is
+    put to the House.
+responsible:
+  actor_id: hm-government
+origin: llm_intake
+sources:
+  - title: >-
+      Cabinet Office policy paper, 26 Nov 2026: Government Response to the Retirement and
+      Participation Committee’s Report
+    url: https://www.gov.uk/government/publications/government-response-to-the-retirement-and-participation-committees-report/government-response-to-the-retirement-and-participation-committees-report-html
+versions:
+  - version: 1
+    text: >-
+      The Government agrees, and will bring forward a resolution inviting the House to agree that by
+      2034, members should retire no later than the age of 80 and commencing from 8 July 2029 from
+      the age of 85, with further transitional arrangements for five years as set out in the report.
+    recorded_on: "2026-11-26"
+    source_url: https://www.gov.uk/government/publications/government-response-to-the-retirement-and-participation-committees-report/government-response-to-the-retirement-and-participation-committees-report-html
+    quote_checked_on: "2026-11-29"
+    parameters:
+      who:
+        en: >-
+          Members of the House of Lords
+      cost:
+        note:
+          en: >-
+            No cost has been published.
+      when:
+        en: >-
+          Retirement at 85 from 8 July 2029; at 80 by 2034
+      deadline: "2034-12-31"
+      funded_by: null
+events:
+  - date: "2026-11-26"
+    type: promised
+    text:
+      en: >-
+        The government says it will bring forward a resolution for members of the House of Lords to
+        retire at 85 from 8 July 2029 and at 80 by 2034
+  - date: "2034-12-31"
+    type: deadline
+    text:
+      en: >-
+        Members of the House of Lords due to retire no later than the age of 80
+replies: []
+reviews:
+  - by: AI Journalist
+    kind: automated
+    "on": "2026-11-29"
+    note:
+      en: >-
+        Quote checked word for word at the source; dates, figures and links checked against the
+        cited sources.
