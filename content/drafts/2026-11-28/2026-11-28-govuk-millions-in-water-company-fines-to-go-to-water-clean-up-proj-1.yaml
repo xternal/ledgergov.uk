@@ -1,0 +1,42 @@
+# Draft from automatic intake. Not published.
+# Editors: check the quote against the source, fill the card, move it to
+# content/promises/ (see content/README.md), or delete it.
+
+# The quote is source_span of sources/govuk-millions-in-water-company-fines-to-go-to-water-clean-up-proj.txt beside this file
+# (JavaScript string offsets). pnpm validate re-checks it character for character.
+
+draft: llm_intake
+intake_date: "2026-11-28"
+source:
+  id: govuk-millions-in-water-company-fines-to-go-to-water-clean-up-proj
+  kind: govuk_press_release
+  url: https://www.gov.uk/government/news/millions-in-water-company-fines-to-go-to-water-clean-up-projects-across-the-country
+  title: >-
+    Millions in water company fines to go to water clean-up projects across the country
+  date: "2026-11-28"
+  venue_label: Press release (Department for Environment, Food & Rural Affairs)
+quote: >-
+  They will bring water companies face to face with the communities they serve and, following the
+  Water Bill, will be written into law.
+source_span: [1432, 1565]
+speaker:
+  name: HM Government
+  role: Department for Environment, Food & Rural Affairs
+  party: null
+  member_id: null
+  actor_id: hm-government
+  check: segment # the source's own data (or the uploader) says this person spoke these words
+# Unverified suggestions from the language model. Editors confirm each one at the source.
+suggested:
+  policy_area: housing_env
+  who: Local communities and water companies
+  how_much: null
+  when: following the Water Bill
+  funded_by: null
+  deadline: null
+why: >-
+  Restates an earlier commitment that regional water councils, giving communities a say on regional
+  water priorities, will be established in law through the Water Bill.
+confidence: 0.5
+model: claude-opus-5-5
+status: to_review
