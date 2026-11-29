@@ -1,0 +1,32 @@
+# One weekly editor's desk run over one intake pull request (docs/desk/ROUTINE.md, step 7).
+# Since 19 October 2026 `candidates` counts quotes (each draft's `quote` and each of its `also`) and
+# `drafts` counts draft files; every quote has exactly one outcome, so the outcomes add up to `candidates`.
+intake_date: "2026-11-28"
+triaged_on: "2026-11-29"
+by: Claude as AI Journalist (weekly ledger desk, Pavel's Mac)
+pull_request: 265
+sources_read: 3
+drafts: 3
+candidates: 5
+outcomes:
+  card: 3
+  reworded: 0
+  duplicate: 0
+  existing: 0
+  grant: 1
+  done: 0
+  process: 0
+  broad: 1
+  event: 0
+  cap: 0
+  other: 0
+quotes_exact: 3
+new_actors: []
+cards:
+  - uk-year-8-reading-check-2026
+  - uk-reading-disadvantage-gap-2035
+  - uk-pharmacist-medicine-flexibility-2026
+reworded: []
+dropped:
+  - { draft: 2026-11-28-govuk-curriculum-overhaul-to-put-reading-at-its-heart-1, quote: quote, code: grant, note: "an additional £650,000 to turn the National Year of Reading into a permanent National Reading Movement" }
+  - { draft: 2026-11-28-govuk-millions-in-water-company-fines-to-go-to-water-clean-up-proj-1, quote: quote, code: broad, note: "regional water councils to be written into law “following the Water Bill”: no date and no detail; the Water Bill itself is uk-water-bill-2027" }

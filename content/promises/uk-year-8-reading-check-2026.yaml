@@ -1,0 +1,61 @@
+format: openpromises/1
+id: uk-year-8-reading-check-2026
+headline:
+  en: "A statutory reading check in Year 8"
+actor_id: hm-government
+made_on: "2026-11-28"
+venue: press_release
+venue_label:
+  en: >-
+    Press release (Department for Education)
+area: education
+status: promised
+status_note:
+  en: >-
+    Announced with reforms to the national curriculum that put reading at their centre. The release
+    gives no start date for the check and does not say what form it will take. The card moves when
+    the department sets out the check and when it starts.
+responsible:
+  actor_id: hm-government
+origin: llm_intake
+sources:
+  - title: >-
+      Department for Education press release, 28 Nov 2026: Curriculum overhaul to put reading at its
+      heart
+    url: https://www.gov.uk/government/news/curriculum-overhaul-to-put-reading-at-its-heart
+versions:
+  - version: 1
+    text: >-
+      The government will introduce a new statutory Year 8 reading check, ensuring pupils who need
+      additional support are identified and don’t continue to slip through the cracks.
+    recorded_on: "2026-11-28"
+    source_url: https://www.gov.uk/government/news/curriculum-overhaul-to-put-reading-at-its-heart
+    quote_checked_on: "2026-11-29"
+    parameters:
+      who:
+        en: >-
+          Year 8 pupils and their schools
+      cost:
+        note:
+          en: >-
+            No cost has been published.
+      when:
+        en: >-
+          Not stated
+      funded_by: null
+events:
+  - date: "2026-11-28"
+    type: promised
+    text:
+      en: >-
+        The Department for Education says the government will introduce a new statutory Year 8
+        reading check
+replies: []
+reviews:
+  - by: AI Journalist
+    kind: automated
+    "on": "2026-11-29"
+    note:
+      en: >-
+        Quote checked word for word at the source; dates, figures and links checked against the
+        cited sources.

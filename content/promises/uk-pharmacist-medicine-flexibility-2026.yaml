@@ -1,0 +1,65 @@
+format: openpromises/1
+id: uk-pharmacist-medicine-flexibility-2026
+headline:
+  en: "Let pharmacists swap medicine strength"
+actor_id: hm-government
+made_on: "2026-11-28"
+venue: press_release
+venue_label:
+  en: >-
+    Press release (Department of Health and Social Care)
+area: health
+status: promised
+status_note:
+  en: >-
+    The words of the Public Health Minister, Diana Johnson, in the department’s release, after a
+    consultation that ran from September to December 2025. The release says the change will be made
+    by amending the Human Medicines Regulations 2012 and will apply across England, Scotland, Wales
+    and Northern Ireland, subject to the required parliamentary processes. No date is given. The
+    card moves when the amending regulations are laid.
+responsible:
+  actor_id: hm-government
+origin: llm_intake
+sources:
+  - title: >-
+      Department of Health and Social Care press release, 28 Nov 2026: Pharmacy shake-up to save
+      patients repeat trips for medicines
+    url: https://www.gov.uk/government/news/pharmacy-shake-up-to-save-patients-repeat-trips-for-medicines
+versions:
+  - version: 1
+    text: >-
+      That’s why we’re changing the rules so that people can get the treatment they need with less
+      hassle, and no delay. In future, we will enable pharmacists to use their professional
+      expertise to supply the same medicine in a different strength or form, where it’s appropriate
+      and safe to do so.
+    recorded_on: "2026-11-28"
+    source_url: https://www.gov.uk/government/news/pharmacy-shake-up-to-save-patients-repeat-trips-for-medicines
+    quote_checked_on: "2026-11-29"
+    parameters:
+      who:
+        en: >-
+          Patients collecting prescriptions; pharmacists across the UK
+      cost:
+        note:
+          en: >-
+            No cost has been published.
+      when:
+        en: >-
+          Not stated
+      funded_by: null
+events:
+  - date: "2026-11-28"
+    type: promised
+    text:
+      en: >-
+        The Department of Health and Social Care says pharmacists will be enabled to supply the same
+        medicine in a different strength or form where it is appropriate and safe
+replies: []
+reviews:
+  - by: AI Journalist
+    kind: automated
+    "on": "2026-11-29"
+    note:
+      en: >-
+        Quote checked word for word at the source; dates, figures and links checked against the
+        cited sources.
