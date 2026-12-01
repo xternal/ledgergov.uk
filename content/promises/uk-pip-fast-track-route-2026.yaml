@@ -1,0 +1,71 @@
+format: openpromises/1
+id: uk-pip-fast-track-route-2026
+headline:
+  en: "Fast-track route for serious needs"
+actor_id: pat-mcfadden
+made_on: "2026-11-24"
+venue: parliament
+venue_label:
+  en: >-
+    Written ministerial statement
+area: social_protection
+status: promised
+status_note:
+  en: >-
+    The second of two Timms Review recommendations the government accepted as a first step towards
+    reform of Personal Independence Payment (PIP). In the Commons the same day the minister Sir
+    Stephen Timms said the fast track would be for a minority of applicants, those with the most
+    severe and enduring conditions, and that who is eligible still has to be specified. No date is
+    given. The card moves when eligibility and a start date are published.
+responsible:
+  actor_id: hm-government
+origin: llm_intake
+sources:
+  - title: >-
+      Written ministerial statement HCWS501, 24 Nov 2026: Timms Review: Final Report
+    url: https://questions-statements.parliament.uk/written-statements/detail/2026-11-24/HCWS501
+  - title: >-
+      Department for Work and Pensions press release, 24 Nov 2026: Timms review recommends overhaul
+      of disability benefits system
+    url: https://www.gov.uk/government/news/timms-review-recommends-overhaul-of-disability-benefits-system
+  - title: >-
+      Hansard, House of Commons, 24 Nov 2026: Timms Review: Final Report (ministerial statement)
+    url: https://hansard.parliament.uk/Commons/2026-11-24/debates/C95D1B7E-B442-4839-9356-37DADA8245C5/TimmsReviewFinalReport
+versions:
+  - version: 1
+    text: >-
+      Second, the Government agrees that people with the most serious, well-evidenced needs should
+      have access to a fast-track route without an unnecessary full assessment. That should include
+      a rapid route for people receiving end-of-life care.
+    recorded_on: "2026-11-24"
+    source_url: https://questions-statements.parliament.uk/written-statements/detail/2026-11-24/HCWS501
+    quote_checked_on: "2026-11-29"
+    parameters:
+      who:
+        en: >-
+          People with the most serious, well-evidenced needs, including people receiving end-of-life
+          care
+      cost:
+        note:
+          en: >-
+            No cost has been published.
+      when:
+        en: >-
+          Not stated
+      funded_by: null
+events:
+  - date: "2026-11-24"
+    type: promised
+    text:
+      en: >-
+        The Work and Pensions Secretary agrees that people with the most serious, well-evidenced
+        needs should have a fast-track route without a full assessment
+replies: []
+reviews:
+  - by: AI Journalist
+    kind: automated
+    "on": "2026-11-29"
+    note:
+      en: >-
+        Quote checked word for word at the source; dates, figures and links checked against the
+        cited sources.
