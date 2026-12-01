@@ -53,7 +53,7 @@ Sweep **every** intake branch, not only this week's: a day left open last week i
 
 1. List the branches: `git ls-remote origin 'refs/heads/intake/*'`, then for each `git ls-tree --name-only origin/intake/<date> content/drafts/<date>/` and `git ls-tree --name-only origin/main docs/desk/runs/`. Keep the open ones, oldest first.
 2. List the pull requests labelled `intake` with the GitHub tools, open **and** closed, and match each to its branch.
-3. Run `pnpm harvest -- stale`. It names every open branch more than seven days old (the daily job prints the same lines as warnings). Put its output in the report, even when it names none.
+3. Run `pnpm harvest -- stale`. It names every open branch more than seven days old as "not triaged", and (since 1 December 2026) every branch more than seven days old that you or an earlier run triaged (its run file is on the branch) but that is not merged into `main` as "waiting for approval"; the daily job prints the same lines as warnings. Put its output in the report, even when it names none, and list the branches waiting for approval under what Pavel needs to approve. Do nothing else to them.
 
 For each open branch:
 
