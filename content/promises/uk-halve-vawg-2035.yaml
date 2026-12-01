@@ -1,0 +1,73 @@
+format: openpromises/1
+id: uk-halve-vawg-2035
+headline:
+  en: "Halve violence against women and girls"
+actor_id: hm-government
+made_on: "2026-11-25"
+venue: press_release
+venue_label:
+  en: >-
+    Press release (Foreign, Commonwealth & Development Office)
+area: public_order
+status: promised
+status_note:
+  en: >-
+    A restatement: the release, on a London summit on violence against women and girls set for 27-28
+    April 2027, says the mission was announced in December 2025. “In a decade” from December 2025 is
+    read as 31 December 2035. The release does not say how the halving will be measured. A Home
+    Office release on 27 November 2026 repeats the aim to halve violence against women and girls in
+    a decade. The card moves when the government publishes the measure and progress against it.
+responsible:
+  actor_id: hm-government
+origin: llm_intake
+sources:
+  - title: >-
+      Foreign, Commonwealth & Development Office press release, 25 Nov 2026: UK cracks down on
+      online abuse ahead of international summit seeking to end violence against women and girls
+    url: https://www.gov.uk/government/news/uk-cracks-down-on-online-abuse-ahead-of-international-summitseeking-to-end-violence-against-women-and-girls
+  - title: >-
+      Home Office press release, 27 Nov 2026: Nearly £100 million boost to tackle violence against
+      women and girls
+    url: https://www.gov.uk/government/news/nearly-100-million-boost-to-tackle-violence-against-women-and-girls
+versions:
+  - version: 1
+    text: >-
+      This follows the UK’s domestic mission to halve violence against women and girls in a decade,
+      announced in December 2025.
+    recorded_on: "2026-11-25"
+    source_url: https://www.gov.uk/government/news/uk-cracks-down-on-online-abuse-ahead-of-international-summitseeking-to-end-violence-against-women-and-girls
+    quote_checked_on: "2026-11-29"
+    parameters:
+      who:
+        en: >-
+          Women and girls in the UK
+      cost:
+        note:
+          en: >-
+            No cost has been published.
+      when:
+        en: >-
+          In a decade from December 2025
+      deadline: "2035-12-31"
+      funded_by: null
+events:
+  - date: "2026-11-25"
+    type: promised
+    text:
+      en: >-
+        The Foreign Office restates the UK’s domestic mission, announced in December 2025, to halve
+        violence against women and girls in a decade
+  - date: "2035-12-31"
+    type: deadline
+    text:
+      en: >-
+        Violence against women and girls due to be halved, a decade after the mission was announced
+replies: []
+reviews:
+  - by: AI Journalist
+    kind: automated
+    "on": "2026-11-29"
+    note:
+      en: >-
+        Quote checked word for word at the source; dates, figures and links checked against the
+        cited sources.

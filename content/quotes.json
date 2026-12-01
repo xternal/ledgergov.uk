@@ -143,6 +143,12 @@
     "checked_on": "2026-11-15",
     "sha256": "ac4412103e57e133184cc509ed7625e3ac22c67b2947c2dd0b513263d36c5ebb"
   },
+  "17f1531c6b34284af5cabcfe241eb208046d834bb7246be0c4b07d52a1a97456|https://hansard.parliament.uk/Commons/2026-11-25/debates/53075982-F523-4408-A7C7-2BBDA7734AB0/Engagements": {
+    "match": "exact",
+    "url": "https://hansard.parliament.uk/Commons/2026-11-25/debates/53075982-F523-4408-A7C7-2BBDA7734AB0/Engagements",
+    "checked_on": "2026-11-29",
+    "sha256": "e97827a8e1cc7937a4c5386ba2bf4377bf8808ea6b12945939f219dee9234b61"
+  },
   "1a4a4a6ad97601a3ecd53a903b5c33f0048ea646ef5e2cc8b752269425bbc5d9|https://questions-statements.parliament.uk/written-statements/detail/2026-10-21/HCWS397": {
     "match": "exact",
     "url": "https://questions-statements.parliament.uk/written-statements/detail/2026-10-21/HCWS397",
@@ -268,6 +274,12 @@
     "url": "https://questions-statements.parliament.uk/written-statements/detail/2026-10-21/HCWS397",
     "checked_on": "2026-10-25",
     "sha256": "d1934e2e982eb22ccf209683cd1200773a74a5fe5ead4566e4b9f1d6f40cca6c"
+  },
+  "29f2f9d4f2d53f67c505887ec8a44941b7c67a45bb33d65e91ed5bf0add75090|https://www.gov.uk/government/consultations/licensing-for-knife-sales/outcome/licensing-for-knife-sales-government-response-accessible": {
+    "match": "exact",
+    "url": "https://www.gov.uk/government/consultations/licensing-for-knife-sales/outcome/licensing-for-knife-sales-government-response-accessible",
+    "checked_on": "2026-11-29",
+    "sha256": "0604d3d122ad29d4948e54ce68ad7013145ffd92befbb7978f5727b695ddabc0"
   },
   "2acfb65f51c9ebc9fe6ab26aca0ff2dae58adf78fe936e77b1d8cd4b4b0620dd|https://www.gov.uk/government/publications/mobilising-private-finance-for-local-nature-recovery/growing-places-mobilising-private-finance-for-local-nature-recovery": {
     "match": "exact",
@@ -407,6 +419,12 @@
     "checked_on": "2026-10-13",
     "sha256": "89d36b372c705af7b475fe1f5bee03c9bd215e231c001e128491b16f207b96c2"
   },
+  "42740589008d5ff7395687f8383c57df1cfa9ee16624c7744012fe4c48236f9f|https://www.gov.uk/government/news/government-unveils-shift-towards-public-control-of-vital-utilities": {
+    "match": "exact",
+    "url": "https://www.gov.uk/government/news/government-unveils-shift-towards-public-control-of-vital-utilities",
+    "checked_on": "2026-11-29",
+    "sha256": "a06029b22365b7f89f9b32caaff59e9abdd83d01fda4f971c09a8625022e8900"
+  },
   "431a1387fbf432add9ad80b83b065b8473d3949f6a21fb876437b25cc5b40ea4|https://www.gov.uk/government/publications/mens-health-strategy-one-year-on-report/mens-health-strategy-one-year-on-report": {
     "match": "exact",
     "url": "https://www.gov.uk/government/publications/mens-health-strategy-one-year-on-report/mens-health-strategy-one-year-on-report",
@@ -508,6 +526,12 @@
     "url": "https://www.gov.uk/government/news/prime-minister-blocks-hundreds-more-criminals-from-sentencing-changes",
     "checked_on": "2026-10-20",
     "sha256": "457492381f7ff3ed6a8ab410000421be41c5b349a249eee58e2ed8c841d9851e"
+  },
+  "4e0e060751ae15797ecce89f76aff3e3891bbaceb1843d9ff9ac2061d6426252|https://www.gov.uk/government/news/uk-cracks-down-on-online-abuse-ahead-of-international-summitseeking-to-end-violence-against-women-and-girls": {
+    "match": "exact",
+    "url": "https://www.gov.uk/government/news/uk-cracks-down-on-online-abuse-ahead-of-international-summitseeking-to-end-violence-against-women-and-girls",
+    "checked_on": "2026-11-29",
+    "sha256": "57726afe05deba0719f30db12aa7b78e6b5f9b5046d45e533133dc6fe410d85b"
   },
   "4e2b71b96e7925ac4598bbf213277672aaf66ee36e0f608ce4ce7c62536afddd|https://www.gov.uk/government/news/domestic-abusers-face-eviction-as-survivors-gain-housing-rights": {
     "match": "exact",
@@ -1084,6 +1108,12 @@
     "url": "https://hansard.parliament.uk/Commons/2026-10-13/debates/72F06588-BF33-4C21-8542-EE9E1293D7C9/PensionsTripleLock",
     "checked_on": "2026-10-16",
     "sha256": "49ace2c518ce7cb121ef0b4eb84ee84e80bbe6c3fd09ce6ed484c11c2060ea8a"
+  },
+  "a30968c26285f1eef9f8cfc252668e00021b36885794ed807a2e7158d210f4ad|https://hansard.parliament.uk/Commons/2026-11-25/debates/614A2324-BFE2-40D7-A4A9-6A3E1AED8ED5/NuclearTestVeterans": {
+    "match": "exact",
+    "url": "https://hansard.parliament.uk/Commons/2026-11-25/debates/614A2324-BFE2-40D7-A4A9-6A3E1AED8ED5/NuclearTestVeterans",
+    "checked_on": "2026-11-29",
+    "sha256": "db556b903a6bfdbfb1c49bdd1cfe76dbf5a605a7b00b005a1daf798bea7772ac"
   },
   "a3de48cd6d24ab97fd0c1ef98afcb58f065b64754b38da1a49dd3bae71bf6a3e|https://www.gov.uk/government/publications/vat-electronic-invoicing/e-invoicing-requirements": {
     "match": "exact",
