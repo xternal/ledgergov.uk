@@ -1,0 +1,70 @@
+format: openpromises/1
+id: uk-hmrc-post-savings-50m-2029
+headline:
+  en: "Save £50m a year on HMRC post"
+actor_id: hm-government
+made_on: "2026-11-24"
+venue: press_release
+venue_label:
+  en: >-
+    Press release (HM Revenue & Customs)
+area: general_services
+status: promised
+status_note:
+  en: >-
+    HMRC’s own commitment, restated in a release on moving tax code notices online, which the
+    Financial Secretary to the Treasury calls the first step towards it. The release says 11.5
+    million tax code notices were posted ahead of 6 April 2026 at a cost of more than £8.2 million;
+    it does not give HMRC’s total print and post costs. The 2028 to 2029 tax year ends on 5 April
+    2029, used as the deadline. The card moves when HMRC reports its print and post spending.
+responsible:
+  actor_id: hm-government
+origin: llm_intake
+sources:
+  - title: >-
+      HM Revenue & Customs press release, 24 Nov 2026: Tax code notices go online for millions
+    url: https://www.gov.uk/government/news/tax-code-notices-go-online-for-millions
+versions:
+  - version: 1
+    text: >-
+      HMRC has committed to saving £50 million a year in print and post costs from the 2028 to 2029
+      tax year.
+    recorded_on: "2026-11-24"
+    source_url: https://www.gov.uk/government/news/tax-code-notices-go-online-for-millions
+    quote_checked_on: "2026-11-29"
+    parameters:
+      who:
+        en: >-
+          Taxpayers; people who get letters from HMRC
+      cost:
+        note:
+          en: >-
+            A saving, not a cost: £50 million a year in print and post from the 2028 to 2029 tax
+            year, HMRC’s own figure.
+      when:
+        en: >-
+          From the 2028 to 2029 tax year
+      deadline: "2029-04-05"
+      funded_by: null
+events:
+  - date: "2026-11-24"
+    type: promised
+    text:
+      en: >-
+        HMRC restates its commitment to save £50 million a year in print and post costs from the
+        2028 to 2029 tax year
+  - date: "2029-04-05"
+    type: deadline
+    text:
+      en: >-
+        End of the 2028 to 2029 tax year, the first in which HMRC is due to save £50 million on
+        print and post
+replies: []
+reviews:
+  - by: AI Journalist
+    kind: automated
+    "on": "2026-11-29"
+    note:
+      en: >-
+        Quote checked word for word at the source; dates, figures and links checked against the
+        cited sources.

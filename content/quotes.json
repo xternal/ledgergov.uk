@@ -11,6 +11,12 @@
     "checked_on": "2026-11-08",
     "sha256": "9d5a93dfe8e5bc2748a4ada6dd60ceef7bf562984451ade8d7f9cd5cb055a311"
   },
+  "02b996a4b01f1ad88a9a035a89778fa6388cbf184aaa5e717c54cedee7848703|https://www.gov.uk/government/news/uk-leads-global-action-with-major-new-measures-against-myanmar-military-following-landmark-genocide-judgment": {
+    "match": "exact",
+    "url": "https://www.gov.uk/government/news/uk-leads-global-action-with-major-new-measures-against-myanmar-military-following-landmark-genocide-judgment",
+    "checked_on": "2026-11-29",
+    "sha256": "7fc7bfb4b8d278fc7206b95acf1ea4fd1deb464aacc32954c823494d1100e7d0"
+  },
   "02ef7a9fcddbaf2c38dbc7e5169c7b76d582061e42acadac2598d258b56bcb5f|https://www.gov.uk/government/speeches/pm-remarks-on-the-fundamental-reform-of-the-british-state-13-march-2025": {
     "match": "exact",
     "url": "https://www.gov.uk/government/speeches/pm-remarks-on-the-fundamental-reform-of-the-british-state-13-march-2025",
@@ -137,6 +143,12 @@
     "checked_on": "2026-11-15",
     "sha256": "ac4412103e57e133184cc509ed7625e3ac22c67b2947c2dd0b513263d36c5ebb"
   },
+  "17f1531c6b34284af5cabcfe241eb208046d834bb7246be0c4b07d52a1a97456|https://hansard.parliament.uk/Commons/2026-11-25/debates/53075982-F523-4408-A7C7-2BBDA7734AB0/Engagements": {
+    "match": "exact",
+    "url": "https://hansard.parliament.uk/Commons/2026-11-25/debates/53075982-F523-4408-A7C7-2BBDA7734AB0/Engagements",
+    "checked_on": "2026-11-29",
+    "sha256": "e97827a8e1cc7937a4c5386ba2bf4377bf8808ea6b12945939f219dee9234b61"
+  },
   "1a4a4a6ad97601a3ecd53a903b5c33f0048ea646ef5e2cc8b752269425bbc5d9|https://questions-statements.parliament.uk/written-statements/detail/2026-10-21/HCWS397": {
     "match": "exact",
     "url": "https://questions-statements.parliament.uk/written-statements/detail/2026-10-21/HCWS397",
@@ -178,6 +190,12 @@
     "url": "https://www.gov.uk/government/speeches/pm-speech-on-making-2023-the-first-year-of-a-new-and-better-future-4-january-2023",
     "checked_on": "2026-10-20",
     "sha256": "bfd72905eb5de7945125ec6ab889eb1ae2502aa5b2bdb4cfe08771d62391338c"
+  },
+  "1e8c0331ef1ce76a52f53c4e20bd0b9319bf2f386cf0d7fb9f3526bbb18940c5|https://www.gov.uk/government/news/pupils-learn-money-skills-for-real-life-in-curriculum-shake-up": {
+    "match": "exact",
+    "url": "https://www.gov.uk/government/news/pupils-learn-money-skills-for-real-life-in-curriculum-shake-up",
+    "checked_on": "2026-11-29",
+    "sha256": "e09fa9fd3c97922f1761c677f235c266ce690a07d19aa002ad46a4650b4593f1"
   },
   "21f7db236fe1823256803d9d223d3c3f8d164a6c6233444b8d82a23276d1b396|https://hansard.parliament.uk/Commons/2026-11-02/debates/09F388D2-539E-4B0A-ABE2-D3195B14AF0E/ImmigrationEarnedSettlement": {
     "match": "exact",
@@ -245,6 +263,18 @@
     "checked_on": "2026-10-13",
     "sha256": "1a6105f8d1f3f504689cf82b0ba404154f9632e3b15dc4c19a7440ed38941786"
   },
+  "27a7137368649163038dcb25feadd1c5d3833aada33f2374a47afb6f6f3a3f66|https://www.gov.uk/government/news/first-uk-defence-secretary-to-visit-kharkiv-as-uk-ramps-up-support-for-ukraine": {
+    "match": "exact",
+    "url": "https://www.gov.uk/government/news/first-uk-defence-secretary-to-visit-kharkiv-as-uk-ramps-up-support-for-ukraine",
+    "checked_on": "2026-11-29",
+    "sha256": "56b02494487f23de2ecb44342c50400cef33526fbaa0d4ea165e15b1303afb21"
+  },
+  "27f2c6524886a4bb32b8f2c5c2ca6b3ab3e5e3dae6ed04faa616a526b19b1e5c|https://www.gov.uk/government/publications/local-government-finance-policy-statement-2027-to-2028/local-government-finance-policy-statement-2027-to-2028": {
+    "match": "exact",
+    "url": "https://www.gov.uk/government/publications/local-government-finance-policy-statement-2027-to-2028/local-government-finance-policy-statement-2027-to-2028",
+    "checked_on": "2026-11-29",
+    "sha256": "929bfed24914d6f86609be344ce3fdf60ac7d5ba8c24216eb123ee82817fb491"
+  },
   "287af23b07215f23e2b6981bae3523207a003fbd90682dd357e752b617278461|https://questions-statements.parliament.uk/written-statements/detail/2026-10-12/HCWS363": {
     "match": "exact",
     "url": "https://questions-statements.parliament.uk/written-statements/detail/2026-10-12/HCWS363",
@@ -257,6 +287,12 @@
     "checked_on": "2026-10-25",
     "sha256": "d1934e2e982eb22ccf209683cd1200773a74a5fe5ead4566e4b9f1d6f40cca6c"
   },
+  "29f2f9d4f2d53f67c505887ec8a44941b7c67a45bb33d65e91ed5bf0add75090|https://www.gov.uk/government/consultations/licensing-for-knife-sales/outcome/licensing-for-knife-sales-government-response-accessible": {
+    "match": "exact",
+    "url": "https://www.gov.uk/government/consultations/licensing-for-knife-sales/outcome/licensing-for-knife-sales-government-response-accessible",
+    "checked_on": "2026-11-29",
+    "sha256": "0604d3d122ad29d4948e54ce68ad7013145ffd92befbb7978f5727b695ddabc0"
+  },
   "2acfb65f51c9ebc9fe6ab26aca0ff2dae58adf78fe936e77b1d8cd4b4b0620dd|https://www.gov.uk/government/publications/mobilising-private-finance-for-local-nature-recovery/growing-places-mobilising-private-finance-for-local-nature-recovery": {
     "match": "exact",
     "url": "https://www.gov.uk/government/publications/mobilising-private-finance-for-local-nature-recovery/growing-places-mobilising-private-finance-for-local-nature-recovery",
@@ -268,6 +304,12 @@
     "url": "https://hansard-api.parliament.uk/debates/debate/3C01A9B5-6F3F-4C82-95F2-21BDCBEBF7AC.json",
     "checked_on": "2026-10-30",
     "sha256": "80fd9d265ccd097e0329e35a53cd6c3cc6f93a408ac9c5afd8ffe6a6505c8e32"
+  },
+  "2bf2b6126689293bbd1b1873b9c90705f518ad89ace188875db0e950add8b422|https://questions-statements.parliament.uk/written-statements/detail/2026-11-24/HCWS501": {
+    "match": "exact",
+    "url": "https://questions-statements.parliament.uk/written-statements/detail/2026-11-24/HCWS501",
+    "checked_on": "2026-11-29",
+    "sha256": "9c67ed395211fc953f6fb202b480f60dfbca5cff4a8d75c58c250f6b1ed65f76"
   },
   "2dd8c35e3da8101d15db60bde848c1a2d8ff93570d3070511ef16c75752e2598|https://www.gov.uk/government/news/everyday-fixes-to-make-life-easier-for-millions-of-britons": {
     "match": "exact",
@@ -293,11 +335,23 @@
     "checked_on": "2026-11-08",
     "sha256": "379b51d3c8ad7ca50611d2b818a5bb9fe6914ddc67499544747f8fec98f16fd9"
   },
+  "2fd15ade191b5b85f82665b786e9068f683744594bb84ce448909ed5ac32d80e|https://www.gov.uk/government/publications/government-response-to-the-retirement-and-participation-committees-report/government-response-to-the-retirement-and-participation-committees-report-html": {
+    "match": "exact",
+    "url": "https://www.gov.uk/government/publications/government-response-to-the-retirement-and-participation-committees-report/government-response-to-the-retirement-and-participation-committees-report-html",
+    "checked_on": "2026-11-29",
+    "sha256": "d57e6383b1376219cfe6864927894856890def36e53aa5a6a20961bda60be3b2"
+  },
   "32348ed9615fbd44c2a778af4ba2a2461e896e66c37546d0eed8ae95f8e2dec0|https://hansard.parliament.uk/Commons/2026-11-10/debates/5AB72929-9239-4CE1-AB33-3AB878B6B36E/MobilePhonesInSchools": {
     "match": "exact",
     "url": "https://hansard.parliament.uk/Commons/2026-11-10/debates/5AB72929-9239-4CE1-AB33-3AB878B6B36E/MobilePhonesInSchools",
     "checked_on": "2026-11-15",
     "sha256": "742b63d7d45b1aa4e15d410b231beb951fb10c9a33f3e688ee039019adc0d8ca"
+  },
+  "35fab2e864164415f724e89a693fd57074ed160e59d57785475985041c32a8d9|https://questions-statements.parliament.uk/written-statements/detail/2026-11-23/HCWS495": {
+    "match": "exact",
+    "url": "https://questions-statements.parliament.uk/written-statements/detail/2026-11-23/HCWS495",
+    "checked_on": "2026-11-29",
+    "sha256": "886b46bf79024cd618d78cd82b17e8fb4a273b94ff3e4f3a271137dedd10cdc7"
   },
   "363bac4f99bbc2b2f78bf61ab8b590ffc9b3650c30065a2b4ece64714c806fe9|https://www.gov.uk/government/news/curriculum-overhaul-to-re-engage-pupils-in-vital-early-secondary-years": {
     "match": "exact",
@@ -382,6 +436,12 @@
     "url": "https://www.gov.uk/government/news/major-boost-for-young-people-in-exeter-as-youth-hub-opens-to-support-them-towards-work",
     "checked_on": "2026-10-13",
     "sha256": "89d36b372c705af7b475fe1f5bee03c9bd215e231c001e128491b16f207b96c2"
+  },
+  "42740589008d5ff7395687f8383c57df1cfa9ee16624c7744012fe4c48236f9f|https://www.gov.uk/government/news/government-unveils-shift-towards-public-control-of-vital-utilities": {
+    "match": "exact",
+    "url": "https://www.gov.uk/government/news/government-unveils-shift-towards-public-control-of-vital-utilities",
+    "checked_on": "2026-11-29",
+    "sha256": "a06029b22365b7f89f9b32caaff59e9abdd83d01fda4f971c09a8625022e8900"
   },
   "431a1387fbf432add9ad80b83b065b8473d3949f6a21fb876437b25cc5b40ea4|https://www.gov.uk/government/publications/mens-health-strategy-one-year-on-report/mens-health-strategy-one-year-on-report": {
     "match": "exact",
@@ -484,6 +544,12 @@
     "url": "https://www.gov.uk/government/news/prime-minister-blocks-hundreds-more-criminals-from-sentencing-changes",
     "checked_on": "2026-10-20",
     "sha256": "457492381f7ff3ed6a8ab410000421be41c5b349a249eee58e2ed8c841d9851e"
+  },
+  "4e0e060751ae15797ecce89f76aff3e3891bbaceb1843d9ff9ac2061d6426252|https://www.gov.uk/government/news/uk-cracks-down-on-online-abuse-ahead-of-international-summitseeking-to-end-violence-against-women-and-girls": {
+    "match": "exact",
+    "url": "https://www.gov.uk/government/news/uk-cracks-down-on-online-abuse-ahead-of-international-summitseeking-to-end-violence-against-women-and-girls",
+    "checked_on": "2026-11-29",
+    "sha256": "57726afe05deba0719f30db12aa7b78e6b5f9b5046d45e533133dc6fe410d85b"
   },
   "4e2b71b96e7925ac4598bbf213277672aaf66ee36e0f608ce4ce7c62536afddd|https://www.gov.uk/government/news/domestic-abusers-face-eviction-as-survivors-gain-housing-rights": {
     "match": "exact",
@@ -640,6 +706,12 @@
     "url": "https://www.gov.uk/government/news/rape-serious-child-sex-and-grooming-offences-barred-from-sentencing-changes",
     "checked_on": "2026-10-20",
     "sha256": "3c6819a547cc4590a8b16f9add22b5599ed12ff02c24c02a84f90e43dd9c5209"
+  },
+  "60cce297b2fffcea7178c244556520a92af59c76b1fcb7567f3aca6e7ff297cc|https://www.gov.uk/government/news/tax-code-notices-go-online-for-millions": {
+    "match": "exact",
+    "url": "https://www.gov.uk/government/news/tax-code-notices-go-online-for-millions",
+    "checked_on": "2026-11-29",
+    "sha256": "9658d754fb001f0e2bb9de4b86fc1992be2a0030f165856e256bb0921a7c8727"
   },
   "619a652c7479bc577972a37a5695f39c55779081ef7693005c3c8cf6f5796c9c|https://www.gov.uk/government/news/douglas-alexander-welcomes-defence-skills-investment-boost": {
     "match": "exact",
@@ -1061,6 +1133,12 @@
     "checked_on": "2026-10-16",
     "sha256": "49ace2c518ce7cb121ef0b4eb84ee84e80bbe6c3fd09ce6ed484c11c2060ea8a"
   },
+  "a30968c26285f1eef9f8cfc252668e00021b36885794ed807a2e7158d210f4ad|https://hansard.parliament.uk/Commons/2026-11-25/debates/614A2324-BFE2-40D7-A4A9-6A3E1AED8ED5/NuclearTestVeterans": {
+    "match": "exact",
+    "url": "https://hansard.parliament.uk/Commons/2026-11-25/debates/614A2324-BFE2-40D7-A4A9-6A3E1AED8ED5/NuclearTestVeterans",
+    "checked_on": "2026-11-29",
+    "sha256": "db556b903a6bfdbfb1c49bdd1cfe76dbf5a605a7b00b005a1daf798bea7772ac"
+  },
   "a3de48cd6d24ab97fd0c1ef98afcb58f065b64754b38da1a49dd3bae71bf6a3e|https://www.gov.uk/government/publications/vat-electronic-invoicing/e-invoicing-requirements": {
     "match": "exact",
     "url": "https://www.gov.uk/government/publications/vat-electronic-invoicing/e-invoicing-requirements",
@@ -1205,6 +1283,12 @@
     "checked_on": "2026-10-20",
     "sha256": "a8a65b98161296c5fcb008b750280cf1cf56451ea634c20f16019df42b742b15"
   },
+  "b833b30c6dc4b500e66e2830db25d6d9c9c5e483ec14669c484f9a9865baf5fc|https://questions-statements.parliament.uk/written-statements/detail/2026-11-24/HCWS501": {
+    "match": "exact",
+    "url": "https://questions-statements.parliament.uk/written-statements/detail/2026-11-24/HCWS501",
+    "checked_on": "2026-11-29",
+    "sha256": "9c67ed395211fc953f6fb202b480f60dfbca5cff4a8d75c58c250f6b1ed65f76"
+  },
   "b8f7b3574d7346c6f3b5db9dbf0dec4d6f537767e0944421eaa1559c507d37be|https://questions-statements.parliament.uk/written-statements/detail/2026-10-13/HCWS372": {
     "match": "exact",
     "url": "https://questions-statements.parliament.uk/written-statements/detail/2026-10-13/HCWS372",
@@ -1217,6 +1301,12 @@
     "checked_on": "2026-10-30",
     "sha256": "80fd9d265ccd097e0329e35a53cd6c3cc6f93a408ac9c5afd8ffe6a6505c8e32"
   },
+  "bbfd7a4e6f1053f18cf51589f313412289f9c59588c85ccf562e84f9c1e68c6a|https://www.gov.uk/government/news/tax-code-notices-go-online-for-millions": {
+    "match": "exact",
+    "url": "https://www.gov.uk/government/news/tax-code-notices-go-online-for-millions",
+    "checked_on": "2026-11-29",
+    "sha256": "9658d754fb001f0e2bb9de4b86fc1992be2a0030f165856e256bb0921a7c8727"
+  },
   "bcbd7e09f8412be32f4e2f0d9fdca060c2f8a4872419eb353e968df317cdbd95|https://www.gov.uk/government/news/pm-were-capping-ground-rents-at-250": {
     "match": "exact",
     "url": "https://www.gov.uk/government/news/pm-were-capping-ground-rents-at-250",
@@ -1228,6 +1318,12 @@
     "url": "https://labour.org.uk/updates/stories/andy-burnhams-speech-to-labour-party-conference-2026/",
     "checked_on": "2026-10-20",
     "sha256": "c79d855fc8c2769495952531f555367d6e71dca115ce0f8d0041e640d16c1527"
+  },
+  "bd8ee490a18e242793ccfad97a137fb9c19a942c6039c72c19d2bdd08d73f6e3|https://www.gov.uk/government/publications/trees-action-plan-for-england-2026-to-2030/trees-action-plan-for-england-2026-to-2030-html-version": {
+    "match": "exact",
+    "url": "https://www.gov.uk/government/publications/trees-action-plan-for-england-2026-to-2030/trees-action-plan-for-england-2026-to-2030-html-version",
+    "checked_on": "2026-11-29",
+    "sha256": "d4d3b2f1562294586e18363ed2eb3a7929de5dab8837cde164677ac611ba0178"
   },
   "be61874442fab48181e58d63cd46584bda44d27517a930311191d3c1872a0463|https://www.gov.uk/government/news/government-bid-to-make-england-tb-free-by-2038-with-vaccines-for-cattle-and-badgers": {
     "match": "exact",
@@ -1300,6 +1396,12 @@
     "url": "https://www.gov.uk/government/speeches/prime-ministers-speech-on-britain-built-for-all-1-december-2025",
     "checked_on": "2026-10-20",
     "sha256": "37a6c05142fab14e815f90a538c6cb7e482726891466366c4fb1fe669d312a8b"
+  },
+  "c4db30b844e12969e586e0c8773038068b74072fb38b919967469ce7ff226bb7|https://www.gov.uk/government/news/millions-more-trees-on-the-way-for-communities-across-the-country": {
+    "match": "exact",
+    "url": "https://www.gov.uk/government/news/millions-more-trees-on-the-way-for-communities-across-the-country",
+    "checked_on": "2026-11-29",
+    "sha256": "f640e219d3b190ef9ec5626bf4e00b6a4f58468f33ff50ea4cbcaf237ad91039"
   },
   "c758150182e9261b938f8aba9764df755c11aad31b9f87c116748209dfe3db46|https://www.gov.uk/government/news/social-media-to-be-banned-for-under-16s-in-landmark-government-move-to-givekids-their-childhood-back": {
     "match": "exact",
@@ -1409,6 +1511,12 @@
     "checked_on": "2026-10-18",
     "sha256": "4ab1450e223678aabc953c4eec9960dc45fbb09b2450f3feac3cb172e8995a56"
   },
+  "d72e339c11be43dcdf7817b5ba3624485446e3cfd6d5bb1cca080c5e79a5ebb3|https://www.gov.uk/government/news/education-secretary-champions-uk-education-in-china": {
+    "match": "exact",
+    "url": "https://www.gov.uk/government/news/education-secretary-champions-uk-education-in-china",
+    "checked_on": "2026-11-29",
+    "sha256": "7911a7154df02f1dfe8e23ca071e02733b87b3f27efd3748c60163be2771748b"
+  },
   "d74540be279e7eed3dcd0ac1f2464888481f6d8ebc9213e730206e9d8917638b|https://www.gov.uk/government/publications/uk-canada-climate-finance-joint-statement/uk-canada-climate-finance-joint-statement": {
     "match": "exact",
     "url": "https://www.gov.uk/government/publications/uk-canada-climate-finance-joint-statement/uk-canada-climate-finance-joint-statement",
@@ -1439,6 +1547,12 @@
     "checked_on": "2026-11-22",
     "sha256": "41eefba7cbacf4675b05ea4485a490cfd74277f6660f3c7fc089e0466defeabc"
   },
+  "d9fb74e9ffad1537a5a9cc9b114a355cbc0c3f912867b7dd426dc0486d6142a6|https://www.gov.uk/government/publications/local-government-finance-policy-statement-2027-to-2028/local-government-finance-policy-statement-2027-to-2028": {
+    "match": "exact",
+    "url": "https://www.gov.uk/government/publications/local-government-finance-policy-statement-2027-to-2028/local-government-finance-policy-statement-2027-to-2028",
+    "checked_on": "2026-11-29",
+    "sha256": "929bfed24914d6f86609be344ce3fdf60ac7d5ba8c24216eb123ee82817fb491"
+  },
   "da68041ab90acf8f302d47bd9cb1146eaae760033276f223f8f82000ef972d22|https://www.gov.uk/government/news/new-royal-navy-led-northern-navies-initiative": {
     "match": "exact",
     "url": "https://www.gov.uk/government/news/new-royal-navy-led-northern-navies-initiative",
@@ -1450,6 +1564,12 @@
     "url": "https://www.gov.uk/government/news/140-million-boost-to-urgent-care-to-ease-winter-pressures-on-nhs",
     "checked_on": "2026-10-19",
     "sha256": "fe587e89a8b25967e4fea8b820b5b9272278caf7365a0881c20e6cb17e9606d3"
+  },
+  "dd0016b3c0b3863e6f52c7df25daa60aedacb4781a2a9e077a56bfc487feae20|https://www.gov.uk/government/publications/trees-action-plan-for-england-2026-to-2030/trees-action-plan-for-england-2026-to-2030-html-version": {
+    "match": "exact",
+    "url": "https://www.gov.uk/government/publications/trees-action-plan-for-england-2026-to-2030/trees-action-plan-for-england-2026-to-2030-html-version",
+    "checked_on": "2026-11-29",
+    "sha256": "d4d3b2f1562294586e18363ed2eb3a7929de5dab8837cde164677ac611ba0178"
   },
   "dd53f760c9a256abcfc28e536e3c61531cfaae56f184b808cdfc60c9570a2a94|https://www.gov.uk/government/news/costs-cut-prime-minister-secures-deal-with-eu-to-cut-costs-keep-prices-down-and-create-opportunities-for-young-people-worth-up-to-17-billion-per-year": {
     "match": "exact",
@@ -1486,6 +1606,12 @@
     "url": "https://www.gov.uk/government/news/new-1700-place-leicestershire-prison-moves-a-step-closer",
     "checked_on": "2026-11-15",
     "sha256": "e3b264e8f12051eb0c4c9c41c7556c9c41626dc13f06f76623fbfdaa9c8e7afd"
+  },
+  "e46a8083289f3aa42dcb1d0d60f19014ebfceca599af438be5b0dc5ffb338d02|https://www.gov.uk/government/news/uk-economy-and-savers-to-benefit-from-new-flexibilities-over-160-billion-pension-surpluses": {
+    "match": "exact",
+    "url": "https://www.gov.uk/government/news/uk-economy-and-savers-to-benefit-from-new-flexibilities-over-160-billion-pension-surpluses",
+    "checked_on": "2026-11-29",
+    "sha256": "2e5e33c53b2749e8e059b40cea8e8e36a23599cffe722b80d6cee74e9024643c"
   },
   "e4aad1f3399bc57919d6bd34aee64af35c6937aa0b0534d5b313741361858aab|https://www.gov.uk/government/news/prime-minister-and-chancellors-call-with-the-president-of-ukraine-28-october-2026": {
     "match": "exact",
@@ -1552,6 +1678,18 @@
     "url": "https://www.gov.uk/government/publications/changes-to-individual-savings-account-reporting/individual-savings-account-changes-to-reporting",
     "checked_on": "2026-11-22",
     "sha256": "f8738aa2739841ed74456b4c5002276395744de03b166fa58064f9efecc0e00f"
+  },
+  "ed1e7bf6060561dc9c4c326e3e32778492497fe747c426ead8de9f9a280f2562|https://www.gov.uk/government/publications/independent-review-of-stalking-legislation-report-and-response/government-response-to-the-independent-review-of-stalking-legislation-accessible": {
+    "match": "exact",
+    "url": "https://www.gov.uk/government/publications/independent-review-of-stalking-legislation-report-and-response/government-response-to-the-independent-review-of-stalking-legislation-accessible",
+    "checked_on": "2026-11-29",
+    "sha256": "1ebb72b21052ddf2de8e399f649df72a837b59af32245cff110b23e24b46da06"
+  },
+  "edda632f04f8412f63315f703eacb3490776242234913c95074b3bebdf19ffc1|https://www.gov.uk/government/publications/trees-action-plan-for-england-2026-to-2030/trees-action-plan-for-england-2026-to-2030-html-version": {
+    "match": "exact",
+    "url": "https://www.gov.uk/government/publications/trees-action-plan-for-england-2026-to-2030/trees-action-plan-for-england-2026-to-2030-html-version",
+    "checked_on": "2026-11-29",
+    "sha256": "d4d3b2f1562294586e18363ed2eb3a7929de5dab8837cde164677ac611ba0178"
   },
   "ee9e33d6bc513e914fa715f26982f3fa130ed58e60ed95dbd25d902de32d85c1|https://questions-statements.parliament.uk/written-statements/detail/2026-10-12/HCWS363": {
     "match": "exact",
@@ -1636,6 +1774,18 @@
     "url": "https://questions-statements.parliament.uk/written-statements/detail/2026-10-12/HCWS354",
     "checked_on": "2026-10-13",
     "sha256": "f44b4bb943cde778e955dff9f90e2b46cb4e0925dbde9e6e2513633a250649b6"
+  },
+  "fe3351c1a0658528112f4d466b3ca405eab5f3613e01e63ed1c6269a24e6aee2|https://www.gov.uk/government/news/major-8-billion-investment-to-upgrade-uk-nuclear-submarine-availability-and-warfighting-readiness": {
+    "match": "exact",
+    "url": "https://www.gov.uk/government/news/major-8-billion-investment-to-upgrade-uk-nuclear-submarine-availability-and-warfighting-readiness",
+    "checked_on": "2026-11-29",
+    "sha256": "57d3b583f0049c8d27e0e6d35d8e4903a47f13cc4a8e47de228e2b30d6524a9c"
+  },
+  "fefe413db9a0e7ae02f92a62ca937b55966f1e06c281aad52eee37488ea1d4ca|https://www.gov.uk/government/news/government-sets-out-ambition-of-one-million-more-girls-to-be-involved-in-sport-by-fifa-womens-world-cup-2035": {
+    "match": "exact",
+    "url": "https://www.gov.uk/government/news/government-sets-out-ambition-of-one-million-more-girls-to-be-involved-in-sport-by-fifa-womens-world-cup-2035",
+    "checked_on": "2026-11-29",
+    "sha256": "ce1ecc11f0808e9ffeb87602c2ab5085f78cd5800c9e61fad5f62310fed1dd07"
   },
   "ffa062db61fe762b1251f0db17acc204d9fa801da5422f922b718b3615e33fb0|https://www.gov.uk/government/news/jackdaw-gas-field-gets-green-light": {
     "match": "exact",
