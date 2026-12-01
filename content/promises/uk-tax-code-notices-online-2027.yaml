@@ -1,0 +1,69 @@
+format: openpromises/1
+id: uk-tax-code-notices-online-2027
+headline:
+  en: "Tax code notices online for 3.5 million"
+actor_id: hm-government
+made_on: "2026-11-24"
+venue: press_release
+venue_label:
+  en: >-
+    Press release (HM Revenue & Customs)
+area: taxes
+status: promised
+status_note:
+  en: >-
+    Part of HMRC’s Digitising Post Programme. The change applies to people who already use HMRC’s
+    Personal Tax Account or app and have not yet gone paperless; people who do not use HMRC’s online
+    services keep getting the notice by post. Of 17.5 million tax code notices issued ahead of 6
+    April 2026, 34% were digital. “From February 2027” is read as 28 February 2027. The card moves
+    when HMRC reports how many notices went online.
+responsible:
+  actor_id: hm-government
+origin: llm_intake
+sources:
+  - title: >-
+      HM Revenue & Customs press release, 24 Nov 2026: Tax code notices go online for millions
+    url: https://www.gov.uk/government/news/tax-code-notices-go-online-for-millions
+versions:
+  - version: 1
+    text: >-
+      From February 2027, around 3.5 million people, will receive their annual tax code notices
+      online rather than through the post as HM Revenue and Customs (HMRC) encourages customers to
+      go paperless.
+    recorded_on: "2026-11-24"
+    source_url: https://www.gov.uk/government/news/tax-code-notices-go-online-for-millions
+    quote_checked_on: "2026-11-29"
+    parameters:
+      who:
+        en: >-
+          Around 3.5 million people who use HMRC’s Personal Tax Account or app
+      cost:
+        note:
+          en: >-
+            No cost has been published.
+      when:
+        en: >-
+          From February 2027
+      deadline: "2027-02-28"
+      funded_by: null
+events:
+  - date: "2026-11-24"
+    type: promised
+    text:
+      en: >-
+        HMRC says around 3.5 million people will get their annual tax code notices online rather
+        than by post from February 2027
+  - date: "2027-02-28"
+    type: deadline
+    text:
+      en: >-
+        Online tax code notices for around 3.5 million people due to start
+replies: []
+reviews:
+  - by: AI Journalist
+    kind: automated
+    "on": "2026-11-29"
+    note:
+      en: >-
+        Quote checked word for word at the source; dates, figures and links checked against the
+        cited sources.

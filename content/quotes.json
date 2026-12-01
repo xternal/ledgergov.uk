@@ -251,6 +251,12 @@
     "checked_on": "2026-10-13",
     "sha256": "1a6105f8d1f3f504689cf82b0ba404154f9632e3b15dc4c19a7440ed38941786"
   },
+  "27a7137368649163038dcb25feadd1c5d3833aada33f2374a47afb6f6f3a3f66|https://www.gov.uk/government/news/first-uk-defence-secretary-to-visit-kharkiv-as-uk-ramps-up-support-for-ukraine": {
+    "match": "exact",
+    "url": "https://www.gov.uk/government/news/first-uk-defence-secretary-to-visit-kharkiv-as-uk-ramps-up-support-for-ukraine",
+    "checked_on": "2026-11-29",
+    "sha256": "56b02494487f23de2ecb44342c50400cef33526fbaa0d4ea165e15b1303afb21"
+  },
   "287af23b07215f23e2b6981bae3523207a003fbd90682dd357e752b617278461|https://questions-statements.parliament.uk/written-statements/detail/2026-10-12/HCWS363": {
     "match": "exact",
     "url": "https://questions-statements.parliament.uk/written-statements/detail/2026-10-12/HCWS363",
@@ -274,6 +280,12 @@
     "url": "https://hansard-api.parliament.uk/debates/debate/3C01A9B5-6F3F-4C82-95F2-21BDCBEBF7AC.json",
     "checked_on": "2026-10-30",
     "sha256": "80fd9d265ccd097e0329e35a53cd6c3cc6f93a408ac9c5afd8ffe6a6505c8e32"
+  },
+  "2bf2b6126689293bbd1b1873b9c90705f518ad89ace188875db0e950add8b422|https://questions-statements.parliament.uk/written-statements/detail/2026-11-24/HCWS501": {
+    "match": "exact",
+    "url": "https://questions-statements.parliament.uk/written-statements/detail/2026-11-24/HCWS501",
+    "checked_on": "2026-11-29",
+    "sha256": "9c67ed395211fc953f6fb202b480f60dfbca5cff4a8d75c58c250f6b1ed65f76"
   },
   "2dd8c35e3da8101d15db60bde848c1a2d8ff93570d3070511ef16c75752e2598|https://www.gov.uk/government/news/everyday-fixes-to-make-life-easier-for-millions-of-britons": {
     "match": "exact",
@@ -652,6 +664,12 @@
     "url": "https://www.gov.uk/government/news/rape-serious-child-sex-and-grooming-offences-barred-from-sentencing-changes",
     "checked_on": "2026-10-20",
     "sha256": "3c6819a547cc4590a8b16f9add22b5599ed12ff02c24c02a84f90e43dd9c5209"
+  },
+  "60cce297b2fffcea7178c244556520a92af59c76b1fcb7567f3aca6e7ff297cc|https://www.gov.uk/government/news/tax-code-notices-go-online-for-millions": {
+    "match": "exact",
+    "url": "https://www.gov.uk/government/news/tax-code-notices-go-online-for-millions",
+    "checked_on": "2026-11-29",
+    "sha256": "9658d754fb001f0e2bb9de4b86fc1992be2a0030f165856e256bb0921a7c8727"
   },
   "619a652c7479bc577972a37a5695f39c55779081ef7693005c3c8cf6f5796c9c|https://www.gov.uk/government/news/douglas-alexander-welcomes-defence-skills-investment-boost": {
     "match": "exact",
@@ -1211,6 +1229,12 @@
     "checked_on": "2026-10-20",
     "sha256": "a8a65b98161296c5fcb008b750280cf1cf56451ea634c20f16019df42b742b15"
   },
+  "b833b30c6dc4b500e66e2830db25d6d9c9c5e483ec14669c484f9a9865baf5fc|https://questions-statements.parliament.uk/written-statements/detail/2026-11-24/HCWS501": {
+    "match": "exact",
+    "url": "https://questions-statements.parliament.uk/written-statements/detail/2026-11-24/HCWS501",
+    "checked_on": "2026-11-29",
+    "sha256": "9c67ed395211fc953f6fb202b480f60dfbca5cff4a8d75c58c250f6b1ed65f76"
+  },
   "b8f7b3574d7346c6f3b5db9dbf0dec4d6f537767e0944421eaa1559c507d37be|https://questions-statements.parliament.uk/written-statements/detail/2026-10-13/HCWS372": {
     "match": "exact",
     "url": "https://questions-statements.parliament.uk/written-statements/detail/2026-10-13/HCWS372",
@@ -1222,6 +1246,12 @@
     "url": "https://hansard-api.parliament.uk/debates/debate/3C01A9B5-6F3F-4C82-95F2-21BDCBEBF7AC.json",
     "checked_on": "2026-10-30",
     "sha256": "80fd9d265ccd097e0329e35a53cd6c3cc6f93a408ac9c5afd8ffe6a6505c8e32"
+  },
+  "bbfd7a4e6f1053f18cf51589f313412289f9c59588c85ccf562e84f9c1e68c6a|https://www.gov.uk/government/news/tax-code-notices-go-online-for-millions": {
+    "match": "exact",
+    "url": "https://www.gov.uk/government/news/tax-code-notices-go-online-for-millions",
+    "checked_on": "2026-11-29",
+    "sha256": "9658d754fb001f0e2bb9de4b86fc1992be2a0030f165856e256bb0921a7c8727"
   },
   "bcbd7e09f8412be32f4e2f0d9fdca060c2f8a4872419eb353e968df317cdbd95|https://www.gov.uk/government/news/pm-were-capping-ground-rents-at-250": {
     "match": "exact",
@@ -1499,6 +1529,12 @@
     "checked_on": "2026-11-15",
     "sha256": "e3b264e8f12051eb0c4c9c41c7556c9c41626dc13f06f76623fbfdaa9c8e7afd"
   },
+  "e46a8083289f3aa42dcb1d0d60f19014ebfceca599af438be5b0dc5ffb338d02|https://www.gov.uk/government/news/uk-economy-and-savers-to-benefit-from-new-flexibilities-over-160-billion-pension-surpluses": {
+    "match": "exact",
+    "url": "https://www.gov.uk/government/news/uk-economy-and-savers-to-benefit-from-new-flexibilities-over-160-billion-pension-surpluses",
+    "checked_on": "2026-11-29",
+    "sha256": "2e5e33c53b2749e8e059b40cea8e8e36a23599cffe722b80d6cee74e9024643c"
+  },
   "e4aad1f3399bc57919d6bd34aee64af35c6937aa0b0534d5b313741361858aab|https://www.gov.uk/government/news/prime-minister-and-chancellors-call-with-the-president-of-ukraine-28-october-2026": {
     "match": "exact",
     "url": "https://www.gov.uk/government/news/prime-minister-and-chancellors-call-with-the-president-of-ukraine-28-october-2026",
@@ -1642,6 +1678,12 @@
     "url": "https://questions-statements.parliament.uk/written-statements/detail/2026-10-12/HCWS354",
     "checked_on": "2026-10-13",
     "sha256": "f44b4bb943cde778e955dff9f90e2b46cb4e0925dbde9e6e2513633a250649b6"
+  },
+  "fefe413db9a0e7ae02f92a62ca937b55966f1e06c281aad52eee37488ea1d4ca|https://www.gov.uk/government/news/government-sets-out-ambition-of-one-million-more-girls-to-be-involved-in-sport-by-fifa-womens-world-cup-2035": {
+    "match": "exact",
+    "url": "https://www.gov.uk/government/news/government-sets-out-ambition-of-one-million-more-girls-to-be-involved-in-sport-by-fifa-womens-world-cup-2035",
+    "checked_on": "2026-11-29",
+    "sha256": "ce1ecc11f0808e9ffeb87602c2ab5085f78cd5800c9e61fad5f62310fed1dd07"
   },
   "ffa062db61fe762b1251f0db17acc204d9fa801da5422f922b718b3615e33fb0|https://www.gov.uk/government/news/jackdaw-gas-field-gets-green-light": {
     "match": "exact",
