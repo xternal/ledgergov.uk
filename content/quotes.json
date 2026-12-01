@@ -149,6 +149,12 @@
     "checked_on": "2026-11-29",
     "sha256": "e97827a8e1cc7937a4c5386ba2bf4377bf8808ea6b12945939f219dee9234b61"
   },
+  "18f5df1eafa5f885e558ed624abb167d14502a1dc933a253bc746080ca353a6b|https://www.gov.uk/government/news/curriculum-overhaul-to-put-reading-at-its-heart": {
+    "match": "exact",
+    "url": "https://www.gov.uk/government/news/curriculum-overhaul-to-put-reading-at-its-heart",
+    "checked_on": "2026-11-29",
+    "sha256": "fb16b2a575a34388d60c90b707ef468389388806176d9c1c2d71aee2c13383a5"
+  },
   "1a4a4a6ad97601a3ecd53a903b5c33f0048ea646ef5e2cc8b752269425bbc5d9|https://questions-statements.parliament.uk/written-statements/detail/2026-10-21/HCWS397": {
     "match": "exact",
     "url": "https://questions-statements.parliament.uk/written-statements/detail/2026-10-21/HCWS397",
@@ -160,6 +166,12 @@
     "url": "https://www.gov.uk/government/news/households-to-receive-150-warm-home-discount-confirmation-letter",
     "checked_on": "2026-10-25",
     "sha256": "c0d30e14b5242035885a62c45c1229438f572c441f59faf37f5d4f11eb3defd5"
+  },
+  "1af078bb1152eaf1decaa98bb8afefa5d96fbe821d4e844a351c52687f37482c|https://www.gov.uk/government/news/pharmacy-shake-up-to-save-patients-repeat-trips-for-medicines": {
+    "match": "exact",
+    "url": "https://www.gov.uk/government/news/pharmacy-shake-up-to-save-patients-repeat-trips-for-medicines",
+    "checked_on": "2026-11-29",
+    "sha256": "53b8f15923393069a01157555e2fc2bcc662cce1abbacbec5a01b4b2acd0dfd6"
   },
   "1b169e5548854e73872b6a4a2760e31e6bb423b78771b7f04ac91f646709b7a1|https://www.gov.uk/government/news/military-planes-and-helicopters-to-fight-wildfires-from-the-sky": {
     "match": "exact",
@@ -1588,6 +1600,12 @@
     "url": "https://questions-statements.parliament.uk/written-statements/detail/2026-10-26/HCWS412",
     "checked_on": "2026-10-27",
     "sha256": "835450fb9f3fbfeaa44d9198ed90c973a741ef45491ca530e31c2ddb81e8468c"
+  },
+  "e10b1d9d4c6ff2e2a760fb676316dc2b15af3009e441a1128c6bfe05188897bc|https://www.gov.uk/government/news/curriculum-overhaul-to-put-reading-at-its-heart": {
+    "match": "exact",
+    "url": "https://www.gov.uk/government/news/curriculum-overhaul-to-put-reading-at-its-heart",
+    "checked_on": "2026-11-29",
+    "sha256": "fb16b2a575a34388d60c90b707ef468389388806176d9c1c2d71aee2c13383a5"
   },
   "e319b14fa497c2a3c902b6344f02440994cbcfcf62faaa3f49dcfe69c648ed62|https://www.gov.uk/government/news/five-things-you-need-to-know-ahead-of-making-tax-digital-for-income-tax-quarterly-deadline": {
     "match": "exact",
