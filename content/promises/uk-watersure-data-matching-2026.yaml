@@ -1,0 +1,69 @@
+format: openpromises/1
+id: uk-watersure-data-matching-2026
+headline:
+  en: "Water bill help for 250,000 more homes"
+actor_id: hm-government
+made_on: "2026-11-27"
+venue: press_release
+venue_label:
+  en: >-
+    Press release (Department for Environment, Food & Rural Affairs)
+area: housing_env
+status: promised
+status_note:
+  en: >-
+    WaterSure caps water bills for vulnerable households and already supports around 300,000; the
+    release says fewer than half of eligible households claim it. Water companies are to use
+    Department for Work and Pensions data to find and contact households that qualify. A written
+    statement the same day by the minister Emma Hardy says people already on the scheme will be
+    re-enrolled without reapplying if nothing has changed. Neither source gives a date. The card
+    moves when water companies report how many more households are on WaterSure.
+responsible:
+  actor_id: hm-government
+origin: llm_intake
+sources:
+  - title: >-
+      Department for Environment, Food & Rural Affairs press release, 27 Nov 2026: Over half a
+      million households to get help with water bills
+    url: https://www.gov.uk/government/news/over-half-a-million-households-to-get-help-with-water-bills
+  - title: >-
+      Written ministerial statement HCWS512, 27 Nov 2026: Water customer support and advocacy
+    url: https://questions-statements.parliament.uk/written-statements/detail/2026-11-27/HCWS512
+versions:
+  - version: 1
+    text: >-
+      Now, water companies will use data from the Department for Work and Pensions to identify and
+      contact the 250,000 additional households who are missing out on support.
+    recorded_on: "2026-11-27"
+    source_url: https://www.gov.uk/government/news/over-half-a-million-households-to-get-help-with-water-bills
+    quote_checked_on: "2026-11-29"
+    parameters:
+      who:
+        en: >-
+          Around 250,000 households that qualify for WaterSure and do not claim it, such as families
+          with three or more children under 19 and people whose medical conditions need more water
+      cost:
+        note:
+          en: >-
+            No cost has been published. The release says the households could get £428 a year off
+            their water bills.
+      when:
+        en: >-
+          Not stated
+      funded_by: null
+events:
+  - date: "2026-11-27"
+    type: promised
+    text:
+      en: >-
+        Defra says water companies will use Department for Work and Pensions data to identify and
+        contact 250,000 more households that qualify for WaterSure
+replies: []
+reviews:
+  - by: AI Journalist
+    kind: automated
+    "on": "2026-11-29"
+    note:
+      en: >-
+        Quote checked word for word at the source; dates, figures and links checked against the
+        cited sources.
