@@ -1,5 +1,5 @@
 import type { SourceDoc } from "../types";
-import { cleanPersonName, errorMessage, getJson, prose, squash, type FetchLike } from "./util";
+import { cleanPersonName, errorMessage, DEFAULT_RETRY, getJson, prose, squash, type FetchLike, type RetryOptions } from "./util";
 
 /**
  * Written ministerial statements made in the Commons on one day. The list
@@ -52,11 +52,11 @@ function roleOf(raw: string | null | undefined): string | null {
   return r || null;
 }
 
-export async function fetchWmsDay(date: string, doFetch: FetchLike): Promise<{ docs: SourceDoc[]; errors: Errors }> {
+export async function fetchWmsDay(date: string, doFetch: FetchLike, retry: RetryOptions = DEFAULT_RETRY): Promise<{ docs: SourceDoc[]; errors: Errors }> {
   const errors: Errors = [];
   const values: WmsValue[] = [];
   for (let page = 0; page < MAX_PAGES; page++) {
-    const list = await getJson<WmsList>(doFetch, wmsListUrl(date, page * PAGE));
+    const list = await getJson<WmsList>(doFetch, wmsListUrl(date, page * PAGE), retry);
     if (!list || !Array.isArray(list.results)) throw new Error("written statements: unexpected answer");
     values.push(...list.results.map((r) => r.value).filter((v): v is WmsValue => !!v && typeof v.uin === "string"));
     if (list.results.length < PAGE || values.length >= (list.totalResults ?? 0)) break;
@@ -76,7 +76,7 @@ export async function fetchWmsDay(date: string, doFetch: FetchLike): Promise<{ d
     if (!cut && preview.length < MIN_WMS_CHARS) continue;
     let full: WmsValue;
     try {
-      const detail = await getJson<{ value?: WmsValue }>(doFetch, `${WMS_API}/${v.id}?expandMember=true`);
+      const detail = await getJson<{ value?: WmsValue }>(doFetch, `${WMS_API}/${v.id}?expandMember=true`, retry);
       if (!detail?.value) throw new Error("written statement: unexpected answer");
       full = { ...v, ...detail.value, member: detail.value.member ?? v.member };
     } catch (e) {

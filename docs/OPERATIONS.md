@@ -197,6 +197,13 @@ candidates becomes one **draft** pull request labelled `intake`, on a branch
   approval is enough (since 17 October 2026; it was two before).
   `.github/workflows/intake-merge.yml` needs one, fixed in the file; it no
   longer reads the repository variable `INTAKE_APPROVALS`, which can be deleted.
+* **Source errors:** each request is tried again after 5, 20 and 60 seconds
+  on HTTP 429, 5xx, a timeout or a network failure (since December 2026: on
+  12 November GOV.UK search answered 503 and the run stayed green with the
+  day's releases unread). A source that still fails is a `::warning::` on the
+  run and a "Read again" line in the pull request's Errors section; there is
+  no command to read one source alone, so run the day with `--dry-run`
+  locally (below) and add what is missing by hand or with `pnpm harvest -- upload`.
 * **Running a day again:** the job never overwrites an existing `intake/<date>`
   branch (it may hold editors' work). Close the pull request and delete the
   branch first, then run the workflow with that date.

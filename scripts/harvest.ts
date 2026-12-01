@@ -120,8 +120,17 @@ function actors(): ActorFile[] {
 
 const plural = (n: number, one: string, many = `${one}s`) => `${n} ${n === 1 ? one : many}`;
 
+/** One GitHub warning per source that failed, so a green run still shows it (12 Nov 2026: GOV.UK answered 503 and nobody saw). */
+function warnSourceErrors(date: string, errors: HarvestReport["errors"]): void {
+  if (process.env.GITHUB_ACTIONS !== "true") return;
+  // Workflow commands end at a newline; % starts an escape.
+  const esc = (s: string) => s.replace(/%/g, "%25").replace(/\r/g, "%0D").replace(/\n/g, "%0A");
+  for (const e of errors) console.log(`::warning title=Intake source failed::${esc(`${e.sourceId} on ${date}: ${e.message}. Read it again for this day (docs/OPERATIONS.md §10, "Source errors").`)}`);
+}
+
 async function run(date: string, fetched: { docs: SourceDoc[]; errors: HarvestReport["errors"] }): Promise<void> {
   const { docs } = fetched;
+  warnSourceErrors(date, fetched.errors);
   const client = claudeClient();
   if (!client) {
     for (const e of fetched.errors) console.error(`error  ${e.sourceId}: ${e.message}`);

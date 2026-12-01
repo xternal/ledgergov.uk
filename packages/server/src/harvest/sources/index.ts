@@ -2,7 +2,7 @@ import type { SourceDoc, Venue } from "../types";
 import { DEFAULT_GOVUK_LIMIT, DEFAULT_GOVUK_PAPER_LIMIT, fetchGovukDay, fetchGovukPapersDay } from "./govuk";
 import { fetchHansardDay } from "./hansard";
 import { buildUploadDoc } from "./upload";
-import { errorMessage, isIsoDate } from "./util";
+import { DEFAULT_RETRY, errorMessage, isIsoDate, type RetryOptions } from "./util";
 import { fetchWmsDay } from "./wms";
 
 export interface FetchDayOptions {
@@ -11,6 +11,8 @@ export interface FetchDayOptions {
   govukLimit?: number;
   /** Most GOV.UK policy paper and consultation outcome documents to read in a day (default 10). */
   govukPaperLimit?: number;
+  /** How each request is tried again after HTTP 429, 5xx or a timeout (default: after 5 s, 20 s and 60 s). */
+  retry?: RetryOptions;
 }
 
 /**
@@ -22,15 +24,16 @@ export interface FetchDayOptions {
 export async function fetchDay(date: string, opts: FetchDayOptions = {}): Promise<{ docs: SourceDoc[]; errors: { sourceId: string; message: string }[] }> {
   if (!isIsoDate(date)) throw new Error(`fetchDay: date must be YYYY-MM-DD, got "${date}"`);
   const doFetch = opts.fetch ?? fetch;
+  const retry = opts.retry ?? DEFAULT_RETRY;
   const limit = Math.max(0, Math.floor(opts.govukLimit ?? DEFAULT_GOVUK_LIMIT));
   const paperLimit = Math.max(0, Math.floor(opts.govukPaperLimit ?? DEFAULT_GOVUK_PAPER_LIMIT));
   const docs: SourceDoc[] = [];
   const errors: { sourceId: string; message: string }[] = [];
   const sources: [string, () => Promise<{ docs: SourceDoc[]; errors: { sourceId: string; message: string }[] }>][] = [
-    ["hansard", () => fetchHansardDay(date, doFetch)],
-    ["wms", () => fetchWmsDay(date, doFetch)],
-    ["govuk", () => fetchGovukDay(date, doFetch, limit)],
-    ["govuk-papers", () => fetchGovukPapersDay(date, doFetch, paperLimit)],
+    ["hansard", () => fetchHansardDay(date, doFetch, retry)],
+    ["wms", () => fetchWmsDay(date, doFetch, retry)],
+    ["govuk", () => fetchGovukDay(date, doFetch, limit, retry)],
+    ["govuk-papers", () => fetchGovukPapersDay(date, doFetch, paperLimit, retry)],
   ];
   for (const [sourceId, run] of sources) {
     try {

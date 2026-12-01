@@ -18,7 +18,7 @@ import {
   titleSlug,
   type HansardDebate,
 } from "../src/harvest/sources/hansard";
-import { cleanPersonName, prose, ukDate } from "../src/harvest/sources/util";
+import { cleanPersonName, getJson, HttpError, prose, ukDate, type RetryOptions } from "../src/harvest/sources/util";
 import { isOralPointer, wmsId, wmsListUrl, wmsUrl, WMS_API } from "../src/harvest/sources/wms";
 import { htmlToText } from "../src/intake/text";
 import { fakeFetch, JSON3, json, watchPage, type Route } from "./intake-helpers";
@@ -90,6 +90,63 @@ function stub(routes: Record<string, Route | Response | string>) {
   const f = fakeFetch(routes);
   return { f, fetch: f as unknown as typeof fetch };
 }
+
+/** The real delays, without waiting for them. */
+const NO_WAIT: RetryOptions = { delaysMs: [5_000, 20_000, 60_000], sleep: async () => undefined };
+
+// ---------------------------------------------------------------- retries (12 Nov 2026: GOV.UK search answered 503)
+
+describe("getJson retries", () => {
+  const SEARCH = "https://www.gov.uk/api/search.json?count=1";
+  /** Answers the given statuses in turn (200 with an empty result once they run out), and records each wait. */
+  function answers(statuses: number[]) {
+    const waits: number[] = [];
+    let n = 0;
+    const { f, fetch } = stub({ [SEARCH]: () => (n < statuses.length && statuses[n++] !== 200 ? new Response("busy", { status: statuses[n - 1] }) : json({ results: [] })) });
+    const retry: RetryOptions = { delaysMs: NO_WAIT.delaysMs, sleep: async (ms) => void waits.push(ms) };
+    return { f, fetch, retry, waits };
+  }
+
+  it("tries again after a 503 and returns the next answer", async () => {
+    const { f, fetch, retry, waits } = answers([503]);
+    await expect(getJson(fetch, SEARCH, retry)).resolves.toEqual({ results: [] });
+    expect(f.calls).toHaveLength(2);
+    expect(waits).toEqual([5_000]);
+  });
+
+  it("gives up after three retries with the last error", async () => {
+    const { f, fetch, retry, waits } = answers([503, 503, 503, 503]);
+    const err = await getJson(fetch, SEARCH, retry).catch((e: unknown) => e);
+    expect(err).toBeInstanceOf(HttpError);
+    expect((err as HttpError).message).toBe("HTTP 503 from www.gov.uk/api/search.json");
+    expect(f.calls).toHaveLength(4);
+    expect(waits).toEqual([5_000, 20_000, 60_000]);
+  });
+
+  it("tries again after 429 and a timeout, never after 404", async () => {
+    const limited = answers([429]);
+    await expect(getJson(limited.fetch, SEARCH, limited.retry)).resolves.toEqual({ results: [] });
+    expect(limited.f.calls).toHaveLength(2);
+
+    let timedOut = false;
+    const slow = stub({ [SEARCH]: () => (timedOut ? json({ results: [] }) : ((timedOut = true), Promise.reject(new DOMException("timed out", "TimeoutError")))) });
+    await expect(getJson(slow.fetch, SEARCH, NO_WAIT)).resolves.toEqual({ results: [] });
+    expect(slow.f.calls).toHaveLength(2);
+
+    const missing = answers([404]);
+    await expect(getJson(missing.fetch, SEARCH, missing.retry)).rejects.toThrow("HTTP 404 from www.gov.uk/api/search.json");
+    expect(missing.f.calls).toHaveLength(1);
+    expect(missing.waits).toEqual([]);
+  });
+
+  it("reads GOV.UK's day after one 503 from search instead of reporting the source as failed", async () => {
+    const url = govukSearchUrl("2026-11-12");
+    let first = true;
+    const { fetch } = stub({ [url]: () => (first ? ((first = false), new Response("", { status: 503 })) : json({ results: [] })) });
+    const { errors } = await fetchDay("2026-11-12", { fetch: ((u: string, i?: RequestInit) => (u === url ? fetch(u, i) : Promise.resolve(json({ results: [], value: [], totalResults: 0 })))) as typeof globalThis.fetch, retry: NO_WAIT });
+    expect(errors.filter((e) => e.sourceId === "govuk")).toEqual([]);
+  });
+});
 
 // ---------------------------------------------------------------- attribution
 
@@ -387,7 +444,7 @@ describe("fetchDay with recorded responses", () => {
       [`${HANSARD_API}/debates/debate/${TOURISM_UQ}.json`]: new Response("not found", { status: 404 }),
       ["https://www.gov.uk/api/content/government/news/update-on-bright-horizons-regulatory-action"]: () => Promise.reject(new TypeError("fetch failed")),
     });
-    const { docs, errors } = await fetchDay("2026-09-15", { fetch: stub(routes).fetch });
+    const { docs, errors } = await fetchDay("2026-09-15", { fetch: stub(routes).fetch, retry: NO_WAIT });
     expect(errors).toEqual([
       { sourceId: "hansard-646780f0", message: `HTTP 404 from hansard-api.parliament.uk/debates/debate/${TOURISM_UQ}.json` },
       { sourceId: "wms", message: "HTTP 500 from questions-statements-api.parliament.uk/api/writtenstatements/statements" },
@@ -400,7 +457,7 @@ describe("fetchDay with recorded responses", () => {
 
   it("reports a whole source that is down, and refuses a malformed date", async () => {
     const routes = dayRoutes("2026-09-15", { [`${HANSARD_API}/overview/sectionsforday.json?date=2026-09-15&house=Commons`]: new Response("", { status: 503 }) });
-    const { docs, errors } = await fetchDay("2026-09-15", { fetch: stub(routes).fetch });
+    const { docs, errors } = await fetchDay("2026-09-15", { fetch: stub(routes).fetch, retry: NO_WAIT });
     expect(errors).toEqual([{ sourceId: "hansard", message: "HTTP 503 from hansard-api.parliament.uk/overview/sectionsforday.json" }]);
     expect(docs.filter((d) => d.kind === "hansard_wms")).toHaveLength(2);
     await expect(fetchDay("15/09/2026", { fetch: stub({}).fetch })).rejects.toThrow(/YYYY-MM-DD/);
@@ -468,7 +525,7 @@ describe("GOV.UK policy papers and consultation outcomes (since 19 Oct 2026)", (
 
   it("reports a document that fails and reads the rest", async () => {
     const covid = `${CONTENT}/government/publications/uk-government-response-to-the-covid-19-inquiry-module-4-report/uk-government-response-to-the-covid-19-inquiry-module-4-report`;
-    const { docs, errors } = await fetchGovukPapersDay(DAY, stub(routes({ [covid]: new Response("", { status: 503 }) })).fetch);
+    const { docs, errors } = await fetchGovukPapersDay(DAY, stub(routes({ [covid]: new Response("", { status: 503 }) })).fetch, undefined, NO_WAIT);
     expect(errors).toEqual([
       { sourceId: "govuk-paper-uk-government-response-to-the-covid-19-inquiry-module-4-repo", message: "HTTP 503 from www.gov.uk/api/content/government/publications/uk-government-response-to-the-covid-19-inquiry-module-4-report/uk-government-response-to-the-covid-19-inquiry-module-4-report" },
     ]);

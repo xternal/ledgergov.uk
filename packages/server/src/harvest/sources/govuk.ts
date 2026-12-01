@@ -1,5 +1,5 @@
 import type { SourceDoc } from "../types";
-import { cleanPersonName, errorMessage, getJson, prose, squash, ukDate, type FetchLike } from "./util";
+import { cleanPersonName, errorMessage, DEFAULT_RETRY, getJson, prose, squash, ukDate, type FetchLike, type RetryOptions } from "./util";
 
 /**
  * GOV.UK press releases published on one UK day. We keep releases that name a
@@ -77,9 +77,9 @@ export function quotesSomeone(html: string, text: string): boolean {
   return false;
 }
 
-export async function fetchGovukDay(date: string, doFetch: FetchLike, limit = DEFAULT_GOVUK_LIMIT): Promise<{ docs: SourceDoc[]; errors: Errors }> {
+export async function fetchGovukDay(date: string, doFetch: FetchLike, limit = DEFAULT_GOVUK_LIMIT, retry: RetryOptions = DEFAULT_RETRY): Promise<{ docs: SourceDoc[]; errors: Errors }> {
   const errors: Errors = [];
-  const search = await getJson<{ results?: SearchResult[] }>(doFetch, govukSearchUrl(date));
+  const search = await getJson<{ results?: SearchResult[] }>(doFetch, govukSearchUrl(date), retry);
   if (!search || !Array.isArray(search.results)) throw new Error("GOV.UK search: unexpected answer");
   const onDay = search.results
     .filter((r): r is SearchResult & { link: string; public_timestamp: string } => typeof r.link === "string" && r.link.startsWith("/") && typeof r.public_timestamp === "string")
@@ -95,7 +95,7 @@ export async function fetchGovukDay(date: string, doFetch: FetchLike, limit = DE
     seen.add(id);
     let item: ContentItem;
     try {
-      item = await getJson<ContentItem>(doFetch, `${GOVUK}/api/content${r.link}`);
+      item = await getJson<ContentItem>(doFetch, `${GOVUK}/api/content${r.link}`, retry);
     } catch (e) {
       errors.push({ sourceId: id, message: errorMessage(e) });
       continue;
@@ -191,9 +191,9 @@ export function paperParts(kind: PaperKind, pub: Publication): { url: string; ti
   return out.slice(0, MAX_PARTS);
 }
 
-export async function fetchGovukPapersDay(date: string, doFetch: FetchLike, limit = DEFAULT_GOVUK_PAPER_LIMIT): Promise<{ docs: SourceDoc[]; errors: Errors }> {
+export async function fetchGovukPapersDay(date: string, doFetch: FetchLike, limit = DEFAULT_GOVUK_PAPER_LIMIT, retry: RetryOptions = DEFAULT_RETRY): Promise<{ docs: SourceDoc[]; errors: Errors }> {
   const errors: Errors = [];
-  const search = await getJson<{ results?: (SearchResult & { content_store_document_type?: string | null })[] }>(doFetch, govukPapersSearchUrl(date));
+  const search = await getJson<{ results?: (SearchResult & { content_store_document_type?: string | null })[] }>(doFetch, govukPapersSearchUrl(date), retry);
   if (!search || !Array.isArray(search.results)) throw new Error("GOV.UK search: unexpected answer");
   const onDay = search.results
     .filter((r): r is SearchResult & { link: string; public_timestamp: string; content_store_document_type: PaperKind } =>
@@ -209,7 +209,7 @@ export async function fetchGovukPapersDay(date: string, doFetch: FetchLike, limi
     const kind = r.content_store_document_type;
     let pub: Publication;
     try {
-      pub = await getJson<Publication>(doFetch, `${GOVUK}/api/content${r.link}`);
+      pub = await getJson<Publication>(doFetch, `${GOVUK}/api/content${r.link}`, retry);
     } catch (e) {
       errors.push({ sourceId: govukPaperId(kind, r.link), message: errorMessage(e) });
       continue;
@@ -222,7 +222,7 @@ export async function fetchGovukPapersDay(date: string, doFetch: FetchLike, limi
       for (let n = 2; seen.has(id); n++) id = `${govukPaperId(kind, part.url)}-${n}`;
       let page: HtmlPublication;
       try {
-        page = await getJson<HtmlPublication>(doFetch, `${GOVUK}/api/content${part.url}`);
+        page = await getJson<HtmlPublication>(doFetch, `${GOVUK}/api/content${part.url}`, retry);
       } catch (e) {
         errors.push({ sourceId: id, message: errorMessage(e) });
         continue;
