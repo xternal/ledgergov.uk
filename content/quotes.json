@@ -263,6 +263,12 @@
     "checked_on": "2026-11-29",
     "sha256": "56b02494487f23de2ecb44342c50400cef33526fbaa0d4ea165e15b1303afb21"
   },
+  "27f2c6524886a4bb32b8f2c5c2ca6b3ab3e5e3dae6ed04faa616a526b19b1e5c|https://www.gov.uk/government/publications/local-government-finance-policy-statement-2027-to-2028/local-government-finance-policy-statement-2027-to-2028": {
+    "match": "exact",
+    "url": "https://www.gov.uk/government/publications/local-government-finance-policy-statement-2027-to-2028/local-government-finance-policy-statement-2027-to-2028",
+    "checked_on": "2026-11-29",
+    "sha256": "929bfed24914d6f86609be344ce3fdf60ac7d5ba8c24216eb123ee82817fb491"
+  },
   "287af23b07215f23e2b6981bae3523207a003fbd90682dd357e752b617278461|https://questions-statements.parliament.uk/written-statements/detail/2026-10-12/HCWS363": {
     "match": "exact",
     "url": "https://questions-statements.parliament.uk/written-statements/detail/2026-10-12/HCWS363",
@@ -322,6 +328,12 @@
     "url": "https://www.gov.uk/government/publications/hope-on-the-high-street/hope-on-the-high-street",
     "checked_on": "2026-11-08",
     "sha256": "379b51d3c8ad7ca50611d2b818a5bb9fe6914ddc67499544747f8fec98f16fd9"
+  },
+  "2fd15ade191b5b85f82665b786e9068f683744594bb84ce448909ed5ac32d80e|https://www.gov.uk/government/publications/government-response-to-the-retirement-and-participation-committees-report/government-response-to-the-retirement-and-participation-committees-report-html": {
+    "match": "exact",
+    "url": "https://www.gov.uk/government/publications/government-response-to-the-retirement-and-participation-committees-report/government-response-to-the-retirement-and-participation-committees-report-html",
+    "checked_on": "2026-11-29",
+    "sha256": "d57e6383b1376219cfe6864927894856890def36e53aa5a6a20961bda60be3b2"
   },
   "32348ed9615fbd44c2a778af4ba2a2461e896e66c37546d0eed8ae95f8e2dec0|https://hansard.parliament.uk/Commons/2026-11-10/debates/5AB72929-9239-4CE1-AB33-3AB878B6B36E/MobilePhonesInSchools": {
     "match": "exact",
@@ -1295,6 +1307,12 @@
     "checked_on": "2026-10-20",
     "sha256": "c79d855fc8c2769495952531f555367d6e71dca115ce0f8d0041e640d16c1527"
   },
+  "bd8ee490a18e242793ccfad97a137fb9c19a942c6039c72c19d2bdd08d73f6e3|https://www.gov.uk/government/publications/trees-action-plan-for-england-2026-to-2030/trees-action-plan-for-england-2026-to-2030-html-version": {
+    "match": "exact",
+    "url": "https://www.gov.uk/government/publications/trees-action-plan-for-england-2026-to-2030/trees-action-plan-for-england-2026-to-2030-html-version",
+    "checked_on": "2026-11-29",
+    "sha256": "d4d3b2f1562294586e18363ed2eb3a7929de5dab8837cde164677ac611ba0178"
+  },
   "be61874442fab48181e58d63cd46584bda44d27517a930311191d3c1872a0463|https://www.gov.uk/government/news/government-bid-to-make-england-tb-free-by-2038-with-vaccines-for-cattle-and-badgers": {
     "match": "exact",
     "url": "https://www.gov.uk/government/news/government-bid-to-make-england-tb-free-by-2038-with-vaccines-for-cattle-and-badgers",
@@ -1366,6 +1384,12 @@
     "url": "https://www.gov.uk/government/speeches/prime-ministers-speech-on-britain-built-for-all-1-december-2025",
     "checked_on": "2026-10-20",
     "sha256": "37a6c05142fab14e815f90a538c6cb7e482726891466366c4fb1fe669d312a8b"
+  },
+  "c4db30b844e12969e586e0c8773038068b74072fb38b919967469ce7ff226bb7|https://www.gov.uk/government/news/millions-more-trees-on-the-way-for-communities-across-the-country": {
+    "match": "exact",
+    "url": "https://www.gov.uk/government/news/millions-more-trees-on-the-way-for-communities-across-the-country",
+    "checked_on": "2026-11-29",
+    "sha256": "f640e219d3b190ef9ec5626bf4e00b6a4f58468f33ff50ea4cbcaf237ad91039"
   },
   "c758150182e9261b938f8aba9764df755c11aad31b9f87c116748209dfe3db46|https://www.gov.uk/government/news/social-media-to-be-banned-for-under-16s-in-landmark-government-move-to-givekids-their-childhood-back": {
     "match": "exact",
@@ -1511,6 +1535,12 @@
     "checked_on": "2026-11-22",
     "sha256": "41eefba7cbacf4675b05ea4485a490cfd74277f6660f3c7fc089e0466defeabc"
   },
+  "d9fb74e9ffad1537a5a9cc9b114a355cbc0c3f912867b7dd426dc0486d6142a6|https://www.gov.uk/government/publications/local-government-finance-policy-statement-2027-to-2028/local-government-finance-policy-statement-2027-to-2028": {
+    "match": "exact",
+    "url": "https://www.gov.uk/government/publications/local-government-finance-policy-statement-2027-to-2028/local-government-finance-policy-statement-2027-to-2028",
+    "checked_on": "2026-11-29",
+    "sha256": "929bfed24914d6f86609be344ce3fdf60ac7d5ba8c24216eb123ee82817fb491"
+  },
   "da68041ab90acf8f302d47bd9cb1146eaae760033276f223f8f82000ef972d22|https://www.gov.uk/government/news/new-royal-navy-led-northern-navies-initiative": {
     "match": "exact",
     "url": "https://www.gov.uk/government/news/new-royal-navy-led-northern-navies-initiative",
@@ -1522,6 +1552,12 @@
     "url": "https://www.gov.uk/government/news/140-million-boost-to-urgent-care-to-ease-winter-pressures-on-nhs",
     "checked_on": "2026-10-19",
     "sha256": "fe587e89a8b25967e4fea8b820b5b9272278caf7365a0881c20e6cb17e9606d3"
+  },
+  "dd0016b3c0b3863e6f52c7df25daa60aedacb4781a2a9e077a56bfc487feae20|https://www.gov.uk/government/publications/trees-action-plan-for-england-2026-to-2030/trees-action-plan-for-england-2026-to-2030-html-version": {
+    "match": "exact",
+    "url": "https://www.gov.uk/government/publications/trees-action-plan-for-england-2026-to-2030/trees-action-plan-for-england-2026-to-2030-html-version",
+    "checked_on": "2026-11-29",
+    "sha256": "d4d3b2f1562294586e18363ed2eb3a7929de5dab8837cde164677ac611ba0178"
   },
   "dd53f760c9a256abcfc28e536e3c61531cfaae56f184b808cdfc60c9570a2a94|https://www.gov.uk/government/news/costs-cut-prime-minister-secures-deal-with-eu-to-cut-costs-keep-prices-down-and-create-opportunities-for-young-people-worth-up-to-17-billion-per-year": {
     "match": "exact",
@@ -1631,6 +1667,18 @@
     "checked_on": "2026-11-22",
     "sha256": "f8738aa2739841ed74456b4c5002276395744de03b166fa58064f9efecc0e00f"
   },
+  "ed1e7bf6060561dc9c4c326e3e32778492497fe747c426ead8de9f9a280f2562|https://www.gov.uk/government/publications/independent-review-of-stalking-legislation-report-and-response/government-response-to-the-independent-review-of-stalking-legislation-accessible": {
+    "match": "exact",
+    "url": "https://www.gov.uk/government/publications/independent-review-of-stalking-legislation-report-and-response/government-response-to-the-independent-review-of-stalking-legislation-accessible",
+    "checked_on": "2026-11-29",
+    "sha256": "1ebb72b21052ddf2de8e399f649df72a837b59af32245cff110b23e24b46da06"
+  },
+  "edda632f04f8412f63315f703eacb3490776242234913c95074b3bebdf19ffc1|https://www.gov.uk/government/publications/trees-action-plan-for-england-2026-to-2030/trees-action-plan-for-england-2026-to-2030-html-version": {
+    "match": "exact",
+    "url": "https://www.gov.uk/government/publications/trees-action-plan-for-england-2026-to-2030/trees-action-plan-for-england-2026-to-2030-html-version",
+    "checked_on": "2026-11-29",
+    "sha256": "d4d3b2f1562294586e18363ed2eb3a7929de5dab8837cde164677ac611ba0178"
+  },
   "ee9e33d6bc513e914fa715f26982f3fa130ed58e60ed95dbd25d902de32d85c1|https://questions-statements.parliament.uk/written-statements/detail/2026-10-12/HCWS363": {
     "match": "exact",
     "url": "https://questions-statements.parliament.uk/written-statements/detail/2026-10-12/HCWS363",
@@ -1708,6 +1756,12 @@
     "url": "https://questions-statements.parliament.uk/written-statements/detail/2026-10-12/HCWS354",
     "checked_on": "2026-10-13",
     "sha256": "f44b4bb943cde778e955dff9f90e2b46cb4e0925dbde9e6e2513633a250649b6"
+  },
+  "fe3351c1a0658528112f4d466b3ca405eab5f3613e01e63ed1c6269a24e6aee2|https://www.gov.uk/government/news/major-8-billion-investment-to-upgrade-uk-nuclear-submarine-availability-and-warfighting-readiness": {
+    "match": "exact",
+    "url": "https://www.gov.uk/government/news/major-8-billion-investment-to-upgrade-uk-nuclear-submarine-availability-and-warfighting-readiness",
+    "checked_on": "2026-11-29",
+    "sha256": "57d3b583f0049c8d27e0e6d35d8e4903a47f13cc4a8e47de228e2b30d6524a9c"
   },
   "fefe413db9a0e7ae02f92a62ca937b55966f1e06c281aad52eee37488ea1d4ca|https://www.gov.uk/government/news/government-sets-out-ambition-of-one-million-more-girls-to-be-involved-in-sport-by-fifa-womens-world-cup-2035": {
     "match": "exact",

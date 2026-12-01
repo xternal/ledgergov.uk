@@ -1,0 +1,77 @@
+format: openpromises/1
+id: uk-public-woodland-3700ha-2030
+headline:
+  en: "3,700 hectares of new public woodland"
+actor_id: hm-government
+made_on: "2026-11-26"
+venue: press_release
+venue_label:
+  en: >-
+    Press release (Department for Environment, Food & Rural Affairs)
+area: housing_env
+status: promised
+status_note:
+  en: >-
+    From the Trees Action Plan for England 2026 to 2030. The new woodland is to come from expanding
+    the public forest estate, managed by Forestry England; the plan adds that it will be dedicated
+    in perpetuity as open access land. The release gives no cost for this part of the plan. The card
+    moves when Forestry England reports the hectares created.
+responsible:
+  actor_id: hm-government
+origin: llm_intake
+sources:
+  - title: >-
+      Department for Environment, Food & Rural Affairs press release, 26 Nov 2026: Millions more
+      trees on the way for communities across the country
+    url: https://www.gov.uk/government/news/millions-more-trees-on-the-way-for-communities-across-the-country
+  - title: >-
+      Department for Environment, Food & Rural Affairs policy paper, 26 Nov 2026: Trees Action Plan
+      for England 2026 to 2030
+    url: https://www.gov.uk/government/publications/trees-action-plan-for-england-2026-to-2030/trees-action-plan-for-england-2026-to-2030-html-version
+versions:
+  - version: 1
+    text: >-
+      Expand the public forest estate with 3,700 hectares, the equivalent of 5,000 football pitches,
+      of new publicly accessible woodland to be created by March 2030 and managed by Forestry
+      England.
+    recorded_on: "2026-11-26"
+    source_url: https://www.gov.uk/government/news/millions-more-trees-on-the-way-for-communities-across-the-country
+    quote_checked_on: "2026-11-29"
+    parameters:
+      who:
+        en: >-
+          People in England who visit woodland
+      cost:
+        note:
+          en: >-
+            No cost for this woodland has been published. The release says the plan as a whole is
+            backed by over £1 billion of investment this Parliament.
+      when:
+        en: >-
+          By March 2030
+      deadline: "2030-03-31"
+      funded_by:
+        en: >-
+          The Trees Action Plan, which the release says is backed by over £1 billion of investment
+          this Parliament
+events:
+  - date: "2026-11-26"
+    type: promised
+    text:
+      en: >-
+        Defra says 3,700 hectares of new publicly accessible woodland will be created by March 2030
+        and managed by Forestry England
+  - date: "2030-03-31"
+    type: deadline
+    text:
+      en: >-
+        3,700 hectares of new publicly accessible woodland due by March 2030
+replies: []
+reviews:
+  - by: AI Journalist
+    kind: automated
+    "on": "2026-11-29"
+    note:
+      en: >-
+        Quote checked word for word at the source; dates, figures and links checked against the
+        cited sources.
