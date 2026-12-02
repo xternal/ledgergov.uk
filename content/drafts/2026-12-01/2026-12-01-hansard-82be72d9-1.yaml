@@ -1,0 +1,62 @@
+# Draft from automatic intake. Not published.
+# Editors: check the quote against the source, fill the card, move it to
+# content/promises/ (see content/README.md), or delete it.
+
+# The quote is source_span of sources/hansard-82be72d9.txt beside this file
+# (JavaScript string offsets). pnpm validate re-checks it character for character.
+
+draft: llm_intake
+intake_date: "2026-12-01"
+source:
+  id: hansard-82be72d9
+  kind: hansard_statement
+  url: https://hansard.parliament.uk/Commons/2026-12-01/debates/82BE72D9-32C0-45E1-BECD-93B5CDF01F0E/ArmouredCavalryProgramme
+  title: Armoured Cavalry Programme
+  date: "2026-12-01"
+  venue_label: Commons statement
+quote: >-
+  It was, however, the contract that this Government were bound by when we came to office, and so we
+  will hold General Dynamics to delivering that contract in full. That means delivering all the
+  platforms—the 579 Ajax variants—up to capability drop 4, including the improvements that I have
+  detailed for the House in my written ministerial statement.
+source_span: [11483, 11831]
+speaker:
+  name: Luke Pollard
+  role: Minister for Defence Readiness and Industry
+  party: null
+  member_id: 4682
+  actor_id: null
+  check: segment # the source's own data (or the uploader) says this person spoke these words
+# Unverified suggestions from the language model. Editors confirm each one at the source.
+suggested:
+  policy_area: defence
+  who: General Dynamics; British Army
+  how_much: null
+  when: null
+  funded_by: null
+  deadline: null
+why: >-
+  The Government commits to holding General Dynamics to deliver all 579 Ajax variants to the
+  capability drop 4 standard, including the announced improvements.
+# The same speaker's other commitments in this source, folded into this draft so one source
+# gives one draft. Each quote is exactly its source_span too. Decide each one: a card of its own,
+# part of another card, or dropped.
+also:
+  - quote: >-
+      We have more work to do, but we will be implementing all the review’s recommendations to
+      ensure that we get this right, on Ajax and on all other platforms.
+    source_span: [45464, 45619]
+    suggested:
+      policy_area: defence
+      who: Ministry of Defence; British Army
+      how_much: null
+      when: null
+      funded_by: null
+      deadline: null
+    why: >-
+      The Government commits to implementing all the recommendations of the Simcock lessons-learnt
+      review on Ajax.
+    confidence: 0.5
+confidence: 0.55
+model: claude-opus-5-5
+status: to_review

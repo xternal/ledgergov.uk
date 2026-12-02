@@ -1,0 +1,80 @@
+# Draft from automatic intake. Not published.
+# Editors: check the quote against the source, fill the card, move it to
+# content/promises/ (see content/README.md), or delete it.
+
+# The quote is source_span of sources/govuk-rape-victims-protected-from-victim-blaming-in-the-courtroom.txt beside this file
+# (JavaScript string offsets). pnpm validate re-checks it character for character.
+
+draft: llm_intake
+intake_date: "2026-12-01"
+source:
+  id: govuk-rape-victims-protected-from-victim-blaming-in-the-courtroom
+  kind: govuk_press_release
+  url: https://www.gov.uk/government/news/rape-victims-protected-from-victim-blaming-in-the-courtroom
+  title: Rape victims protected from victim blaming in the courtroom
+  date: "2026-12-01"
+  venue_label: Press release (Ministry of Justice)
+quote: >-
+  Backed by a multi-million cash injection, every Crown Court in England and Wales will also have at
+  least one courtroom specially set up to hear rape and serious sexual offence cases by 2028,
+  helping to hold more perpetrators to account and deliver swifter justice for victims.
+source_span: [2511, 2787]
+speaker:
+  name: HM Government
+  role: Ministry of Justice
+  party: null
+  member_id: null
+  actor_id: hm-government
+  check: segment # the source's own data (or the uploader) says this person spoke these words
+# Unverified suggestions from the language model. Editors confirm each one at the source.
+suggested:
+  policy_area: public_order
+  who: Crown Courts in England and Wales; rape and serious sexual offence victims
+  how_much: a multi-million cash injection
+  when: by 2028
+  funded_by: null
+  deadline: null
+why: >-
+  Every Crown Court in England and Wales will have at least one courtroom set up for rape and
+  serious sexual offence cases by 2028; this may restate an earlier commitment.
+# The same speaker's other commitments in this source, folded into this draft so one source
+# gives one draft. Each quote is exactly its source_span too. Decide each one: a card of its own,
+# part of another card, or dropped.
+also:
+  - quote: >-
+      Under the proposed changes to the law announced, judges will be legally required to dispel
+      harmful rape myths when directing juries in sex offence trials – building on significant
+      progress already made by the judiciary in recent years and shifting the focus away from
+      victims’ behaviour and onto the actions of those accused.
+    source_span: [297, 622]
+    suggested:
+      policy_area: public_order
+      who: judges, juries and victims in sex offence trials
+      how_much: null
+      when: null
+      funded_by: null
+      deadline: null
+    why: >-
+      The government will change the law so judges are legally required to direct juries in sex
+      offence trials against rape myths.
+    confidence: 0.75
+  - quote: >-
+      The Prime Minister has committed to bringing together a group of experts to tackle rape myths
+      across the justice system and, in the new year, the government will also roll out a new
+      national independent Legal Advisor Service to help rape victims understand and uphold their
+      rights.
+    source_span: [2080, 2361]
+    suggested:
+      policy_area: public_order
+      who: rape victims
+      how_much: null
+      when: in the new year
+      funded_by: null
+      deadline: null
+    why: >-
+      The government will roll out a new national independent Legal Advisor Service for rape victims
+      in the new year (2027).
+    confidence: 0.7
+confidence: 0.8
+model: claude-opus-5-5
+status: to_review
