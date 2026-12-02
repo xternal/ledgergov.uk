@@ -3,6 +3,7 @@ import { join, relative, sep } from "node:path";
 import { Document, parse, Scalar, visit, type Node, type Pair, type ToStringOptions } from "yaml";
 import { DRAFT_SOURCE_ID, DraftFile, draftViolations, legacyCard } from "@ledger/schema";
 import { quoteCount } from "./fold";
+import { DAY_SOURCES } from "./sources/util";
 import type { Candidate, CandidateSuggestion, HarvestReport, SourceDoc } from "./types";
 
 /**
@@ -375,6 +376,25 @@ const ukTime = (d: Date) =>
 
 const MARK = { segment: "✓", nearby: "≈", unverified: "?" } as const;
 
+/**
+ * What to read again after errors (12 Nov 2026: GOV.UK search answered 503 after every retry, and nobody read
+ * the day's releases until the backtest). A whole source that failed is named; there is no command to read one
+ * source alone, so the line says how to catch up by hand.
+ */
+export function readAgain(date: string, errors: HarvestReport["errors"]): string[] {
+  const whole = DAY_SOURCES.filter((s) => errors.some((e) => e.sourceId === s));
+  const docs = errors.filter((e) => !DAY_SOURCES.includes(e.sourceId)).length;
+  if (!whole.length && !docs) return [];
+  const what = [
+    ...(whole.length ? [`${whole.map((s) => `\`${s}\``).join(", ")} (nothing from ${whole.length === 1 ? "this source was" : "these sources was"} read)`] : []),
+    ...(docs ? [`the ${plural(docs, "document")} listed above`] : []),
+  ].join(" and ");
+  return [
+    `**Read again for ${date}:** ${what}. There is no command to read one source alone: run \`pnpm harvest -- day --date ${date} --dry-run\` locally to see what it finds now, and add anything missing with \`pnpm harvest -- upload\` or by hand (docs/OPERATIONS.md §10).`,
+    "",
+  ];
+}
+
 /** Markdown for the day's pull request: what was found, what was dropped, errors, and how to review. */
 export function prBody(report: HarvestReport, opts: { now?: Date } = {}): string {
   const now = opts.now ?? new Date();
@@ -428,6 +448,7 @@ export function prBody(report: HarvestReport, opts: { now?: Date } = {}): string
       ...shown.map((e) => `- \`${mdCell(e.sourceId)}\`: ${mdCell(shorten(e.message, 300))}`),
       ...(errors.length > shown.length ? [`- …and ${errors.length - shown.length} more in the run log`] : []),
       "",
+      ...readAgain(date, errors),
     );
   }
   tail.push(

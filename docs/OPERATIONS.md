@@ -197,15 +197,26 @@ candidates becomes one **draft** pull request labelled `intake`, on a branch
   approval is enough (since 17 October 2026; it was two before).
   `.github/workflows/intake-merge.yml` needs one, fixed in the file; it no
   longer reads the repository variable `INTAKE_APPROVALS`, which can be deleted.
+* **Source errors:** each request is tried again after 5, 20 and 60 seconds
+  on HTTP 429, 5xx, a timeout or a network failure (since December 2026: on
+  12 November GOV.UK search answered 503 and the run stayed green with the
+  day's releases unread). A source that still fails is a `::warning::` on the
+  run and a "Read again" line in the pull request's Errors section; there is
+  no command to read one source alone, so run the day with `--dry-run`
+  locally (below) and add what is missing by hand or with `pnpm harvest -- upload`.
 * **Running a day again:** the job never overwrites an existing `intake/<date>`
   branch (it may hold editors' work). Close the pull request and delete the
   branch first, then run the workflow with that date.
 * **Old branches:** the same workflow's `old-branches` job runs
   `pnpm harvest -- stale` every day, with or without the key. It names, as a
-  warning on the run, every intake branch more than seven days old that still
-  holds drafts while `main` has no desk run file for its day
-  (`docs/desk/runs/<date>.yaml`). It never fails the run; the weekly desk
-  sweeps every such branch and lists the same lines in its report.
+  warning on the run, every intake branch more than seven days old while
+  `main` has no desk run file for its day (`docs/desk/runs/<date>.yaml`):
+  "not triaged" while it still holds drafts, and (since 1 December 2026)
+  "waiting for approval" once the desk's run file is on the branch but the
+  branch is not merged into `main`. A day whose run file is on `main` stays
+  quiet, even when its branch is left unmerged on purpose. It never fails the
+  run; the weekly desk sweeps every untriaged branch and lists the same lines
+  in its report, and a branch waiting for approval needs an editor.
 * **Locally** (needs `ANTHROPIC_API_KEY` in your shell to extract):
   `pnpm harvest -- day --date 2026-10-06 --dry-run` prints the day's report and
   writes nothing; without `--dry-run` it writes the drafts and
