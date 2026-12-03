@@ -1,0 +1,107 @@
+# Draft from automatic intake. Not published.
+# Editors: check the quote against the source, fill the card, move it to
+# content/promises/ (see content/README.md), or delete it.
+
+# The quote is source_span of sources/hansard-c49e4388.txt beside this file
+# (JavaScript string offsets). pnpm validate re-checks it character for character.
+
+draft: llm_intake
+intake_date: "2026-12-02"
+source:
+  id: hansard-c49e4388
+  kind: hansard_pmqs
+  url: https://hansard.parliament.uk/Commons/2026-12-02/debates/C49E4388-F994-4420-AD5D-1E55E0D3EBFE/Engagements
+  title: Engagements
+  date: "2026-12-02"
+  venue_label: Prime Minister's Questions
+quote: >-
+  I have put in place that funding in relation to rough sleeping, and I can report to the House this
+  afternoon that we will deliver an offer of accommodation to every person sleeping rough in
+  England, on our latest estimates before Christmas, as we said we would do.
+source_span: [32293, 32557]
+speaker:
+  name: Andy Burnham
+  role: Prime Minister
+  party: null
+  member_id: 1427
+  actor_id: andy-burnham
+  check: segment # the source's own data (or the uploader) says this person spoke these words
+# Unverified suggestions from the language model. Editors confirm each one at the source.
+suggested:
+  policy_area: housing_env
+  who: every person sleeping rough in England
+  how_much: null
+  when: before Christmas
+  funded_by: null
+  deadline: "2026-12-25"
+why: >-
+  Restates an earlier commitment: every person sleeping rough in England will be offered
+  accommodation before Christmas 2026.
+# The same speaker's other commitments in this source, folded into this draft so one source
+# gives one draft. Each quote is exactly its source_span too. Decide each one: a card of its own,
+# part of another card, or dropped.
+also:
+  - quote: >-
+      I am committed to the landmark promise of parity of legal funding for bereaved families where
+      the state is involved. I promise my hon. Friend that we will deliver that in full, as well as
+      looking at the recommendations that she has made.
+    source_span: [17222, 17459]
+    suggested:
+      policy_area: public_order
+      who: bereaved families where the state is involved
+      how_much: null
+      when: null
+      funded_by: null
+      deadline: null
+    why: >-
+      Restates an earlier commitment that bereaved families will get parity of legal funding where
+      the state is involved, delivered in full via the Hillsborough law.
+    confidence: 0.65
+  - quote: >-
+      This provision should be a requirement in every hospital in England—full stop. We will make it
+      happen and I thank him for raising the question.
+    source_span: [33828, 33971]
+    suggested:
+      policy_area: health
+      who: disabled people using hospitals in England
+      how_much: null
+      when: null
+      funded_by: null
+      deadline: null
+    why: Every hospital in England will be required to have a Changing Places toilet.
+    confidence: 0.7
+  - quote: >-
+      I took VAT off people’s electricity bills in Scotland, which will help them this winter; I
+      provided funding with my right hon. Friend the Chancellor at the Budget that was passed on
+      with consequentials to Scotland so that £100 will be paid into the bank accounts of people
+      right across the UK in early January, just when they need that help; and we have committed to
+      going further next year by removing standing charges from gas bills.
+    source_span: [34626, 35061]
+    suggested:
+      policy_area: economic_affairs
+      who: gas bill payers
+      how_much: null
+      when: next year
+      funded_by: null
+      deadline: null
+    why: >-
+      Restates an earlier commitment to remove standing charges from gas bills next year.
+    confidence: 0.7
+  - quote: >-
+      I can give an assurance that the Bill will go through this House in full. It has our 100%
+      support, and we will restore it in the way that she asks—there is no doubt about that.
+    source_span: [36296, 36472]
+    suggested:
+      policy_area: public_order
+      who: victims of domestic abuse and their children
+      how_much: null
+      when: null
+      funded_by: null
+      deadline: null
+    why: >-
+      The Courts and Tribunals Bill will pass with Jack and Paul's law (clause 16, repealing the
+      presumption of parental involvement) intact.
+    confidence: 0.6
+confidence: 0.8
+model: claude-opus-5-5
+status: to_review
