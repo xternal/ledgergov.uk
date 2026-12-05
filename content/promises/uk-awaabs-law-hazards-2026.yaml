@@ -97,6 +97,11 @@ events:
         The Hazards in Social Housing (Prescribed Requirements) (England) (Amendment) Regulations
         2026 are made, approved by both Houses, and come into force on 30 November 2026
     evidence_url: https://www.legislation.gov.uk/uksi/2026/1195/made
+  - date: 2026-12-05
+    type: deadline_missed
+    text:
+      en: The deadline passed with no evidence of delivery recorded. An editor confirms or corrects this within 30 days.
+    auto: true
 replies: []
 reviews:
   - by: AI Journalist
