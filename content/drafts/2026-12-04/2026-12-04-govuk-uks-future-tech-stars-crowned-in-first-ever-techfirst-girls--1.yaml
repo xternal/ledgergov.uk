@@ -1,0 +1,41 @@
+# Draft from automatic intake. Not published.
+# Editors: check the quote against the source, fill the card, move it to
+# content/promises/ (see content/README.md), or delete it.
+
+# The quote is source_span of sources/govuk-uks-future-tech-stars-crowned-in-first-ever-techfirst-girls-.txt beside this file
+# (JavaScript string offsets). pnpm validate re-checks it character for character.
+
+draft: llm_intake
+intake_date: "2026-12-04"
+source:
+  id: govuk-uks-future-tech-stars-crowned-in-first-ever-techfirst-girls-
+  kind: govuk_press_release
+  url: https://www.gov.uk/government/news/uks-future-tech-stars-crowned-in-first-ever-techfirst-girls-competition
+  title: UK’s future tech stars crowned in first ever TechFirst Girls' Competition
+  date: "2026-12-04"
+  venue_label: Press release (Department for Digital, Culture, Media and Sport)
+quote: >-
+  TechFirst aims to give at least 1 million young people the chance to build practical tech skills,
+  get confident with AI and explore future careers in technology by 2028.
+source_span: [1893, 2062]
+speaker:
+  name: HM Government
+  role: Department for Digital, Culture, Media and Sport
+  party: null
+  member_id: null
+  actor_id: hm-government
+  check: segment # the source's own data (or the uploader) says this person spoke these words
+# Unverified suggestions from the language model. Editors confirm each one at the source.
+suggested:
+  policy_area: education
+  who: young people, secondary students across the UK
+  how_much: null
+  when: by 2028
+  funded_by: null
+  deadline: null
+why: >-
+  Restates the earlier TechFirst commitment that at least 1 million young people will get tech
+  skills opportunities through the programme by 2028.
+confidence: 0.6
+model: claude-opus-5-5
+status: to_review
