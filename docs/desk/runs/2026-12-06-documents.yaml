@@ -1,0 +1,38 @@
+# One weekly editor's desk run over the week's big GOV.UK documents (docs/desk/ROUTINE.md, steps 6 and 7).
+# Counts are of the commitments weighed in the documents read; each has exactly one outcome.
+intake_date: "2026-12-06" # documents published 29 November to 6 December 2026 (GOV.UK search, policy and engagement)
+triaged_on: "2026-12-06"
+by: Claude as AI Journalist (weekly ledger desk, Pavel's Mac)
+pull_request: null
+sources_read: 4
+candidates: 0
+outcomes:
+  card: 0
+  reworded: 0
+  duplicate: 0
+  existing: 0
+  grant: 0
+  done: 0
+  process: 0
+  broad: 0
+  event: 0
+  cap: 0
+  other: 0
+quotes_exact: 0
+new_actors: []
+cards: []
+reworded: []
+documents:
+  - { title: "Overhauling the local audit system: from strategy to delivery (MHCLG, 30 Nov)", url: "https://www.gov.uk/government/publications/overhauling-the-local-audit-system-from-strategy-to-delivery/overhauling-the-local-audit-system-from-strategy-to-delivery", cards: [] }
+  - { title: "Skills for SMEs: helping smaller employers use the skills system (2 Dec)", url: "https://www.gov.uk/government/publications/skills-for-smes-helping-smaller-employers-use-the-skills-system/skills-for-smes-helping-smaller-employers-use-the-skills-system", cards: [] }
+  - { title: "Quantum Growth Alliance: statement of intent (5 Dec)", url: "https://www.gov.uk/government/publications/uk-quantum-growth-alliance-plans-to-accelerate-quantum-adoption/quantum-growth-alliance-statement-of-intent", cards: [] }
+  - { title: "Veterinary vaccine availability action plan (30 Nov)", url: "https://www.gov.uk/government/publications/veterinary-vaccine-availability-action-plan/veterinary-vaccine-availability-action-plan", cards: [] }
+skipped: # listed by the search but not read in full
+  - "59 documents listed; 3 were already read by the daily intake (drafts on intake/2026-12-03 and intake/2026-12-04: the Large Load Controllers government response, the Lunna House joint ministerial statement and its annex, the AMR national action plan year 2 progress report)"
+  - "Not new this week (older documents updated, by first publication date): Implementing the Plan to Make Work Pay and Employment Rights Act (February 2026), Addressing water scarcity in Greater Cambridge progress report (20 November 2026), Courts and Tribunals Bill"
+  - "New this week but published as PDF only, so no HTML to check a quote against: Economic Crime Plan 2026 to 2029 (Home Office, 3 Dec), Cadet Action Plan 2026-2035 (30 Nov), The Defence Finance and Investment Strategy (MOD, 1 Dec), English Law Promotion Strategy 2026 to 2031 (MOJ, 2 Dec)"
+  - "Privacy notices, prison action plans, CoRWM papers, the UK-Greece review and the International Law Commission candidacy: no UK commitment with a date or figure"
+  - Open consultations and calls for evidence (proposals, not commitments), and consultation outcomes on technical rules
+dropped: []
+# The local audit paper's dated items are steps inside government (the Local Audit Office to outline its approach
+# by spring 2027); the Quantum Growth Alliance's dated items are the industry alliance's own, not the government's.
