@@ -1,0 +1,70 @@
+format: openpromises/1
+id: uk-large-load-controllers-cyber-2029
+headline:
+  en: Cyber rules for big electricity load controllers
+actor_id: hm-government
+made_on: "2026-12-03"
+venue: press_release
+venue_label:
+  en: >-
+    Large Load Controllers: Tier 1 Cyber Assessment Framework and associated guidance - government
+    response
+area: economic_affairs
+status: promised
+status_note:
+  en: >-
+    Large load controllers remotely switch electricity demand across many connected devices such as
+    heat pumps, electric vehicle chargers and batteries. The government response says organisations
+    controlling 300 MW or more will have to meet the Tier 1 cyber security requirements by the end
+    of 2029, subject to the final legislative timeline and to Parliament approving the Cyber
+    Security and Resilience Bill. The card moves when the rules are made in law and again at the
+    deadline.
+responsible:
+  actor_id: hm-government
+origin: llm_intake
+sources:
+  - title: >-
+      Department for Energy Security and Net Zero, 3 Dec 2026: Large Load Controllers: Tier 1 Cyber
+      Assessment Framework and associated guidance - government response
+    url: https://www.gov.uk/government/consultations/large-load-controllers-tier-1-cyber-assessment-framework-and-associated-guidance/outcome/large-load-controllers-tier-1-cyber-assessment-framework-and-associated-guidance-government-response
+versions:
+  - version: 1
+    text: >-
+      Retain the proposed categories of relevant energy smart appliance and require organisations to
+      meet the Tier 1 requirements by the end of 2029, subject to the final legislative timeline.
+    recorded_on: "2026-12-03"
+    source_url: https://www.gov.uk/government/consultations/large-load-controllers-tier-1-cyber-assessment-framework-and-associated-guidance/outcome/large-load-controllers-tier-1-cyber-assessment-framework-and-associated-guidance-government-response
+    quote_checked_on: "2026-12-06"
+    parameters:
+      who:
+        en: >-
+          Organisations that remotely control 300 MW or more of electricity demand, and electricity
+          users
+      cost:
+        note:
+          en: No cost has been published.
+      when:
+        en: By the end of 2029, subject to the final legislative timeline
+      deadline: "2029-12-31"
+      funded_by: null
+events:
+  - date: "2026-12-03"
+    type: promised
+    text:
+      en: >-
+        The government confirms that large load controllers will have to meet Tier 1 cyber security
+        requirements by the end of 2029
+  - date: "2029-12-31"
+    type: deadline
+    text:
+      en: >-
+        Large load controllers due to meet the Tier 1 cyber requirements by the end of 2029
+replies: []
+reviews:
+  - by: AI Journalist
+    kind: automated
+    "on": "2026-12-06"
+    note:
+      en: >-
+        Quote checked word for word at the source; dates, figures and links checked against the
+        cited sources.

@@ -1,0 +1,84 @@
+format: openpromises/1
+id: uk-young-entrepreneurs-allowance-2027
+headline:
+  en: Pilot a Young Entrepreneurs Allowance in 2027
+actor_id: hm-government
+made_on: "2026-12-03"
+venue: press_release
+venue_label:
+  en: Press release (Department for Business, Innovation, Science and Trade)
+area: economic_affairs
+status: promised
+status_note:
+  en: >-
+    The Young Entrepreneurs Allowance was first announced in the October 2026 Budget. The release
+    confirms £30 million over three years to help successful applicants cover living costs in their
+    first year of building a business, with a pilot launching next year, read here as by the end of
+    2027. It does not say who can apply or how much each person gets. The card moves when the pilot
+    opens to applicants.
+responsible:
+  actor_id: hm-government
+origin: llm_intake
+sources:
+  - title: >-
+      Department for Business, Innovation, Science and Trade press release, 3 Dec 2026: Industry
+      leaders join £35m Government drive to back the next generation of young entrepreneurs
+    url: https://www.gov.uk/government/news/industry-leaders-join-35m-government-drive-to-back-the-next-generation-of-young-entrepreneurs
+versions:
+  - version: 1
+    text: >-
+      Confirming today that the programme will be backed by £30 million over the next three years,
+      it will help successful applicants cover living costs during the critical first year of
+      building a business. A pilot scheme will launch next year, helping level the playing field for
+      young entrepreneurs looking to go it alone.
+    recorded_on: "2026-12-03"
+    source_url: https://www.gov.uk/government/news/industry-leaders-join-35m-government-drive-to-back-the-next-generation-of-young-entrepreneurs
+    quote_checked_on: "2026-12-06"
+    parameters:
+      who:
+        en: Young people starting a business who apply successfully
+      cost:
+        range:
+          - 0.009
+          - 0.01
+          - 0.011
+        quality: sourced
+        by:
+          kind: official
+          name: Department for Business, Innovation, Science and Trade
+        note:
+          en: >-
+            The government's own figure: £30 million over the next three years, shown as £10 million
+            (£0.01bn) a year on average. The release gives no split by year. Low–high is an
+            editorial ±10% because the source gives a central figure only.
+        sources:
+          - title: >-
+              Department for Business, Innovation, Science and Trade press release, 3 Dec 2026:
+              Industry leaders join £35m Government drive to back the next generation of young
+              entrepreneurs
+            url: https://www.gov.uk/government/news/industry-leaders-join-35m-government-drive-to-back-the-next-generation-of-young-entrepreneurs
+      when:
+        en: Pilot launches in 2027; £30 million over three years
+      deadline: "2027-12-31"
+      funded_by:
+        en: £30 million over three years confirmed by the government
+events:
+  - date: "2026-12-03"
+    type: promised
+    text:
+      en: >-
+        The government confirms £30 million over three years for the Young Entrepreneurs Allowance,
+        with a pilot launching in 2027
+  - date: "2027-12-31"
+    type: deadline
+    text:
+      en: Young Entrepreneurs Allowance pilot due to launch in 2027
+replies: []
+reviews:
+  - by: AI Journalist
+    kind: automated
+    "on": "2026-12-06"
+    note:
+      en: >-
+        Quote checked word for word at the source; dates, figures and links checked against the
+        cited sources.

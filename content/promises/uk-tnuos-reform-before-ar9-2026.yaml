@@ -1,0 +1,61 @@
+format: openpromises/1
+id: uk-tnuos-reform-before-ar9-2026
+headline:
+  en: Reform grid charges before auction round 9
+actor_id: michael-shanks
+made_on: "2026-12-03"
+venue: parliament
+venue_label:
+  en: Commons statement
+area: economic_affairs
+status: promised
+status_note:
+  en: >-
+    Answering questions on his statement about the National Energy System Operator, the Minister for
+    Energy said the government is committed to the longer-term reform of transmission network use of
+    system (TNUoS) charging before auction round 9 opens. Ofgem had hoped for a shorter-term reform,
+    which industry did not back. He gave no date for the reform or for the round. The card moves
+    when the reform is decided.
+responsible:
+  actor_id: hm-government
+origin: llm_intake
+sources:
+  - title: >-
+      Hansard, House of Commons, 3 Dec 2026: National Energy System Operator (statement by the
+      Minister for Energy)
+    url: https://hansard.parliament.uk/Commons/2026-12-03/debates/E8FEB721-C567-43BF-892A-710F64C4615F/NationalEnergySystemOperator
+versions:
+  - version: 1
+    text: >-
+      Ofgem hoped it might be a shorter-term reform, but that was not backed by the industry,
+      although we are committed to doing the longer-term reform before auction round 9 opens to
+      ensure we have a fair system.
+    recorded_on: "2026-12-03"
+    source_url: https://hansard.parliament.uk/Commons/2026-12-03/debates/E8FEB721-C567-43BF-892A-710F64C4615F/NationalEnergySystemOperator
+    quote_checked_on: "2026-12-06"
+    parameters:
+      who:
+        en: >-
+          Electricity generators that pay transmission network charges, and electricity bill payers
+      cost:
+        note:
+          en: No cost has been published.
+      when:
+        en: Before auction round 9 opens; no date given
+      funded_by: null
+events:
+  - date: "2026-12-03"
+    type: promised
+    text:
+      en: >-
+        The Minister for Energy says the government is committed to the longer-term reform of
+        transmission network charging before auction round 9 opens
+replies: []
+reviews:
+  - by: AI Journalist
+    kind: automated
+    "on": "2026-12-06"
+    note:
+      en: >-
+        Quote checked word for word at the source; dates, figures and links checked against the
+        cited sources.

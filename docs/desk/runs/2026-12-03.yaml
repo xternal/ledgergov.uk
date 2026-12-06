@@ -1,0 +1,43 @@
+# One weekly editor's desk run over one intake pull request (docs/desk/ROUTINE.md, step 7).
+# Since 19 October 2026 `candidates` counts quotes (each draft's `quote` and each of its `also`) and
+# `drafts` counts draft files; every quote has exactly one outcome, so the outcomes add up to `candidates`.
+intake_date: "2026-12-03"
+triaged_on: "2026-12-06"
+by: Claude as AI Journalist (weekly ledger desk, Pavel's Mac)
+pull_request: 271
+sources_read: 11
+drafts: 11
+candidates: 15
+outcomes:
+  card: 6
+  reworded: 0
+  duplicate: 2
+  existing: 2
+  grant: 1
+  done: 0
+  process: 0
+  broad: 4
+  event: 0
+  cap: 0
+  other: 0
+quotes_exact: 6
+new_actors:
+  - michael-shanks
+cards:
+  - uk-road-deaths-injuries-65pc-2035
+  - uk-cockermouth-flood-defence-works-2027
+  - uk-ransomware-payment-ban-2026
+  - uk-young-entrepreneurs-allowance-2027
+  - uk-large-load-controllers-cyber-2029
+  - uk-tnuos-reform-before-ar9-2026
+reworded: []
+dropped:
+  - { draft: 2026-12-03-govuk-government-to-make-uk-hardest-place-in-the-world-to-conduct--1, quote: quote, code: broad, note: "£90 million of investment so small and medium-sized businesses can use NCSC services: no outcome to check" }
+  - { draft: 2026-12-03-govuk-industry-leaders-join-35m-government-drive-to-back-the-next--1, quote: also[0], code: grant, note: "£5 million for Youth Guarantee: Enterprise Support pilots delivered through Mayoral Strategic Authorities" }
+  - { draft: 2026-12-03-govuk-more-help-for-people-sleeping-rough-1, quote: quote, code: existing, note: "a route off the street by Christmas is uk-rough-sleepers-route-off-street-2026" }
+  - { draft: 2026-12-03-govuk-more-help-for-people-sleeping-rough-1, quote: also[0], code: broad, note: "an additional £9 million for drug and alcohol treatment over three years: no outcome to check" }
+  - { draft: 2026-12-03-govuk-more-help-for-people-sleeping-rough-1, quote: also[1], code: existing, note: "over 1,000 longer-term settled accommodation units is uk-rough-sleeping-settled-homes-2026, the same sentence" }
+  - { draft: 2026-12-03-govuk-paper-industrial-and-capability-cooperation-annex-1, quote: quote, code: broad, note: "the UK “expects to initiate relevant UK-funded industrial activities involving Norwegian industry” in the first half of 2027: no measure" }
+  - { draft: 2026-12-03-govuk-paper-lunna-house-first-anniversary-joint-ministerial-statement-1, quote: quote, code: broad, note: "extending Royal Marines training in Norway and doubling the troops: no baseline or date" }
+  - { draft: 2026-12-03-wms-hcws533-1, quote: quote, code: duplicate, note: "the Security Minister's statement of the same ransomware ban; added as a source to uk-ransomware-payment-ban-2026" }
+  - { draft: 2026-12-03-wms-hcws534-1, quote: quote, code: duplicate, note: "the funded video surveillance study in early years settings in 2027; added as a source to uk-nursery-cctv-pilot-2028 (intake 2026-12-02)" }
