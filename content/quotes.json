@@ -395,6 +395,12 @@
     "checked_on": "2026-11-22",
     "sha256": "2fb906b251519f7185174535a2fe2735ee9c273025669c714f2d20a0d3c30d0f"
   },
+  "3b15e297df206a292bd505fe80dfbc6baa54e4de7ddc982ce73aa19036e632d2|https://www.gov.uk/government/news/christmas-crackdown-on-drug-drivers-as-government-supports-thousands-of-extra-roadside-tests": {
+    "match": "exact",
+    "url": "https://www.gov.uk/government/news/christmas-crackdown-on-drug-drivers-as-government-supports-thousands-of-extra-roadside-tests",
+    "checked_on": "2026-12-06",
+    "sha256": "82db9e0c7f685b476d7a5c4c29150269696617e3769a99891aa12669d9e26974"
+  },
   "3b765ee816538508e948a7720ae4db9f88273c43c6dd2b213d5ee25a30ca8009|https://www.gov.uk/government/news/victims-of-abuse-to-be-better-supported-by-their-community": {
     "match": "exact",
     "url": "https://www.gov.uk/government/news/victims-of-abuse-to-be-better-supported-by-their-community",
@@ -773,6 +779,12 @@
     "checked_on": "2026-10-30",
     "sha256": "80fd9d265ccd097e0329e35a53cd6c3cc6f93a408ac9c5afd8ffe6a6505c8e32"
   },
+  "68d679813e3202ff07075702a873d8ade6e251542a27bd4d57c5b49aa03ba560|https://www.gov.uk/government/news/essential-flood-defence-works-in-cockermouth-to-be-carried-out": {
+    "match": "exact",
+    "url": "https://www.gov.uk/government/news/essential-flood-defence-works-in-cockermouth-to-be-carried-out",
+    "checked_on": "2026-12-06",
+    "sha256": "6f50be17fe8aa35026cf4790f29b7da72d1af5cad613e07e69be4baf8e8777fd"
+  },
   "696b16e8ce5677f3848d3aa1ebc41843c9e88a83de7107d510bbe5b72e501ad0|https://www.gov.uk/government/news/lpc-recommendations-take-the-national-living-wage-to-1321": {
     "match": "exact",
     "url": "https://www.gov.uk/government/news/lpc-recommendations-take-the-national-living-wage-to-1321",
@@ -898,6 +910,12 @@
     "url": "https://www.gov.uk/government/publications/income-tax-changes-to-tax-rates-for-property-and-savings-income/income-tax-changes-to-tax-rates-for-property-and-savings-income",
     "checked_on": "2026-11-01",
     "sha256": "0ef6213d2915adebb81d1882b3d2f1f411732953884aecf342e43cf8597eea8b"
+  },
+  "7d4511a4cf9af738671c00c63cdf5736f243327389c6b86aa3c9c9eaf3fc58a6|https://hansard.parliament.uk/Commons/2026-12-03/debates/E8FEB721-C567-43BF-892A-710F64C4615F/NationalEnergySystemOperator": {
+    "match": "exact",
+    "url": "https://hansard.parliament.uk/Commons/2026-12-03/debates/E8FEB721-C567-43BF-892A-710F64C4615F/NationalEnergySystemOperator",
+    "checked_on": "2026-12-06",
+    "sha256": "42a7e471534b4f8da029a5107c201bbfddb0ee5c694e1517280c065f7276d28b"
   },
   "7fd84c04efcff103fea7b89b0a79880038e59dedaaa4cf0b50917ee74441c577|https://hansard.parliament.uk/Commons/2026-11-02/debates/09F388D2-539E-4B0A-ABE2-D3195B14AF0E/ImmigrationEarnedSettlement": {
     "match": "exact",
@@ -1108,6 +1126,12 @@
     "url": "https://questions-statements.parliament.uk/written-statements/detail/2026-10-13/HCWS372",
     "checked_on": "2026-10-16",
     "sha256": "ad43865dd9295d4ab74c26e2dfb01d42bb9ada1b8de1a5a82be852bca730eb51"
+  },
+  "9c380e3e4de037ad58573655ff1cd9ac09ea637e713515607878db57286a3849|https://www.gov.uk/government/news/industry-leaders-join-35m-government-drive-to-back-the-next-generation-of-young-entrepreneurs": {
+    "match": "exact",
+    "url": "https://www.gov.uk/government/news/industry-leaders-join-35m-government-drive-to-back-the-next-generation-of-young-entrepreneurs",
+    "checked_on": "2026-12-06",
+    "sha256": "17f4fb474d0788cb042a235dc09333ad4f8358903d3635b163dfefae3ebe59d0"
   },
   "9d94c065cc386b4da3a778a802be12716a1073574ec1e8870f44eed61b6dc65f|https://www.gov.uk/government/news/government-and-rolls-royce-agree-25bn-to-build-jet-engines-in-the-uk-and-create-tens-of-thousands-of-jobs": {
     "match": "exact",
@@ -1733,6 +1757,12 @@
     "checked_on": "2026-11-15",
     "sha256": "a6a8e9701173bc056ba866011e5d3443cd42362935a27546d2d388b4ab63988d"
   },
+  "f2a251a2ad0be1f498532ef14ee32bb62d0708f8d0cc270a0869dc30e67ab7ec|https://www.gov.uk/government/consultations/large-load-controllers-tier-1-cyber-assessment-framework-and-associated-guidance/outcome/large-load-controllers-tier-1-cyber-assessment-framework-and-associated-guidance-government-response": {
+    "match": "exact",
+    "url": "https://www.gov.uk/government/consultations/large-load-controllers-tier-1-cyber-assessment-framework-and-associated-guidance/outcome/large-load-controllers-tier-1-cyber-assessment-framework-and-associated-guidance-government-response",
+    "checked_on": "2026-12-06",
+    "sha256": "16fdbecdf4ee49781158462a23127941b9e53a70273241a5a83f0c24119b01dc"
+  },
   "f49158d68adc06ca2a406227b3a64c3bbe969530fe3ba9ef28a4a5517a9d0e12|https://questions-statements.parliament.uk/written-statements/detail/2026-11-12/HCWS470": {
     "match": "exact",
     "url": "https://questions-statements.parliament.uk/written-statements/detail/2026-11-12/HCWS470",
@@ -1792,6 +1822,12 @@
     "url": "https://questions-statements.parliament.uk/written-statements/detail/2026-10-12/HCWS354",
     "checked_on": "2026-10-13",
     "sha256": "f44b4bb943cde778e955dff9f90e2b46cb4e0925dbde9e6e2513633a250649b6"
+  },
+  "fdbfe4380273a34fa24efdced394e92da62c233dfa28d9988dad62377acd3864|https://www.gov.uk/government/news/government-to-make-uk-hardest-place-in-the-world-to-conduct-ransomware-cyber-attacks-by-introducing-first-of-its-kind-ban": {
+    "match": "exact",
+    "url": "https://www.gov.uk/government/news/government-to-make-uk-hardest-place-in-the-world-to-conduct-ransomware-cyber-attacks-by-introducing-first-of-its-kind-ban",
+    "checked_on": "2026-12-06",
+    "sha256": "ea5eb37e9770d83ee152d8ad09dbc3d3199380a24ca2a30f8e9ef242526c7ce0"
   },
   "fe3351c1a0658528112f4d466b3ca405eab5f3613e01e63ed1c6269a24e6aee2|https://www.gov.uk/government/news/major-8-billion-investment-to-upgrade-uk-nuclear-submarine-availability-and-warfighting-readiness": {
     "match": "exact",

@@ -1,0 +1,65 @@
+format: openpromises/1
+id: uk-ransomware-payment-ban-2026
+headline:
+  en: Ban ransomware payments by public bodies
+actor_id: hm-government
+made_on: "2026-12-03"
+venue: press_release
+venue_label:
+  en: Press release (Cabinet Office)
+area: public_order
+status: promised
+status_note:
+  en: >-
+    Schools, councils, hospitals and critical national infrastructure providers would be barred from
+    paying ransom demands, and medium and large organisations would have to report ransomware
+    attacks to the government within 72 hours. The Security Minister's written statement the same
+    day says the measures will form part of the National Security Bill. No date is given. The card
+    moves when the Bill containing the ban is introduced and when it becomes law.
+responsible:
+  actor_id: hm-government
+origin: llm_intake
+sources:
+  - title: >-
+      Cabinet Office press release, 3 Dec 2026: Government to make UK hardest place in the world to
+      conduct ransomware cyber attacks by introducing first-of-its-kind ban
+    url: https://www.gov.uk/government/news/government-to-make-uk-hardest-place-in-the-world-to-conduct-ransomware-cyber-attacks-by-introducing-first-of-its-kind-ban
+  - title: >-
+      Written ministerial statement HCWS533, 3 Dec 2026: Update on tackling cybercrime (Dan Jarvis)
+    url: https://questions-statements.parliament.uk/written-statements/detail/2026-12-03/HCWS533
+versions:
+  - version: 1
+    text: >-
+      Ransomware payments will be banned across the public sector and critical national
+      infrastructure providers, to stop them being targeted and keep the country safe under plans
+      due to be announced later this month.
+    recorded_on: "2026-12-03"
+    source_url: https://www.gov.uk/government/news/government-to-make-uk-hardest-place-in-the-world-to-conduct-ransomware-cyber-attacks-by-introducing-first-of-its-kind-ban
+    quote_checked_on: "2026-12-06"
+    parameters:
+      who:
+        en: >-
+          Public sector bodies such as hospitals, councils and schools, and operators of critical
+          national infrastructure
+      cost:
+        note:
+          en: No cost has been published.
+      when:
+        en: Not stated; through the National Security Bill
+      funded_by: null
+events:
+  - date: "2026-12-03"
+    type: promised
+    text:
+      en: >-
+        The government announces a ban on ransomware payments by public sector bodies and critical
+        national infrastructure providers
+replies: []
+reviews:
+  - by: AI Journalist
+    kind: automated
+    "on": "2026-12-06"
+    note:
+      en: >-
+        Quote checked word for word at the source; dates, figures and links checked against the
+        cited sources.
