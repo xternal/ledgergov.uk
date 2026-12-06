@@ -1,0 +1,68 @@
+format: openpromises/1
+id: uk-school-food-standards-2027
+headline:
+  en: New school food standards from September 2027
+actor_id: paul-waugh
+made_on: "2026-12-02"
+venue: parliament
+venue_label:
+  en: Written ministerial statement
+area: education
+status: promised
+status_note:
+  en: >-
+    The Requirements for School Food and Drink Regulations 2026 were laid before Parliament on 2
+    December 2026. They cut sugar, restrict foods high in fat, salt and sugar and add the first
+    breakfast standards. Most take effect from September 2027, read here as by 30 September 2027;
+    some secondary school rules on drinks, cheese and pulses follow from September 2028. Guidance
+    for schools is due on 14 December 2026. The card moves when the regulations are made and again
+    when they take effect.
+responsible:
+  actor_id: hm-government
+origin: llm_intake
+sources:
+  - title: >-
+      Written ministerial statement HCWS531, 2 Dec 2026: School Food Standards Regulations
+    url: https://questions-statements.parliament.uk/written-statements/detail/2026-12-02/HCWS531
+versions:
+  - version: 1
+    text: >-
+      The requirements in the regulations will be introduced in phases, with most taking effect from
+      September 2027. This will give schools, trusts, caterers, suppliers and local authorities time
+      to prepare. A limited number of requirements for secondary schools, relating to drinks, cheese
+      and pulses, will apply from September 2028.
+    recorded_on: "2026-12-02"
+    source_url: https://questions-statements.parliament.uk/written-statements/detail/2026-12-02/HCWS531
+    quote_checked_on: "2026-12-06"
+    parameters:
+      who:
+        en: Pupils, schools, trusts, caterers and local authorities in England
+      cost:
+        note:
+          en: No cost has been published.
+      when:
+        en: >-
+          Most requirements from September 2027; some secondary school requirements from September
+          2028
+      deadline: "2027-09-30"
+      funded_by: null
+events:
+  - date: "2026-12-02"
+    type: promised
+    text:
+      en: >-
+        The Minister for Early Education lays new School Food Standards regulations, most taking
+        effect from September 2027
+  - date: "2027-09-30"
+    type: deadline
+    text:
+      en: Most of the new School Food Standards due to take effect from September 2027
+replies: []
+reviews:
+  - by: AI Journalist
+    kind: automated
+    "on": "2026-12-06"
+    note:
+      en: >-
+        Quote checked word for word at the source; dates, figures and links checked against the
+        cited sources.

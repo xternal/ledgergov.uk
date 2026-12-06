@@ -1,0 +1,23 @@
+format: openpromises/1
+id: paul-waugh
+kind: person
+name:
+  en: Paul Waugh
+party_id: labour
+# The draft gives Labour; the UK Parliament Members API (members-api.parliament.uk, searched
+# 6 December 2026) gives member 5071, Labour (Co-op), the same party as the labour actor.
+# The role is the speaker's role in the draft, from Parliament's own record of this statement;
+# the stored statement text does not print it, so there is no quote. An editor can add one.
+roles:
+  - title:
+      en: Parliamentary Under-Secretary of State (Minister for Early Education)
+    source:
+      url: https://questions-statements.parliament.uk/written-statements/detail/2026-12-02/HCWS531
+identifiers:
+  parliament_member_id: 5071
+# Official social accounts in the UK Parliament Members API contact record,
+# https://members-api.parliament.uk/api/Members/5071/Contact, checked 6 December 2026.
+same_as:
+  - https://www.facebook.com/PaulWaughUK
+  - https://bsky.app/profile/paulwaughmp.bsky.social
+same_as_checked_on: "2026-12-06"

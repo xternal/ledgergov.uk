@@ -1,0 +1,57 @@
+format: openpromises/1
+id: uk-changing-places-every-hospital-2026
+headline:
+  en: A Changing Places toilet in every hospital
+actor_id: andy-burnham
+made_on: "2026-12-02"
+venue: parliament
+venue_label:
+  en: Prime Minister's Questions
+area: health
+status: promised
+status_note:
+  en: >-
+    Asked whether the government would work to make sure every hospital in England has a Changing
+    Places toilet, the Prime Minister said this should be a requirement in every hospital in England
+    and that the government will make it happen. He gave no date or detail. The card moves when the
+    requirement is set out in rules or guidance for hospitals.
+responsible:
+  actor_id: hm-government
+origin: llm_intake
+sources:
+  - title: "Hansard, House of Commons, 2 Dec 2026: Engagements (Prime Minister's Questions)"
+    url: https://hansard.parliament.uk/Commons/2026-12-02/debates/C49E4388-F994-4420-AD5D-1E55E0D3EBFE/Engagements
+versions:
+  - version: 1
+    text: >-
+      This provision should be a requirement in every hospital in England—full stop. We will make it
+      happen and I thank him for raising the question.
+    recorded_on: "2026-12-02"
+    source_url: https://hansard.parliament.uk/Commons/2026-12-02/debates/C49E4388-F994-4420-AD5D-1E55E0D3EBFE/Engagements
+    quote_checked_on: "2026-12-06"
+    parameters:
+      who:
+        en: >-
+          Disabled people who need a Changing Places toilet when using hospitals in England
+      cost:
+        note:
+          en: No cost has been published.
+      when:
+        en: Not stated
+      funded_by: null
+events:
+  - date: "2026-12-02"
+    type: promised
+    text:
+      en: >-
+        The Prime Minister says having a Changing Places toilet should be a requirement in every
+        hospital in England and that the government will make it happen
+replies: []
+reviews:
+  - by: AI Journalist
+    kind: automated
+    "on": "2026-12-06"
+    note:
+      en: >-
+        Quote checked word for word at the source; dates, figures and links checked against the
+        cited sources.
