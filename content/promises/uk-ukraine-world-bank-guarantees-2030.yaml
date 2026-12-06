@@ -1,0 +1,68 @@
+format: openpromises/1
+id: uk-ukraine-world-bank-guarantees-2030
+headline:
+  en: Up to £5.5bn of guarantees for Ukraine loans
+actor_id: kirsty-mcneill
+made_on: "2026-12-04"
+venue: parliament
+venue_label:
+  en: Written ministerial statement
+area: general_services
+status: promised
+status_note:
+  en: >-
+    The UK will back additional World Bank lending to the Government of Ukraine between 2027 and
+    2030 with up to £5.5 billion of new guarantees, expected to be split into several separate
+    guarantees. Counting interest, the maximum contingent liability is up to £11.2 billion; the UK
+    pays out only if Ukraine defaults on the covered payments. The card moves when the first
+    guarantee is agreed with the World Bank.
+responsible:
+  actor_id: hm-government
+origin: llm_intake
+sources:
+  - title: >-
+      Written ministerial statement HCWS539, 4 Dec 2026: New World Bank Loan Guarantees to Support
+      Ukraine
+    url: https://questions-statements.parliament.uk/written-statements/detail/2026-12-04/HCWS539
+versions:
+  - version: 1
+    text: >-
+      The Government has therefore announced that it will make available up to £5.5 billion of new
+      guarantees to the World Bank to support additional lending to the Government of Ukraine
+      between 2027 and 2030.
+    recorded_on: "2026-12-04"
+    source_url: https://questions-statements.parliament.uk/written-statements/detail/2026-12-04/HCWS539
+    quote_checked_on: "2026-12-06"
+    parameters:
+      who:
+        en: The Government of Ukraine, through World Bank lending
+      cost:
+        note:
+          en: >-
+            Guarantees, not spending: up to £5.5 billion, and a maximum contingent liability of up
+            to £11.2 billion including interest. Money is paid only if Ukraine defaults on the
+            covered payments, so no yearly cost is shown.
+      when:
+        en: Lending between 2027 and 2030
+      deadline: "2030-12-31"
+      funded_by: null
+events:
+  - date: "2026-12-04"
+    type: promised
+    text:
+      en: >-
+        The government says it will make up to £5.5 billion of new guarantees available to the World
+        Bank for lending to Ukraine between 2027 and 2030
+  - date: "2030-12-31"
+    type: deadline
+    text:
+      en: World Bank guarantees for lending to Ukraine due between 2027 and 2030
+replies: []
+reviews:
+  - by: AI Journalist
+    kind: automated
+    "on": "2026-12-06"
+    note:
+      en: >-
+        Quote checked word for word at the source; dates, figures and links checked against the
+        cited sources.
