@@ -1,0 +1,62 @@
+format: openpromises/1
+id: uk-troubles-bill-legacy-act-repeal-2026
+headline:
+  en: Repeal and replace parts of the Legacy Act
+actor_id: hm-government
+made_on: "2026-12-01"
+venue: press_release
+venue_label:
+  en: Press release (Northern Ireland Office)
+area: public_order
+status: promised
+status_note:
+  en: >-
+    The Northern Ireland Troubles Bill was due for its second reading in the House of Lords on 2
+    December 2026, the day after the release. The release says it will repeal and replace parts of
+    the 2023 Legacy Act, including those the courts found incompatible with the European Convention
+    on Human Rights, reform a renamed Legacy Commission and give protections for veterans. It gives
+    no date for the Bill to become law. The card moves when the Bill receives Royal Assent.
+responsible:
+  actor_id: hm-government
+origin: llm_intake
+sources:
+  - title: >-
+      Northern Ireland Office press release, 1 Dec 2026: Bill to deliver truth for victims and
+      better protections for veterans of the Northern Ireland Troubles returns to Parliament
+      tomorrow
+    url: https://www.gov.uk/government/news/bill-to-deliver-truth-for-victims-and-better-protections-for-veterans-of-the-northern-ireland-troubles-returns-to-parliament-tomorrow
+versions:
+  - version: 1
+    text: >-
+      The Northern Ireland Troubles Bill will repeal and replace parts of the Northern Ireland
+      Troubles (Legacy and Reconciliation) Act 2023, including those that have been found by the
+      courts to be incompatible with the European Convention on Human Rights.
+    recorded_on: "2026-12-01"
+    source_url: https://www.gov.uk/government/news/bill-to-deliver-truth-for-victims-and-better-protections-for-veterans-of-the-northern-ireland-troubles-returns-to-parliament-tomorrow
+    quote_checked_on: "2026-12-06"
+    parameters:
+      who:
+        en: Victims and families of the Northern Ireland Troubles, and veterans
+      cost:
+        note:
+          en: No cost has been published.
+      when:
+        en: Not stated
+      funded_by: null
+events:
+  - date: "2026-12-01"
+    type: promised
+    text:
+      en: >-
+        The government says the Northern Ireland Troubles Bill will repeal and replace parts of the
+        2023 Legacy Act, including those found incompatible with the European Convention on Human
+        Rights
+replies: []
+reviews:
+  - by: AI Journalist
+    kind: automated
+    "on": "2026-12-06"
+    note:
+      en: >-
+        Quote checked word for word at the source; dates, figures and links checked against the
+        cited sources.
