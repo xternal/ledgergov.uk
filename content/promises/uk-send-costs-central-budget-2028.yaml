@@ -1,0 +1,73 @@
+format: openpromises/1
+id: uk-send-costs-central-budget-2028
+headline:
+  en: "Special needs costs off council budgets"
+actor_id: hm-government
+made_on: "2026-11-26"
+venue: press_release
+venue_label:
+  en: >-
+    Local government finance policy statement 2027 to 2028 (Ministry of Housing, Communities and
+    Local Government)
+area: education
+status: promised
+status_note:
+  en: >-
+    From the local government finance policy statement for 2027-28. It says the Statutory Override
+    stays until the end of March 2028 and applies to deficits accruing in 2026-27 and 2027-28, and
+    that from 2028-29 spending on special educational needs and disabilities (SEND) will be covered
+    within the government’s departmental (DEL) budget. It does not say how much. 2028-29 is read as
+    the financial year starting 1 April 2028. The card moves when a Budget or spending review shows
+    SEND spending in the departmental budget.
+responsible:
+  actor_id: hm-government
+origin: llm_intake
+sources:
+  - title: >-
+      Ministry of Housing, Communities and Local Government policy paper, 26 Nov 2026: Local
+      government finance policy statement 2027 to 2028
+    url: https://www.gov.uk/government/publications/local-government-finance-policy-statement-2027-to-2028/local-government-finance-policy-statement-2027-to-2028
+versions:
+  - version: 1
+    text: >-
+      From 2028-29, SEND spending will be covered within the government’s DEL budget, so local
+      authorities are not expected to fund future SEND costs from general funds.
+    recorded_on: "2026-11-26"
+    source_url: https://www.gov.uk/government/publications/local-government-finance-policy-statement-2027-to-2028/local-government-finance-policy-statement-2027-to-2028
+    quote_checked_on: "2026-11-29"
+    parameters:
+      who:
+        en: >-
+          Local authorities in England; children with special educational needs and disabilities
+      cost:
+        note:
+          en: >-
+            No cost has been published.
+      when:
+        en: >-
+          From 2028-29
+      deadline: "2028-04-01"
+      funded_by:
+        en: >-
+          The government’s departmental (DEL) budget
+events:
+  - date: "2026-11-26"
+    type: promised
+    text:
+      en: >-
+        The local government finance policy statement says SEND spending will be covered within the
+        government’s DEL budget from 2028-29
+  - date: "2028-04-01"
+    type: deadline
+    text:
+      en: >-
+        Start of 2028-29, when SEND spending is due to be covered within the government’s DEL budget
+replies: []
+reviews:
+  - by: AI Journalist
+    kind: automated
+    "on": "2026-11-29"
+    note:
+      en: >-
+        Quote checked word for word at the source; dates, figures and links checked against the
+        cited sources.

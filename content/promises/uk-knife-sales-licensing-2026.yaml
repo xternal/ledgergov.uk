@@ -1,0 +1,67 @@
+format: openpromises/1
+id: uk-knife-sales-licensing-2026
+headline:
+  en: "License sales and imports of knives"
+actor_id: hm-government
+made_on: "2026-11-25"
+venue: press_release
+venue_label:
+  en: >-
+    Licensing for knife sales: government response (Home Office)
+area: public_order
+status: promised
+status_note:
+  en: >-
+    The government’s response to its consultation on licensing knife sales. It says private and
+    business sellers, online and in shops, will need a licence, with a fee set at full-cost recovery
+    and a licence likely to last three years; sellers abroad will have to name a UK intermediary. A
+    written statement the same day by the policing minister, Sarah Jones, says the scheme will apply
+    to both businesses and private sellers. Neither source gives a date for the legislation. The
+    card moves when the legislation is introduced.
+responsible:
+  actor_id: hm-government
+origin: llm_intake
+sources:
+  - title: >-
+      Home Office consultation outcome, 25 Nov 2026: Licensing for knife sales: government response
+    url: https://www.gov.uk/government/consultations/licensing-for-knife-sales/outcome/licensing-for-knife-sales-government-response-accessible
+  - title: >-
+      Written ministerial statement HCWS504, 25 Nov 2026 (Minister of State for Policing and Crime)
+    url: https://questions-statements.parliament.uk/written-statements/detail/2026-11-25/HCWS504
+versions:
+  - version: 1
+    text: >-
+      The Government intends to legislate to introduce a licensing scheme for sales and imports of
+      knives.
+    recorded_on: "2026-11-25"
+    source_url: https://www.gov.uk/government/consultations/licensing-for-knife-sales/outcome/licensing-for-knife-sales-government-response-accessible
+    quote_checked_on: "2026-11-29"
+    parameters:
+      who:
+        en: >-
+          Businesses and private sellers of knives; sellers abroad who import knives into the UK
+      cost:
+        note:
+          en: >-
+            No cost has been published. The response says the licence fee will be set at full-cost
+            recovery.
+      when:
+        en: >-
+          Not stated
+      funded_by: null
+events:
+  - date: "2026-11-25"
+    type: promised
+    text:
+      en: >-
+        The Home Office says the government intends to legislate for a licensing scheme for sales
+        and imports of knives
+replies: []
+reviews:
+  - by: AI Journalist
+    kind: automated
+    "on": "2026-11-29"
+    note:
+      en: >-
+        Quote checked word for word at the source; dates, figures and links checked against the
+        cited sources.

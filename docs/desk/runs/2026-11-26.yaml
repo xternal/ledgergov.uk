@@ -1,0 +1,61 @@
+# One weekly editor's desk run over one intake pull request (docs/desk/ROUTINE.md, step 7).
+# Since 19 October 2026 `candidates` counts quotes (each draft's `quote` and each of its `also`) and
+# `drafts` counts draft files; every quote has exactly one outcome, so the outcomes add up to `candidates`.
+intake_date: "2026-11-26"
+triaged_on: "2026-11-29"
+by: Claude as AI Journalist (weekly ledger desk, Pavel's Mac)
+pull_request: 263
+sources_read: 17
+drafts: 17
+candidates: 34
+outcomes:
+  card: 9
+  reworded: 0
+  duplicate: 3
+  existing: 9
+  grant: 3
+  done: 1
+  process: 7
+  broad: 0
+  event: 0
+  cap: 2
+  other: 0
+quotes_exact: 9
+new_actors: []
+cards:
+  - uk-naval-bases-royal-oak-2026
+  - uk-public-woodland-3700ha-2030
+  - uk-tree-canopy-cover-2030
+  - uk-woodland-management-65pc-2040
+  - uk-tree-pest-research-facility-2029
+  - uk-stalking-standalone-offence-2026
+  - uk-lords-retirement-age-80-2034
+  - uk-mayoral-business-rates-share-2027
+  - uk-send-costs-central-budget-2028
+reworded: []
+dropped:
+  - { draft: 2026-11-26-govuk-cutting-costs-bill-to-make-doing-business-with-europe-cheape-1, quote: quote, code: existing, into: uk-eu-carbon-market-link-2028, note: "legislation exempting £6.5 billion of exports from EU carbon taxes: already on the carbon market link card" }
+  - { draft: 2026-11-26-govuk-disability-confident-shake-up-gives-disabled-people-a-greate-1, quote: quote, code: process, note: "changes to the Disability Confident employer scheme from 1 April 2027: membership rules of a voluntary scheme" }
+  - { draft: 2026-11-26-govuk-major-8-billion-investment-to-upgrade-uk-nuclear-submarine-a-1, quote: quote, code: grant, note: "around 3,000 jobs and 2,500 apprentice and graduate roles under an £8 billion agreement already awarded to Babcock" }
+  - { draft: 2026-11-26-govuk-millions-more-trees-on-the-way-for-communities-across-the-co-1, quote: "also[0]", code: existing, into: uk-community-trees-500k-2030, note: "the £53 million Community Trees Fund, up to 500,000 trees outside woodlands: nothing new" }
+  - { draft: 2026-11-26-govuk-outcome-new-legal-framework-for-law-enforcement-use-of-biometrics-fa-1, quote: quote, code: existing, into: uk-facial-recognition-law-2026, note: "the Welsh version of the facial recognition consultation response: already a card" }
+  - { draft: 2026-11-26-govuk-paper-local-government-finance-policy-statement-2027-to-2028-1, quote: quote, code: existing, into: uk-household-energy-payment-2027, note: "a £100 Household Energy Payment for bands A to D from January: nothing new" }
+  - { draft: 2026-11-26-govuk-paper-local-government-finance-policy-statement-2027-to-2028-1, quote: "also[1]", code: process, note: "over £80 billion in Core Spending Power in the 2027-28 settlement: the yearly settlement total" }
+  - { draft: 2026-11-26-govuk-paper-local-government-finance-policy-statement-2027-to-2028-1, quote: "also[2]", code: process, note: "National Minimum Allowance uplift of 2.92% for 2027-28: a yearly uprating" }
+  - { draft: 2026-11-26-govuk-paper-local-government-finance-policy-statement-2027-to-2028-1, quote: "also[3]", code: grant, note: "High Needs Stability Grant payments in November 2026 and by February 2027 to councils with an approved plan" }
+  - { draft: 2026-11-26-govuk-paper-trees-action-plan-for-england-2026-to-2030-html-version-1, quote: quote, code: duplicate, into: uk-public-woodland-3700ha-2030, note: "the plan’s own wording of the 3,700 hectares of new public woodland by March 2030; added to the card’s sources" }
+  - { draft: 2026-11-26-govuk-paper-trees-action-plan-for-england-2026-to-2030-html-version-1, quote: "also[1]", code: existing, into: uk-community-trees-500k-2030, note: "up to 500,000 trees outside woodland through the Community Trees Fund: nothing new" }
+  - { draft: 2026-11-26-govuk-paper-trees-action-plan-for-england-2026-to-2030-html-version-1, quote: "also[2]", code: cap, note: "increase the proportion of conifer species planted through Forestry England’s woodland creation programme from 36% to approximately 50% by March 2030 to support future domestic timber supply. Source: https://www.gov.uk/government/publications/trees-action-plan-for-england-2026-to-2030/trees-action-plan-for-england-2026-to-2030-html-version" }
+  - { draft: 2026-11-26-govuk-paper-trees-action-plan-for-england-2026-to-2030-html-version-1, quote: "also[3]", code: process, note: "biosecure procurement requirement adopted into central government tree planting grants by the 2027 to 2028 planting season: a grant condition" }
+  - { draft: 2026-11-26-govuk-paper-trees-action-plan-for-england-2026-to-2030-html-version-1, quote: "also[5]", code: cap, note: "more than 50% of PAWS are to be either restored to native woodland or be undergoing restoration to native woodland by 2030. Forestry England will support this by doubling the rate of restoration of PAWS sites on the public forest estate by 2031. Source: https://www.gov.uk/government/publications/trees-action-plan-for-england-2026-to-2030/trees-action-plan-for-england-2026-to-2030-html-version" }
+  - { draft: 2026-11-26-govuk-paper-uk-reach-rationale-for-priorities-2026-to-2027-1, quote: quote, code: process, note: "continue policy development work on an additional restriction process for UK REACH via legislation by December 2028" }
+  - { draft: 2026-11-26-govuk-paper-variation-to-road-investment-strategy-3-ris3-2026-to-2031-1, quote: quote, code: done, note: "a £428 million cut to capital funding in the third road investment strategy, with the A46 Newark Bypass and A38 Derby Junctions schemes cancelled: a decision already made, not a promise" }
+  - { draft: 2026-11-26-govuk-tariffs-cut-to-give-breathing-space-to-families-with-the-foo-1, quote: quote, code: existing, into: uk-tariffs-100-products-2026, note: "for an editor: the release says the tariff removal on more than 100 products came into force on its publication day and that suspensions run until December 2028 (fertilisers until December 2027); evidence for this card and for uk-food-tariffs-suspended-2026" }
+  - { draft: 2026-11-26-hansard-26d03681-1, quote: quote, code: existing, into: uk-household-energy-payment-2027, note: "£100 into bank accounts from January: nothing new" }
+  - { draft: 2026-11-26-hansard-26d03681-1, quote: "also[0]", code: existing, into: uk-regulate-heating-oil-2026, note: "regulate the heating oil market: nothing new" }
+  - { draft: 2026-11-26-wms-hcws506-1, quote: quote, code: grant, note: "written statement on the same Babcock agreement: 3,000 jobs and around 2,500 apprenticeship and graduate opportunities" }
+  - { draft: 2026-11-26-wms-hcws508-1, quote: quote, code: duplicate, into: uk-stalking-standalone-offence-2026, note: "written statement HCWS508: a new standalone stalking offence replacing the current two; added to the card’s sources" }
+  - { draft: 2026-11-26-wms-hcws509-1, quote: quote, code: process, note: "Disability Confident Level 1 membership cut from three years to two: membership rules of a voluntary scheme" }
+  - { draft: 2026-11-26-wms-hcws510-1, quote: quote, code: process, note: "over £80 billion in Core Spending Power in the 2027-28 settlement: the yearly settlement total" }
+  - { draft: 2026-11-26-wms-hcws510-1, quote: "also[0]", code: existing, into: uk-business-rates-100pc-local-2029, note: "all locally generated business rates retained by the end of the decade: nothing new" }
+  - { draft: 2026-11-26-wms-hcws510-1, quote: "also[1]", code: duplicate, into: uk-mayoral-business-rates-share-2027, note: "written statement HCWS510: mayoral strategic authorities join the business rates retention system; added to the card’s sources" }

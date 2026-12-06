@@ -1,0 +1,67 @@
+format: openpromises/1
+id: uk-rough-sleeping-settled-homes-2026
+headline:
+  en: "1,000 settled homes for rough sleepers"
+actor_id: hm-government
+made_on: "2026-11-27"
+venue: press_release
+venue_label:
+  en: >-
+    Press release (Ministry of Housing, Communities and Local Government)
+area: housing_env
+status: promised
+status_note:
+  en: >-
+    Part of the programme to offer everyone sleeping rough a route off the streets, which is a
+    separate card. The release confirms allocations to councils and mayors for settled accommodation
+    over the next two years, which it says will fund over 1,000 longer-term units with intensive
+    support. It does not say which two years or how much money, so the card has no deadline. The
+    card moves when the department reports the units delivered.
+responsible:
+  actor_id: hm-government
+origin: llm_intake
+sources:
+  - title: >-
+      Ministry of Housing, Communities and Local Government press release, 27 Nov 2026: Thousands
+      sleeping rough offered a route off the streets
+    url: https://www.gov.uk/government/news/thousands-sleeping-rough-offered-a-route-off-the-streets
+versions:
+  - version: 1
+    text: >-
+      This will fund the delivery of over 1,000 longer-term settled accommodation units and the
+      intensive support that will help people with the most complex and long-term experiences of
+      rough sleeping.
+    recorded_on: "2026-11-27"
+    source_url: https://www.gov.uk/government/news/thousands-sleeping-rough-offered-a-route-off-the-streets
+    quote_checked_on: "2026-11-29"
+    parameters:
+      who:
+        en: >-
+          People with the most complex and long-term experiences of rough sleeping
+      cost:
+        note:
+          en: >-
+            No cost for the settled accommodation has been published. The release says the wider
+            programme is backed by £874 million.
+      when:
+        en: >-
+          Allocations over the next two years
+      funded_by:
+        en: >-
+          The £874 million rough sleeping programme
+events:
+  - date: "2026-11-27"
+    type: promised
+    text:
+      en: >-
+        The government says allocations confirmed for the next two years will fund over 1,000
+        longer-term settled accommodation units for people with long experience of rough sleeping
+replies: []
+reviews:
+  - by: AI Journalist
+    kind: automated
+    "on": "2026-11-29"
+    note:
+      en: >-
+        Quote checked word for word at the source; dates, figures and links checked against the
+        cited sources.

@@ -1,0 +1,66 @@
+format: openpromises/1
+id: uk-stalking-standalone-offence-2026
+headline:
+  en: "A single standalone offence of stalking"
+actor_id: hm-government
+made_on: "2026-11-26"
+venue: press_release
+venue_label:
+  en: >-
+    Government response to the independent review of stalking legislation (Home Office)
+area: public_order
+status: promised
+status_note:
+  en: >-
+    The government’s response to the independent review of stalking legislation accepts its
+    recommendation 2. A written statement the same day by the safeguarding minister, Satvir Kaur,
+    says the new offence will replace the current two offences. “As soon as parliamentary time
+    allows” gives no date. The card moves when the legislation is introduced.
+responsible:
+  actor_id: hm-government
+origin: llm_intake
+sources:
+  - title: >-
+      Home Office policy paper, 26 Nov 2026: Government response to the independent review of
+      stalking legislation
+    url: https://www.gov.uk/government/publications/independent-review-of-stalking-legislation-report-and-response/government-response-to-the-independent-review-of-stalking-legislation-accessible
+  - title: >-
+      Written ministerial statement HCWS508, 26 Nov 2026 (Parliamentary Under-Secretary of State for
+      Safeguarding and Violence Against Women and Girls)
+    url: https://questions-statements.parliament.uk/written-statements/detail/2026-11-26/HCWS508
+versions:
+  - version: 1
+    text: >-
+      The Government accepts this recommendation and commits to legislating as soon as parliamentary
+      time allows to introduce a single standalone offence of stalking which is triable either-way.
+    recorded_on: "2026-11-26"
+    source_url: https://www.gov.uk/government/publications/independent-review-of-stalking-legislation-report-and-response/government-response-to-the-independent-review-of-stalking-legislation-accessible
+    quote_checked_on: "2026-11-29"
+    parameters:
+      who:
+        en: >-
+          Victims of stalking; people charged with stalking
+      cost:
+        note:
+          en: >-
+            No cost has been published.
+      when:
+        en: >-
+          As soon as parliamentary time allows
+      funded_by: null
+events:
+  - date: "2026-11-26"
+    type: promised
+    text:
+      en: >-
+        The Home Office commits to legislating for a single standalone offence of stalking, triable
+        either way, as soon as parliamentary time allows
+replies: []
+reviews:
+  - by: AI Journalist
+    kind: automated
+    "on": "2026-11-29"
+    note:
+      en: >-
+        Quote checked word for word at the source; dates, figures and links checked against the
+        cited sources.
