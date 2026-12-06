@@ -8,14 +8,15 @@ venue: press_release
 venue_label:
   en: Press release (MHCLG), notes to editors
 area: housing_env
-status: legislated
+status: delivering
 status_note:
   en: >-
     Awaab's Law sets legal deadlines for social landlords in England to investigate and fix
     dangerous hazards; since October 2025 it has covered damp and mould. The amending regulations
     (SI 2026/1195), approved by both Houses and made on 13 November 2026, add excess cold, excess
     heat, domestic hygiene, falls, electrical, explosion and structural collapse hazards from
-    30 November 2026.
+    30 November 2026. The government's release of that day confirms the wider protections apply from
+    then.
 responsible:
   actor_id: hm-government
 origin: llm_intake
@@ -97,6 +98,13 @@ events:
         The Hazards in Social Housing (Prescribed Requirements) (England) (Amendment) Regulations
         2026 are made, approved by both Houses, and come into force on 30 November 2026
     evidence_url: https://www.legislation.gov.uk/uksi/2026/1195/made
+  - date: "2026-11-30"
+    type: delivering
+    text:
+      en: >-
+        MHCLG press release: Awaab's Law now covers a much wider range of hazards for social housing
+        tenants, from 30 November 2026
+    evidence_url: https://www.gov.uk/government/news/social-tenants-get-stronger-protections-from-unsafe-homes
 replies: []
 reviews:
   - by: AI Journalist

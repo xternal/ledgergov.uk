@@ -9,15 +9,16 @@ venue_label:
   en: >-
     Private Parking Code of Practice: government response
 area: economic_affairs
-status: promised
+status: legislated
 status_note:
   en: >-
     The Code was laid before Parliament on 20 October 2026 for 40 days. The press release and the
     minister's written statement (HCWS393) say it gives drivers 5 minutes to decide whether to park
     and 10 minutes to leave, caps charges at £60 if paid within a fortnight and freezes the maximum
     at £100, and limits charges for honest mistakes such as a forgotten permit to £20. Issue on 30
-    November 2026 depends on no objection in Parliament; 21 days after issue gives 21 December 2026.
-    The card moves when the Code is issued and comes into force.
+    November 2026 depended on no objection in Parliament. The government's page of 2 December 2026
+    says the Code was issued after the 40 days and will come into force on 21 December 2026. The
+    card moves when it comes into force.
 responsible:
   actor_id: hm-government
 origin: llm_intake
@@ -63,6 +64,13 @@ events:
     type: deadline
     text:
       en: Private Parking Code of Practice due in force 21 days after issue on 30 November 2026
+  - date: "2026-12-02"
+    type: legislated
+    text:
+      en: >-
+        The Private Parking Code of Practice is issued under the Parking (Code of Practice) Act 2019
+        after Parliamentary scrutiny, to come into force on 21 December 2026
+    evidence_url: https://www.gov.uk/government/publications/private-parking-code-of-practice
 replies: []
 reviews:
   - by: AI Journalist
