@@ -1,0 +1,62 @@
+format: openpromises/1
+id: uk-year-6-oracy-assessment-2026
+headline:
+  en: A teacher assessment of speaking in Year 6
+actor_id: hm-government
+made_on: "2026-11-29"
+venue: press_release
+venue_label:
+  en: Press release (Department for Education)
+area: education
+status: promised
+status_note:
+  en: >-
+    Part of the new National Curriculum the Education Secretary set out ahead of its full
+    publication to Parliament. The release says the new statutory teacher assessment of oracy, the
+    ability to speak, listen and communicate, will take place in Year 6, alongside a new Primary
+    Oracy Framework for teachers. It gives no start date and no cost. The card moves when the
+    assessment is set in the curriculum or assessment arrangements, or when schools first carry it
+    out.
+responsible:
+  actor_id: hm-government
+origin: llm_intake
+sources:
+  - title: >-
+      Department for Education press release, 29 Nov 2026: Major National Curriculum overhaul to
+      “equip young people for their fast-changing future, not some bygone past”
+    url: https://www.gov.uk/government/news/major-national-curriculum-overhaul-to-equip-young-people-for-their-fast-changing-future-not-some-bygone-past-with-the-knowledge-skills-know-how-and-ap
+versions:
+  - version: 1
+    text: >-
+      Ahead of full publication to parliament on Monday, the Education Secretary is today setting
+      out a first raft of changes – including a new teacher assessment of oracy at the end of
+      primary to help secure the strong foundations children need for a successful transition to
+      secondary and stretch the very brightest students.
+    recorded_on: "2026-11-29"
+    source_url: https://www.gov.uk/government/news/major-national-curriculum-overhaul-to-equip-young-people-for-their-fast-changing-future-not-some-bygone-past-with-the-knowledge-skills-know-how-and-ap
+    quote_checked_on: "2026-12-06"
+    parameters:
+      who:
+        en: Pupils at the end of primary school (Year 6) and their teachers
+      cost:
+        note:
+          en: No cost has been published.
+      when:
+        en: Not stated
+      funded_by: null
+events:
+  - date: "2026-11-29"
+    type: promised
+    text:
+      en: >-
+        The government announces a new statutory teacher assessment of oracy at the end of primary
+        school, in Year 6
+replies: []
+reviews:
+  - by: AI Journalist
+    kind: automated
+    "on": "2026-12-06"
+    note:
+      en: >-
+        Quote checked word for word at the source; dates, figures and links checked against the
+        cited sources.
