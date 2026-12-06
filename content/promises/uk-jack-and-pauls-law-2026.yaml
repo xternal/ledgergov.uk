@@ -1,0 +1,59 @@
+format: openpromises/1
+id: uk-jack-and-pauls-law-2026
+headline:
+  en: End the presumption of parental involvement
+actor_id: andy-burnham
+made_on: "2026-12-02"
+venue: parliament
+venue_label:
+  en: Prime Minister's Questions
+area: public_order
+status: promised
+status_note:
+  en: >-
+    Jack and Paul's law is clause 16 of the Courts and Tribunals Bill: it repeals the presumption of
+    parental involvement, and the House of Lords supported it at Report stage. It is named after two
+    boys murdered by their domestically abusive father on a court-ordered contact visit. Asked about
+    it, the Prime Minister said the Bill will go through the House of Commons in full and the
+    government will restore it as the MP asking the question wanted. He gave no date. The card moves
+    when the Bill becomes law with the repeal in it.
+responsible:
+  actor_id: hm-government
+origin: llm_intake
+sources:
+  - title: "Hansard, House of Commons, 2 Dec 2026: Engagements (Prime Minister's Questions)"
+    url: https://hansard.parliament.uk/Commons/2026-12-02/debates/C49E4388-F994-4420-AD5D-1E55E0D3EBFE/Engagements
+versions:
+  - version: 1
+    text: >-
+      I can give an assurance that the Bill will go through this House in full. It has our 100%
+      support, and we will restore it in the way that she asks—there is no doubt about that.
+    recorded_on: "2026-12-02"
+    source_url: https://hansard.parliament.uk/Commons/2026-12-02/debates/C49E4388-F994-4420-AD5D-1E55E0D3EBFE/Engagements
+    quote_checked_on: "2026-12-06"
+    parameters:
+      who:
+        en: >-
+          Children and parents in court decisions on contact where a parent is domestically abusive
+      cost:
+        note:
+          en: No cost has been published.
+      when:
+        en: Not stated
+      funded_by: null
+events:
+  - date: "2026-12-02"
+    type: promised
+    text:
+      en: >-
+        The Prime Minister says the Courts and Tribunals Bill will pass in full and Jack and Paul's
+        law, repealing the presumption of parental involvement, will be restored
+replies: []
+reviews:
+  - by: AI Journalist
+    kind: automated
+    "on": "2026-12-06"
+    note:
+      en: >-
+        Quote checked word for word at the source; dates, figures and links checked against the
+        cited sources.

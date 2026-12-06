@@ -1,0 +1,64 @@
+format: openpromises/1
+id: uk-southeastern-149-new-trains-2026
+headline:
+  en: 149 new trains for Southeastern
+actor_id: hm-government
+made_on: "2026-12-02"
+venue: press_release
+venue_label:
+  en: Press release (Department for Transport)
+area: economic_affairs
+status: promised
+status_note:
+  en: >-
+    The government confirmed the order of 149 trains from Alstom in Derby to replace Southeastern's
+    fleet, serving 81 stations in South East London and North Kent. The release puts the deal at
+    £1.7 billion and says detailed design comes first, with manufacturing and testing later this
+    decade and the first train expected to enter service from 2032. It gives no date for the whole
+    fleet. The card moves when the first new train carries passengers.
+responsible:
+  actor_id: hm-government
+origin: llm_intake
+sources:
+  - title: >-
+      Department for Transport press release, 2 Dec 2026: Biggest ever order of new Great British
+      Railways trains for better journeys on country's busiest commuter lines
+    url: https://www.gov.uk/government/news/biggest-ever-order-of-new-great-british-railways-trains-for-better-journeys-on-countrys-busiest-commuter-lines
+versions:
+  - version: 1
+    text: >-
+      Millions of journeys across South East London and Kent will be transformed by 149 new Great
+      British Railways (GBR) trains, after the government confirmed today (2 December 2026) the UK’s
+      largest ever order of mainline trains will be made by Alstom in Derby for Southeastern trains.
+    recorded_on: "2026-12-02"
+    source_url: https://www.gov.uk/government/news/biggest-ever-order-of-new-great-british-railways-trains-for-better-journeys-on-countrys-busiest-commuter-lines
+    quote_checked_on: "2026-12-06"
+    parameters:
+      who:
+        en: Southeastern passengers in South East London and North Kent
+      cost:
+        note:
+          en: >-
+            The release calls it a £1.7 billion investment, with Angel Trains providing the private
+            finance (Angel Trains puts its own investment at £1.6 billion). It gives no split by
+            year, so no yearly figure is shown.
+      when:
+        en: First train expected to enter service from 2032; no date for the whole fleet
+      funded_by:
+        en: Private finance from Angel Trains, the train leasing company
+events:
+  - date: "2026-12-02"
+    type: promised
+    text:
+      en: >-
+        The government confirms an order of 149 new trains from Alstom in Derby for Southeastern,
+        the first expected in service from 2032
+replies: []
+reviews:
+  - by: AI Journalist
+    kind: automated
+    "on": "2026-12-06"
+    note:
+      en: >-
+        Quote checked word for word at the source; dates, figures and links checked against the
+        cited sources.
