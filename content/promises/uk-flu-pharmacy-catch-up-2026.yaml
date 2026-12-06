@@ -8,13 +8,14 @@ venue: press_release
 venue_label:
   en: Press release (Department of Health and Social Care)
 area: health
-status: promised
+status: delivering
 status_note:
   en: >-
     The release says school vaccination teams have been asked to visit every school by the end of
     November, and that the school-age catch-up at pharmacies starts on 1 December. It gives no cost
-    and no figure for how many children it should reach. The card moves when the catch-up programme
-    opens at community pharmacies.
+    and no figure for how many children it should reach. A DHSC release of 2 December 2026 says the
+    roll-out of free catch-up vaccinations for children at community pharmacies has begun. The card
+    moves to Delivered when official figures show the catch-up offered as promised.
 responsible:
   actor_id: hm-government
 origin: llm_intake
@@ -53,6 +54,13 @@ events:
     type: deadline
     text:
       en: School-age flu catch-up at pharmacies due to start on 1 December 2026
+  - date: "2026-12-02"
+    type: delivering
+    text:
+      en: >-
+        DHSC press release: the roll-out of free catch-up flu vaccinations for children at community
+        pharmacies has begun
+    evidence_url: https://www.gov.uk/government/news/flu-hospitalisations-almost-double
 replies: []
 reviews:
   - by: AI Journalist
