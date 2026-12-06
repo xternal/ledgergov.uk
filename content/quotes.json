@@ -599,6 +599,12 @@
     "checked_on": "2026-10-13",
     "sha256": "87f1b462d759dab2c7aeac0aeab23c2af51589e9784c62f51a7bdc4b7989e8bb"
   },
+  "51d27939cce7786307dfb70115e4db90c5a27185bc85b66326fad2b6d8860708|https://www.gov.uk/government/news/major-national-curriculum-overhaul-to-equip-young-people-for-their-fast-changing-future-not-some-bygone-past-with-the-knowledge-skills-know-how-and-ap": {
+    "match": "exact",
+    "url": "https://www.gov.uk/government/news/major-national-curriculum-overhaul-to-equip-young-people-for-their-fast-changing-future-not-some-bygone-past-with-the-knowledge-skills-know-how-and-ap",
+    "checked_on": "2026-12-06",
+    "sha256": "2ef8c97d37d4fdca83a1b90b5cde43376a99816ff62911c23b884a7c78acc6ae"
+  },
   "51e2357dbb9dbbd3706faf939f19edc04010bfdadfcaf7ec1aa578771c49cb0b|https://hansard-api.parliament.uk/debates/debate/3C01A9B5-6F3F-4C82-95F2-21BDCBEBF7AC.json": {
     "match": "exact",
     "url": "https://hansard-api.parliament.uk/debates/debate/3C01A9B5-6F3F-4C82-95F2-21BDCBEBF7AC.json",
