@@ -1,0 +1,60 @@
+format: openpromises/1
+id: uk-rape-myths-jury-directions-2026
+headline:
+  en: Make judges warn juries against rape myths
+actor_id: hm-government
+made_on: "2026-12-01"
+venue: press_release
+venue_label:
+  en: Press release (Ministry of Justice)
+area: public_order
+status: promised
+status_note:
+  en: >-
+    A proposed change in the law. Judges already have guidance on tackling rape myths; the release
+    says the change puts this on a statutory footing so that juries in sex offence trials are
+    clearly warned not to be misled by them. It does not name the Bill or give a date. The card
+    moves when the change is put before Parliament or becomes law.
+responsible:
+  actor_id: hm-government
+origin: llm_intake
+sources:
+  - title: >-
+      Ministry of Justice press release, 1 Dec 2026: Rape victims protected from victim blaming in
+      the courtroom
+    url: https://www.gov.uk/government/news/rape-victims-protected-from-victim-blaming-in-the-courtroom
+versions:
+  - version: 1
+    text: >-
+      Under the proposed changes to the law announced, judges will be legally required to dispel
+      harmful rape myths when directing juries in sex offence trials – building on significant
+      progress already made by the judiciary in recent years and shifting the focus away from
+      victims’ behaviour and onto the actions of those accused.
+    recorded_on: "2026-12-01"
+    source_url: https://www.gov.uk/government/news/rape-victims-protected-from-victim-blaming-in-the-courtroom
+    quote_checked_on: "2026-12-06"
+    parameters:
+      who:
+        en: Victims, juries and judges in sex offence trials in England and Wales
+      cost:
+        note:
+          en: No cost has been published.
+      when:
+        en: Not stated
+      funded_by: null
+events:
+  - date: "2026-12-01"
+    type: promised
+    text:
+      en: >-
+        The government announces a law requiring judges to dispel rape myths when directing juries
+        in sex offence trials
+replies: []
+reviews:
+  - by: AI Journalist
+    kind: automated
+    "on": "2026-12-06"
+    note:
+      en: >-
+        Quote checked word for word at the source; dates, figures and links checked against the
+        cited sources.

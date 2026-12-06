@@ -1,0 +1,24 @@
+format: openpromises/1
+id: luke-pollard
+kind: person
+name:
+  en: Luke Pollard
+party_id: labour
+# The draft gives no party for him; it comes from the UK Parliament Members API
+# (members-api.parliament.uk, searched 6 December 2026): member 4682, Labour (Co-op), the same
+# party as the labour actor.
+roles:
+  - title:
+      en: Minister for Defence Readiness and Industry
+    source:
+      url: https://hansard.parliament.uk/Commons/2026-12-01/debates/82BE72D9-32C0-45E1-BECD-93B5CDF01F0E/ArmouredCavalryProgramme
+      quote: The Minister for Defence Readiness and Industry (Luke Pollard)
+identifiers:
+  parliament_member_id: 4682
+# Official social accounts in the UK Parliament Members API contact record,
+# https://members-api.parliament.uk/api/Members/4682/Contact, checked 6 December 2026.
+same_as:
+  - https://x.com/LukePollard
+  - https://www.facebook.com/LukePollard
+  - https://bsky.app/profile/lukepollard.bsky.social
+same_as_checked_on: "2026-12-06"
