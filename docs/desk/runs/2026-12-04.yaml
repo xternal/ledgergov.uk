@@ -1,0 +1,36 @@
+# One weekly editor's desk run over one intake pull request (docs/desk/ROUTINE.md, step 7).
+# Since 19 October 2026 `candidates` counts quotes (each draft's `quote` and each of its `also`) and
+# `drafts` counts draft files; every quote has exactly one outcome, so the outcomes add up to `candidates`.
+intake_date: "2026-12-04"
+triaged_on: "2026-12-06"
+by: Claude as AI Journalist (weekly ledger desk, Pavel's Mac)
+pull_request: 272
+sources_read: 7
+drafts: 7
+candidates: 8
+outcomes:
+  card: 4
+  reworded: 0
+  duplicate: 2
+  existing: 1
+  grant: 0
+  done: 1
+  process: 0
+  broad: 0
+  event: 0
+  cap: 0
+  other: 0
+quotes_exact: 4
+new_actors:
+  - kirsty-mcneill
+cards:
+  - uk-miners-pension-rise-2027
+  - uk-amr-resistant-infections-2029
+  - uk-umbrella-companies-regulation-2027
+  - uk-ukraine-world-bank-guarantees-2030
+reworded: []
+dropped:
+  - { draft: 2026-12-04-govuk-industry-leaders-join-35m-government-drive-to-back-the-next--1, quote: quote, code: duplicate, note: "the same release as the 2026-12-03 intake; the Young Entrepreneurs Allowance is uk-young-entrepreneurs-allowance-2027 (intake 2026-12-03)" }
+  - { draft: 2026-12-04-govuk-industry-leaders-join-35m-government-drive-to-back-the-next--1, quote: also[0], code: duplicate, note: "£5 million Youth Guarantee: Enterprise Support pilots, already dropped as grant in the 2026-12-03 run" }
+  - { draft: 2026-12-04-govuk-joint-statement-uk-and-south-africa-agree-ambitious-new-prog-1, quote: quote, code: done, note: "the loan guarantee for South Africa's energy transition “would be extended to December 2027”: took effect when announced" }
+  - { draft: 2026-12-04-govuk-uks-future-tech-stars-crowned-in-first-ever-techfirst-girls--1, quote: quote, code: existing, note: "TechFirst to reach 1 million young people by 2028 is uk-techfirst-one-million-2028" }

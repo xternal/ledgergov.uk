@@ -539,6 +539,12 @@
     "checked_on": "2026-10-30",
     "sha256": "80fd9d265ccd097e0329e35a53cd6c3cc6f93a408ac9c5afd8ffe6a6505c8e32"
   },
+  "4a3a848f6232191a1382239c28b25c548aecf50ea98942e17d6454460d6e3189|https://www.gov.uk/government/publications/uk-5-year-action-plan-for-amr-year-2-progress-report/uk-2024-to-2029-antimicrobial-resistance-national-action-plan-year-2-progress-report": {
+    "match": "exact",
+    "url": "https://www.gov.uk/government/publications/uk-5-year-action-plan-for-amr-year-2-progress-report/uk-2024-to-2029-antimicrobial-resistance-national-action-plan-year-2-progress-report",
+    "checked_on": "2026-12-06",
+    "sha256": "17a5765f5d32b8edf63bb7839d84e837818072f2a2db4d2f7b7474ff270433e5"
+  },
   "4a69736fbd6948bf42ac71ed6c283bdc820b3a637cef600a524141992b1a8de3|https://www.gov.uk/government/news/budget-2026-breathing-space-for-welsh-families-and-businesses": {
     "match": "exact",
     "url": "https://www.gov.uk/government/news/budget-2026-breathing-space-for-welsh-families-and-businesses",
@@ -652,6 +658,12 @@
     "url": "https://www.gov.uk/government/speeches/prime-ministers-speech-on-ai-26-october-2023",
     "checked_on": "2026-10-20",
     "sha256": "7237a376149621388e14655f2db73f6d775221c478578c50f2f2e54a7381d200"
+  },
+  "59339f033ae72575ab06de0141def7581ec21d0112ef6eea58e954ad1e6c99a2|https://www.gov.uk/government/news/chancellor-ends-decades-long-injustice-for-former-miners-with-12bn-pension-scheme-transfer": {
+    "match": "exact",
+    "url": "https://www.gov.uk/government/news/chancellor-ends-decades-long-injustice-for-former-miners-with-12bn-pension-scheme-transfer",
+    "checked_on": "2026-12-06",
+    "sha256": "6cbe7af42c197551ab0e54235f74ebbbd57121d12341d526f0e38b1a10d559c1"
   },
   "597f0762a1b4f43aed24a51c2f3e15d7c8b876ab8095172cf00298156363a8b7|https://www.gov.uk/government/news/care-workers-women-returning-to-employment-and-builders-to-gain-practical-ai-skills": {
     "match": "exact",
@@ -1481,6 +1493,12 @@
     "checked_on": "2026-10-16",
     "sha256": "bb4b49a5e27ea86f4caaaa3aa018a3e0dd3acf89bf5134c7efd19297c96b32ad"
   },
+  "cfd8757ded15263df9b0784b792787a5b6878df74df9292af5aac2575be4dcd0|https://questions-statements.parliament.uk/written-statements/detail/2026-12-04/HCWS536": {
+    "match": "exact",
+    "url": "https://questions-statements.parliament.uk/written-statements/detail/2026-12-04/HCWS536",
+    "checked_on": "2026-12-06",
+    "sha256": "000683aadf6083f023ff0cce935f31d316751de159138f640b38567c00fef0d0"
+  },
   "d01ea4e29462cce6598d3f3dd778adae140e6bac132a77d6929a46c46fd30aa5|https://labour.org.uk/updates/stories/andy-burnhams-speech-to-labour-party-conference-2026/": {
     "match": "exact",
     "url": "https://labour.org.uk/updates/stories/andy-burnhams-speech-to-labour-party-conference-2026/",
@@ -1546,6 +1564,12 @@
     "url": "https://www.gov.uk/government/publications/hope-on-the-high-street/hope-on-the-high-street",
     "checked_on": "2026-11-08",
     "sha256": "379b51d3c8ad7ca50611d2b818a5bb9fe6914ddc67499544747f8fec98f16fd9"
+  },
+  "d9061a7421a0d10eb29763739bddb96328683b34a7cbade9a69b68068e9a391b|https://questions-statements.parliament.uk/written-statements/detail/2026-12-04/HCWS539": {
+    "match": "exact",
+    "url": "https://questions-statements.parliament.uk/written-statements/detail/2026-12-04/HCWS539",
+    "checked_on": "2026-12-06",
+    "sha256": "ddaf916b5b913b8d2495968391163e37d950b878b979c7c77b0665e2c539ee8b"
   },
   "d90b9caff6ff987a96c2febb30b9054ac15f50e8c0432f17d7fc5b7b81f28020|https://www.gov.uk/government/news/exeter-self-driving-boat-manufacturer-goes-overseas-with-government-backed-finance": {
     "match": "exact",
