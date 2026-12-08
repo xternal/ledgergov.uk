@@ -1,0 +1,161 @@
+# Draft from automatic intake. Not published.
+# Editors: check the quote against the source, fill the card, move it to
+# content/promises/ (see content/README.md), or delete it.
+
+# The quote is source_span of sources/govuk-paper-creative-industries-job-plan.txt beside this file
+# (JavaScript string offsets). pnpm validate re-checks it character for character.
+
+draft: llm_intake
+intake_date: "2026-12-07"
+source:
+  id: govuk-paper-creative-industries-job-plan
+  kind: govuk_policy_paper
+  url: https://www.gov.uk/government/publications/creative-industries-jobs-plan/creative-industries-job-plan
+  title: Creative Industries Jobs Plan
+  date: "2026-12-07"
+  venue_label: Policy paper (Department for Digital, Culture, Media and Sport)
+quote: >-
+  This includes the Jobs Guarantee, which provides a fully funded 6-month job with wraparound
+  support for eligible young people who have experienced long-term unemployment, with eligibility
+  reducing from 18 months to 12 months on Universal Credit from April 2027..
+source_span: [39732, 39994]
+speaker:
+  name: HM Government
+  role: Department for Digital, Culture, Media and Sport
+  party: null
+  member_id: null
+  actor_id: hm-government
+  check: segment # the source's own data (or the uploader) says this person spoke these words
+# Unverified suggestions from the language model. Editors confirm each one at the source.
+suggested:
+  policy_area: social_protection
+  who: Eligible young people with long-term unemployment on Universal Credit
+  how_much: null
+  when: from April 2027
+  funded_by: null
+  deadline: "2027-04-30"
+why: >-
+  Eligibility for the Jobs Guarantee's fully funded 6-month job will drop from 18 to 12 months on
+  Universal Credit from April 2027; this restates an earlier DWP commitment.
+# The same speaker's other commitments in this source, folded into this draft so one source
+# gives one draft. Each quote is exactly its source_span too. Decide each one: a card of its own,
+# part of another card, or dropped.
+also:
+  - quote: >-
+      The government has also committed to recruiting 6,500 new expert teachers in England across
+      secondary and special schools and further education colleges.
+    source_span: [36694, 36847]
+    suggested:
+      policy_area: education
+      who: Secondary and special schools and further education colleges in England
+      how_much: null
+      when: null
+      funded_by: null
+      deadline: null
+    why: >-
+      The government restates its earlier commitment to recruit 6,500 new expert teachers in
+      England's secondary schools, special schools and FE colleges.
+    confidence: 0.6
+  - quote: >-
+      For students that need more time before progressing to level 3, Foundation Certificates in
+      Performing Arts will be available from September 2030, and for those that want to progress to
+      skilled employment at level 2, Occupational Certificates in Creative and Design will be
+      available from September 2030.
+    source_span: [53787, 54090]
+    suggested:
+      policy_area: education
+      who: Students in England below level 3
+      how_much: null
+      when: from September 2030
+      funded_by: null
+      deadline: "2030-09-30"
+    why: >-
+      New Foundation Certificates in Performing Arts and Occupational Certificates in Creative and
+      Design will be available to students from September 2030.
+    confidence: 0.75
+  - quote: >-
+      An extra £1 billion towards the Growth and Skills Levy will support 50,000 more young
+      apprentices, while £2,000 hiring payments for non-levy paying employers and fully funded
+      training for eligible under-25s is supporting uptake of apprenticeships in SMEs in England.
+    source_span: [55948, 56214]
+    suggested:
+      policy_area: education
+      who: Young apprentices; non-levy paying employers
+      how_much: £1 billion
+      when: null
+      funded_by: null
+      deadline: null
+    why: >-
+      An extra £1 billion for the Growth and Skills Levy is to support 50,000 more young
+      apprentices; this restates an earlier government commitment.
+    confidence: 0.6
+  - quote: >-
+      We will bring forward legislation to extend the portable apprenticeships model into screen
+      production, subject to parliamentary approval.
+    source_span: [57070, 57207]
+    suggested:
+      policy_area: education
+      who: Screen production workers and employers
+      how_much: null
+      when: null
+      funded_by: null
+      deadline: null
+    why: >-
+      The government commits to legislating to extend portable apprenticeships into screen
+      production.
+    confidence: 0.55
+  - quote: >-
+      The government will also re-establish the Union Learning Fund in England. The scheme will have
+      a budget of £15 million per year from 2027-28 to allocate to projects put forward by unions to
+      support learning and training among workers, supporting upskilling to the changing needs of
+      the economy.
+    source_span: [57409, 57703]
+    suggested:
+      policy_area: education
+      who: Workers in England, via union-proposed projects
+      how_much: £15 million per year
+      when: from 2027-28
+      funded_by: null
+      deadline: null
+    why: >-
+      The government commits to re-establishing the Union Learning Fund in England with a £15
+      million annual budget from 2027-28.
+    confidence: 0.85
+  - quote: >-
+      For individuals in England, the Lifelong Learning Entitlement (LLE) will provide 4 years of
+      study funding from 2027 supporting individuals to learn, upskill and retrain across their
+      working lives.
+    source_span: [58600, 58796]
+    suggested:
+      policy_area: education
+      who: Individuals in England
+      how_much: 4 years of study funding
+      when: from 2027
+      funded_by: null
+      deadline: null
+    why: >-
+      The Lifelong Learning Entitlement will provide 4 years of study funding to individuals in
+      England from 2027; this restates an earlier government commitment.
+    confidence: 0.7
+  - quote: >-
+      The Prime Minister has also announced the intention to ban the use of exploitative
+      Non-Disclosure Agreements (NDAs) in cases of workplace harassment and discrimination, and to
+      ban NDAs that prevent victims of crime from speaking freely. We are also accelerating plans to
+      extend these protections to freelancers, the self-employed and other individuals as soon as
+      possible.
+    source_span: [78845, 79217]
+    suggested:
+      policy_area: economic_affairs
+      who: Workers, victims of crime, freelancers and the self-employed
+      how_much: null
+      when: as soon as possible
+      funded_by: null
+      deadline: null
+    why: >-
+      The government intends to ban exploitative NDAs in workplace harassment and discrimination
+      cases and NDAs silencing victims of crime, extending protections to freelancers; this restates
+      an earlier Prime Minister announcement.
+    confidence: 0.5
+confidence: 0.75
+model: claude-opus-5-5
+status: to_review

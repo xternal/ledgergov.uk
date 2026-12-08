@@ -1,0 +1,89 @@
+# Draft from automatic intake. Not published.
+# Editors: check the quote against the source, fill the card, move it to
+# content/promises/ (see content/README.md), or delete it.
+
+# The quote is source_span of sources/govuk-britain-steps-up-push-to-lead-next-generation-of-global-fina.txt beside this file
+# (JavaScript string offsets). pnpm validate re-checks it character for character.
+
+draft: llm_intake
+intake_date: "2026-12-07"
+source:
+  id: govuk-britain-steps-up-push-to-lead-next-generation-of-global-fina
+  kind: govuk_press_release
+  url: https://www.gov.uk/government/news/britain-steps-up-push-to-lead-next-generation-of-global-financial-marke
+  title: Britain steps up push to lead next generation of global financial markets
+  date: "2026-12-07"
+  venue_label: Press release (HM Treasury)
+quote: >-
+  From 6 December 2027, subject to Parliamentary approval and final readiness work, paper share
+  certificates will be replaced by digital records. Existing shareholders will keep their rights and
+  ownership arrangements and will not need to take action.
+source_span: [3984, 4233]
+speaker:
+  name: HM Government
+  role: HM Treasury
+  party: null
+  member_id: null
+  actor_id: hm-government
+  check: segment # the source's own data (or the uploader) says this person spoke these words
+# Unverified suggestions from the language model. Editors confirm each one at the source.
+suggested:
+  policy_area: economic_affairs
+  who: Shareholders and companies issuing shares
+  how_much: null
+  when: From 6 December 2027
+  funded_by: null
+  deadline: "2027-12-06"
+why: >-
+  Paper share certificates are to be replaced by digital records from 6 December 2027, with existing
+  shareholders needing to take no action.
+# The same speaker's other commitments in this source, folded into this draft so one source
+# gives one draft. Each quote is exactly its source_span too. Decide each one: a card of its own,
+# part of another card, or dropped.
+also:
+  - quote: >-
+      The government will extend the Digital Securities Sandbox to 2032, while the Bank of England
+      will introduce a new route next year allowing firms to begin live activity earlier and scale
+      their technology.
+    source_span: [829, 1032]
+    suggested:
+      policy_area: economic_affairs
+      who: Financial firms using the Digital Securities Sandbox
+      how_much: null
+      when: To 2032
+      funded_by: null
+      deadline: null
+    why: The Digital Securities Sandbox will be extended so that it runs until 2032.
+    confidence: 0.75
+  - quote: >-
+      From 2027, stablecoins will also be able to be used for settlement in the Sandbox, allowing
+      firms to test new ways of completing digital securities transactions.
+    source_span: [3137, 3298]
+    suggested:
+      policy_area: economic_affairs
+      who: Firms in the Digital Securities Sandbox
+      how_much: null
+      when: From 2027
+      funded_by: null
+      deadline: null
+    why: >-
+      Stablecoins will be permitted for settlement within the Digital Securities Sandbox from 2027.
+    confidence: 0.6
+  - quote: >-
+      The government is putting the technology into practice itself through DIGIT, which it is
+      working towards issuing in the first quarter of 2027.
+    source_span: [3299, 3441]
+    suggested:
+      policy_area: economic_affairs
+      who: null
+      how_much: null
+      when: First quarter of 2027
+      funded_by: null
+      deadline: "2027-03-31"
+    why: >-
+      The government aims to issue its digitally native debt instrument DIGIT in the first quarter
+      of 2027.
+    confidence: 0.5
+confidence: 0.85
+model: claude-opus-5-5
+status: to_review

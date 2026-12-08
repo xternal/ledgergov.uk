@@ -1,0 +1,43 @@
+# Draft from automatic intake. Not published.
+# Editors: check the quote against the source, fill the card, move it to
+# content/promises/ (see content/README.md), or delete it.
+
+# The quote is source_span of sources/hansard-7ad51b11.txt beside this file
+# (JavaScript string offsets). pnpm validate re-checks it character for character.
+
+draft: llm_intake
+intake_date: "2026-12-07"
+source:
+  id: hansard-7ad51b11
+  kind: hansard_statement
+  url: https://hansard.parliament.uk/Commons/2026-12-07/debates/7AD51B11-0DAD-4C37-8A1D-6832588A5F14/PoundlandAdministration
+  title: Poundland Administration
+  date: "2026-12-07"
+  venue_label: Commons statement
+quote: >-
+  As Conservatives, we have a different plan: we would cut electricity bills for business by 20%,
+  scrap business rates on high street shops and pubs, scrap the packaging tax and repeal the
+  Employment Rights Act 2025.
+source_span: [7955, 8169]
+speaker:
+  name: Mark Garnier
+  role: null
+  party: Conservative
+  member_id: 4074
+  actor_id: conservatives
+  check: segment # the source's own data (or the uploader) says this person spoke these words
+# Unverified suggestions from the language model. Editors confirm each one at the source.
+suggested:
+  policy_area: economic_affairs
+  who: businesses, high street shops and pubs
+  how_much: 20% cut in electricity bills for business
+  when: null
+  funded_by: null
+  deadline: null
+why: >-
+  The Conservative shadow minister commits his party, if in government, to cut business electricity
+  bills by 20%, scrap business rates on high street shops and pubs, scrap the packaging tax and
+  repeal the Employment Rights Act 2025.
+confidence: 0.6
+model: claude-opus-5-5
+status: to_review
