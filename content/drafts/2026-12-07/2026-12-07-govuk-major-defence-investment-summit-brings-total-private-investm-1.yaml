@@ -1,0 +1,46 @@
+# Draft from automatic intake. Not published.
+# Editors: check the quote against the source, fill the card, move it to
+# content/promises/ (see content/README.md), or delete it.
+
+# The quote is source_span of sources/govuk-major-defence-investment-summit-brings-total-private-investm.txt beside this file
+# (JavaScript string offsets). pnpm validate re-checks it character for character.
+
+draft: llm_intake
+intake_date: "2026-12-07"
+source:
+  id: govuk-major-defence-investment-summit-brings-total-private-investm
+  kind: govuk_press_release
+  url: https://www.gov.uk/government/news/major-defence-investment-summit-brings-total-private-investment-into-uk-defence-this-year-to-16-billion
+  title: >-
+    Major defence investment summit brings total investment into UK defence this year to £16 billion
+  date: "2026-12-07"
+  venue_label: Press release (Ministry of Defence)
+quote: >-
+  A commitment for the National Wealth Fund and British Business Bank to deploy up to £5 billion
+  over the next four years into defence, dual-use and other sectors that support our national
+  security, sovereign capability and resilience.
+source_span: [5373, 5606]
+speaker:
+  name: HM Government
+  role: Ministry of Defence
+  party: null
+  member_id: null
+  actor_id: hm-government
+  check: segment # the source's own data (or the uploader) says this person spoke these words
+# Unverified suggestions from the language model. Editors confirm each one at the source.
+suggested:
+  policy_area: defence
+  who: >-
+    Defence, dual-use and other sectors that support national security, sovereign capability and
+    resilience
+  how_much: up to £5 billion
+  when: over the next four years
+  funded_by: National Wealth Fund and British Business Bank
+  deadline: null
+why: >-
+  The National Wealth Fund and British Business Bank are to deploy up to £5 billion into defence,
+  dual-use and national-security sectors over the next four years; this appears to restate an
+  earlier commitment, so editors should quote the original.
+confidence: 0.5
+model: claude-opus-5-5
+status: to_review

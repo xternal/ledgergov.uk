@@ -1,0 +1,61 @@
+# Draft from automatic intake. Not published.
+# Editors: check the quote against the source, fill the card, move it to
+# content/promises/ (see content/README.md), or delete it.
+
+# The quote is source_span of sources/wms-hcws545.txt beside this file
+# (JavaScript string offsets). pnpm validate re-checks it character for character.
+
+draft: llm_intake
+intake_date: "2026-12-07"
+source:
+  id: wms-hcws545
+  kind: hansard_wms
+  url: https://questions-statements.parliament.uk/written-statements/detail/2026-12-07/HCWS545
+  title: NHS Performance
+  date: "2026-12-07"
+  venue_label: Written ministerial statement
+quote: >-
+  The ambition is for all hospitals across England to eradicate corridor care by December 2028 and
+  validate that this has been sustained by 31 March 2029.
+source_span: [772, 924]
+speaker:
+  name: Yvette Cooper
+  role: Secretary of State for Health and Social Care
+  party: Labour
+  member_id: 420
+  actor_id: yvette-cooper
+  check: segment # the source's own data (or the uploader) says this person spoke these words
+# Unverified suggestions from the language model. Editors confirm each one at the source.
+suggested:
+  policy_area: health
+  who: all hospitals across England; patients in emergency departments and wards
+  how_much: null
+  when: by December 2028, validated by 31 March 2029
+  funded_by: null
+  deadline: "2028-12-31"
+why: >-
+  Corridor care is to be eliminated from all hospitals in England by December 2028, with this
+  sustained and validated by 31 March 2029; interim targets are 40 providers at zero and fewer than
+  2,000 daily episodes by March 2027.
+# The same speaker's other commitments in this source, folded into this draft so one source
+# gives one draft. Each quote is exactly its source_span too. Decide each one: a card of its own,
+# part of another card, or dropped.
+also:
+  - quote: >-
+      Our ambition is to achieve the 95 per cent four-hour standard for children by March 2028, with
+      at least half of providers achieving that standard by March 2027.
+    source_span: [4598, 4758]
+    suggested:
+      policy_area: health
+      who: children and young people using urgent and emergency care
+      how_much: null
+      when: half of providers by March 2027; nationally by March 2028
+      funded_by: null
+      deadline: "2028-03-31"
+    why: >-
+      95% of children attending A&E are to be seen within four hours by March 2028, with at least
+      half of providers meeting that standard by March 2027.
+    confidence: 0.65
+confidence: 0.7
+model: claude-opus-5-5
+status: to_review

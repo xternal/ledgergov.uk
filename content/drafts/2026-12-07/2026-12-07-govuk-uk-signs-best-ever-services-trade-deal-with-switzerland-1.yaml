@@ -1,0 +1,41 @@
+# Draft from automatic intake. Not published.
+# Editors: check the quote against the source, fill the card, move it to
+# content/promises/ (see content/README.md), or delete it.
+
+# The quote is source_span of sources/govuk-uk-signs-best-ever-services-trade-deal-with-switzerland.txt beside this file
+# (JavaScript string offsets). pnpm validate re-checks it character for character.
+
+draft: llm_intake
+intake_date: "2026-12-07"
+source:
+  id: govuk-uk-signs-best-ever-services-trade-deal-with-switzerland
+  kind: govuk_press_release
+  url: https://www.gov.uk/government/news/uk-signs-best-ever-services-trade-deal-with-switzerland
+  title: UK signs best ever services trade deal with Switzerland
+  date: "2026-12-07"
+  venue_label: Press release (Department for Business, Innovation, Science and Trade)
+quote: >-
+  Separately, UK nationals will be able to enter and exit Switzerland via e-gates at all of Zurich,
+  Geneva and Basel airports by 2030, helping business travellers, workers and holidaymakers move
+  more quickly through passport control.
+source_span: [6780, 7011]
+speaker:
+  name: HM Government
+  role: Department for Business, Innovation, Science and Trade
+  party: null
+  member_id: null
+  actor_id: hm-government
+  check: segment # the source's own data (or the uploader) says this person spoke these words
+# Unverified suggestions from the language model. Editors confirm each one at the source.
+suggested:
+  policy_area: general_services
+  who: UK nationals, including business travellers, workers and holidaymakers
+  how_much: null
+  when: by 2030
+  funded_by: null
+  deadline: null
+why: >-
+  UK nationals will be able to use e-gates at Zurich, Geneva and Basel airports by 2030.
+confidence: 0.7
+model: claude-opus-5-5
+status: to_review

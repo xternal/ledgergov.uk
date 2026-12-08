@@ -1,0 +1,1215 @@
+Creative Industries Jobs Plan
+Ministerial foreword
+I know first hand the value of a job in the Creative Industries. In my early professional life, I spent 7 formative years running events at the Edinburgh Festivals. Before that, I sang my way into university. And before that, my first paid employment was in publishing distribution - otherwise known as a paper round.
+While I have used these opportunities to build a career beyond the Creative Industries, in my role I am privileged every day to see the talent, ingenuity and hard work that is so central to their success.
+And with their economic impact, geographic reach, and societal influence, the Creative Industries are central to this government’s ambitions. Their originality and experimentation makes them a driving force in our innovation nation. They provide roles and develop skills all around the country, including for those not in employment, education or training. And they will be a fundamental part of a reindustrialised Britain that once again creates more things in more places. The Prime Minister is rightly ambitious for growth in every postcode and that is underpinned by access to opportunity in every postcode.
+As a result, the government has prioritised the Creative Industries in our Industrial Strategy, as one of our priority sectors for growth. We are proud of our Creative Industries Sector Plan, published in 2025, and all that government and industry, working in partnership, have delivered since.
+The Sector Plan identified skills and workforce issues as one of the key barriers to the growth of the sector. Employers can struggle to access the skills they need, and too many talented people face systemic barriers to entering and progressing careers within the sector. To maximise growth and opportunity, we committed to building a skills landscape that meets business needs and ensures that our creative workforce is fit for the future. It also serves as a milestone in our ambition to resolve their age old problem that talent is everywhere but opportunity is not. This Jobs Plan is the next stage in this programme of action.
+There are significant challenges to address: the sector’s workforce is not representative of the UK population and creative workers report lower job security than other sectors, while the skills system has at times failed to meet the needs of creative employers.
+As well as tackling these issues, we must build on the sector’s strengths. The sector thrives because of its highly skilled, flexible and dynamic workforce, and it is at the forefront of technological and new business innovation. Average pay is nearly 40% higher than the UK average, and Skills England has forecast a significant increased demand for jobs over the coming years.
+We must strengthen career pathways, develop the skills employers need, and support job quality and progression. This includes recognising that skills gaps vary across creative sub-sectors and regions, and placing the freelance workforce at the heart of our work.
+This Plan is a milestone, not the endpoint, and we know there is much more to do, particularly in the area of safeguarding and cultural change. But with deeper partnerships across national government, regional leaders and creative businesses, I am tremendously excited about the potential for us to deliver on our ambitions - for our people, places, economic future and abundance of talent.
+Ian Murray
+Minister for Creative Industries, Media and Online Safety
+Executive summary
+The creative industries are an economic powerhouse, driving growth and generating high-quality jobs in every postcode of the UK.
+The Creative Industries are a priority growth sector for this government. They currently employ 2.46 million people, around 1 in 14 jobs across the economy,[footnote 1] in roles from software developers and hairdressers to art directors and set designers, and are projected by Skills England to need an additional 433,000 workers between 2025-2035.[footnote 2] The wider creative economy is even more significant; creative skills in design and marketing underpin growth and innovation across the entire UK business landscape.[footnote 3] The Creative Industries are vital to our economic success at home and abroad: they exported £59.4 billion in services in 2023, 12.7% of total UK service exports[footnote 4], and around 10% of all inward UK foreign direct investment (FDI) projects are accounted for by the sector.[footnote 5]
+This Jobs Plan is the latest milestone in the delivery of our Creative Industries Sector Plan, published in June 2025, which set a bold ambition to increase annual investment in the sector from £17 billion to £31 billion by 2035.[footnote 6]
+This jobs plan marks a step-change in how national government, regional leaders and industry work together to secure the UK’s competitive edge through our people.
+This plan looks closely at particular sub-sectors but is a plan for all of the Creative Industries. And with nearly half of Creative Industries employment concentrated in London and the South East,[footnote 7] our ambition is to support the sector’s creation of jobs and the development of skills across the country, ensuring opportunities are available no matter the postcode. Education and skills are devolved issues, so UK-wide actions included in this plan will be coordinated with devolved governments.
+Building on interventions including our £150 million Creative Places Growth Fund, and an extensive network of Local Skills Improvement Plans (LSIPs), we will strengthen partnerships between industry and local leaders, so that skills investment is coordinated and can deliver the greatest impact. To achieve our shared objectives, we will use: national government’s powers to develop the overall skills policy framework, and to convene and promote; regional leaders’ knowledge of what it takes to drive growth in their areas and new powers of reform; and businesses’ commercial focus and drive for investment.
+We will work together to tackle challenges and anticipate opportunities, building a resilient, fit-for-the-future workforce. We are prioritising 4 key areas:
+improving pathways into the sector;
+developing creative and specialist skills;
+improving job quality, retention, retraining and progression; and
+deepening partnerships to increase impact and coherence.
+We want to ensure creative businesses have the clarity, confidence and connections to invest and build the workforce they need.
+As set out in the Creative Industries Sector Plan, we want to make the UK the number one destination worldwide for investment in creativity and innovation by 2035. Addressing the skills challenges facing employers - from start-ups to scale-ups to global creative businesses - is an essential part of achieving this ambition. Through targeted public and private investment, by showcasing the breadth and diversity of available careers, and a partnership approach to delivery, we will tackle the sector’s workforce issues head-on.
+This includes the challenges and opportunities resulting from AI, where the Creative Industries are both leading adopters[footnote 8] and are likely to experience significant change as a result of it.[footnote 9] We are committed to helping creative workers and businesses to adapt to and benefit from the AI transition, further supported by interventions in the Digital and Technologies Jobs Plan and recommendations in the Creative Industries AI Adoption Plan.
+At the heart of the plan is the launch of a new creative places skills charter.
+We strongly welcome the energy and leadership shown on these issues by regions and creative businesses of all sizes, across the country. We want to build on this, and in particular harness the transformational potential of the sector’s leading employers. To this end, our new Creative Places Skills Charter (set out in Annex A, and summarised in Figure 1 below) brings together national government, key regional clusters identified in the Sector Plan, and creative businesses. It will strengthen partnerships, share and spread best practice, and support the sector to demonstrate its impact. It commits us to clear and straightforward principles of partnership, which we will meet through highly practical and proportionate steps. In doing so, it will inform future policy making at regional and national level, and support our creative talent, businesses and regions to seize the opportunity presented by this government’s determination to rewire the state.
+Figure 1 - Creative Places Skills Charter
+Creative Places Skills Charter
+Bringing together national government, regional leaders and industry to address skills needs, build a resilient workforce, and support inclusive growth across the UK.
+Overview
+Objectives
+Signatories
+Strengthen Partnerships: Build collaboration between national government, regional leaders, and industry.
+Spread Best Practice: Share models that successfully align skills supply with regional economic priorities.
+Demonstrate Impact: Share and evaluate labour market outcomes, placements, and qualification delivery.
+Inform Future Policy: Gather local insights to shape national frameworks.
+Priority English Regions: Greater London, Greater Manchester, Liverpool City Region, North East, West Midlands, West of England, West Yorkshire.
+Leading Employers: AEG Presents, Amazon, Banijay, BBC, Bauer Media, Channel 4, Cloud Imperium Games, Dentsu, Framestore, Fremantle UK, Global, ITV, Live Nation, LW Theatres, National Theatre, NBCU, Odeon, PRS for Music, Rockstar Games, Royal Shakespeare Company, SJM Concerts, Sky, Sony Music UK, Spotify, Super Entertainment, Take-Two Interactive, Tencent, the7stars, Trafalgar Entertainment, Universal Music Group UK, Warner Music UK, WPP, Youtube.
+Industry Bodies: Creative Industries Council (CIC).
+Commitments
+Businesses signatories commit, in areas relevant to their business activities and priorities, to:
+- Partnering with local leaders to shape and support high-quality training.
+- Partnering with universities, schools and training providers.
+Partnering with local businesses, including SMEs.
+- Sharing progress against these actions.
+Regional leader signatories commit to:
+- Partnering with Charter signatories in their area.
+- Unifying regional stakeholders in their area.
+- Working with each other across regions.
+- Drawing on national skills bodies, frameworks, and initiatives.
+National government commits to:
+- Empowering MSAs and facilitating connections.
+- Continuing to develop national skills frameworks.
+-Identifying skills gaps and shortages with timely and granular data and insight.
+- Promoting England’s creative skills offer on an international stage
+Delivery and next steps
+Phase 1
+Phase 2
+Phase 3
+Launch & Setup Immediate - Autumn/Winter 2026
+- Formally launch the Charter alongside the Creative Industries Jobs Plan.
+- Begin convening MSA-level introductory sessions with business leaders.
+- Devise approach to information sharing.
+Delivery Spring 2027
+- Update on formal regional mechanisms and regional working fora.
+- Establish baseline metrics across active clusters.
+- Deepen connections and gather information.
+Impact Review End of 2027
+- DCMS to publish Charter update and progress report.
+- Review sectoral and geographic scope.
+- Refine national skills policy inputs based on regional learnings.
+This plan has been developed by the government in partnership with regional leaders, industry bodies, businesses and trade unions. in the same way, these partnerships will be essential to the plan’s delivery.
+We are grateful to all partners for their input in shaping the plan. The recent Creative Industries Skills Audits, delivered by the Creative Industries Policy and Evidence Centre (Creative PEC) and co-funded by the Creative Industries Council (CIC) and DCMS, has been particularly pivotal in informing the plan’s understanding of the sector’s skills needs.
+This is a milestone, not the endpoint, in delivering what the sector needs. We will continue to work together to build on these areas of focus, and the actions set out in this document, in the months and years ahead.
+Introduction
+The Creative Industries are a dynamic growth-driving sector at the heart of the UK economy. Creative Industries Gross Value Added (GVA) grew at 2.5 the rate of UK GVA between 2010 and 2024,[footnote 10] driving innovation and productivity beyond just the creative sector.[footnote 11] British creativity is globally renowned,[footnote 12] with creative skills at the heart of the future economy.[footnote 13]
+The government identified the Creative Industries as one of 8 growth-driving sectors of the Industrial Strategy and DCMS published the Creative Industries Sector Plan in June 2025. It set out how government and industry will work together to tackle barriers to growth, including skills gaps and shortages, and maximise opportunities across the Creative Industries sector. As part of this, it outlined how government and industry would build a skills landscape that meets business needs and ensures our creative workforce is fit for the future.
+We have wasted no time in delivering on the Sector Plan, distributing the £150 million Creative Places Growth Fund to 6 Mayoral Strategic Authorities (MSAs), launching £150 million sector growth packages, and publishing a music plan that backs thousands of grassroots projects and over 40,000 artists and businesses. This Jobs Plan is our next step in building on this impact.
+Sector definition
+The Department for Digital, Culture, Media and Sport (DCMS) has defined the Creative Industries as “those industries which have their origin in individual creativity, skill and talent and which have a potential for wealth and job creation through the generation and exploitation of intellectual property”.
+The Creative Industries have been grouped into the following sub-sectors: Advertising and Marketing; Architecture; Crafts; Design and Designer Fashion; Film, TV, Radio and Photography; Museums, Galleries and Libraries; Music, Performing and Visual Arts; Publishing; and IT, Software and Computer services (includes Video Games).
+Due to these sub-sectors’ distinct practices, there are a variety of nuanced challenges in relation to skills; some of these challenges are shared across the Creative Industries while others are specific to a sub-sector.
+As set out in the Sector Plan, the Creative Industries are an interconnected ecosystem of designers, creatives, artists and engineers across the UK, most visible in creative clusters.[footnote 14] Sub-sectors thrive because of each other and their interconnectedness. The skilled, flexible and dynamic workforce of the Creative Industries is the vital underpinning of this ecosystem. As highlighted by the Creative Industries Skills Audits, designers, for example, account for a considerable share of employment in Design and Designer Fashion but also work across many creative sub-sectors,[footnote 15] and across the economy, with non-design sectors (such as aerospace, automotive, retail, and construction) accounting for nearly 80% of all UK designers.[footnote 16]
+The Creative Industries Sector Plan identifies 4 high-growth ‘frontier sectors’: namely Film and TV; Video Games; Music, Performing and Visual Arts; and Advertising and Marketing. This Jobs Plan uses these sub-sectors to identify priority occupations in Annex B, and the Creative Places Skills Charter focuses on these sub-sectors in its first iteration. However, this Jobs Plan focuses on the actions needed to strengthen the skills system and workforce pipeline for the Creative Industries as a whole, with many workforce challenges shared across occupations, sub-sectors, and career stages.
+Creative places
+High-potential creative clusters are found all over the country,[footnote 17] underlining the need to support creative growth in our city regions across the UK. Almost half of employment in the Creative Industries in 2025, was concentrated in London (30.1%) and the South East (15.9%)[footnote 18], but there are early signs that the regional disparities may have begun to narrow[footnote 19].
+Local leaders are best placed to understand their specific skills needs. Local Skills Improvement Plans (LSIPs) in England provide a framework for collaboration on local skills and a better-matched training system to strengthen local labour markets. 29 of 39 LSIPs now prioritise the Creative Industries, following publication of their 2026-29 plans.[footnote 20] In line with this, the UK government works closely with the devolved governments, along with mayoral and local authorities and other local partners, to address skills issues in a way that works for both local areas and the UK as a whole.
+This plan is for the whole of the country. We recognise the vital role of towns, cities and regions across the country, including MSAs in areas beyond the clusters highlighted in the Sector Plan. We will continue to engage widely with these leaders and others to deliver - and build on - this plan and the Sector Plan more widely.
+Figure 2 - Creative Industries are a clear priority for 29 Local Skills Improvement Plans
+(2026 LSIPs)
+Sector opportunities and challenges
+The Creative Industries present significant growth potential for the UK. Skills England forecast an additional 433,000 workers are needed by 2035, with the vast majority requiring high-level qualifications (Level 4 and above).[footnote 21] Realising this potential requires navigating uncertainties, particularly regarding the accelerating adoption of artificial intelligence.[footnote 22] Technological shifts are reshaping traditional job roles and driving demand for new “fusion” skill sets that blend technological competence with creative thinking.[footnote 23]
+The impact of AI on the jobs market and skills required is of particular importance. The AI adoption level in the sector is higher than UK average,[footnote 24] and technology is transforming the way creative content is produced, distributed, promoted, and consumed.[footnote 25] The impacts of these changes remain uncertain, but could be expected to increase the demand for mid-career upskilling as, in common with other sectors, the impact of technology and AI potentially reduces demand for junior level talent and drives competition for mid-level and senior positions.[footnote 26] Creative Industries employers are also more likely to report that the introduction of new technologies is creating skills gaps.[footnote 27] There is an increasing need for AI literacy, technical and data skills and an understanding of responsible AI use. As AI becomes more integrated into creative workflows, workers will need new skills to effectively use and critically evaluate AI-generated outputs, alongside vital creative skills and critical thinking. Research suggests that demand for AI skills and creativity is likely to rise in tandem,[footnote 28] which could create opportunities for new roles combining creative and technical expertise. The protection of creative intellectual property (IP) is important for the financial sustainability of the sector and its workforce, but also acts as an important incentive for young people to enter into the sector. Supporting creative IP remains a key consideration for this government.
+Workforce requirements and growth trajectories vary considerably across sub-sectors,[footnote 29] and changes in local opportunities and global markets alike will continue to reshape the needs of high-growth sectors such as Video Games,[footnote 30] Film and TV,[footnote 31] Music,[footnote 32] Performing and Visual Arts,[footnote 33] and Advertising and Marketing[footnote 34]. Working with industry, this plan must create a skilled and adaptable workforce, ready to respond to changing demand as well as drive the innovations and growth opportunities of the future.
+As the Sector Plan set out, one of the sector’s key strengths is its highly skilled, flexible and dynamic workforce. However, we also know that the sector can struggle to utilise some existing skills products, including apprenticeships, due to the project-based nature of work, and the high number of micro-businesses and freelancers.[footnote 35] Many of these challenges are exacerbated for creative freelancers, which leads to skills gaps and shortages[footnote 36] at mid-career level.[footnote 37]
+Job availability in the Creative Industries can be vulnerable to external shocks. The Covid-19 pandemic and industry strikes in the US film and TV production industry left many creative freelancers out of work.[footnote 38] At the same time, we must tackle longstanding skills gaps and address systemic barriers to ensure growth is not constrained.[footnote 39] One quarter of all vacancies in the Creative Industries are due to skills shortages,[footnote 40] which leads to businesses “delaying developing new products or services”, and “outsourcing work” at a higher rate than the rest of the economy.[footnote 41] 69% of creative employers facing skills challenges say it is hindering business operations and growth potential, with many reporting they are having to scale back growth or investment plans.[footnote 42]
+Annex B sets out the workforce requirements of the Creative Industries in further detail, drawing on extensive research such as Skills England’s Sector Skills Needs Assessment and the Creative Industries Policy and Evidence Centre’s Skills Audits.
+The figure below summarises key challenges faced by the sector that this plan seeks to address.[footnote 43]
+Figure 3 - Creative Industries workforce challenges
+Improving pathways into the sector
+Developing creative and specialist skills
+Improving job quality, retention, retraining and progression
+PARTICIPATION IN CREATIVE AND TECHNICAL EDUCATION
+Uptake of creative subjects is declining, with GCSEs entries down by 25% in Music, 40% in Drama and and 67% in Design and Technology between 2009/10 and 2024/25
+Barriers to creative careers start early in life, with participation in creative subjects during education being significantly affected by gender, economic status, ethnicity, and geographic location
+Lack of clarity around pathways into the sector, skills needed and roles available act as a barrier for young people considering a career in the creative industries
+Access to extra-curricular activities is unequal and shapes who is able to develop creative interests, skills and confidence
+INCLUSIVE OPPORTUNITIES FOR CREATIVE CAREERS
+Employment in the creative industries is not representative of the UK population. 38% of the Creative Industries workforce is female vs. 48% across All Sectors, and 38% is from a privileged socio-economic background vs. 28% across All Sectors
+Existing recruitment practices can reinforce barriers to access and progression. Nearly half of creative employers use word-of-mouth hiring
+Creative activity and high earnings are heavily concentrated in London and the South East, with nearly 68% of the sector GVA being generated here
+EMPLOYER ENGAGEMENT AND INDUSTRY RELEVANCE OF CREATIVE EDUCATION AND TRAINING
+Employers and SMEs in particular have capacity constraints and some training options are incompatible with the nature of work in the sector. SMEs and freelancers are often less able to invest in training, adopt new technologies and release staff for upskilling. 18% of Creative Industries businesses report that apprenticeships are not suitable for their firm size, compared with 15% across All Sectors
+Persistent specialist skills gaps suggest stronger alignment of the education system with industry needs is required
+ADAPTING TO TECHNOLOGICAL AND INDUSTRY CHANGE
+Continuous technological and business model innovation generates demand for new skills and shortens the lifespan of existing ones
+“Createch” skills and AI skills are increasingly important
+MAINTAINING SPECIALIST AND OCCUPATIONAL SKILLS
+Specialist, heritage and craft skills need to evolve alongside technological change.
+Green and sustainability skills are increasingly important
+DEVELOPING TRANSFERABLE PROFESSIONAL SKILLS
+Creative occupations require high levels of transferable skills, given the project-based and collaborative nature of much creative work
+Skills needs vary across subsectors and across regions
+WORKING CONDITIONS
+Job security, work intensity, unpaid overtime, and bullying and harassment are an issue in some parts of the sector. 43% of creative employees feel their job is secure compared to 51% of workers in general, and 27% of workers in Screen and 24% of workers in Architecture work more than 50 hours per week
+PAY, PROGRESSION AND WORKFORCE DISPARITIES
+Average pay in the Creative Industries is nearly 40% higher than the UK average, but there is significant variation between sub-sectors. Higher pay is concentrated in IT, Software and Computer Services, Screen and Advertising and Marketing, while Museums, Libraries and Galleries are more likely to identify poor terms and conditions, including pay, as a recruitment barrier
+Low diversity at higher seniority levels. Those from low socio-economic backgrounds, women and people of colour are less likely to hold senior roles
+Low pension provision among creative freelancers, with 68% of cultural freelancers unable to contribute to a work-related pension or make other financial provision for retirement
+TRAINING ACCESS AND SUSTAINABILITY FOR SMEs AND FREELANCERS
+Creative employers are less likely to provide training than UK average (55% vs. 60%), due to lack of funding, time, and perceived lack of relevant training available
+Freelancers face further challenges in terms of financial constraints and time scarcity to invest in essential training. Only 14% of self-employed people participate in training, compared with 21% of employees in the sector
+Deepening partnerships to increase impact and coherence
+SKILLS DATA AND LABOUR MARKET INTELLIGENCE
+SKILLS INFRASTRUCTURE AND SECTOR AND PLACE-BASED COORDINATION
+The changing needs of the creative industries workforce are not always well captured by standard labour market data.
+Stronger labour market intelligence is needed for the purposes of workforce planning
+Many skills challenges are shared across subsectors, particularly around AI, digital skills, management capability and mid-career progression.
+There is a need for greater coordination between central and regional government, industry, unions and local leaders, as well as between existing sector bodies
+Overcoming fragmentation and coordination failures in local skills planning is essential to drive regional economic growth.
+Delivering a more locally responsive and integrated skills system requires bridging these gaps through strong collaboration between regional leaders, national bodies, and employers, ensuring provision is directly informed by local areas’ long-term growth plans and industry engagement
+Our approach
+This plan focuses on 4 areas:
+Improving pathways into the sector.
+Developing creative and specialist skills.
+Improving job quality, retention, retraining and progression.
+Deepening partnerships to increase impact and coherence of skills and workforce activity.
+Delivering a world-class, agile, creative workforce requires a step-change in how national government, regional leaders, and industry stakeholders work together. Building on the ambitions of the Creative Industries Sector Plan, and drawing on a huge amount of existing activity, this Jobs Plan establishes a clear framework of shared action and responsibility. Together, we will upskill our talent, develop quality pathways for young people, and drive improvements in job quality and working conditions. In doing so, we will support thriving creative clusters of every scale, in every region and nation of the country. By aligning national strategy, regional delivery and industry leadership, we will ensure that every investment in skills directly supports business growth, unlocks local talent and secures the UK’s position globally.
+The government is committed to devolving greater control of the skills system to local leaders. While the plan sets a clear national direction and identifies opportunities for sector-wide action, its implementation must be shaped through collaboration with those who understand their local economies and labour markets best. Local leaders know what it will take to drive growth in their areas, creating jobs and attracting investment that speak to the strengths of their region. A series of reforms will put control of the most important powers to drive local growth, including more autonomy around skills and workforce, in the hands of local leaders.
+This emphasis on high-quality work pathways will be underpinned by support from the government to drive inward investment into regions and support collaboration across businesses. As further powers are devolved, the plan will provide a common national framework, grounded in the needs of industry, that alongside LSIPs, can inform local decision-making.
+Creative Industries, skills and education policy is devolved to the governments of Scotland, Wales and Northern Ireland, meaning that each nation has its own funding and systems in these areas. This plan does not seek to duplicate or override this, but instead presents the workforce challenge for the UK-wide sector, along with actions and initiatives to address this in all nations. Some of these interventions are UK-wide, while others are based in a particular nation, but all contribute to supporting the interconnected ecosystem of Creative Industries across the UK.
+Theory of change
+This plan, developed by the government in partnership with industry and unions, seeks to address these challenges through a set of complementary actions and initiatives.
+Figure 4 - Creative Industries Jobs Plan Theory of Change
+Mission
+To build a resilient, inclusive and future-ready creative industries workforce by improving pathways into the sector, developing the skills needed for future growth, and enhancing job quality, retention and progression across the UK.
+Improving pathways into the sector
+Developing creative and specialist skills
+Improving job quality, retention, retraining and progression
+Impacts
+Opportunities for creative careers across the country
+More diverse and representative workforce and leadership
+Increased supply of talent into priority occupations
+Adaptable workforce equipped for technological change
+Higher productivity and innovation
+Reduced growth constraints caused by skills shortages
+More sustainable creative careers and more resilient workforce
+Improved retention and progression across the workforce
+Better quality employment
+Outcomes
+Greater awareness of creative careers
+Increased participation in work-relevant creative and technical education
+Increased access to careers advice, placements and networks
+Reduced demographic, geographic and socio-economic barriers
+Increased access to & participation in flexible training & upskilling routes
+Increased employer engagement, including SMEs, in the skills system
+Stronger digital, specialist and leadership skills
+Better alignment between skills provision and employer needs
+Improved working conditions
+Improved wellbeing and fair treatment
+Higher wages across all sectors and reduced pay disparity between demographic groups
+Increased access to training for freelancers and employees of SMEs
+Inputs and Actions
+Strengthen creative education and enrichment: Curriculum and qualification reform, teacher recruitment, enrichment programmes, UK-wide creative education initiatives
+Expand technical and vocational pathways: Creative T levels and future V levels, TECs, industry-aligned qualifications, Sustainable Level 3 pathways
+Promote good work: industry and funder commitment to Good and Fair Work principles and commitments, better employment practices
+Improve careers awareness and guidance: Discover Creative Careers, careers advice & support, integration with national systems
+Increase access to flexible skills development: reforms to apprenticeships, skills bootcamps, SME & freelancer engagement
+Improve workplace culture, security and wellbeing: CIISA, tackling bullying & harassment, action on NDAs, health, safety and wellbeing initiatives
+Expand work-based opportunities: Employer-led work experience and placements, Youth Guarantee, SWAPs, entry-level industry programmes
+Strengthen higher-level and specialist provision: specialist creative HE, HTQs, LLE, stronger links between HE and industry
+Strengthen support for freelancers: Freelance Champions appointment, freelancer representation, training and reskilling support, career sustainability initiatives
+Improve access and inclusion: Target under-represented groups, address geographic barriers, reduce opportunity gaps
+Build future-facing skills: AI Adoption Plan, AI Foundations Training, Tech first, development of createch and green skills
+Improve employment rights and compliance: Fair Work Agency, employment rights reforms, tackling late payments, improved enforcement and protections
+Support transitions into employment: Open recruitment practices, action on unpaid internships, early freelance career support, regional job creation
+Develop leadership, management and business capability skills: Help to Grow, leadership programmes, commercial and strategic skill development, industry mentoring and management development
+Strengthen worker voice and representation: Trade Union engagement, recognition and consultation mechanisms, collective representation
+Deepening partnerships to increase impact and coherence
+Future-facing skills and labour market data
+Improving skills infrastructure
+Developing validation systems
+From Skills England, devolved nations, the Creative PEC, industry bodies, and academics.
+Industry partners and regional leaders commit to tackling skills and labour market issues including via engagement with the Creative Places Skills Charter.
+Expansion of skills passports and further industry endorsement of training provision.
+Actions
+1. Improving pathways into the sector
+The publication of the Milburn Review has reinforced the need for fundamental change in how we support young people. Jobs Plans have an important role to play in supporting these ambitions by strengthening pathways into priority sectors and increasing opportunities for young people to access education, training and employment.
+Through the commitments and actions set out in this Jobs Plan, the government and industry are actively collaborating to create clear routes into work while supporting its future workforce needs.
+Our plan brings together nationally funded initiatives and place-based interventions, all delivered in close partnership with industry to understand the changing nature of entry pathways into the sector. We will work with industry and MSAs to create more opportunities and jobs in regions where the Creative Industries are set to grow. And through programmes such as the Youth Guarantee and Sector-Based Work Academy Programmes, we will ensure that government employment systems are geared to support employment in these growing sectors.
+Key actions
+Industry action includes: Discover Creative Careers, backed by £9 million of government funding and delivered by an industry consortium led by Futures for All, incorporates a UK-wide 4-stage creative careers journey for young people aged 11-24. It is projected to galvanise up to £27 million of in-kind industry investment, while businesses including Amazon MGM Studios, Lucasfilm, and Framestore are offering paid placements as part of an expanded BFI Film Academy.
+Government action includes: the Jobs Guarantee, which will provide every eligible 18 to 21-year-old who has been claiming Universal Credit and looking for work for 18 months with a guaranteed, fully subsidised 6-month paid job, including opportunities in the creative sector
+Place-based action includes: partnerships such as that between the West Midlands Combined Authority (WMCA), the Birmingham Hippodrome and the Royal Shakespeare Company to develop a creative careers roadmap for young people and support pathways into training and employment.
+The following collaborative actions combine efforts across government, industry and regional partners to build the early talent pipeline and expand opportunities:
+Action 1.1 Increasing access to creative education and cultural enrichment
+As part of the government’s work to revitalise arts education, in England, subject-specific recommendations for Art and Design, Dance, Drama, Music, and D&T from the Curriculum and Assessment Review will be taken forward, and the government is seeking views on the proposed Progress 8 model through the consultation on the new national curriculum. The government has also committed to recruiting 6,500 new expert teachers in England across secondary and special schools and further education colleges. Established in September 2026 and backed by a £12 million investment over 3 years, the National Centre for Arts Education will also play a pivotal role in delivering the revised curriculum and boosting in-school enrichment in the arts.
+The government is providing £22.5 million across 3 years to support 400 schools in England to develop a youth-led tailored enrichment offer, including creative and cultural activities, aligned with the Enrichment Framework. The government is also investing a total of £238.5 million from dormant asset funding into the Every Child Can programme, which will increase disadvantaged young people’s access to enriching activities across England. This includes: £15 million for the National Theatre to deliver a regional programme of youth theatre; £12.5 million to deliver music enrichment opportunities in public libraries across England; and £10 million to fund creative mentoring for care experienced young people. Ongoing devolved initiatives include Creative Connections in Northern Ireland and Creative Scotland’s £9.78 million Youth Music Initiative.
+Action 1.2 Providing creative careers advice and support
+The government is investing £9 million over 3 years in Discover Creative Careers to raise young people’s awareness about creative careers and increase opportunities to experience them, with a focus on eliminating geographic and socio-economic opportunity gaps. Delivered by the Creative Careers Collective (led by Futures for All with Creative UK and Creative Access), the investment is leveraging up to £27 million in-kind industry support and will provide over 675,000 engagement opportunities for young people. Connecting with wider government reforms and priorities, including the new Jobs and Careers Service and the Prime Minister’s target of delivering 200,000 additional work experience opportunities for 14-16 year olds, it will offer a UK-wide 4 stage creative careers journey for young people aged 11-24. In addition, a £10 million government investment matched by corporate/philanthropic funding will back the King’s Trust’s £20 million youth opportunity initiative to deliver mentoring, coaching, and work-readiness support over the 4-year programme.
+Action 1.3 Creating entry-level pathways into the sector
+The government is taking immediate steps to deliver a new settlement for young people, including an Opportunity and Support Guarantee so that every young person has a clear route into education, employment or training. A new locally led youth service will also bring together employment, skills, health and wider support for young people who fall out of education or work. Detailed proposals for this new settlement for young people will be set out in a White Paper next year.
+The Youth Guarantee will ensure all 18–24-year-olds in England can access education, training, or support to find a job or apprenticeship. This includes the Jobs Guarantee, which provides a fully funded 6-month job with wraparound support for eligible young people who have experienced long-term unemployment, with eligibility reducing from 18 months to 12 months on Universal Credit from April 2027.. Industry support for this initiative includes Pinewood Studios’ ‘Behind the Screen’ programme with the Department for Work and Pensions (DWP), delivering paid 6-month placements in film and TV. In addition, Sector-Based Work Academy Programmes (SWAPs) provide short (up to 6 weeks) pre-employment training and work experience. We are committed to maximising this route for the Creative Industries, with Discover Creative Careers delivering 135 creative SWAPs tailored to freelance/portfolio careers across England and Scotland, building on successful 2025-26 pilots in Manchester, Liverpool, Hertfordshire, and Leeds.[footnote 44] DCMS is also providing £6 million to expand the BFI Film Academy, with businesses including Amazon MGM Studios, Lucasfilm and Framestore supporting through offering paid placements.
+Action 1.4 Supporting the early career workforce
+Not everyone has equal access to the support, investment and networks needed to get started in their career.[footnote 45] The government will shortly pilot a Young Entrepreneurs Allowance, providing successful applicants with support towards their living costs during the first year of their business. Specific to the film and TV industry, Northern Ireland Screen’s Production Craft and Technical scheme offers up to 2-year paid placements with additional continuing professional development (CPD) and mentoring for new entrants. Drawing on models like this and Skydance’s CrewHQ Below The Line Training Programme at Leavesden Studios, the industry-led Good Work Review Self-Employed Creators Group is developing a training module focused on understanding self-employment, with support from Skills England. This will define the core knowledge, skills, and behaviours distinct to self-employment, so that content may be embedded within occupational training in roles where progression to self-employment is common.
+Place-led activity
+MSAs are delivering the eight Youth Trailblazers announced in the Get Britain Working white paper. These test innovative and localised approaches to identifying and supporting young people who are or are at risk of being not in education, employment or training (NEET), and require additional support to connect them to opportunities. In the West of England this includes Bristol Beacon’s Creative Health employment programme which uses arts and music as tools to build employability, confidence and workplace readiness. Careers Hubs across England are also supported by creative employers, providing a spotlight on creative careers pathways.
+Six English regions (Greater Manchester, Liverpool City Region, North East, West of England, West Midlands, and West Yorkshire) have received £25 million each via the DCMS Creative Places Growth Fund to expand regional creative clusters, skills and business opportunities. This is supporting sub-sector cluster development and employment opportunities, including for hard to reach young people. For example, the partnership between West Midlands Combined Authority, Birmingham Hippodrome and the Royal Shakespeare Company is convening performing arts organisations from across the region. They will develop a creative careers roadmap for young people, deliver a collective response to the Jobs Guarantee, and create clearer, more inclusive pathways into training and employment for young people.
+Case study
+In the Liverpool City Region, strategic partnerships are driving skills developments in the video games industry. GameChangers is an initiative developed with the Liverpool City Region Combined Authority, Lucid Games, All About Futures and other local games studios to address shared skills challenges through education, training and experiences of work. 6,383 students have participated in experiences and events and 1,551 hours of immersive work experience have been delivered through GameChangers. More broadly, Lucid Games partners with schools, colleges, universities, careers organisations and other games employers to strengthen the pathway from education into high-quality creative technology jobs in the region.
+Further snapshot of industry initiatives:
+Sub-sector
+Examples
+X-Sector
+In response to the National Youth Strategy, the Centre for Young Lives and Roundhouse launched the Young Creatives Commission, which aims to promote access to and increased participation in the arts, and to open pathways into creative careers for greater diversity in the Creative Industries.
+Advertising and Marketing
+The Advertising Association and Media Smart have partnered with Springpod to develop a brand new skills hub featuring 2 short-form, immersive virtual career simulations, that will introduce learners aged 13+ to the world of advertising and promote advertising and media as a credible and accessible career option.
+Advertising and Marketing
+The Institute of Practitioners in Advertising (IPA)’s Advertising Unlocked open day takes place each November. In 2026, 61 agencies hosted 80 events in 16 towns and cities UK-wide, reaching at least 1,500 students, 40% of whom were outside London. The IPA also recently launched their ‘Find your way into advertising’ online careers tool.
+Architecture
+As part of The Royal Institute of British Architects (RIBA)’s National Schools Programme, the Architecture Ambassadors programme partners architecture professionals with teachers to design and deliver free creative, and cross-curricular architecture-focused workshops in schools.
+Crafts
+Craft School is the Crafts Council’s free national programme for learners aged 5–16. It engages teachers and educators through a supported challenge designed to equip them to engage and inspire children and young people in hands-on making, along with digital resources, online CPD, and Educator Forums.
+Film and TV
+The ITV Academy supports ITV’s Schools Outreach programme, working with schools, colleges and universities to inspire the next generation of talent and encourage them to consider a career in the media via a plethora of pathways and roles. The programme reached an estimated 5000+ young people in 2025.
+Film and TV
+BBC Bitesize Careers Tours reached 118,000 students in 2024/25, and more than 360 students participated in BBC ‘Get In’ work experience days. These schemes are targeted at young people from lower socio-economic backgrounds and other backgrounds who face barriers in entering the Creative Industries.
+Film and TV
+Supported by Screen Scotland and Northern Ireland Screen, Bridging the Gap is a flagship programme that combines professional development, production funding, and international festival distribution to launch the documentary filmmaking careers of new and emerging talent based in Scotland and Northern Ireland.
+Film and TV
+The British Film Institute (BFI) has provided Into Film with £6.3 million of National Lottery funding to deliver a Careers and Progression Programme, which provides young people UK-wide (aged 11-18) with access to expert careers information, guidance and advice, including 25,000 meaningful careers encounters and 2,500 work experience placements from 2026-29.
+Film and TV / Music, Performing and Visual Arts
+Netflix and the National Youth Theatre’s ‘IGNITE Your Creativity’ is a free course highlighting screen careers to young people who may not otherwise consider them. To date, ithas created 4,500 free opportunities for young people across the country, and. in 2026/27, IGNITE will run in Sheffield and South Yorkshire, North Wales, Glasgow and surrounding areas, and Belfast and surrounding areas.
+Music, Performing and Visual Arts
+Sony, Universal and Warner are supporting over 1,700 students per year through funding of 2 specialist creative institutions; providing over 2,400 hours of training, development and workshops delivered annually to over a thousand young people; and delivering over 100 work experience placements or internships per annum.
+Music, Performing and Visual Arts
+Royal Shakespeare Company’s Associate Schools Programme aims to transform the way Shakespeare is taught in schools and open pathways from the classroom into training, through CPD for teachers, resources and performances. It is open to state-funded schools in England, particularly those serving areas of structural disadvantage.
+Music, Performing and Visual Arts
+Wales’ leading music talent development organisation Beacons Cymru supports emerging music professionals and creators with entry level training, networking, mentoring and work opportunities.
+Music, Performing and Visual Arts
+Big Team CIC in Bristol supports underrepresented 18-30 year olds to forge meaningful pathways into the live events industry, offering work placements in festivals, along with workshops, mentoring and networking opportunities, with many participants successfully progressing to careers in events and festivals.
+Music, Performing and Visual Arts
+Arts Council England (ACE) funds a number of cultural education programmes, including the National Youth Dance Company and National Youth Music Organisations, which provide training programmes and performance opportunities and support access to the sector for young people from diverse backgrounds.
+Radio and Audio Broadcasting
+Bauer Media’s Amplify apprenticeship initiative launched in 2026 and is creating entry-level roles for young people in the media. Rather than focusing on previous experience, Amplify assesses potential, raw capabilities and future skills, removing barriers to employment facing many young people including NEETs.
+Video Games
+Ubisoft is partnering with IntoGames to broaden horizons in the UK through existing programmes like internships, mentorship and academic partnerships. IG50, an annual award programme sponsored by Ubisoft in 2026, recognises 50 of the most talented, yet-to-be-hired people in UK games from working-class and low-income backgrounds.
+Video Games
+Electronic Arts (EA) developed a free, interactive module with EVERFI for students to build core STEAM skills and explore careers. It reached over 7,600 students in 130+ schools across the US and UK in 2024/25.
+Video Games
+Ukie’s Digital Schoolhouse supports the development of computing and creative digital skills amongst educators, through activities including free workshops in primary schools, professional development, curriculum resources and an annual Festival of Play. In 2025/26 the programme reached 48,130 children and 4,729 teachers.
+2. Developing creative and specialist skills
+Developing a resilient, fit-for-purpose workforce for the Creative Industries is vital for supporting growth in the economy. However, the sector is facing skills gaps and shortages in a range of technical, digital and soft skills, which are amplified by the pace of change in the sector, which means skills need updating frequently. This section looks at how government and industry will work together to tackle some of the Creative Industries’ persistent skills challenges, taking into account the specific needs of the sector, including for creative freelancers.
+Recognising that skills policy is fully devolved across the UK nations and partially devolved to regional authorities in England, this plan unites national, regional and industry action to support entry-level and mid-career skills across the UK, with the aim of addressing skills development across the pipeline in every postcode. In England, developments in further and higher education, such as improvements to technical and vocational qualifications, will support access to industry-relevant teaching and help creative students to be better equipped for real work in the sector. Through ongoing industry-driven programmes, new apprenticeship unit courses and support for SMEs, the sector will be able to better access and invest in skills development at all levels.
+Key actions
+Industry action includes: investment in and development of high-quality skills programmes. For example, YouTube is investing £3 million into a screen sector and Creative Industries skills package, the Mackintosh Foundation has invested £1.7 million to date in their Regional Technical Apprenticeship Programme, and Amazon will invest a further £4 million in Prime Video Pathway and Amazon MGM Crew Training initiatives.
+Government action includes: investing £10 million in the expanded National Film and Television School, working with creative sector experts to advise on the development of new T and V Levels, and bringing forward legislation to extend the portable apprenticeships model into screen production, subject to parliamentary approval.
+Place-based action includes: the Co-op pledge with Greater Manchester Combined Authority (GMCA) to bring together £3 million of Growth and Skills Levy funding to support 200 specific creative apprenticeships by 2029, kickstarted by an initial £250,000 allocated by Co-op.
+The actions below show how government, industry and regional partners are working to develop the creative and specialist skills that the sector needs:
+Action 2.1 Developing technical and vocational qualifications
+In July 2026, the Prime Minister announced plans to work with Mayoral and Strategic Authorities and local leaders to transform technical education from age 14, giving every young person access to high-quality pathways into skilled jobs and further study.
+Creative T Levels in Media, Broadcast and Production and Craft and Design were launched in September 2024, and more T Levels in further creative sector subject areas are planned from 2030, while new V Levels will also offer technical routes into study, apprenticeships and jobs. The government has introduced a new delivery framework for T Level industry placements which provides significant flexibility to allow providers to shape placements to local and sector needs, helping to increase the number of placements industry are able to offer. For students that need more time before progressing to level 3, Foundation Certificates in Performing Arts will be available from September 2030, and for those that want to progress to skilled employment at level 2, Occupational Certificates in Creative and Design will be available from September 2030.
+We recognise the distinctive nature of the Creative Industries and the importance of ensuring that the strengths of existing provision - demonstrated in organisations such as BRIT School, CAPA College and NextGen Skills Academy, - are reflected in the future qualifications landscape. This is why the Department for Education (DfE) has established a Post-16 Creative Qualifications Policy Group with DCMS and industry experts, to provide evidence-based advice on how the reformed post-16 qualifications can best enable skills development in creative subjects and progression into and through the Creative Industries. The group is meeting regularly, and the outcomes of this work will be provided through the post 16 pathways: implementation plan by autumn 2027.
+New Technical Excellence Colleges (TECs) in England deliver high-quality training aligned with local workforce needs, and employers are working with Digital TECs to develop their curricula to strengthen cross-cutting createch and design skills. For example, linked to the new investment in a world-class theme park and entertainment resort in Bedford, Milton Keynes College and the UAL Awarding Body are exploring opportunities with Universal Destinations and Experiences to develop creative technology, design and digital skills through employer-informed project work. The government is strengthening links between teaching and industry through the £20 million further education Teacher Industry Exchange programme, part of the Construction Skills Package and associated TECs. Learning from this programme will help inform similar models in other sectors, including the Creative Industries.
+Action 2.2 Supporting work-based training
+We recognise that the sector faces challenges in engaging with the Growth and Skills Levy, and we are committed to collaborating with industry to overcome this. An extra £1 billion towards the Growth and Skills Levy will support 50,000 more young apprentices, while £2,000 hiring payments for non-levy paying employers and fully funded training for eligible under-25s is supporting uptake of apprenticeships in SMEs in England. Following an initial £140 million investment announced last year, DWP have announced an additional £100 million to extend the MSA Local Apprenticeship Service Pilot to all 14 MSAs, to pilot new approaches to better connect young people aged 16 to 24, especially those who are NEET, to local apprenticeship opportunities. DWP and DCMS will work with MSAs to highlight local creative clusters and encourage engagement with the pilot. In Wales, Creative Wales mandates apprenticeship placements for recipients of Welsh Government/Creative Wales Production Funding supporting over 70 placements.
+Government and industry will work together to identify creative skills gaps (for example, technical production, business skills, and leadership and management) that could benefit from apprenticeship units, as well as utilising the 3 existing AI Leadership units. We will bring forward legislation to extend the portable apprenticeships model into screen production, subject to parliamentary approval. This will be facilitated by the BFI, with Sony Pictures, BBC and Amazon exploring opportunities to support utilisation of these apprenticeships, and Prime Video Pathway providing coordination funding.
+The government will also re-establish the Union Learning Fund in England. The scheme will have a budget of £15 million per year from 2027-28 to allocate to projects put forward by unions to support learning and training among workers, supporting upskilling to the changing needs of the economy.
+Action 2.3 Supporting creative higher education (HE)
+Creative and performing arts make a valuable contribution to society and the economy and continue to play an important role in the HE landscape. Specialist and world leading institutions play a distinctive role within the HE system, supporting the development of world-class talent in the creative and performing arts and contributing to the UK’s global reputation for excellence. DCMS has provided £10 million for the expansion of the world-leading National Film and Television School’s Beaconsfield campus, match-funded by £11 million from industry, creating accessible on-site accommodation for the first time and increasing its student capacity by 25% from January 2027. In 2025/26, the government has distributed £45.2 million of £57.4 million World-Leading Specialist Providers funding to 13 creative institutions for Level 6+ pathways.
+For individuals in England, the Lifelong Learning Entitlement (LLE) will provide 4 years of study funding from 2027 supporting individuals to learn, upskill and retrain across their working lives. In addition to full courses at levels 4-6, the LLE will enable access to funding for modules of high-value courses including Higher Technical Qualifications (HTQs) at levels 4-5 and some level 6 qualifications in priority skills such as architecture. When appropriate, we intend to expand the list of subjects eligible for modular provision from level 6 qualifications. Industry will drive LLE employer awareness, while government, HE, and industry will partner to offer practical commercial experience by embedding work-integrated learning into creative programmes.
+Action 2.4 Upskilling in AI
+The government’s Creative Industries AI Champion Sally Davies published an AI Adoption Plan in June 2026 recommending practical AI learning and leadership support for SMEs and freelancers to upskill the creative workforce in AI. We are committed to continuing to work with the AI Champions to help turn these plans into action. Other key programmes such as the Tech First programme and AI Skills Boost programme will develop experience, professional judgment and confidence in AI. The Early Careers Jobs Alliance will map how entry-level work is changing as AI is adopted and help support entry-level roles and career pathways. The initial focus is on the Digital and Technologies sector, with plans to expand the approach across other Industrial Strategy sectors. More broadly, Arts Council England (ACE) and partners have invested £1 million in Responsible AI Skills development, which includes a “Responsible AI Cultural Leaders Academy” with ACE also developing an online offer, “Responsible AI on Demand”, aiming to launch in 2027. In addition, UKRI supports up to 12 Turing AI fellowships, and Scotland’s Digital Learning Initiative is in its second year of delivering free digital/AI online courses. And the DCMS Science and Analysis R&D Programme is commissioning a £1.5m, 3-year research project exploring how DCMS-sector organisations adopt AI, and what interventions are most effective for successful adoption.
+Action 2.5 Developing business and leadership skills
+The government-subsidised Help to Grow: Management is a UK-wide training programme which supports SME business leaders, including in the Creative Industries, to improve their leadership and management skills, which are key skills gaps for the sector.[footnote 46] Specific business support in creative sectors is also important and is being delivered through programmes, such as DCMS’s expanded UK Games Fund. The UKGF provides teams with the opportunity to develop business skills and improve investor readiness, enabling founders to create more sustainable, growth-focused businesses and better demonstrate their potential to investors.
+This is also supported through the DCMS Creative Places Growth Fund, with MSAs increasing access to locally-tailored investment readiness support so that more creative business leaders have the skills to secure investment. Innovative businesses can benefit from business support to commercialise new business ideas through UKRI programmes such as CoSTAR and Next Wave. In addition, the British Library’s Business and IP Centre network has a proven track record in providing high-quality business and intellectual property advice to entrepreneurs and startups, especially in the Creative Industries.
+Case study
+BFC NEWGEN is a programme delivered by the British Fashion Council (BFC), and supported by £1m per year from DCMS funding, which supports emerging talent and designers to build global and high-end brands. Recipients receive a bursary to provide financial support, showcasing opportunities at London Fashion Week, and bespoke mentoring and business upskilling sessions delivered by BFC mentors and the NEWGEN panel, chaired by Sarah Mower MBE. In the time since it started in 1993, BFC NEWGEN has provided a platform for prominent UK-based designers including Alexander McQueen, Grace Wales Bonner, Christopher Kane, Martine Rose, Simone Rocha and Roksanda Ilincic.
+Place-led activity
+Creative employers across the UK are engaging locally to address skills gaps via new and existing Skills Bootcamps, such as Creative Technologies in the West of England and Business Skills for Cultural and Creative Freelancers in locations including South Yorkshire and Liverpool, and a range of skills and business development activity, including through the Creative Places Growth Fund.
+West Yorkshire Combined Authority is providing business training and mentoring to freelancers and organisations looking to supercharge their export growth and enhance their resilience through their Investment Accelerator, while the North East’s £4 million Create Talent is building enterprise resilience and a long-term talent pipeline through industry-led workforce development. The Littlewoods Creative Campus, which received a £20 million Budget boost, will support skills development and pathways into the Creative Industries in Liverpool City Region.
+Co-op, working with GMCA, have launched a new initiative to bring together £3 million of Growth and Skills Levy funding to support 200 specific creative apprenticeships by 2029. Co-op have allocated an initial £250,000 of their own levy funding to kickstart the activity.
+UK Research and Innovation’s Creative Industries Clusters include locally led initiatives that develop the future creative workforce, with targeted training and business mentoring to help creative SMEs and freelancers adopt emerging technologies and bring new products to the market.
+Born out of the Buckinghamshire LSIP, Screen Bucks is the county’s screen sector partnership which supports action on skills priorities by aligning training and career pathways with employer needs. The partnership has delivered a number of Skills Bootcamps and support for freelancers.
+Further snapshot of industry initiatives:
+Sub-sector
+Examples
+X-Sector
+Trade unions for the Creative Industries offer a range of training programmes and support for members. For example, the Musicians’ Union offers courses through TUC Education and Bectu provides free bitesize vocational training, discounted course fees with third party providers and a mentoring programme.
+X-Sector
+Independent Higher Education (IHE) members are embedding industry collaboration in creative education and skills development, for example: Escape Studios involves industry professionals in their programme design, mentoring and assessment; Futureworks connects learning to evolving industry practice through its practitioner-led teaching; and Collective Acting Studio’s Collective Fringe provides emerging artists with free space and professional support to develop and stage new work for industry audiences.
+X-Sector
+Clore Leadership is a development resource for leaders and aspiring leaders in the arts, culture and creative sectors, supported by ACE. It supports progression through programmes, fellowships, short courses and networks, and engages over 1,200 leaders each year.
+Advertising and Marketing
+The Advertising and Marketing Training Hub showcases a curated directory of courses and qualifications from Advertising Association members and the wider industry, including the Data and Marketing Association, the Chartered Institute of Marketing, the IPA, ISBA and Newsworks. It hosts over 700 courses and has reached over 2,000 visitors since its launch.
+Advertising and Marketing
+WPP’s Creative Technology programme is a 9-month paid training course delivered with global technology companies and leading AI start-ups. It prepares learners for careers at the frontier of advertising, marketing and production, covering areas like generative AI and creative coding, and is open to those with no previous tech training or experience.
+Crafts
+The Heritage Crafts Association has worked with Soane Britain to develop the matchMAKER initiative, which highlights job and apprenticeship opportunities in the craft sector.
+Design and Designer Fashion
+As part of their employer residency programme, Big Creative Academy provides an on-site studio space to fashion brand Moma Hilo in exchange for working with students. As well as experiencing technical production skills, students can see a business running first hand and gain experience in business operations and project work.
+Design and Designer Fashion
+Burberry has made a multi million pound investment in its Castleford site in West Yorkshire, alongside recent upgrades to its mill in Keighley, which employs over 300 people and includes a training school established in 2020. Burberry works closely with West Yorkshire Combined Authority and other local partners such as the Textile Centre of Excellence and Leeds Beckett University on skills initiatives.
+Film and TV
+ScreenSkills has committed to investing at least £20 million from industry in skills and workforce development for 2026/27. For example, their High-end TV Leaders of Tomorrow programme supports mid-level people looking to progress to senior roles and is now on its fifth cohort, having supported over 100 participants so far.
+Film and TV
+YouTube is investing £3 million over 3 years into a screen sector and Creative Industries skills package to build workforce resilience and digital-first skills across the UK. This includes £2 million for a major expansion of its partnership with the National Film and Television School (NFTS), with a tenfold increase in capacity for the NFTS Creator Incubator, extending it to further locations around the UK. This builds on the success of initiatives like Create x Connect, a training programme delivered by the BBC, YouTube and NFTS which supports professionals to build versatile, resilient careers across traditional and digital screen.
+Film and TV
+Disney Crew Academy, delivered with the NFTS, offers a 2.5-week bootcamp across Pinewood Studios, Buckinghamshire and NFTS, Beaconsfield. Participants develop core production and professional skills, with Disney helping to secure interviews for trainee roles on Disney productions. Across the first 3 cohorts, 79% of participants secured roles across the industry.
+Film and TV
+The BBC is a leading provider of creative apprenticeships, having supported 1,200 apprentices in 2025-26, with a particular focus on data, AI and leadership skills. The BBC has also supported over 200 apprentices in SMEs through the levy transfer system and their Flexi Job Apprenticeship Agency.
+Film and TV
+Amazon MGM Studios established Prime Video Pathway in 2022, and has since invested more than £16 million in skills partnerships across the country. Amazon also offers a Crew Training programme, which has supported over 180 paid on-set opportunities in the UK since 2024. Amazon has committed £4 million funding to these initiatives in 2027.
+Film and TV
+Sky Studios Elstree’s Future Talent Programme has supported 50 school leavers and graduates through 12 month work placements, and over 60 students a year through hybrid work experience programmes. In partnership with All Spring Media, Sky hosts 7 Skills Bootcamps in technical and production skills each year for over 140 freelancers.
+Film and TV
+Netflix supports training for up to 1,000 people across the UK each year, including placing trainees on the majority of its UK-made productions. For season 2 of Dept. Q, Screen Scotland, Left Bank Pictures, Sony Pictures Television and Netflix came together to fund 20 paid trainee roles and provide a further 20 shorter-term placements and opportunities.
+Film and TV
+4 Skills, Channel 4’s nationwide training and development programme, has delivered 200,000 training opportunities since its launch in 2020. This includes 177 apprentices hired across the UK and 121 trainees hired onto their Production Training Scheme, which offers paid 12-month opportunities for trainees at independent production companies.
+Museums, Galleries and Libraries
+As part of their Careers for All programme, Leeds Museums and Galleries (LMG) offer a range of work experience opportunities for young people with SEND. In 2025-26 they have supported 1357 young adults through work aspiring activities, including long-term placements, resulting in 13 direct positive progressions since 2019 and a further 9 who volunteer or are employed by LMG.
+Music, Performing and Visual Arts
+Step into Dance is an inclusive dance programme for secondary schools and youth groups across London and Essex, delivered by the Royal Academy of Dance and the Jack Petchey Foundation. It offers a diverse programme of classes, workshops and performance opportunities that help young people realise their dance potential.
+Music, Performing and Visual Arts
+Since its launch in 2018, Factory Academy, based at Aviva Studios, has supported over 3,084 Greater Manchester residents through training, mentoring and skills development spanning the basics of sound and lighting to the ins and outs of content creation, with 1,149 completing fully funded training programmes and 59% progressing into paid work.
+Music, Performing and Visual Arts
+Royal Liverpool Philharmonic Orchestra Emerging Musicians Fellowship supports emerging orchestral musicians with a fee of £2,750, offering them experience of professional orchestral life for a year. The majority of Fellowship alumni to date have gone on to build successful careers with major UK orchestras and music organisations.
+Music, Performing and Visual Arts
+The Mackintosh Foundation has invested £1.7 million since 2023 in its Regional Theatre Technical Apprenticeship Programme, working with 15 venues across England, Scotland, Wales, and Northern Ireland to provide comprehensive early career training for roles including Creative Venue Technicians, Production Management, Wigs, Hair, and Makeup, and Costume Technicians.
+Music, Performing and Visual Arts
+The National Youth Theatre’s Digital Accelerator, run in partnership with Microsoft, is a youth-led, industry-informed programme helping 18–25 year olds build AI and immersive technology skills through workshops and performance-based learning. It engaged over 1,500 young people in 2024.
+Video Games
+Develop at Ubisoft is a global mentorship program for students and recent graduates (with less than 2 years of experience) looking to grow their skills in Game Design, Audio, or Programming, particularly those from genders historically underrepresented in gaming and science, technology, engineering and maths (STEM).
+Video Games
+The IntoGames “Boost” programme connects high‑potential candidates from low socio-economic backgrounds to UK game studios for up to 3‑month paid placements, with no cost to employers.
+Video Games
+The Video Games Growth Programme, delivered by Ukie in partnership with Tencent and the Department for Business, Innovation, Science and Trade, has supported 60 independent SME video games studios across the UK to develop essential business and leadership skills, including business strategy, investment readiness and international market expansion.
+3. Improving job quality, retention, retraining and progression
+The Creative Industries can offer work that is not just highly-skilled and well-paid, but flexible, rewarding and meaningful. Jobs in the Creative Industries can, and should, also provide opportunities for professional development and career progression, where workers have autonomy and voice in decision-making.[footnote 47]
+Together, the government and industry must address the challenges the sector faces in relation to job quality. The government’s Plan to Make Work Pay is bringing our employment rights into the 21st century, extending the employment protections already given by the best British companies to millions more workers across the country. Industry must step up to address issues of bullying, harassment and predatory behaviour in the sector, including through support for the Creative Industries Independent Standards Authority (CIISA). And MSAs are strengthening opportunities for freelancers in their areas, to make sure that the government’s ambitions for growth in every postcode extend effectively to the freelance creative workforce.
+Key actions
+Industry action includes: investment in initiatives that support job quality, such as Sony Music UK’s childcare scheme and policies to support parents, women and victims of domestic abuse and the Film and TV Charity’s Principles for Mentally Healthy Productions.
+Government action includes: appointment of Lizzie Crump and Leila D’Aronville as a jobshare Freelance Champion in September 2026 to advocate for creative freelancers at the heart of policy. In addition, the Culture Secretary convened senior leaders from the entertainment, media, and performing arts industries in November as part of her call to end the culture of abuse in the sector and state her support for the Creative Industries Independent Standards Authority (CIISA).
+Place-based action includes: the Mayor of London’s Good Work Standard (GWS), a free accreditation programme for employers, aiming to improve the working lives of Londoners by bringing together best employment practice as well as links to resources and support to help employers improve their organisations.
+The steps being taken by government, industry and regional partners to improve job quality, retention, retraining and progression are outlined below:
+Action 3.1 Supporting Good and Fair Work principles
+DCMS joined other Creative and Cultural National Lottery and Grant in Aid funders[footnote 48] in publishing a Good and Fair Work commitment statement in November, to uphold the principles of Good and Fair Work[footnote 49] as applicable in their nation. Believing that all professionals working in the sector deserve fair pay, safe working conditions and opportunities to develop and progress, they pledged to support their partners to understand and adopt the principles and, where relevant, incorporate them in their funding conditions and agreements. UKRI has also embedded good work principles in their research and development strategy for the creative and cultural economy.
+More widely, Scotland’s Culture Fair Work Taskforce reported in November 2025, and the Scottish Government is developing its response. In November 2026, Creative PEC published an updated State of the Nation report on job quality, revisiting the findings of the 2023 Good Work Review, and the BFI will publish its report shortly on making Good Work happen in Screen. The BFI will lead work on behalf of the Creative Industries Council (CIC) to develop a second phase Good Work Review action plan including priority actions in response to Creative PEC’s latest findings.
+Action 3.2 Improving in-work health and wellbeing
+It is vital that industry ensures workplace safety, dignity and respect, and tackles repeated systemic issues across the sector. For too long, industries and institutions have provided a safe space for men to use their position to rape, harass, bully and abuse women, young people and those less powerful than them, often in plain sight, without repercussions and sometimes for decades. Tackling violence against women and girls (VAWG) is a top priority for this government, with a manifesto commitment to halve VAWG in a decade.
+CIISA upholds standards and seeks to prevent bullying, harassment, and discrimination across the sector. It is uniquely equipped to spot cross-industry patterns of abuse and drive systemic culture change. The government has recently designated CIISA as a prescribed whistleblowing body, providing a clear route for whistleblowers to report wrongdoing in the public interest. The government wants industry to take action, including through strong cross-industry support for CIISA. But if that does not happen, the government will mandate action.
+Industry leadership is vital. The unique role and resources provided to the BBC mean that in addition to its internal policies it should strive to act as an exemplar for standards within the sector. We are considering how the next Charter can best support the BBC in this role, as well as directing it to invest in and support a highly skilled and diverse creative workforce. The Prime Minister has also announced the intention to ban the use of exploitative Non-Disclosure Agreements (NDAs) in cases of workplace harassment and discrimination, and to ban NDAs that prevent victims of crime from speaking freely. We are also accelerating plans to extend these protections to freelancers, the self-employed and other individuals as soon as possible. Additional reforms from October 2026 require employers to take all reasonable steps to prevent sexual harassment in the workplace.
+The independent review, Keep Britain Working, highlighted the importance of employers and government working together to build healthier, more inclusive workplaces, and the government launched a 3-year Vanguard phase to work with Mayoral Authorities and employers to test practical solutions. Channel 4 and design consultancy Motionspot are participating in the Vanguard, supporting the development of employer-led solutions.
+Action 3.3 Improving job quality for the self-employed
+DCMS appointed Lizzie Crump and Leila D’Aronville as job-share Freelance Champions in September 2026, to ensure the voices of creative freelancers are placed at the heart of policy making. The Champions are working closely with the sector and regional partners, listening to freelancers, grassroots networks, unions, sector bodies, employers, funders and Arms-Length Bodies to refine their priorities for the year ahead. They will build on work already underway and will look at policy areas where they can make the most impact on systemic issues. For example, the Freelance Champions are working with DWP to recognise the specific needs of creative freelancers. As a next step, the Champions will publish a work plan in early 2027.
+More broadly, the government has also committed to strengthening rights and protections to help the genuinely self-employed thrive, giving the UK the toughest laws on late payments in the G7 and launching a consultation on employment status reform and protections for the self-employed. The government’s Second Pensions Commission, relaunched in July 2025, is undertaking a holistic review of the UK’s pension system, focusing on adequacy, fairness and sustainability, including for self-employed people.
+In November, the Intellectual Property Office published new guidance, co-created with creative industry partners, to help self-employed creators understand how copyright and other intellectual property rights can help them protect their work, keep control over how it is used and make informed decisions about their rights.
+Further support for freelancers’ upskilling and training includes industry and place-led initiatives, as outlined below and through actions 1 and 2.
+Case study
+Manchester Camerata has developed 2 programmes to support freelance musicians - the philanthropically funded early-career Camerata 360° Ruth Sutton Fellowship, and a mid-career Residency programme supported by Arts Council England (ACE) and further philanthropic funding. Both provide 50 days’ work across the orchestra’s artistic and community programmes, supporting 13 Northern-based musicians with performance, professional development and creative project skills.
+Action 3.4 Supporting compliance with employment rights and open recruitment practices
+The government established the Fair Work Agency (FWA) in April 2026, bringing together the enforcement of domestic agency rules, the National Minimum Wage, licensing of gangmasters and action against serious labour exploitation. It will also take on additional functions (such as the enforcement of holiday pay) and creates the flexibility to bring in additional legislation to respond to future challenges.
+To tackle unpaid internships, the government is updating legal guidance, enforcing standards via the Fair Work Agency, and raising awareness of rights and legal entitlements. In addition, creative industry bodies will promote open recruitment under the Good Work Review Action Plan Phase 2.
+Action 3.5 Recognising trade unions
+Creative industry employees are more likely to be positive about their involvement in decision-making at work than those in other sectors.[footnote 50] However, mechanisms to support employee voice in the Creative Industries are limited, with trade unions membership, trade union presence and collective bargaining coverage markedly lower than the all-industry average,[footnote 51] although noting this however varies significantly by sub-sector.[footnote 52] There are instances of highly effective collective bargaining in the sector, including Bectu, Equity and the Musicians’ Union driving collective agreements to support working conditions for freelancers. Industry bodies will continue to work with trade unions and others to sustain and improve mechanisms for worker representation, in line with the Employment Rights Act 2025, as part of the work on the Good Work Action Plan. The Employment Rights Act will support this through modernising trade union legislation, giving trade unions greater freedom to organise, represent and negotiate on behalf of their workers, including by introducing a duty for employers to inform workers of their right to join a trade union.
+Place-led activity
+The Mayor of London’s Good Work Standard (GWS) is a free accreditation programme for employers, aiming to improve the working lives of Londoners by bringing together best employment practice as well as links to resources and support to help employers improve their organisations.
+The £150 million Creative Places Growth Fund and its place-led action is driving growth and raising job quality in 6 priority creative clusters in England. All MSAs receiving funding are developing support for freelancers in their areas, for example Greater Manchester Combined Authority’s dedicated Freelancer Network brings together 24 local creatives and micro-business owners from across all 10 boroughs to drive regional support and action. This paid advisory group shapes regional policy, investment, and delivery advocating on key areas such as fair pay, standard contracts, skills development, workspace access, AI strategy, and business growth.
+MSAs have also established charters to set clear regional standards on pay, security, progression and inclusion. For example, West Yorkshire Combined Authority’s Fair Work Charter unites 70 accredited employers across digital, culture, media and port sectors to champion better working practices.
+The West Midlands Combined Authority has also signed a Memorandum of Understanding with trade unions in the creative sector to ensure that any grant funding awarded by the Combined Authority carries with it an encouragement to incorporate trade union rates and other terms and conditions.
+Further snapshot of industry initiatives
+Sub-sector
+Examples
+X-Sector
+ACE will continue to support those brilliant and talented individuals up and down the country who are the backbone of our Creative Industries, including through Developing your Creative Practice and National Lottery Project Grants. In 2026/27, ACE will begin working with practitioners to design a new service for individuals which will provide advice and access to training, with a launch planned for 2027/28. ACE will work with the government on a new national funding programme at the heart of the service, helping people from the least advantaged communities to develop their talent and build a creative career.
+Film and TV
+The BFI’s Good Work Programme for Screen pilot concluded in June 2026, providing film and TV employers with clear, expert-reviewed legal and HR guidance built for the realities of working in screen. From first steps to full compliance frameworks, guidance was designed to help teams look after their people properly and run projects with confidence. The BFI plans to announce the next phase of its Good Work Programme for Screen in early 2027.
+Film and TV
+The Film and TV Charity is driving pan-industry work to improve mental health on productions with its Principles for Mentally Healthy Productions, as well as providing in the moment support, counselling, and a range of other mental health and wellbeing resources.
+Film and TV
+ScreenSkills provides training to support mental health and wellbeing, ranging from introductory e-learning modules, such as their introduction to mental health awareness, to training for specific issues like working with traumatic content. The High-end TV Skills Fund in particular has trained and funded 40 Access Coordinators, to support with adjustments for production crew.
+Film and TV
+The TripleC Scotland DDN freelancer programme is a 6-month initiative, funded by Screen Scotland, providing high-level support to early and mid-level offscreen deaf, disabled and/or neurodivergent (DDN) freelancers working in the screen industries in Scotland. The programme offers practical training, career support and advice, a bespoke CV workshop or mentoring, networking, and 2 paid placement opportunities with a production company or post house.
+Film and TV
+CULT Cymru’s Promoting Mental Health and Wellbeing 4 Creatives project, funded by Creative Wales, supports improvement of conditions within the Screen and Music sectors in Wales. To support crew retention, the Wellbeing Facilitator pilot scheme has trained 17 Wellbeing Facilitators with placements on over 50 scripted and unscripted productions in Wales.
+Film and TV
+Bectu has negotiated a number of bargaining agreements for workers in film and TV, including agreements with Pact which cover working conditions for freelance crew working on TV dramas and major motion pictures, and a specific construction crew agreement. The agreements’ terms cover issues such as working hours, overtime rates and holidays, helping to create more sustainable careers for freelancers in the sector.
+Film and TV / Music, Performing and Visual Arts
+The Injury Prevention Consultancy (IPC) is dedicated to safeguarding the physical safety and professional longevity of performers working in film, television and theatre. It delivers specialised risk management solutions for each phase of production, enabling talent to execute physical scene material safely without compromising creative vision. For mid-production cast injuries, the IPC works directly with affected parties to troubleshoot incidents and prevent recurrence, and keep schedules on track.
+Music, Performing and Visual Arts
+Sony Music UK promotes wellbeing and retention through a wide range of policies. For parents, this includes a childcare scheme which provides employees with up to £15,000 per year for childcare, a neonatal policy which grants extra time off to parents of premature babies, and 52 weeks of Equal Parental Leave for mothers and fathers. Sony also offers a Menopause policy and a Domestic Abuse policy, implemented in partnership with Women’s Aid.
+Music, Performing and Visual Arts
+Equity’s new 3-year (2026-29) agreement with the Society of London Theatre (SOLT) will improve good and fair work for performers and stage management working in London’s West End, covering pay and conditions. Under the agreement, minimum rates of pay will rise by at least 13.5% over 3 years. It also improves holiday entitlement and family leave, supports better work-life balance, strengthens equality and inclusion provisions, and recognises additional responsibilities.
+Music, Performing and Visual Arts
+Freelancers Make Theatre Work’s 3-year Strategic Leadership programme draws on freelancers’ experiences to inform industry decisions and encourage the UK performing arts sector to improve working practices. The programme is funded through £150,000 from ACE on behalf of DCMS, and additional support from major industry donors. It covers fair pay, access and inclusion, anti-racism, career development, regional support, contracts and protections, and employer accountability.
+Music, Performing and Visual Arts
+The Theatre Artists Fund (TAF) Creative Workforce Pilot Programme 2022-26 was designed to investigate new models of working for the benefit of UK freelance theatre professionals and the wider sector, in terms of representation, skills, careers and retention. By supporting 20 salaried roles for mid-career and emerging creatives, across 13 disciplines, in partnership with 16 performing arts organisations, important evidence has been gathered to inform progressive action. TAF will share outcomes and recommendations in early 2027.
+Music, Performing and Visual Arts
+To ensure that workers across the music sector are properly treated and paid fairly, the Musicians’ Union helps to set appropriate rates of pay and negotiate collective bargaining agreements across all areas of musicians’ work, working with a wide range of employers. This ranges from rates for live performances, composing and music teaching, to agreements for orchestral, theatre and recording session musicians.
+Publishing
+The Publishers Association’s Publishing Inclusion Pledge aims to help publishers of all sectors, sizes and specialisms to take meaningful action to support equity, inclusion and belonging, as “essential principles” of the sector. Those who sign up to the Pledge strive to ensure fair opportunities and an environment where everyone is respected, heard and supported.
+4. Deepening partnerships to increase impact and coherence
+Taking forward the actions set out in this Jobs Plan requires close working between government, industry, unions and local leaders to ensure wide-reaching impact across the sector and across the UK. We are grateful for the partnership with industry on skills matters, particularly with the Creative Industries Council’s Skills and Talent Working Group, in developing this plan, and through the Creative Sector Skills Forum co-hosted by DCMS and Skills England.
+This plan showcases innovative approaches to partnership working, and we welcome the leadership and energy shown on these issues by regions and creative businesses of all sizes. But there is more we can do to deepen and broaden this impact, to make sure the Creative Industries are best placed to make the most of this government’s commitment to rewire the state. This plan provides a foundation for stronger partnerships between employers, local leaders and national government, helping to ensure that technical education and training pathways deliver clear routes into high-quality employment and respond locally to national workforce challenges. Building on this, the new Creative Places Skills Charter brings together key English regional leaders, national government and major employers to drive practical action and open up further opportunities in learning and work.
+Key actions
+Industry action includes: more than 30 leading employers signing up to a new Creative Places Skills Charter, and key sector bodies including the Creative Industries Council (CIC) and ScreenSkills working with the government to drive forward delivery on workforce issues.
+Government action includes: devising a Creative Places Skills Charter that brings together national government, regional leaders and industry to develop stronger partnerships and boost collective impact, and continued funding for vital statistics, data and evidence.
+Place-based action includes: deepening partnerships in 7 leading regions through the Creative Places Skills Charter, and LSIP areas prioritising the Creative Industries growing from 14 to 29.
+The following actions outline how government, industry and regional partners are improving collaboration across the sector, in order to enhance the collective impact of their skills and workforce activity:
+Action 4.1 Supporting Local Skills Improvement Plans (LSIPs)
+LSIPs unite local employers, education and training providers, and wider stakeholders at local level to solve skills challenges together. The number of LSIP areas identifying the Creative Industries as a priority has grown from 14 to 29.[footnote 53] DCMS hosts a quarterly LSIP network to support join-up and sharing of best practice, and has extended invitations to new areas.
+Action 4.2 Facilitating partnerships
+To support skills and workforce activity in regional creative clusters, DCMS has developed a new Creative Places Skills Charter (Annex A) bringing together national government, regional leaders and industry in a new partnership, committed to addressing skills needs in the Creative Industries. It will build the sector’s workforce, including freelancers, in clusters across England, and support people from all backgrounds and postcodes to thrive in creative roles. It will strengthen partnerships, spread best practice and help show the impact of leading creative businesses and regions.
+The Charter will complement the local growth, skills and sector development infrastructure already in place, including through LSIPs and industry bodies. It builds on existing activity, including the Mayor of London’s Creative Talent Board, which identifies and tackles sector workforce needs in partnership with employers and industry bodies, and UK Music’s Local Music Action Charter, which offers practical steps for councils and combined authorities to unlock the benefits of local music.
+More than 30 major employers have signed up to the Charter, which is backed by 7 MSAs and the CIC. Further regional and industry signatories may be brought into scope in due course.
+Work begins on delivering the Charter immediately. As a first step, DCMS will support MSAs to convene relevant Charter signatories and update on agreed mechanisms by spring 2027. DCMS will publish an overall update on the Charter and its impact by the end of 2027.
+Action 4.3 Business support in navigating the skills system
+The government will improve how businesses find relevant support online, including regarding skills and employment, through a new AI-powered Support Finder on business.gov.uk. Businesses will be able to describe what they are trying to achieve and receive a tailored summary of relevant government information, schemes and support, with links to further guidance across the government’s digital estate. An initial version released in November 2026 will be tested and iterated based on user feedback.
+Action 4.4 Developing skills data
+The Sector Plan commits to taking a joined up approach to data and evidence. Timely and accurate information on skills needs is essential to informing government, regional and industry action, especially given the sector pace of innovation and technological change.[footnote 54] DCMS will continue improving access to Creative Industries official statistics and data[footnote 55] and publish updated sector estimates under the 2026 UK Standard Industrial and Occupational Classification frameworks. Skills Development Scotland delivers regular sectoral skills assessments, with the 2026 report published in late October this year. The CIC will work closely with the Creative PEC and others to plan a regular update of the Skills Audits. DCMS will also work with the Freelance Champions, academic support from the University of Manchester, Creative PEC and others to address freelancer evidence gaps.
+UKRI has announced additional funding for the Creative PEC to 2030, which will support good policy making through robust independent data and evidence. In particular, this will enable PEC to undertake further work with the devolved nations and regions. This includes a new Regional Skills Audit Toolkit to guide place-based assessments of Creative Industries skills needs in Spring 2027, and new data analysis on education and skills matters through the Creative PEC’s State of the Nations series.
+Action 4.5 Developing skills infrastructure and strategies
+ScreenSkills is the industry skills body for the screen sub-sectors, providing insight, coordination and innovation to boost the current and future workforce. It provides a vital convening and strategic role on workforce issues for the screen sectors, including recently publishing Phase 1 of its Screen Industries Skills Plan.
+In creative sectors other than screen, the institutional infrastructure varies. Other active sub-sector representative bodies, such as the Design Council, UK Music, and Ukie, are helping to develop the skills offer for their sectors, alongside active trade unions supporting workers to upskill. However, institutional infrastructure needs to be strengthened to provide a more coherent, consistent approach to workforce planning. The CIC will lead discussions with industry stakeholders to look at how to build on sector-specific approaches such as that led by ScreenSkills to support effective and coordinated action in collaboration with the government. This work will complement that of the Creative Places Skills Charter, building the workforce through stronger partnerships across different sectors and regions.
+Action 4.6 Validating training
+The government will support the industry’s work to develop skills passports, by setting national standards and convening sectors who are working together to expand their use. This will build on existing certified training such as TechSkills Tech Industry Gold, NCTJ’s Journalism Skills Academy and Northern Ireland Screen’s framework of training providers.
+Further snapshot of industry initiatives
+Sub-sector
+Example
+X-Sector / IT, software and computer services
+TechSkills’ Tech Industry Gold is the only employer-led accreditation for tech education, which accredits apprenticeships, bootcamps and degree programmes against employer-defined standards. It promotes collaboration between education and industry, with employer and alumni networks that provide ongoing support to learners and institutions.
+Design and Designer Fashion
+The Design Council’s Skills for Planet programme is a government-endorsed, evidence-based collaboration between industry and education, helping build the green skills needed for sustainable economic growth. Its 2025 Skills for Planet Blueprint set out cross-disciplinary competencies required across the Creative Industries workforce, and the movement has so far engaged 150,000 people, from schools and universities to business leaders, across every UK region.
+Design and Designer Fashion
+The UK Fashion and Textiles (UKFT) Approved scheme is a structured review process that benchmarks the content of fashion and textile training against industry requirements, helping learners, employers and training providers to identify quality provision that supports career progression and workforce development. From September 2020 to August 2025 there were 4,234 learners registered across the UK on training approved through the programme.
+Film and TV
+BFI National Lottery Skills Clusters work with local industry, education and training providers, and other screen organisations across the UK, to coordinate skills and training in their area. Clusters are currently centred around 7 of the UK’s major production hubs, with more Clusters to be added in early 2027. The BFI has pledged £11.85 million over 3 years to support this activity.
+Film and TV
+ScreenSkills has convened more than 100 organisations across the UK screen industries, including ITV, BBC, Channel 4, Amazon, Netflix, Framestore, Pact, Bectu and the national screen agencies in Scotland, Wales and Northern Ireland, to develop the Screen Industries Skills Plan, due to be published at the end of 2026. The plan will coordinate and catalyse skills work across the sector: harnessing what already works, addressing emerging challenges and widening opportunity.
+Film and TV
+ScreenSkills’ existing Training Passport has over 10,000 annual completions, the involvement of larger organisations like BBC, Sky and Banijay, and growing indie and streamer engagement.
+Music, Performing and Visual Arts
+The Music Academic Partnership (MAP) is a collaboration between educational institutions and UK Music members, aiming to link industry and educators more effectively in order to facilitate research, provide careers and skills support, and develop an expert knowledge-base to feed into education and skills policy. Members range from further education to higher education, awarding bodies to charities, and specialist schools to providers of instrumental tuition.
+Music, Performing and Visual Arts
+UK Music’s Local Music Action Charter offers practical steps for councils and combined authorities to unlock the benefits of local music. It provides actions in relation to skills, the talent pipeline and community access which local leaders can embed into their strategies, with UK Music providing policy briefings, networks and other support for implementation.
+Publishing
+The National Council for the Training of Journalists (NCTJ), supports professional development and evolving skills needs across the sector, providing qualifications for distance learners, bite-sized e-learning and tailored training courses.
+Video Games
+Ukie will publish a Games Skills White Paper in January 2027, developed in consultation with industry employers and learning providers, building on findings from the Skills Audits. This will give video games skills organisations, delivery partners and policymakers a clear set of recommendations for tackling the industry’s persistent skills gaps.
+Video Games
+The TIGA Accreditation Process brings panels from industry and education together to accredit undergraduate and postgraduate games courses that produce industry-ready graduates, and make recommendations to enhance the quality of these courses. There are now 51 courses from 19 providers that are TIGA accredited. TIGA also hosts an annual Games Education Conference and Games Education awards to share and celebrate best practice amongst industry and educators.
+Next steps
+This plan is a milestone not an end point. It outlines the government’s commitment to work closely with industry and regional leaders build a creative workforce that is resilient, skilled and fit for the future.
+The Creative Industries Council remains a key partner for the government and will continue to drive forward progress for the sector and its workforce. It will steer and track implementation of the sector’s industry actions and monitor progress on government and industry commitments against the key metrics of the plan.
+DCMS will work with DWP, DfE, Skills England and others to deliver on government action in this plan. The Industrial Strategy Unit in the Department for Business, Innovation, Science and Trade will work across government to track delivery of government commitments and maintain an overview of progress against employer commitments across all Jobs Plans.
+There is much work ahead to deliver, and build on, this plan. In particular, we know that there remain challenges for the sector in engaging with the skills system, and the government will continue to work with the CIC and wider creative stakeholders to address these challenges.
+By aligning national strategy, regional delivery, and industry leadership through deeper partnerships, we will ensure that investment in skills directly supports business growth, unlocks local talent, and secures the UK’s creative future across every nation and region.
+Annex A: Creative Places Skills Charter
+This Charter brings together national government, regional leaders and industry in a new partnership, committed to addressing skills needs in the Creative Industries. It will build the sector’s workforce, including freelancers, in clusters across England, and support people from all backgrounds and postcodes to thrive in creative roles. It will do this by complementing the local growth, skills and sector development infrastructure already in place, including through industry bodies and Local Skills Improvement Plans (LSIPs). And it will strengthen partnerships, spread best practice, and help show the impact of leading creative businesses and regions.
+33 major companies have signed up to the Creative Places Skills Charter, which is backed by the 7 priority Mayoral Strategic Authorities (MSAs) identified in the Sector Plan, and the Creative Industries Council. As we deliver on the Charter, further regional and industry signatories may be brought into scope in due course.
+Specifically, business signatories commit, in areas relevant to their business activities and priorities, to:
+Partnering with local leaders to shape and support high-quality training. This includes working with Strategic Authorities, Employer Representative Bodies and existing skills and sector organisations to align industry support with local areas’ long-term growth plans, where applicable. Together, they will work towards supporting high-quality industry-led training and curricula that meet local skills and employer needs and improve access to the sector. Products could include technical and vocational 14-19 education pathways, Higher Technical Qualifications (HTQs), adult skills provision and Skills Bootcamps.
+Partnering with universities, schools and training providers. Together, they will work towards hosting students in industry-relevant work experience placements and co-design flexible skills provision, such as modules funded by the Lifelong Learning Entitlement or apprenticeship units, to upskill the existing workforce and address regional skills needs. As part of this, particular consideration will be given to providing opportunities to underrepresented individuals, such as young people not in education, employment or training (NEETs), including through work with Sector-based Work Academy Programmes (SWAPs) and in-house programmes.
+Partnering with local businesses, including SMEs. Together, they will work towards strengthening regional creative economy skills systems and growing skills investment, by sharing best practice and collaborating on skills, workforce and careers initiatives. By partnering in this way, initiatives will be developed to support all components of the workforce, including freelancers, sole traders, microbusinesses and SMEs across the region.
+Sharing progress against these actions, including where available information on: impact on labour market outcomes; the number of regions worked with; the number of qualifications developed; the number of universities and training providers worked with; the number of individuals hosted in work experience placements; the number of SMEs and freelancers supported.
+Regional leader signatories commit to:
+Partnering with Charter signatories in their area. In doing so they will work together to better understand and address local skills and employment needs.
+Unifying regional stakeholders in their area, including freelancer networks and their representatives, universities, schools and training providers, Employer Representative Bodies and the wider business community. In doing so it will support ease of business engagement, and support stakeholders to work together to meet shared skills objectives and maximise the impact of business commitments.
+Working with each other across regions where useful to do so, to support ease of engagement for businesses, training providers and others, maximising the impact on local labour market outcomes. This could include co-ordinating on training needs or brokering partnerships or co-investment across the area, and could include delivery across regional corridors (such as Great North Creative).
+Drawing on national skills bodies, frameworks, and initiatives such as the MSA Local Apprenticeship Service Pilots where appropriate. In doing so, they will improve efficiency and coordination across local skills provision, and make it easier for businesses to operate in the regions. As part of this, they will identify barriers in their area, to share and inform further action by industry and national government.
+And national government commits to:
+Empowering MSAs and facilitating connections between businesses and regional leaders, using central government’s convening powers to support impactful partnerships, and proportionate and practical action, to meet workforce needs.
+Continuing to develop national skills frameworks and training products that reflect industry needs, shaped in collaboration with industry stakeholders to ensure they effectively support the workforce they are designed to serve. This could include occupational standards, apprenticeships and technical qualifications, that recognise the particular needs of the Creative Industries. This will help ensure both young people and adults in the sector have clear education, training and progression pathways.
+Identifying skills gaps and shortages with timely and granular data and insight to inform development of solutions for tackling local labour market challenges. This will include responding to national priorities, and using this insight to improve national provision so that people and businesses can access the right training locally.
+Promoting England’s creative skills offer on an international stage, with a view to understanding our position globally, encouraging investment and identifying opportunities outside of the UK.
+Work begins on delivering against this Charter immediately. As part of their commitment to this new partnership working, signatories are encouraged to make specific commitments that are driven by this Charter, and to pool resources and collaborate on opportunities to support this.
+As a first step, DCMS will support MSAs to convene relevant business Charter signatories, to discuss challenges and opportunities in each area. By spring 2027, we will update on agreed mechanisms and any new fora to underpin the Charter, and an overall update on the Charter and its impact will be published by DCMS by the end of 2027.
+This Charter supports partnership working in England. We are working with the Devolved Governments to align, where appropriate, nation-specific activities that address skills needs in the Creative Industries.
+Annex B: workforce requirements
+Current Creative Industries workforce
+The Creative Industries are a major driver of growth in the UK economy. The sector employs 2.46 million people - 7.1% of total UK employment - and another 1.8 million people are employed in creative occupations in other sectors.[footnote 56] Filled jobs in the Creative Industries increased by more than 50% between 2011 and 2025,[footnote 57] over 4x the rate of the UK economy, and median annual earnings are nearly 40% higher than UK median earnings.[footnote 58] However, almost 3 quarters of freelancers working in the cultural sector report pre-tax earnings of less than £25,000 per annum from their freelance work,[footnote 59] and just over half of self-employed creative workers (54%) are satisfied with their household income, compared with 71% of employees.[footnote 60]
+The sector is characterised by large numbers of small and micro businesses and high levels of self-employment. 98.8% of Creative Industries businesses had fewer than 50 employees in 2026, and 93.6% had fewer than 10.[footnote 61] The sector also has a high proportion of self employed workers (28.5% vs 14.8% for the UK as a whole).[footnote 62] The number of self-employed people in the Creative Industries workforce varies significantly by sub-sector, with particularly high percentages in Music, Performing and Visual Arts (65%), Film, TV, Radio and Photography (43.7%), and Publishing (36.3%),[footnote 63] and by occupation, with over 80% of artists, actors, entertainers and presenters, musicians, and dancers and choreographers being self-employed.[footnote 64]
+The creative workforce is young and highly qualified. The sector has a young age profile, with 29% of the workforce being aged 25-34,[footnote 65] but skills gaps and shortages[footnote 66] are primarily found at mid-career level.[footnote 67] 71% of the creative workforce hold a degree or equivalent qualification (Level 6 or higher) compared with 46% for the whole economy.[footnote 68] It remains less representative of the wider UK population in terms of gender, socio-economic background and, to a lesser extent, ethnicity and disability.[footnote 69] A full demographic breakdown of the UK Creative Industries workforce is provided in Annex C.
+The sector is highly concentrated in certain regions. Firms in the Creative Industries cluster geographically, with significant concentrations of creative activity found across all regions of the UK. Indeed, 83% of Creative Industries employment is located within the UK’s 55 recognised creative clusters.[footnote 70] However, despite the presence of these clusters, the distribution of GVA, employment and businesses (shown in Table B1) demonstrates that economic activity in the sector remains heavily concentrated in London and the South East.
+Table B1: GVA, workforce and number of businesses by region in the UK
+Region
+GVA (£bn, 2023)[footnote 71]
+% of CI GVA (2023)
+Workforce (2025)[footnote 72]
+% of CI Workforce (2025)
+Number of businesses (2026)[footnote 73]
+% of CI businesses
+North East
+1.4
+1.1%
+56,415
+2.3%
+4,880
+1.7%
+North West
+7.7
+6.2%
+211,044
+8.6%
+21,240
+7.4%
+Yorkshire and The Humber
+3.9
+3.2%
+145,260
+5.9%
+13,670
+4.8%
+East Midlands
+3.2
+2.6%
+110,774
+4.5%
+12,360
+4.3%
+West Midlands
+4.4
+3.6%
+139,463
+5.7%
+15,470
+5.4%
+East
+6.3
+5.1%
+203,162
+8.2%
+25,905
+9.1%
+London
+64.1
+51.7%
+742,689
+30.1%
+96,920
+33.9%
+South East
+20
+16.1%
+391,613
+15.9%
+50,920
+17.8%
+South West
+5.2
+4.2%
+174,304
+7.1%
+21,425
+7.5%
+England
+116.2
+93.7%
+2,174,724
+88.3%
+262,790
+91.9%
+Wales
+1.2
+1.0%
+76,552
+3.1%
+6,575
+2.3%
+Scotland
+5
+4.1%
+160,542
+6.5%
+12,750
+4.5%
+Northern Ireland
+1.6
+1.3%
+41,220
+1.7%
+3,965
+1.4%
+ALL Creative Industries
+124
+100%
+2,463,601
+100%
+286,080
+100%
+The future Creative Industries workforce
+In the Skills Needs Assessments, Skills England and DCMS identified 30 priority occupations for the Creative Industries, estimating the need for an additional 416,000 workers in these by 2035, an increase of 27% compared to 2025.[footnote 74] The vast majority (81%) of additional workers will require qualifications at Level 4 and above.[footnote 75] This is a conservative scenario, not taking into account the actions included in this plan, and developed under the assumption that only half of the Creative Industries Sector Plan target to increase investment to £31 billion by 2035 is realised, and with an alternative scenario suggesting the need for an additional 813,000 workers.[footnote 76]
+These projections are uncertain and do not consider the potential impact of AI on future workforce demand. Exposure of an occupation to AI depends on the tasks that make up the job. While AI will likely automate some tasks, others will instead be augmented, with AI enhancing human capabilities.[footnote 77] It is important to get a better understanding and track how an occupation’s exposure to AI affects the demand for labour, which is also dependent on the elasticity of demand for creative outputs.[footnote 78] This is particularly relevant for the Creative Industries, which are greatly impacted by AI, with AI adoption levels in the sector higher than the UK average,[footnote 79] and the technology transforming the way creative content is produced, distributed, promoted, and consumed.[footnote 80] AI presents significant opportunities in terms of productivity gains and cost efficiency, but to realise these several factors need to be in place: a workforce equipped with essential AI skills, an appropriate underlying infrastructure in place, and a regulation system that promotes AI adoption while maintaining public trust[footnote 81] and protecting creative intellectual property rights. The effects of AI on regional labour markets may also vary across places, and risk intensifying geographic inequalities.[footnote 82]
+Identifying priority occupations for the sector
+Given the need to target policy to maximise impact and unlock growth, we have refined the list of priority occupations in the Skills Needs Assessments to identify those where skills needs are most acute in the Sector Plan’s ‘frontier sectors’ (see Table B2), identified as having particularly high growth potential (see Annex D and E for related jobs titles, rationale for inclusion and methodology). These are: Advertising and Marketing, Film and TV[footnote 83], Music, Performing, and Visual Arts, and Video Games.[footnote 84] The selection of priority occupations within those sub-sectors has been undertaken using data from the Creative Industries Skills Audits, a sector wide study which included a survey of over 1,300 Creative Industries employers.[footnote 85]
+Table B2: Creative Industries priority occupations
+SOC code
+SOC code description
+1132
+Marketing, sales and advertising directors
+1255
+Managers and directors in the Creative Industries
+2133
+IT business analysts, architects and systems designers
+2134
+Programmers and software development professionals
+2141
+Web design professionals
+2142
+Graphic and multimedia designers
+2440
+Business and financial project management professionals
+2493
+Public relations professionals
+3132
+IT user support technicians
+3413
+Actors, entertainers and presenters
+3416
+Arts officers, producers and directors
+3417
+Photographers, audio-visual and broadcasting equipment operators
+3552
+Business sales executives
+3554
+Advertising and marketing associate professionals
+3556
+Sales accounts and business development managers
+Employers across creative sub-sectors highlight acute skills challenges and future demand in a wider range of occupations, although these priority occupations are also expected to make a significant contribution to future growth and will be an important consideration in future policy development, alongside other factors. They span a variety of sub-sectors in the Creative Industries and the wider economy, so supporting pathways into these roles will also support wider growth across the economy. However, many of the skills and workforce challenges identified by employers cut across occupations, sub-sectors and career stages. This Jobs Plan therefore focuses on the actions needed to strengthen the skills system and workforce pipeline for the Creative Industries as a whole.
+Sector challenges
+The Creative Industries have strong foundations and significant growth potential, with creative clusters, microclusters and corridors across the country and growing demand for UK’s creative outputs. However, persistent workforce barriers risk constraining the sector’s ability to secure, develop and retain the diverse workforce needed for future growth. In this section, we identify these barriers and the changes required to build a more inclusive, resilient and future-ready creative workforce.
+Requirement 1: Improving pathways into the sector
+Participation in creative and technical education
+A key challenge is the weakening pipeline into creative subjects. Between 2009/10 and 2024/25 in England, GCSE entries declined by 25% in Music, 40% in Drama and 67% in Design and Technology.[footnote 86] Creative further education (FE) enrolments are declining across all parts of the UK.[footnote 87] There has been a 57% reduction in creative FE enrolments in England between 2014/15 and 2022/23;[footnote 88] a 20% reduction in Scotland between 2012/13 and 2022/23 and a 68% reduction in Wales over the same period. Northern Ireland has seen FE enrolments fall by 46% in Languages, Literature and Culture, by 27% in Information and Communication Technology, and by 24% in Arts, Media and Publishing between 2017/18 and 2021/22.
+Barriers to creative careers begin early. Participation in creative subjects during education is significantly affected by gender, economic status, ethnicity, and geographic location. Evidence is particularly prominent in relation to socioeconomic background - unequal access to culture and cultural education during early childhood creates significant barriers for individuals from working-class backgrounds, limiting awareness of available roles and weakening perceptions that the sector is accessible to everyone.[footnote 89] Post-16, economically disadvantaged students are less likely to choose creative paths,[footnote 90] and under-representation of students from lower socio-economic and minority ethnic backgrounds continues at higher education level across a range of degrees.[footnote 91] [footnote 92]
+Lack of clarity around pathways into the sector, skills needed and roles available act as a barrier for young people considering a career in the Creative Industries.[footnote 93] A report for the Screen sector found that career advisors often lack the sector knowledge to appropriately advise young people.[footnote 94]
+Access to extra-curricular activity also shapes who is able to develop creative interests, skills and confidence. Evidence shows that children and young people from the poorest families are much less likely to participate in extra-curricular activities than those from wealthier families.[footnote 95]
+Inclusive opportunities for creative careers
+The sector’s workforce is not representative of the UK population.[footnote 96] Only 38% of the Creative Industries workforce is female, compared with 48% across the UK workforce. This is particularly driven by low female presence in IT, Software and Computer Services (23%), Architecture (36%), and Film, TV, Radio and Photography (38%). Females only represent 19% of the Video Games workforce.[footnote 97] Under-representation of those from minority ethnic backgrounds is particularly acute in Film, TV, Radio and Photography, Music, Performing and Visual Arts, and Video Games.[footnote 98] Disabled workers are particularly under-represented in Advertising and Marketing, Architecture, and IT, Software and Computer services.[footnote 99] Socio-economic background is also a significant issue: in 2024, 38% of the workforce was from a privileged socio-economic background,[footnote 100] compared with 28% of all UK Sectors, rising to 40% in Music, Performing and Visual Arts and 41% in Film, TV, Radio and Photography.[footnote 101] Low levels of diversity in leadership positions[footnote 102] risks missing out on the potential business performance gains associated with diverse leadership.[footnote 103]
+Recruitment practices can reinforce these barriers. While open recruitment is the most common form in the sector, with just over half of employers reporting that they advertise vacancies on online platforms and websites, 25% on their company website and another 25% appoint recruitment consultants or agents, nearly half of creative employers use word-of-mouth hiring, rising to 57% in Film, TV, Radio and Photography, 67% in Crafts and 72% in Music.[footnote 104] This reliance on informal networks can favour those from higher socio-economic backgrounds who are more likely to be perceived as a “cultural match”[footnote 105] limiting entry-level access and progression for under-represented groups.
+Creative activity and high earnings are heavily concentrated in London where over a third of creative businesses are located[footnote 106], and where the majority of GVA is generated.[footnote 107] While thriving creative clusters in places such as Manchester, Bristol and Cardiff demonstrate that world-leading creative activity exists across the UK, opportunities remain geographically uneven. Strengthening Creative Industries clusters and microclusters nationwide would help ensure that people in all parts of the UK can access high-quality creative careers closer to where they live. This would allow the creative workforce to spread out of London and the South East to all regions and creative clusters in particular. Evidence from the Register of Architects also shows that while gender and ethnicity diversity has improved over time, the geographical spread of the workforce has not.[footnote 108]
+Requirement 2: Developing creative and specialist skills
+Creative employers overwhelmingly cite skills shortages as the main reason for hard-to-fill vacancies, with finding candidates who possess the right skills (72%) being a significantly greater challenge than finding those with the right qualifications (19%).[footnote 109] Skills shortages are found in a wide range of technical skills, in digital skills (45% of employers with skills shortages), and soft skills such as planning and organising (36%) and working with others (27%).[footnote 110] 58.3% of creative businesses report that skills shortages delay the development of new products or services, and just under half are forced to outsource work to compensate for internal deficiencies - these are significantly higher shares than all UK businesses.[footnote 111]
+Employer engagement and industry relevance of creative education and training
+Creative employers, particularly SMEs, have low engagement with the wider skills system due to capacity constraints and the incompatibility of some training options with the nature of work in the sector. SMEs and freelancers are often less able to invest in training, adopt new technologies and release staff for upskilling, making it structurally harder to host apprenticeships[footnote 112] or other industry placements. In 2025, 64% of employers in England found providing T-level industry placements to be “fairly” or “very” difficult and 60% of employers had never heard of T-levels.[footnote 113] 18% of Creative Industries businesses report that apprenticeships are not suitable for their firm size, compared with 15% across all industries.[footnote 114]
+Persistent specialist skills gaps suggest stronger alignment of the education system with industry needs is required. Employers in the Creative Industries are more likely than the UK average to report that graduates are poorly prepared for the workforce, at 21% compared with 14%. They point to issues around technical skills as well as transferable skills such as problem-solving, communication and team-working.[footnote 115] Work readiness of new entrants has also been highlighted as an issue in specific areas, like the Liverpool City Region[footnote 116].
+Adapting to technological and industry change
+The Creative Industries are at the forefront of technological and business model innovation, creating new opportunities for growth while also generating demand for new skills and shortening the lifespan of existing ones.[footnote 117] The sector increasingly requires workers who can continuously upskill and adapt to evolving technologies, production models and business practices. In Video Games, nearly all employers expect their staff to need upskilling in the next 3 to 5 years.[footnote 118] Experienced mid-level and senior workers are especially important because technological innovation, including AI, may reshape entry-level tasks and opportunities, while increasing demand for experienced workers able to navigate rapid change and combine creative, technical and professional skills. This is particularly relevant in Advertising and Marketing,[footnote 119] Video Games,[footnote 120] Design and Designer Fashion,[footnote 121] and Film, TV, Radio and Photography.[footnote 122]
+The boundary between creative and digital work is increasingly blurred, creating demand for “createch” skills that combine creative practice with technological capability.[footnote 123] Createch skills are already prominent in a number of LSIPs across the country, including Greater Manchester, West Yorkshire and Liverpool City Region.[footnote 124]
+AI is becoming an increasingly important skills component. The Creative Industries are already among the most active adopters of AI in the economy[footnote 125] demonstrating both the sector’s openness to innovation and its potential to benefit from emerging technologies. While the sector recognises the opportunities associated with AI,[footnote 126] it also faces constraints to AI adoption, especially among SMEs and freelancers, who are more likely to lack the time, infrastructure and resources to assess, adopt and train for AI effectively.[footnote 127] [footnote 128] [footnote 129] [footnote 130]
+Maintaining specialist and occupational skills
+There is a need to ensure that specialist, heritage and craft skills evolve alongside technological change, rather than being treated as separate skills agendas. Employers report shortages of technical mastery in many craft and maker occupations, alongside growing demand for hybrid roles that combine traditional craft expertise with digital and technology skills such as CAD.[footnote 131]
+Green and sustainability skills are increasingly important. The transition to net zero is creating additional demand for green skills, including sustainable design and production practices. 28% of creative employers with upskilling needs expect staff to need to improve sustainability skills,[footnote 132] rising to 34% of employers in Advertising and Marketing.[footnote 133]
+Developing transferable professional skills
+Creative occupations require high levels of transferable skills, given the project-based and collaborative nature of much creative work. Skills England analysis suggests that expected proficiency in skills such as planning and organising, problem-solving, creating and adapting is higher for Creative Industries priority occupations than the UK average.[footnote 134]
+Skills needs vary across sub-sectors and across regions. For example, the ability to navigate complex production hierarchies has been highlighted in the North East LSIP,[footnote 135] while marketing and brand management skills are among the skills needed in Scotland for occupations such as photographers and graphic and multimedia designers.[footnote 136] The Creative Industries Skills Audits also show that while some types of skills shortages are common across the sector, some technical skills are highly specialised to the roles specific to the sub-sector.[footnote 137]
+Requirement 3: Improving job quality, retention, retraining and progression
+The Creative Industries offer “good” work across many dimensions: average pay, job satisfaction and progression opportunities are above UK-average; and autonomy of creative workers over job tasks, work pace, work manner and task order is higher than in any other Industrial Stratrgy sector.[footnote 138] At the same time, there are areas of concern across other dimensions of job quality, as described in the outlined paragraphs.
+Working conditions
+Creative workers report lower job security than other sectors. 43% of creative employees feel their job is secure compared to 51% of workers in general, this is the lowest level of any Industrial Strategy sector.[footnote 139]
+Work intensity and unpaid overtime are an issue in some parts of the sector. 27% of workers in Screen and 24% of workers in Architecture work more than 50 hours per week.[footnote 140] Across the Creative Industries, 37% of workers report wanting shorter hours, rising to 46% in Architecture and 40% in the IT and Publishing sector.[footnote 141] Overtime work is frequently unpaid, with Advertising and Marketing reporting an average of 5.2 hours of unpaid overtime per week, compared with 3.7 hours across all industries.[footnote 142] Long working hours and inflexible working patterns can create barriers for women and carers, contributing to workforce retention challenges.[footnote 143]
+In parts of the creative sector, there is evidence of a lack of respect and dignity, bullying and harassment.[footnote 144] Creative workers are slightly more likely than the UK average to report an illness caused by or made worse by work (5.6% vs. 5%), and for those that do, this more often relates to stress, anxiety or depression (59% vs. 51%).[footnote 145] Bectu’s Big Survey 2025 also found that 12% of creative industry workers had experienced a workplace accident in the past 3 years, while 19% had felt at risk of an accident.[footnote 146]
+Pay, progression and workforce disparities
+Average pay in the Creative Industries is nearly 40% higher than the UK average, but there is significant variation between sub-sectors and groups.[footnote 147] Higher pay is concentrated in IT, Software and Computer Services, Screen and Advertising and Marketing,[footnote 148] while Museums, Libraries and Galleries are more likely to identify poor terms and conditions, including pay, as a recruitment barrier.[footnote 149] In Wales, pay constraints were a commonly cited recruitment challenge alongside skills shortages.[footnote 150] Research by the Museums Association suggests pay in the sector is 10% below market benchmarks.[footnote 151] Poor salary progression, especially in junior roles, is an issue for retention in Advertising and Marketing.[footnote 152]
+Low diversity at higher seniority levels. Research shows that those from higher socio-economic backgrounds are more likely to be managers or have supervisory responsibilities,[footnote 153] with senior roles less frequently held by women and people of colour,[footnote 154] and women and disabled workers reporting fewer progression opportunities in the workplace.[footnote 155] Pay disparities are evident by gender, age, ethnicity and disability,[footnote 156] with median hourly female pay 20% lower than male pay as of 2025.[footnote 157]
+Low pension provision among creative freelancers. Retirement saving is a significant challenge across the Creative Industries, where freelance working is common and access to workplace pensions is limited. In 2023, 68% of cultural freelancers were unable to contribute to a work-related pension or make other financial provision for retirement, including 66% of those aged 50–64 and 49% of those aged 65 and over.[footnote 158]
+Training access and sustainability for SMEs and freelancers
+Only 55% of creative employers provide training, compared with 60% across the UK. Barriers include a lack of funding, time, and a perceived lack of relevant training available in the market.[footnote 159] This issue is identified in the LSIPs for Greater London[footnote 160] and the West Midlands[footnote 161], and also echoed in a Creative Wales industry survey.[footnote 162]
+Freelancers face additional barriers. Job instability, inadequate compensation for unpaid work such as pitches, travel and equipment maintenance, and loss of income from taking time out to upskill can make professional development difficult.[footnote 163] Financial constraints and time scarcity often prevent freelancers from investing in essential training, including AI skills, marketing and branding, and financial management. In addition, freelancers can also face unique challenges when they themselves may be employers within the ecology. Research shows that only 14% of self-employed people participated in education or training in the past 3 months, compared with 21% of employees in the sector.[footnote 164] Training costs are rarely factored into project budgets, and freelancers often have limited formal support or guidance.[footnote 165]
+Requirement 4: Deepening partnerships to increase impact and coherence
+Skills data and labour market intelligence
+The changing needs of the Creative Industries workforce are not always well captured by standard labour market data. The Creative Industries Skills Audits provide a shared evidence base on skills needs and workforce challenges.[footnote 166] This sits alongside national data and research being progressed by Skills England and the devolved nations. Ongoing work is needed to continue to develop stronger labour market intelligence for the purposes of workforce planning.
+Skills infrastructure and sector and place-based coordination
+Whilst sub-sectors benefit from representative bodies, skills organisations, trade unions and employers that support workforce development, many skills challenges are shared across sub-sectors, particularly around AI, digital skills, management capability and mid-career progression. The development of apprenticeship standards can also be a time-consuming process for a sector in which the pace of innovation and technological advancement is such that sector skills needs evolve rapidly.[footnote 167] Coupled with employers’ difficulties navigating skills provision and training routes, there is a need for greater coordination between central and regional government, industry, unions and local leaders, as well as between existing sector bodies.
+Overcoming fragmentation and coordination failures in local skills planning is essential to drive regional economic growth.[footnote 168] Delivering a more locally responsive and integrated skills system requires bridging these gaps through strong collaboration between regional leaders, national bodies, and employers, ensuring provision is directly informed by local areas’ long-term growth plans and industry engagement.[footnote 169]
+Challenges facing regions and devolved nations
+Though the majority of these challenges are faced across the UK, workforce requirements vary by region and nation, with different areas having different sub-sector specialisations and skills needs. It is vital that we work with local and regional leaders to tackle skills gaps and shortages of most relevance to the region as well as the sector. The key challenges faced by the devolved nations in the development of an inclusive, future-ready creative workforce are set out below.
+Scotland
+Scotland’s Creative Industries workforce faces challenges linked to global uncertainty and demographic change. Future demand is weak, with employment forecast to grow by only 0.3% between 2026 and 2029, and decrease by 1.1% between 2029 and 2036. Nevertheless, replacement demand is substantial (+10,800 workers in 2026-2029 and +25,400 in 2029-2036), reflecting Scotland’s ageing population.[footnote 170] The sector is increasingly skills-intensive, with over 70% of workers already qualified to SCQF Level 7 or above, and strong future demand is expected for science and technology professionals and corporate managers.[footnote 171]
+Digital transformation is likely to be one of the defining workforce issues. In 2022, digital practitioner roles accounted for 43% of employment and generated 54% of sector GVA, underlining the importance of advanced digital skills.[footnote 172] The screen sector is a key sector, expected to contribute £1 billion to the Scottish economy by 2030/31.[footnote 173] Technology is reshaping jobs and skills needs, and employers face the challenge of harnessing AI while managing concerns about its impact on creativity[footnote 174], increasing the need for workers with a range of digital, analytical and interpersonal skills.[footnote 175]
+Wider workforce challenges include barriers faced by disabled people and persistent gender inequalities. Continued upskilling, workforce development and talent attraction will be important to meet employers’ changing needs and access new opportunities.[footnote 176]
+Wales
+The Welsh Creative Industries workforce is characterised by a large number of freelancers, self-employed workers and micro-businesses, creating challenges around workforce sustainability. The 2024 Creative Wales Industry Survey found that 69% of freelancers reported difficulty finding work and 63% had considered leaving the profession because of job insecurity, competition and funding constraints.[footnote 177] Many reported inconsistent work, unstable incomes and difficulty building sustainable careers, particularly in the screen sector. Financial pressures, limited access to funding and difficulties securing sustainable work continue to constrain workforce growth.[footnote 178]
+Skills shortages and recruitment difficulties are evident. In 2025, around 15% of businesses reported skills gaps, particularly in sector-specific and technology-related skills, while employers highlighted shortages of candidates with specialist expertise, training and experience.[footnote 179] Employers also reported difficulties competing on pay and accessing training opportunities. Workforce diversity and inclusion remain challenges, with recruitment often relying on word-of-mouth networks (62% of respondents in 2025)[footnote 180] and relatively low ethnic diversity across the sector.[footnote 181]
+These issues are reflected in the Creative Skills Action Plan and Creative Skills Fund, the latter of which has demonstrated strong demand for workforce development across games, screen, music, animation and immersive technology.[footnote 182]
+Northern Ireland
+Employment in the Creative Industries has grown at a much higher rate in Northern Ireland than for the nation as a whole. From 2011 to 2025, filled jobs in the Creative Industries in the nation increased by nearly 40%, nearly 3x the rate of the overall Northern Ireland economy.[footnote 183] The Creative Industries are among the priority clusters that have the potential to drive the economy forward.[footnote 184]
+However, the wider labour market will increasingly depend on attracting talent from education and migration, reflecting strong replacement demand as workers leave employment.[footnote 185] Maintaining a sufficient flow of qualified entrants into creative occupations is therefore likely to become increasingly important.
+Annex C: demographic breakdown of Creative Industries workforce
+The Creative Industries employ around 2.46 million people in the UK. The demographic breakdown in 2025 is presented in Table C1, based on DCMS Economic Estimates.[footnote 186]
+Table C1: Demographic breakdown of Creative Industries workforce
+Characteristic
+Distribution of Creative Industries workforce, UK-wide, 2025
+Gender
+62% male; 38% female
+Ethnicity
+81% White; 10% Asian; 4% Black; 5% Mixed/Other
+Age
+29% aged 25-34; 26% aged 35-44; 22% aged 45-54; 13% aged 55-64; 5% aged 16-24; 4% aged 65+
+Educational Attainment
+71% degree-level; 5% higher education below degree; 13% A-level; 7% GCSE; 1% no qualifications
+Socio-Economic Group (current occupation)
+94% More advantaged (NS-SEC 1-4); 6% Less Advantaged (NS-SEC 5-8)
+Socio-Economic Background[footnote 187]
+59% More Advantaged background (NS-SEC 1-4), 19% Less Advantaged background (NS-SEC 5-8)
+Disability Status
+15% disabled; 84% non-disabled
+Annex D: occupations with the most significant shortages
+Table D1 identifies priority occupations for the Creative Industries for the purpose of this Jobs Plan. Occupations are defined at 4-digit SOC code level (i.e. Unit group). While SOC codes are useful for classifying roles based on content and skill level, they often fail to capture rapidly evolving and emerging roles or to represent employer terminology, and do not reflect seniority levels. Also, creative skills can be found in many sectors and in a variety of jobs roles, and at the same time creative job roles need a range of transversal skills sets, such as digital, AI, leadership, communication, entrepreneurial and commercial skills. The occupations identified should therefore not be considered a comprehensive description of the sector skills and employment needs.
+Priority occupations are defined by focusing on occupations in shortage in the Creative Industries ‘frontier sectors’. For each occupation, the corresponding job titles, rationale for inclusion, and skills level are provided in Table D1. Annex E sets out the methodology on which the underlying analysis is based.
+LSIPs are employer-led regional skills strategies that identify priority sectors and priority skills and occupations within them. Table D2 lists the LSIPs where the Creative Industries priority occupations have been included amongst their occupational priorities for the sector. A number of LSIPs identify Creative Industries priority occupations also in adjacent sectors, such as Digital and Technology. The methodological framework used to identify priority occupations differ by LSIP, with some focusing on occupations with higher projected growth, and others focusing on current demand and shortages.[footnote 188] The selection of priority occupations is usually validated through a range of primary (employer surveys and focus groups) and secondary evidence (Labour Market Information data and national reports), but the specific methods and data sources are unique for each LSIP. Data sources also have limitations, and this is especially relevant for a sector characterised by a high proportion of freelancers and portfolio careers, which are often not well captured in Labour Market Information data. It should also be noted that this list is based on the latest LSIPs published in 2026, and on the Labour Market Information available at the time, and is therefore subject to change.
+Table D1 - List of occupations with most significant shortages, related job titles, rationale for inclusion and skills level
+SOC code
+SOC code description
+Related job titles
+Rationale for inclusion
+Sectors where this occupation is among the top 5 for share of filled jobs (or top sector otherwise)[footnote 189]
+Recommended objective skill level (TSL)
+1132
+Marketing, sales and advertising directors
+Account director; Commercial director; Marketing director; Media director; Sales director
+Top 2 occupation for Hard toFill (HTF) vacancies in Advertising and Marketing
+Top 1 occupation in Advertising and Marketing
+RQF 6+
+1255
+Managers and directors in the Creative Industries
+Art gallery owner; Artist manager; Director (architectural service); Graphic design manager; Gallery Manager; Production manager (entertainment); Publisher; Radio station manager
+Top 2 occupation for Upskilling needs in Video Games Top 3 occupation for HTF vacancies in Film, TV, Radio and Photography
+Top 4 occupation in Publishing and in Museums, Galleries and Libraries Top 5 occupation in Design and designer fashion, and in Film, TV, radio and photography
+RQF 6+
+2133
+IT business analysts, architects and systems designers
+Business analyst (computing/IT); Data communications analyst; Change analyst (computing/IT); Systems analyst; Systems consultant; Technical analyst (computing/IT); Technical architect; User experience architect
+Top 2 occupation for Skills Gaps in Video Games
+Top 4 occupation in Architecture and Top 5 in IT, software and computer services
+RQF 6+
+2134
+Programmers and software development professionals
+Analyst-programmer; Database developer; Games designer; Interactive designer; Mobile app developer; Programmer; Software engineer; Website builder
+Top 1 occupation in Video Games for all Skills Audits measures
+Top 1 occupation in the Creative Industries, IT, software and computer services, and Video Games Top 5 occupation in Museums, Galleries and Libraries
+RQF 6+
+2141
+Web design professionals
+Desktop publisher; User interface designer; UX designer; Web designer; Web producer
+Top 2 occupation for HTF vacancies in Video Games
+Top 8 occupation in IT, software and computer services
+RQF 6+
+2142
+Graphic and multimedia designers
+3D artist; Animator (computing/IT); Compositor (special effects); Creative design assistant; Graphic artist; Graphic designer; Visual effects supervisor
+Top 1 occupation for HTF vacancies and Upskilling need in Advertising and Marketing Top 2 occupation for HTF vacancies, future demand and upskilling need and Top 3 for skills gaps in Film, TV, Radio and Photography Top 2 occupation for future demand and Top 3 for HTF vacancies in Video Games
+Top 1 occupation in Design and Designer fashion Top 2 occupation in Video Games Top 3 occupation in Film, TV, radio and photography Top 5 occupation in Advertising and Marketing
+RQF 6+
+2440
+Business and financial project management professionals
+Chief knowledge officer; Contracts manager (security services); Project delivery officer; Project manager; Research support officer; Scrum master; Work package manager (professional)
+Top 2 occupation for skills gaps in Advertising and Marketing
+Top 10 occupation in Publishing
+RQF 6+
+2493
+Public relations professionals
+Account manager (public relations); Communications manager (public relations); Public relations consultant; Press officer; Public relations officer; Social media manager
+Top 2 occupation for future demand and Top 3 for upskilling need in Advertising and Marketing
+Top 3 occupation in Advertising and Marketing
+RQF 6+
+3132
+IT user support technicians
+Business support analyst (computing/IT); Customer support analyst; Help desk operator (computing/IT); IT support technician; Systems support officer
+Top 3 occupation for skills gaps in Video Games
+Top 6 occupation in IT, software and computer services
+RQF 3-5
+3413
+Actors, entertainers and presenters
+Actor; Commentator (broadcasting); Costumed interpreter; Disc jockey; Entertainer; Presenter (broadcasting); Singer
+Top 3 occupation for future demand in Music and Performing Arts
+Top 3 occupation in Music and Performing arts, Top 4 occupation in Film, TV, radio and photography
+RQF 3-5
+3416
+Arts officers, producers and directors
+Broadcast editor; Film editor; Production assistant (broadcasting); Studio manager; Television producer; Video production assistant
+Top 1 occupation in Film, TV, Radio and Photography for all Skills Audits measures Top 1 occupation for skills gaps and upskilling needs and Top 2 for HTF vacancies and future demand in Music and Performing arts Top 3 occupations for upskilling needs in Video Games
+Top 2 occupation in Creative Industries, Top 2 occupation in Film, TV, radio and photography Top 3 occupation in Video Games
+RQF 6+
+3417
+Photographers, audio-visual and broadcasting equipment operators
+Audio visual technician; Cameraman; Commercial drone pilot; Digital imaging technician; Lighting designer; Photographer; Projectionist; Sound engineer; Theatre technician (entertainment)
+Top 1 occupation for HTF vacancies and Top 2 for skills gaps and upskilling needs in Music and Performing arts Top 2 occupation for skills gaps and Top 3 for future demand and upskilling needs in Film, TV, Radio and Photography
+Top 1 occupation in Film, TV, radio and photography
+RQF 3-5
+3552
+Business sales executives
+Corporate account executive; Sales agent; Sales consultant; Sales executive; Technical representative
+Top 3 occupation for skills gaps in Advertising and Marketing Top 3 occupation for future demand in Video Games
+Top 14 occupation in IT, software and computer services
+RQF 3-5
+3554
+Advertising and marketing associate professionals
+Brand ambassador; Business development executive; Fundraiser; Marketing consultant; Marketing executive
+Top 1 occupation for skills gaps, Top 2 occupation for upskilling needs and Top 3 occupation for HTF vacancies and future demand in Advertising and Marketing Top 1 occupation for future demand and Top 3 for HTF vacancies, skills gaps and upskilling needs in Music and Performing arts
+Top 2 occupation in Advertising and Marketing
+RQF 3-5
+3556
+Sales accounts and business development managers
+Account manager (sales); Area sales manager; Business development manager; Product development manager; Sales manager
+Top 1 occupation for future demand in Advertising and Marketing
+Top 9 occupation in Film, TV, radio and photography
+RQF 3-5
+Table D2 - List of occupations with evidence on regional relevance[footnote 190]
+SOC
+Occupation
+Regional evidence[footnote 191]
+1132
+Marketing, sales and advertising directors
+• Cornwall and Isles of Scilly: Priority occupation with +4% expected expansion in demand to 2030
+• North East: +44% projected average monthly job postings by 2029 in the Creative Industries and Content sector
+• Sussex and Brighton: One of the top 10 advertised Creative and Cultural and Digital occupations
+1255
+Managers and directors in the Creative Industries
+• Buckinghamshire : High demand in Film, TV sector
+• London: Highly concentrated/specific to Creative sector (2,000+ postings in 2025, +5% growth to 2030)
+• North East: +163% projected average monthly job postings by 2029 in the Creative Industries and Content sector
+• Greater Essex: Among top 20 occupations for job postings in the last year in the Creative and Cultural Sector
+• Oxfordshire and Berkshire: Occupation in demand in the Creative Industries sector
+2133
+IT business analysts, architects and systems designers
+• Buckinghamshire: High demand in the Digital Technology sector
+• Cheshire and Warrington: Key occupation in the LSIP digital sector
+• Kent and Medway: Identified as part of a fragmented, freelance and micro-business dominated sector
+• North East: +115% projected average monthly job postings by 2029 in the Creative Industries and Content sector, and -61% in the Tech, Digital and AI sector
+• South Yorkshire: Core priority occupation for Digital and Technology sector
+• Dorset: Core priority occupation for Digital Tech and Creative sector
+• Greater Manchester: shortage of data skills and skills in cloud computing (Digital and Technology priority sector)
+• Tees Valley: Occupation associated with priority Digital and Creative sector
+• Greater Essex : Among top 20 occupations for job postings in the last year in the Digital and Tech Sector
+• West Yorkshire: key occupation for Digital and Technology
+• London: Cross-cutting Digital skills role (16,000+ postings in 2025, +7% growth to 2030)
+• Sussex and Brighton: One of the top 10 advertised Digital occupations
+• Warwickshire: identified within Digital, Data and AI priority skills
+• Cornwall and Isles of Scilly: Priority occupation with +3% expected expansion in demand to 2030
+• Gloucestershire: Priority occupation for the Security, Cyber and Digital Technologies sector
+• Somerset: Core priority occupation for the Digital and Data sector
+• West of England and North Somerset: Core priority occupation for the Digital and Technologies sector
+• Oxfordshire and Berkshire: Occupations in demand in the Digital Technology sector
+2134
+Programmers and software development professionals
+• Buckinghamshire: High demand in Film, TV sector and in the Digital Technology sector
+• Cheshire and Warrington: Key occupation in the LSIP digital sector
+• North East: -30% projected average monthly job postings by 2029 in the Creative Industries and Content sector, and +123% in the Tech, Digital and AI sector
+• Kent and Medway: Identified as part of a fragmented, freelance and micro-business dominated sector
+• Liverpool: Acute upskilling needs and demand for games developers and immersive/interactive content developers
+• Oxfordshire and Berkshire: Occupation in demand in the Creative Industries / Digital Technology sectors
+• London: Cross-cutting Digital skills role (42,000+ postings in 2025, +8% growth to 2030)
+• Greater Manchester: shortage of AI and ML engineering skills and software engineering skills (Digital and Technology priority sector)
+• Greater Essex : Among top 20 occupations for job postings in the last year in the Digital and Tech Sector
+• West Yorkshire: key occupation for the Creative and Cultural Industries and Digital and Technology
+• York and North Yorkshire: Key Creative Industries occupation
+• Stoke-on-Trent and Staffordshire: Priority occupation for Creative Industries and Crea-Tech and Digital and Technology
+• Greater Devon: Critical occupation across Digital and Technologies and Creative Industries sectors
+• Tees Valley: Occupation associated with priority Digital and Creative sector
+• South Midlands: Occupation in demand for the Digital Services and Professional services sector
+• Sussex and Brighton: One of the top 10 advertised Digital occupations
+• Warwickshire: Identified as a priority occupation within the Digital and Creative Industries sector
+• West Midlands: Identified as a high-demand / acute skill shortage occupation within the Creative and Digital sector
+• Cornwall and Isles of Scilly: Priority occupation with +4% expected expansion in demand to 2030
+• Dorset: Core priority occupation for the Digital Technology and Creative sector
+• Gloucestershire: Priority occupation for the Security, Cyber and Digital Technologies sector
+• Somerset: Core priority occupation for the Digital and Data sector
+• Swindon and Wiltshire: Core priority occupation for the Digital and Technology sector
+• West of England and North Somerset: Core priority occupation for the Digital and Technologies sector
+2141
+Web design professionals
+• Buckinghamshire: High demand in the Digital Technology sector
+• North East: -18% projected average monthly job postings by 2029 in the Creative Industries and Content sector
+• Greater Manchester: Shortage of AI skills
+• Liverpool: Acute upskilling needs and demand for Games, immersive and interactive developers, Creative technologists and virtual production specialists, and Creative graduates
+• Oxfordshire and Berkshire: Occupation in demand in the Creative Industries sector
+• Stoke-on-Trent and Staffordshire: Priority occupation for Creative Industries and Crea-Tech (Video games designer and developers, and UX/UI designers)
+• Warwickshire and West Midlands: Key occupation needing leaders with AI skills
+• West Yorkshire: key occupation for the Creative and Cultural Industries
+• Greater Essex: Among top 20 occupations for job postings in the last year in the Creative and Cultural Sector
+• London: Cross-cutting Digital skills role (4,000+ postings in 2025, +8% growth to 2030)
+• Warwickshire: Identified as a priority occupation within the Digital and Creative Industries sector
+• Dorset: Core priority occupation for the Digital Technology and Creative sector
+2142
+Graphic and multimedia designers
+• Buckinghamshire: High demand in Film, TV sector
+• Cornwall and Isles of Scilly: Priority occupation with +5% expected expansion in demand to 2030
+• Greater Manchester: Shortage of AI skills
+• London: Highly concentrated/specific to Creative sector and cross-cutting Digital skills role (2,700+ job postings in 2025; +7% projected job growth to 2030)
+• North East: +9% projected average monthly job postings by 2029 in the Creative Industries and Content sector
+• Stoke-on-Trent and Staffordshire, Somerset, East Midlands, Dorset and the West of England and North Somerset: Priority occupation for Creative Industries
+• Greater Essex: Among top 20 occupations for job postings in the last year in the Creative and Cultural Sector
+• Greater Devon: Key occupation for the Creative Industries sector
+• Dorset: Core priority occupation for the Digital Technology and Creative sector
+2440
+Business and financial project management professionals
+• Oxfordshire and Berkshire: Occupation in demand in the Creative Industries and Digital Technology sector
+2493
+Public relations professionals
+• North East: -24% projected monthly job postings by 2029 in the Creative Industries and Content sector
+• Liverpool: Acute upskilling needs and demand for marketing, advertising and digital communications professionals
+• London: Highly concentrated/specific to Creative sector (1,400 job postings in 2025; +7% projected job growth to 2030)
+• Greater Essex: Among top 20 occupations for job postings in the last year in the Creative and Cultural Sector
+3132
+IT user support technicians
+• Buckinghamshire: High demand in the Digital Technology sector
+• North East: -47% projected average monthly job postings by 2029 in the Tech, Digital and AI sector
+• Greater Essex : Among top 20 occupations for job postings in the last year in the Digital and Tech Sector
+• Greater Manchester: IT technicians in high demand (Digital and Technology priority sector)
+• Cheshire and Warrington: Key occupation in the LSIP digital sector
+• West Yorkshire: key occupation for Digital and Technology
+• London: Cross-cutting Digital skills role (3,000+ postings in 2025, +7% growth to 2030)
+• Sussex and Brighton: One of the top 10 advertised Digital occupations
+• Somerset: Core priority occupation for the Digital and Data sector
+3413
+Actors, entertainers and presenters
+• Buckinghamshire: High demand in Film, TV sector
+• Gloucestershire: Priority occupation of the Creative Industries
+• North East: -16% projected average monthly job postings by 2029 in the Creative Industries and Content sector
+• Liverpool: Acute upskilling needs and demand for freelance creative practitioners
+• London: Highly concentrated/specific to Creative sector (800 job postings in 2025; +7% projected job growth to 2030)
+• West Yorkshire: key occupation for the Creative and Cultural Industries
+• Greater Essex: Among top 20 occupations for job postings in the last year in the Creative and Cultural Sector
+3416
+Arts officers, producers and directors
+• Buckinghamshire: High demand in Film, TV sector
+• North East: -21% projected average monthly job postings by 2029 in the Creative Industries and Content sector
+• Cornwall and Isles of Scilly: Priority occupation with +12% expected expansion in demand to 2030
+• Greater Manchester: Shortage of AI skills
+• Kent and Medway: Identified as part of a fragmented, freelance and micro-business dominated sector
+• Liverpool: Acute upskilling needs and demand for digital content creators and producers, and technical production and live event specialists
+• London: Highly concentrated/specific to Creative sector and cross-cutting Digital skills role (3,700+ postings in 2025; +6% growth to 2030)
+• Swindon and Wiltshire, East Midlands, Berkshire and Oxfordshire: Priority occupation or Occupation in demand
+• West Yorkshire: key occupation for the Creative and Cultural Industries
+• Greater Essex: Among top 20 occupations for job postings in the last year in the Creative and Cultural Sector
+3417
+Photographers, audio-visual and broadcasting equipment operators
+• Buckinghamshire: High demand in Film, TV sector
+• North East: -15% projected average monthly job postings by 2029 in the Creative Industries and Content sector
+• Cornwall and Isles of Scilly: Priority occupation with +4% expected expansion in demand to 2030
+• East Midlands, Hertfordshire, Gloucestershire and Somerset: Priority occupation or Occupation in demand
+• Kent and Medway: Identified as part of a fragmented, freelance and micro-business dominated sector
+• London: Highly concentrated/specific to Creative sector and cross-cutting Digital skills role (1,500+ postings in 2025; +6% growth to 2030)
+• West Yorkshire: key occupation for the Creative and Cultural Industries
+• Greater Essex: Among top 20 occupations for job postings in the last year in the Creative and Cultural Sector
+3552
+Business sales executives
+Not included in any LSIP as part of their priority occupations for the sector
+3554
+Advertising and marketing associate professionals
+• Cornwall and Isles of Scilly: Priority occupation with +3% expected expansion in demand to 2030
+• North East: -13% projected average monthly job postings by 2029 in the Creative Industries and Content sector
+• Warwickshire, East Midlands, Oxfordshire and Berkshire, Swindon and Wiltshire, Gloucestershire, Somerset and the West of England and North Somerset: Priority occupation or Occupation in demand
+• Greater Manchester: Shortage of AI skills
+• Liverpool: Acute upskilling needs and demand for marketing, advertising and digital communications professionals and creative graduates
+• London: Highly concentrated/specific to Creative sector (15,000+ postings in 2025; +6% growth to 2030)
+• Sussex and Brighton: One of the top 10 advertised Creative and Cultural and Digital occupations
+• West Midlands: Key Creative Industries occupation; a need for highly flexible, short modules aligned to fast moving tolls
+• Greater Essex: Top 1 occupation for job postings in the last year in the Creative and Cultural Sector
+• Tees Valley: Occupation associated with priority Digital and Creative sector
+• Cheshire and Warrington: Key occupation in the LSIP digital sector
+• York and North Yorkshire: Key Creative Industries occupation
+• Stoke-on-Trent and Staffordshire: Priority occupation
+3556
+Sales accounts and business development managers
+• Oxfordshire and Berkshire: Occupation in demand
+• North East: -14% projected average monthly job postings by 2029 in the Creative Industries and Content sector
+Annex E: analytical methodology to selection of priority occupations
+Methodology to identify priority occupations
+To identify priority occupations for the Jobs Plan, we have focused on those which are particularly important to the 4 ‘frontier sectors’ identified by the Creative Industries Sector Plan, given the particularly high growth potential of these industries, namely Film and TV, Video Games, Music, Performing and Visual Arts, and Advertising and Marketing.[footnote 192]
+This approach differs from the methodology behind the selection of priority occupations for the Creative Industries Skills Needs Assessments (SNAs)[footnote 193], which had a sector-wide focus. Priority occupations for the SNAs were selected taking into account a number of factors: workforce size and proportion in the Creative Industries, DfE Occupations in Demand index, the number of Creative Industries sub-sectors where the occupation appears in the top 25, share of employment at sub-sectors level, whether creative and computing training pathways offer a clear route into these occupations, and Creative PEC Creative Industries Skills Audits evidence on occupations where staff numbers are expected to increase in the future.
+In this analysis, we have drawn on quantitative evidence from primary research carried out as part of the Creative PEC Creative Industries Skills Audits.
+The Creative Employer Skills Survey (CESS25) collects data from over 1,300 Creative Industries employers with 2+ employees on topics including recruitment and recruitment difficulties; skills deficiencies amongst the workforce; future jobs and skills needs; the impact and their response to skills challenges; and the barriers to and potential enablers of skills investment. The survey collects data on 11 Creative Industries sub-sectors, adapting the DCMS definition to disaggregate Video Games from IT, Software and Computer Services,[footnote 194] and to distinguish between Music and Performing and Visual Arts.[footnote 195] [footnote 196]
+The survey collects data on occupations experiencing:
+Hard-to-fill vacancies: Occupations with vacancies that are hard to fill (HTF) for any reason.
+Skills gaps: Occupations where the current workforce is judged by their employer to be not fully proficient due to a lack of skills or knowledge for their role.
+Occupations in demand: Occupations where staff numbers are expected to increase in the future.
+Upskilling needs: Occupations where the existing workforce is anticipated to require upskilling in the future.
+For each of these 4 metrics, we have considered the percentage of businesses in the Creative Industries frontier sectors reporting an issue in the occupation.[footnote 197] We have then identified the list of priority occupations by considering all occupations that appear among the top 3 for any of these factors across the 4 frontier sectors. This results in a list of 15 unique priority occupations.
+DCMS (2026). Economic Estimates: Employment January 2025 to December 2025 for DCMS Sectors. ↩
+Skills England (2026). Skills England annual skills report. ↩
+Design Council (2026). Design Economy. ↩
+DCMS (2026). DCMS Sectors Economic Estimates: Trade, 2022 and 2023. ↩
+Jones, J., Simandjuntak, D., Maioli, S. and Fazio, G. (2024). ‘Foreign Direct Investment and the UK’s Creative Industries’. DOI: 10.5281/zenodo.14045803. ↩
+Target based on BIST analysis using Office for National Statistics (2025) Gross Fixed Capital Formation, and Business Investment and Annual Business Survey data. 2035 target is defined in real terms, 2023 prices, see Industrial Strategy technical annex. ↩
+DCMS (2026). Economic Estimates: Employment January 2025 to December 2025 for DCMS Sectors. ↩
+ONS (2026). Wave 27 to 147 Ad-Hoc Tables: Department for Culture, Media and Sport Request. As cited by DSIT (2026) AI Adoption Plan: Creative Industries ↩
+Skills England (2026). What Works for AI Upskilling in the UK: Research evidence, analysis and methodology. ↩
+DCMS (2026). DCMS Economic Estimates: Annual GVA. ↩
+Frontier Economics (2023). Creative spillovers: Do the creative industries benefit firms in the wider economy?. DCMS and Creative PEC ↩
+Bakhshi, H. (2023). The State of Creativity. Creative PEC ↩
+Wang, Z., Baksy, A., Bakhshi, H. and Siepel, J. (2025). Demand for Creativity and AI Skills in the Post-ChatGPT
+Labour Market: Evidence from UK Job Vacancies. Creative PEC Discussion Papers Series No. 2025/2. doi:
+10.5281/zenodo.17589979 ↩
+Siepel, J., Ramirez-Guerra, A. & Rathi, S. (2023). Geographies of Creativity. Creative PEC. doi : 10.5281/zenodo.10245530 ↩
+Carey, H., Giles, L. and Hay, B. (2026). Creative Industries Skills Audits, Creative Industries Summary Report. Creative PEC.
+doi:10.5281/zenodo.20072107 ↩
+Design Council (2026). Design Economy. ↩
+Siepel, J., Ramirez-Guerra, A. & Rathi, S. (2023). Geographies of Creativity. Creative PEC. doi : 10.5281/zenodo.10245530 ↩
+DCMS (2026). Economic Estimates: Employment January 2025 to December 2025 for DCMS Sectors. ↩
+Siepel, J. and Wang, Z. (2026). Creative clusters, geography and university-industry links. Creative PEC. doi:10.5281/zenodo.21218359 ↩
+This includes Buckinghamshire; Cheshire and Warrington; Cornwall and the Isles of Scilly; Cumbria; Dorset; East Midlands; Gloucestershire; Greater Devon; Greater Essex; Greater London; Greater Manchester; Hampshire and the Solent; Hertfordshire; Hull and East Yorkshire; Kent and Medway; Liverpool; North East; Oxfordshire; Somerset; Stoke-on-Trent and Staffordshire; Sussex and Brighton; Swindon and Wiltshire; Tees Valley; Thames Valley Berkshire; Warwickshire; West England and North Somerset; West Midlands; West Yorkshire; and York and North YorkshireThese areas include the 7 English priority clusters identified in the Creative Industries Sector Plan. ↩
+Skills England (2026). Skills England annual skills report. ↩
+ONS (2026). Wave 27 to 147 Ad-Hoc Tables: Department for Culture, Media and Sport Request. As cited by DSIT (2026) AI Adoption Plan: Creative Industries ↩
+Carey, H., Giles, L. and Hay, B. (2026). Creative Industries Skills Audits, Creative Industries Summary Report. Creative PEC.
+doi:10.5281/zenodo.20072107 ↩
+ONS (2026). Wave 27 to 147 Ad-Hoc Tables: Department for Culture, Media and Sport Request. As cited by DSIT (2026) AI Adoption Plan: Creative Industries ↩
+Skills England (2026). What Works for AI Upskilling in the UK: Research evidence, analysis and methodology. ↩
+Carey, H., Giles, L. and Hay, B. (2026). Creative Industries Skills Audits, Creative Industries Summary Report. Creative PEC.
+doi:10.5281/zenodo.20072107; Klein Teeselink, Bouke (2025) Generative AI and Labor Market Outcomes: Evidence from the United Kingdom. Social Science research Network. ↩
+Giles, L., Carey, H. and O’Brien, D. (2025). ‘Skills Mismatches in the UK’s Creative Industries’. Creative PEC State of the Nations Research Series. doi: 10.5281/zenodo.14733687 ↩
+Zihan Wang, Z., Baksy, A., Bakhshi, H and Siepel, J. (2025) Demand for Creativity and AI Skills in the Post-ChatGPT Labour Market: Evidence from UK Job Vacancies ↩
+Carey, H., Giles, L. and Hay, B. (2026). Creative Industries Skills Audits, Creative Industries Summary Report. Creative PEC.
+doi:10.5281/zenodo.20072107 ↩
+Carey, H., Giles, L. and Hay, B. (2026). Creative Industries Skills Audits: Video games. Creative PEC. doi:10.5281/zenodo.19259468 ↩
+Giles, L., Carey, H. and Hay, B. (2026). Creative Industries Skills Audits: Screen. Creative PEC. doi:10.5281/zenodo.19259802. ↩
+Giles, L., Carey, H. and Hay, B. (2026). Creative Industries Skills Audits: Music. Creative PEC. doi:10.5281/zenodo.19259647. ↩
+Giles, L., Carey, H. and Hay, B. (2026). Creative Industries Skills Audits: Performing and visual arts. Creative PEC. doi:10.5281/zenodo.19259723. ↩
+Carey, H., Giles, L. and Hay, B. (2026). Creative Industries Skills Audits: Advertising and marketing. Creative PEC. doi:10.5281/zenodo.19258950. ↩
+Giles, L. and Carey, H. (2025). Creative industries employers’ perspectives on skills initiatives: 2025. Creative PEC State of the Nations Research Series. doi: 10.5281/zenodo.15730438 ↩
+Skills gaps arise when an employee is judged by their employer to be not fully proficient in their role, as they lack the skills and the knowledge to carry out the tasks associated with their job. Skill-shortages occur when a vacancy is proving hard to fill due to applicants not having the right skills, qualifications and experience. ↩
+Carey, H., Giles, L. and Hay, B. (2026). Creative Industries Skills Audits, Creative Industries Summary Report. Creative PEC. doi:10.5281/zenodo.20072107 ↩
+Bectu (2025). Bectu’s Big Survey ↩
+Carey, H., Giles, L. and Hay, B. (2026). Creative Industries Skills Audits, Creative Industries Summary Report. Creative PEC.
+doi:10.5281/zenodo.20072107 ↩
+DCMS (2026). DCMS Sectors Skills Shortages and Skills Gaps Estimates: 2024, UK ↩
+DCMS (2025). Skills gaps and shortages in the creative industries: Employer perceptions and actions, UK, 2022 ↩
+Carey, H., Giles, L. and Hay, B. (2026). Creative Industries Skills Audits, Creative Industries Summary Report. Creative PEC.
+doi:10.5281/zenodo.20072107 ↩
+Please refer to Annex B for specific references to the evidence presented in this figure. ↩
+DCMS (2026). Evaluation of the Creative Careers Programme: Final report. Report prepared by Alma Economics ↩
+HM Treasury (2026). Entrepreneurship in the UK: Start. Scale. Stay. Prospectus. ↩
+Carey, H., Giles, L. and Hay, B. (2026). Creative Industries Skills Audits, Creative Industries Summary Report. Creative PEC.
+doi:10.5281/zenodo.20072107 ↩
+Carey, H., Wang, R. and O’Brien, D. (2026). Job quality in the creative industries, 2026. Creative PEC State of the Nations research series. Available at: https://doi.org/10.5281/zenodo.23763526 ↩
+Arts Council England, Creative Scotland, Arts Council of Wales, Youth Music, Creative Wales, and BFI. ↩
+Good (or Fair) Work in the creative sectors was first defined in the Creative Industries Policy and Evidence Centre’s Good Work Review. ↩
+Carey, H., Wang, R. and O’Brien, D. (2026). Job quality in the creative industries, 2026. Creative PEC State of the Nations research series. Available at: https://doi.org/10.5281/zenodo.23763526 ↩
+ibid. ↩
+ibid. ↩
+Buckinghamshire; Cheshire and Warrington; Cornwall and the Isles of Scilly; Cumbria; Dorset; East Midlands; Gloucestershire; Greater Devon; Greater Essex; Greater London; Greater Manchester; Hampshire and the Solent; Hertfordshire; Hull and East Yorkshire; Kent and Medway; Liverpool; North East; Oxfordshire; Somerset; Stoke-on-Trent and Staffordshire; Sussex and Brighton; Swindon and Wiltshire; Tees Valley; Thames Valley Berkshire; Warwickshire; West England and North Somerset; West Midlands; West Yorkshire; and York and North Yorkshire. ↩
+Carey, H., Giles, L. and Hay, B. (2026). Creative Industries Skills Audits, Creative Industries Summary Report. Creative PEC. doi:10.5281/zenodo.20072107 ↩
+The latest DCMS economic estimates include updated estimates for employment in the creative occupations and creative economy. To produce these estimates, the list of occupations that are classed as creative occupations has been updated, based on recommendations provided by an independent panel of academics and industry body experts. ↩
+DCMS (2026). Economic Estimates: Employment January 2025 to December 2025 for DCMS Sectors. ↩
+ibid. ↩
+DCMS (2026). DCMS Economic Estimates: Earnings 2025 ↩
+Arts Council England (2024). Creative and Cultural Freelancers Report ↩
+Carey, H., Wang, R. and O’Brien, D. (2026). Job quality in the creative industries, 2026. Creative PEC State of the Nations research series. Available at: https://doi.org/10.5281/zenodo.23763526 ↩
+DCMS (2026). DCMS Economic Estimates: Business Demographics, 2026 ↩
+DCMS (2026). Economic Estimates: Employment January 2025 to December 2025 for DCMS Sectors. ↩
+ibid. ↩
+Wang, R. and Hay, B. (2025). Creative self-employed workforce in England and Wales. Creative PEC. ↩
+DCMS (2026). Economic Estimates: Employment January 2025 to December 2025 for DCMS Sectors. ↩
+Skills gaps arise when an employee is judged by their employer to be not fully proficient in their role, as they lack the skills and the knowledge to carry out the tasks associated with their job. Skill-shortages occur when a vacancy is proving hard to fill due to applicants not having the right skills, qualifications and experience. ↩
+Carey, H., Giles, L. and Hay, B. (2026). Creative Industries Skills Audits, Creative Industries Summary Report. Creative PEC.
+doi:10.5281/zenodo.20072107 ↩
+DCMS (2026). Economic Estimates: Employment January 2025 to December 2025 for DCMS Sectors. ↩
+ibid. ↩
+Siepel, J. and Wang, Z. (2026). Creative clusters, geography and university-industry links. Creative PEC. doi:10.5281/zenodo.21218359 ↩
+DCMS Sectors Economic Estimates (2025). Regional GVA (2023) ↩
+DCMS (2026). Economic Estimates: Employment January 2025 to December 2025 for DCMS Sectors. Employment estimates for regional breakdowns do not sum to Creative Industries total due to survey non-response. ↩
+DCMS (2026). DCMS Economic Estimates: Business Demographics, 2026 ↩
+Skills England (2026). Sector Skills Needs Assessments. Creative Industries. The report also provides demand projections for the top 10 priority occupations. ↩
+Skills England (2026). Sector Skills Needs Assessments. Creative Industries. ↩
+Skills England (2026). Skills England annual skills report. ↩
+E.g. see Skills England (2026). Skills Needs Assessments - technical annex. ↩
+Gmyrek, P., Berg, J., Kamiński, K., Konopczyński, F., Ładna, A., Nafradi, B., Rosłaniec, K., Troszyński, M. (2025). Generative AI and Jobs: A Refined Global Index of Occupational Exposure, ILO Working Paper 140 (Geneva, ILO). ↩
+ONS (2026). Wave 27 to 147 Ad-Hoc Tables: Department for Culture, Media and Sport Request. As cited by DSIT (2026) AI Adoption Plan: Creative Industries ↩
+Skills England (2026). What Works for AI Upskilling in the UK: Research evidence, analysis and methodology. ↩
+Bellon, Matthieu, Pragyan Deb, Mahika Gandhi, and Emma Rockall (2026). Unlocking AI-Led Productivity Growth in the United Kingdom. IMF Selected Issues Paper 26/072. ↩
+Wang, Z., Baksy, A., Bakhshi, H. and Siepel, J. (2025). Demand for Creativity and AI Skills in the Post-ChatGPT
+Labour Market: Evidence from UK Job Vacancies. Creative PEC Discussion Papers Series No. 2025/2. doi:
+10.5281/zenodo.17589979 ↩
+As limited evidence is available on Film and TV specifically, in the remainder of this section statistics will refer to the wider Film, TV, radio and photography sector. ↩
+Department for Business & Trade (2025). Industrial Strategy Sector Definitions List. ↩
+Carey, H., Giles, L. and Hay, B. (2026). Creative Industries Skills Audits, Creative Industries Summary Report. Creative PEC.
+doi:10.5281/zenodo.20072107 ↩
+DfE Key stage 4 performance - Subject timeseries data. Data accessed: 11th May 2026 ↩
+Giles, L., Carey, H. and Hickman, B. (2024). ‘Creative Further Education in the Four UK Nations’, Creative PEC State of the Nations Research Series. United Kingdom: Creative Industries Policy and Evidence Centre (Creative PEC). doi: 10.5281/zenodo.12532918. ↩
+Due to data limitations, England FE enrolment data reported in the Creative PEC report refers to people aged 19+ only, while for Scotland, Wales and Northern Ireland this refers to all ages. ↩
+Creative Industries Policy and Evidence Centre (PEC). (2021). Social mobility in the Creative Economy: Rebuilding and levelling up?. ↩
+lie, S., Burnard, P., Maragkou, K. (2026). Creative Subject Choices: Student Pathways through Education into Employment. University of Cambridge & Nuffield Foundation. ↩
+Holt-White, E., O’Brien, D., Brook, O. & Taylor, M. (2024). A Class Act: Social mobility and the Creative Industries. The Sutton Trust. ↩
+Roberta Comunian, Tamsyn Dent, Dave O’Brien, Tessa Read and Natalie Wreyford (2023). Making the Creative Majority: A report for the All-Party Parliamentary Group for Creative Diversity on ‘What Works’ to support diversity and inclusion in creative education and the talent pipeline, with a focus on the 16+ age category ↩
+DCMS (2025). DCMS creative careers research ↩
+BFI and ERIC (2022). What’s Stopping Young People from Pursuing a Career in the Screen Industries? ↩
+An Unequal Playing Field Social Mobility Commission (2019); Rt Hon Alan Milburn (2026). Young people and work: interim report ↩
+Please note that the statistics presented in this section on sex, ethnicity and disability may differ from employment statistics presented elsewhere in this Jobs Plan. The statistics in this section are in fact based on pooled 2022-2024 Annual Population Data, which given the larger sample size allow more detailed sectoral breakdowns (e.g. for Video Games). Employment Estimates for 2025 are instead presented elsewhere. ↩
+TDCMS (2026). Ad hoc Publication: Economic Estimates for Employment: 2022 to 2024 pooled data for the creative industries ↩
+DCMS (2026). Ad hoc Publication: Economic Estimates for Employment: 2022 to 2024 pooled data for the creative industries ↩
+ibid. ↩
+Defined as having the main household earner working in a professional or managerial occupation when the respondent was 14 years old (NS-SEC 1-2). ↩
+DCMS (2026). Ad-hoc Publication: DCMS Sectors Economic Estimates: Ad-hoc Creative Industries, Labour Force Survey, July to September, 2024 ↩
+Creative UK (2025). Leadership Diversity in the Creative & Cultural Industries. ↩
+Mckinsey & Company (2018). Delivering Through Diversity ↩
+Carey, H., Giles, L. and Hay, B. (2026). Creative Industries Skills Audits, Creative Industries Summary Report. Creative PEC. doi:10.5281/zenodo.20072107 ↩
+Creative Industries Policy and Evidence Centre (PEC). (2021). Social mobility in the Creative Economy: Rebuilding and levelling up? ↩
+DCMS (2026). DCMS Economic Estimates: Business Demographics, 2026 ↩
+DCMS (2025). DCMS Economics Estimates, Regional GVA 2023 (2025) ↩
+Architects Registration Board. Architects Today Analysis of the architects’ profession in 2022 ↩
+Carey, H., Giles, L. and Hay, B. (2026). Creative Industries Skills Audits, Creative Industries Summary Report. Creative PEC. doi:10.5281/zenodo.20072107 ↩
+ibid. ↩
+DCMS (2025). Skills gaps and shortages in the creative industries: Employer perceptions and actions, UK, 2022 ↩
+Screenskills and Harlowe Consulting (2026). Powering Production. ↩
+Giles, L. and Carey, H. (2025). Creative industries employers’ perspectives on skills initiatives: 2025. Creative PEC State of the Nations Research Series. doi: 10.5281/zenodo.15730438 ↩
+Giles, L. and Carey, H. (2025). Creative industries employers’ perspectives on skills initiatives: 2025. Creative PEC State of the Nations Research Series. doi: 10.5281/zenodo.15730438 ↩
+Giles, L. and Carey, H. (2025). Creative industries employers’ perspectives on skills initiatives: 2025. Creative PEC State of the Nations Research Series. doi: 10.5281/zenodo.15730438 ↩
+Liverpool Chamber of Commerce (2026). Liverpool City Region Local Skills Improvement Plan ↩
+Carey, H., Giles, L. and Hay, B. (2026). Creative Industries Skills Audits, Creative Industries Summary Report. Creative PEC. doi:10.5281/zenodo.20072107; Riley, Tim. (2020) The creative industries and degree apprenticeships: the benefits and challenges of adoption for small and micro businesses. Higher Education, Skills and Work-Based Learning. ↩
+Carey, H., Giles, L. and Hay, B. (2026). Creative Industries Skills Audits: Video games. Creative PEC. doi:10.5281/zenodo.19259468 ↩
+Carey, H., Giles, L. and Hay, B. (2026). Creative Industries Skills Audits: Advertising and marketing. Creative PEC. doi:10.5281/zenodo.19258950. ↩
+Carey, H., Giles, L. and Hay, B. (2026). Creative Industries Skills Audits: Video games. Creative PEC. doi:10.5281/zenodo.19259468 ↩
+Carey, H., Giles, L. and Hay, B. (2026). Creative Industries Skills Audits; Design and designer fashion. Creative PEC. doi:doi:10.5281/zenodo.19259392. ↩
+Giles, L., Carey, H. and Hay, B. (2026). Creative Industries Skills Audits: Screen. Creative PEC. doi:10.5281/zenodo.19259802. ↩
+Carey, H., Giles, L. and Hay, B. (2026). Creative Industries Skills Audits, Creative Industries Summary Report. Creative PEC. doi:10.5281/zenodo.20072107 ↩
+Greater Manchester Chamber of Commerce (2026). Greater Manchester Local Skills Improvement Plan; West and North Yorkshire Chamber of Commerce & West Yorkshire Combined Authority (2026). West Yorkshire Local Skills Improvement Plan; Liverpool Chamber of Commerce and Liverpool City Region Combined Authority (2026). Local Skills Improvement Plan - Liverpool City Region ↩
+ONS (2026). Wave 27 to 147 Ad-Hoc Tables: Department for Culture, Media and Sport Request. As cited by DSIT (2026) AI Adoption Plan: Creative Industries ↩
+Skills development Scotland (2026). Sectoral Skills Assessments - Creative Industries. ↩
+Finney, A., Tarran, B. and R. Coupland (2025). AI in the Screen Sector: Perspectives and Paths Forward. CoSTAR Foresight Lab. ↩
+Vincent, G., Prince-Hodges, M., Tarr, A., Newall, M. and H. Gault (2026). AI & Emerging Technology Adoption in the Cultural and Creative Industries. Creative UK. ↩
+Black, S. R., Bilbao, S., Moruzzi, C., Osborne, N., Terras, M., & Zeller, F. (2024). The Future of Creativity and AI: Views from the Scottish Creative Industries. Zenodo. ↩
+DSIT (2026). AI Adoption Plan: Creative Industries ↩
+Carey, H., Giles, L. and Hay, B. (2026). Creative Industries Skills Audits, Creative Industries Summary Report. Creative PEC. doi:10.5281/zenodo.20072107 ↩
+Carey, H., Giles, L. and Hay, B. (2026). Creative Industries Skills Audits, Creative Industries Summary Report. Creative PEC. doi:10.5281/zenodo.20072107 ↩
+Carey, H., Giles, L. and Hay, B. (2026). Creative Industries Skills Audits: Advertising and marketing. Creative PEC. doi:10.5281/zenodo.19258950. ↩
+Skills England (2026). Sector Skills Needs Assessments. Creative Industries. ↩
+North East Automotive Alliance and North East Combined Authority (2026). North East Local Skills Improvement Plan ↩
+Skills development Scotland (2025). Sectoral Skills Assessments - Creative Industries. ↩
+Carey, H., Giles, L. and Hay, B. (2026). Creative Industries Skills Audits, Creative Industries Summary Report. Creative PEC. doi:10.5281/zenodo.20072107 ↩
+Carey, H., Wang, R. and O’Brien, D. (2026). Job quality in the creative industries, 2026. Creative PEC State of the Nations research series. Available at: https://doi.org/10.5281/zenodo.23763526 ↩
+Carey, H., Wang, R. and O’Brien, D. (2026). Job quality in the creative industries, 2026. Creative PEC State of the Nations research series. Available at: https://doi.org/10.5281/zenodo.23763526 ↩
+ibid. ↩
+ibid. ↩
+ibid. ↩
+O’Brien, D., Taylor, M., Wang, R., Campbell, P., Shorvon, K. (2025). Who stays and who leaves? Mapping arts, culture and heritage careers. Creative PEC State of the Nations Research Series. doi:10.5281/zenodo.17484173 ↩
+Credos (2020) Where do you draw the line? 2020 Research Report; Advertising Association, NABS and WACL (2018). Time To; Wilkes, M., Carey, H., & Florisson, R. (2020). The looking glass: Mental health in the UK film, TV and cinema industry. Film & TV Charity; Musicians’ Union (2013). For the love of Music. Ending Sexual Harassment in the Music Industry ↩
+Carey, H., Wang, R. and O’Brien, D. (2026). Job quality in the creative industries, 2026. Creative PEC State of the Nations research series. Available at: https://doi.org/10.5281/zenodo.23763526 ↩
+Bectu (2025). Bectu’s Big Survey report ↩
+DCMS (2026). DCMS Economic Estimates: Earnings 2025. ↩
+DCMS (2026). DCMS Economic Estimates: Earnings 2025. ↩
+Carey, H., Giles, L. and Hay, B. (2026). Creative Industries Skills Audits: Museums, galleries and libraries. Creative PEC. doi:10.5281/zenodo.19259566. ↩
+Hood, S. (2026). Creative Wales Industry Survey 2025. Cardiff: Welsh Government, GSR report number 73/2026. ↩
+Museums Association (2022). Salary Research and Recommendations. This in part reflects the reliance on public and philanthropic funding in the sector. ↩
+Advertising Association (2023). Investing in our talent’s future ↩
+Carey, H., Florisson, R., O’Brien, D. and Lee, N. (2020). Getting in and getting on: Class, participation and job quality in the UK’s creative industries. Creative Industries Policy and Evidence Centre, University of Edinburgh and Work Advance. Advertising Association (2023). Investing in our talent’s future ↩
+Carey, H., Giles, L. and O’Brien, D. (2023). Job Quality in the Creative Industries: The final report from The Good Work Review. Creative PEC. ↩
+Carey, H., Wang, R. and O’Brien, D. (2026). Job quality in the creative industries, 2026. Creative PEC State of the Nations research series. Available at: https://doi.org/10.5281/zenodo.23763526 ↩
+Carey, H., Giles, L. and O’Brien, D. (2023). Job Quality in the Creative Industries: The final report from The Good Work Review. Creative PEC. ↩
+DCMS (2026). DCMS Economic Estimates: Earnings in the DCMS Sectors, Gender Pay Gap, 2025.. ↩
+ACE (2024). Cultural Freelancers Study. ↩
+Giles, L., Carey, H. and O’Brien, D. (2025). ‘Skills Mismatches in the UK’s Creative Industries’. Creative PEC State of the Nations Research Series. doi: 10.5281/zenodo.14733687. ↩
+Business LDN and Greater London Authority (2026). The London Local Skills Improvement Plan ↩
+Coventry and Warwickshire Chamber of Commerce and West Midlands Combined Authority (2026). West Midlands Local Skills Improvement Plan. ↩
+Hood, S. (2026). Creative Wales Industry Survey 2025. Cardiff: Welsh Government, GSR report number 73/2026. ↩
+ACE (2024). Cultural Freelancers Study; Carey, H., Giles, L. and O’Brien, D. (2023). Job Quality in the Creative Industries: The final report from The Good Work Review. Creative PEC; Gunn, N. (2026). Creative Freelancers. Creative PEC.
+doi:10.5281/zenodo.20054143. ↩
+Carey, H., Wang, R. and O’Brien, D. (2026). Job quality in the creative industries, 2026. Creative PEC State of the Nations research series. Available at: https://doi.org/10.5281/zenodo.23763526 ↩
+ACE (2024). Cultural Freelancers Study. Creative UK (2025). Forging Freelance Futures ↩
+Carey, H., Giles, L. and Hay, B. (2026). Creative Industries Skills Audits, Creative Industries Summary Report. Creative PEC. doi:10.5281/zenodo.20072107 ↩
+Carey, H., Giles, L. and Hay, B. (2026). Creative Industries Skills Audits, Creative Industries Summary Report. Creative PEC. doi:10.5281/zenodo.20072107; Riley, Tim. (2020). The creative industries and degree apprenticeships: the benefits and challenges of adoption for small and micro businesses. Higher Education, Skills and Work-Based Learning. ↩
+OECD (2019). OECD Skills Strategy 2019: Skills to Shape a Better Future. OECD Publishing, Paris, https://doi.org/10.1787/9789264313835-en. ↩
+Skills England (2026). Skills England annual skills report. ↩
+Skills Development Scotland (2026). Creative Industries Sectoral Skills Assessment ↩
+ibid. ↩
+Skills Development Scotland (2025). Creative Industries Sectoral Skills Assessment ↩
+Skills Development Scotland (2026). Creative Industries Sectoral Skills Assessment ↩
+Black, S. et al. (2024). The Future of Creativity and AI: Views from the Scottish Creative Industries. Creative Informatics. doi: 10.5281/zenodo.10805253 ↩
+Skills Development Scotland (2026). Creative Industries Sectoral Skills Assessment ↩
+ibid. ↩
+Welsh Government (2025). Creative Wales Industry Survey: 2024. This survey was conducted in November 2024 and covers a sample of businesses and freelancers from the screen, music, digital and publishing sectors in Wales (n=808). ↩
+ibid. ↩
+Hood, S. (2026). Creative Wales Industry Survey 2025. Cardiff: Welsh Government, GSR report number 73/2026. This survey was conducted between October and December 2025 and covers a sample of businesses and freelancers from the screen, music, digital and publishing sectors in Wales (n=604). ↩
+ibid. ↩
+Welsh Government (2025). Creative Wales Industry Survey: 2024 ↩
+Creative Wales (2025). Creative Skills Action Plan 2022-2026 ↩
+DCMS (2026). Economic Estimates: Employment January 2025 to December 2025 for DCMS Sectors. ↩
+Department for the Economy (NI) (2021). 10x Economy - an economic vision for a decade of innovation ↩
+Department for the Economy (NI) (2025). Skills Barometer 2023-2033 ↩
+Unless stated, data is from DCMS (2026). Economic Estimates: Employment January 2025 to December 2025 for DCMS Sectors ↩
+DCMS (2026). DCMS Sectors Economic Estimates: Labour Force Survey, July to September, 2016-2025 ↩
+Table D2 attempts to capture these nuances, but for a fuller picture please refer to the individual LSIPs (see 2026 Local Skills Improvement Plans). ↩
+DCMS (2026). Ad hoc Publication: Economic Estimates for Employment: 2022 to 2024 pooled data for the creative industries ↩
+Evidence on Devolved Nations has not been included due to limitations in the information available for 4-digit SOC codes. A Wales National Skills Audit is however currently underway. Some evidence on Scotland is available from Sectoral Skills Assessment 2025 and Sectoral Skills Assessment 2026 on the 2-digit SOC code occupations expecting the highest increase in mid and long term. Some economy-wide evidence on Northern Ireland is available in the Northern Ireland Skills Barometer. ↩
+Evidence from 2026 Local Skills Improvement Plans. Where occupational priorities are not identified at the 4-digit SOC code level, these have not been included in the table. ↩
+Department for Business & Trade (2026). Industrial Strategy Sector Definitions List ↩
+Skills England (2026). Sector Skills Needs Assessments. Creative Industries. ↩
+This is ideal given that Video Games is one of the Creative Industries frontier sectors. ↩
+For the purpose of our analysis, data for Music and for Performing and visual arts have been aggregated. ↩
+The Skills Audits collects data on the overall “Film, TV, radio and photography” sub-sector. This is wider than the frontier sector “Film and TV” activities, and also includes radio and photographic activities. ↩
+The Creative Employer Skills Survey, which has been conducted as part of the Creative Industries Skills Audits, collects data at 6-digit SOC code on hard-to-fill vacancies, skills gaps, occupations where staff numbers are expected to increase in the next 3-5 years and where upskilling needs are expected. The data shows e.g. the number of businesses reporting a hard-to-fill vacancy in a particular 6-digit code as a percentage of businesses with hard-to-fill vacancies. 4-digit SOC code data have been computed by aggregating stats at 6-digit level within the same 4-digit code. However, if a business has 2 or more hard-to-fill vacancies for occupations at different 6-digit codes, but within the same 4-digit code, this could lead to double counting, and therefore to overestimate the real extent of the skills issue. ↩

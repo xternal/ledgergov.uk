@@ -1,0 +1,61 @@
+# Draft from automatic intake. Not published.
+# Editors: check the quote against the source, fill the card, move it to
+# content/promises/ (see content/README.md), or delete it.
+
+# The quote is source_span of sources/govuk-children-better-protected-under-tough-new-sex-offence-laws-t.txt beside this file
+# (JavaScript string offsets). pnpm validate re-checks it character for character.
+
+draft: llm_intake
+intake_date: "2026-12-07"
+source:
+  id: govuk-children-better-protected-under-tough-new-sex-offence-laws-t
+  kind: govuk_press_release
+  url: https://www.gov.uk/government/news/children-better-protected-under-tough-new-sex-offence-laws-to-target-vile-predators
+  title: >-
+    Children better protected under tough new sex offence laws to target vile predators
+  date: "2026-12-07"
+  venue_label: Press release (Ministry of Justice)
+quote: >-
+  The new offences created by the Crime and Policing Act 2026 will come into force on 15 March 2027.
+source_span: [3386, 3484]
+speaker:
+  name: HM Government
+  role: Ministry of Justice
+  party: null
+  member_id: null
+  actor_id: hm-government
+  check: segment # the source's own data (or the uploader) says this person spoke these words
+# Unverified suggestions from the language model. Editors confirm each one at the source.
+suggested:
+  policy_area: public_order
+  who: adult offenders aged 18 and over who target children under 16
+  how_much: null
+  when: 15 March 2027
+  funded_by: null
+  deadline: "2027-03-15"
+why: >-
+  New offences removing the need to prove lack of consent for penetrative sexual activity by adults
+  with children under 16, with a maximum of life imprisonment, will take effect on 15 March 2027.
+# The same speaker's other commitments in this source, folded into this draft so one source
+# gives one draft. Each quote is exactly its source_span too. Decide each one: a card of its own,
+# part of another card, or dropped.
+also:
+  - quote: >-
+      The Home Office will legislate to mandate data standards for policing through the Police
+      Reform Bill, including the collection of ethnicity data, and is commissioning research on the
+      drivers of group-based child sexual exploitation.
+    source_span: [4239, 4471]
+    suggested:
+      policy_area: public_order
+      who: police forces
+      how_much: null
+      when: null
+      funded_by: null
+      deadline: null
+    why: >-
+      The Home Office will use the Police Reform Bill to make data standards for policing mandatory,
+      including collection of ethnicity data, delivering a Casey audit recommendation.
+    confidence: 0.5
+confidence: 0.85
+model: claude-opus-5-5
+status: to_review

@@ -1,0 +1,78 @@
+# Draft from automatic intake. Not published.
+# Editors: check the quote against the source, fill the card, move it to
+# content/promises/ (see content/README.md), or delete it.
+
+# The quote is source_span of sources/wms-hcws540.txt beside this file
+# (JavaScript string offsets). pnpm validate re-checks it character for character.
+
+draft: llm_intake
+intake_date: "2026-12-07"
+source:
+  id: wms-hcws540
+  kind: hansard_wms
+  url: https://questions-statements.parliament.uk/written-statements/detail/2026-12-07/HCWS540
+  title: Reindustrialisation Delivery
+  date: "2026-12-07"
+  venue_label: Written ministerial statement
+quote: >-
+  Over 40,000 opportunities in Defence for young people every year by the end of 2030, including
+  apprenticeships, work experience and placements, employment opportunities and graduate and
+  undergraduate pathways.
+source_span: [4633, 4842]
+speaker:
+  name: Jonathan Reynolds
+  role: >-
+    Secretary of State for Business, Innovation, Science and Trade and President of the Board of
+    Trade
+  party: Labour
+  member_id: 4119
+  actor_id: labour
+  check: segment # the source's own data (or the uploader) says this person spoke these words
+# Unverified suggestions from the language model. Editors confirm each one at the source.
+suggested:
+  policy_area: education
+  who: young people
+  how_much: null
+  when: every year by the end of 2030
+  funded_by: null
+  deadline: "2030-12-31"
+why: >-
+  The Defence Jobs Plan sets a target of over 40,000 opportunities a year for young people in
+  defence by the end of 2030.
+# The same speaker's other commitments in this source, folded into this draft so one source
+# gives one draft. Each quote is exactly its source_span too. Decide each one: a card of its own,
+# part of another card, or dropped.
+also:
+  - quote: >-
+      45,000 apprenticeships a year for people under 25 by 2030, and 50,000 work experience
+      placements each year in the Advanced Manufacturing sector.
+    source_span: [4143, 4287]
+    suggested:
+      policy_area: education
+      who: people under 25; Advanced Manufacturing sector
+      how_much: null
+      when: by 2030
+      funded_by: null
+      deadline: "2030-12-31"
+    why: >-
+      The Advanced Manufacturing Jobs Plan targets 45,000 apprenticeships a year for under-25s by
+      2030 and 50,000 work experience placements a year.
+    confidence: 0.55
+  - quote: >-
+      The Government will invest £15 million over three years in a new Carbon Fibre Development
+      Facility in Cheshire.
+    source_span: [7344, 7455]
+    suggested:
+      policy_area: economic_affairs
+      who: Carbon fibre and advanced manufacturing, defence and aerospace sectors
+      how_much: £15 million over three years
+      when: over three years
+      funded_by: null
+      deadline: null
+    why: >-
+      The Government commits to investing £15 million over three years in a new Carbon Fibre
+      Development Facility in Cheshire.
+    confidence: 0.75
+confidence: 0.6
+model: claude-opus-5-5
+status: to_review
