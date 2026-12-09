@@ -1,0 +1,83 @@
+# Draft from automatic intake. Not published.
+# Editors: check the quote against the source, fill the card, move it to
+# content/promises/ (see content/README.md), or delete it.
+
+# The quote is source_span of sources/govuk-government-and-ofsted-turn-page-to-new-era-of-school-account.txt beside this file
+# (JavaScript string offsets). pnpm validate re-checks it character for character.
+
+draft: llm_intake
+intake_date: "2026-12-08"
+source:
+  id: govuk-government-and-ofsted-turn-page-to-new-era-of-school-account
+  kind: govuk_press_release
+  url: https://www.gov.uk/government/news/government-and-ofsted-turn-page-to-new-era-of-school-accountability-and-improvement
+  title: >-
+    Government and Ofsted turn page to new era of school accountability and improvement
+  date: "2026-12-08"
+  venue_label: Press release (Department for Education)
+quote: >-
+  The Department is also launching its new headteacher incentive payment pilot to attract the best
+  heads to the schools in the most challenging contexts, worth £15,000, it will be trialled in the
+  areas supported by Mission Coastal and Mission North East.
+source_span: [4095, 4347]
+speaker:
+  name: HM Government
+  role: Department for Education
+  party: null
+  member_id: null
+  actor_id: hm-government
+  check: segment # the source's own data (or the uploader) says this person spoke these words
+# Unverified suggestions from the language model. Editors confirm each one at the source.
+suggested:
+  policy_area: education
+  who: >-
+    Headteachers in schools in the most challenging contexts in Mission Coastal and Mission North
+    East areas
+  how_much: £15,000
+  when: null
+  funded_by: null
+  deadline: null
+why: >-
+  A pilot paying £15,000 incentive payments to headteachers who take on schools in the most
+  challenging contexts will run in the Mission Coastal and Mission North East areas.
+# The same speaker's other commitments in this source, folded into this draft so one source
+# gives one draft. Each quote is exactly its source_span too. Decide each one: a card of its own,
+# part of another card, or dropped.
+also:
+  - quote: >-
+      To rebuild trust and confidence following the tragic death of Ruth Perry and continued
+      concerns about the pressure of Ofsted inspections on school staff, inspections will no longer
+      take place during national reference tests or in the week ahead of Christmas given the
+      pressure during these periods; report cards will set out an indicative timeline for the next
+      inspection; and deferral requests in exceptional circumstances like headteacher absence will
+      be handled more consistently and fairly.
+    source_span: [871, 1365]
+    suggested:
+      policy_area: education
+      who: Schools and school staff in England subject to Ofsted inspection
+      how_much: null
+      when: null
+      funded_by: null
+      deadline: null
+    why: >-
+      Ofsted school inspections will stop being held during national reference tests and in the week
+      before Christmas, and report cards will give an indicative timeline for the next inspection.
+    confidence: 0.7
+  - quote: >-
+      School leaders will also get a new online dashboard to see how their school is doing compared
+      with others facing similar challenges.
+    source_span: [10478, 10610]
+    suggested:
+      policy_area: education
+      who: School leaders and trusts
+      how_much: null
+      when: null
+      funded_by: null
+      deadline: null
+    why: >-
+      The government will provide school leaders with a new online dashboard comparing their
+      school's performance with similar schools.
+    confidence: 0.5
+confidence: 0.55
+model: claude-opus-5-5
+status: to_review

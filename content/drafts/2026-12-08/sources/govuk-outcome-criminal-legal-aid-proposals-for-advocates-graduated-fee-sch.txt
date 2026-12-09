@@ -1,0 +1,287 @@
+Criminal legal aid: Proposals for Advocates’ Graduated Fee Scheme reform, consultation response
+Foreword
+This government is determined to tackle the crisis it inherited in our criminal courts and deliver the fast, fair justice victims deserve.
+Getting there is a considerable challenge. When we came into office, there was a record and rising backlog of cases waiting to be heard. It stood at around 40,000 in 2019 but today it has more than doubled to almost 81,000. This leaves many victims and defendants waiting months, sometimes years, for their cases to be heard. Behind every delay is a life put on hold by a justice system struggling to keep pace with demand.
+That is why we have set out our response to Lord Leveson’s Independent Review of the Criminal Courts and are now working to get the Courts and Tribunals Bill through Parliament as quickly as possible. Our package of reforms is designed to cut waiting times and put the criminal courts on a more sustainable footing for the future.
+But the system is only as strong as the people who work inside it – so alongside reform, it is crucial that we also invest in the skilled professionals who keep the wheels of justice turning every day. That includes the independent Criminal Bar.
+Defence practitioners play a vital role in upholding the rule of law, making sure everyone receives fair treatment in the justice system. Their expertise, professionalism and commitment are fundamental to the administration of justice, and this government recognises the contribution they make, often in challenging circumstances.
+Maintaining a strong and sustainable criminal defence profession is therefore essential to the long-term health of our justice system. That is why we have invested £116 million in additional annual funding in criminal legal aid solicitors and announced up to £34 million in additional annual funding for criminal advocates. We implemented £3.5 million of the criminal advocate funding in July this year and launched a consultation on how the rest should be spent to best effect.
+This document sets out our response to that consultation. As on court reform, we have listened to the sector. So, while the package is largely unchanged, there is one significant difference. We will now include daily attendance fees in the 6% general uplift to Advocates’ Graduated Fee Scheme (AGFS) fees, in place of the proposed increase to guilty plea basic fees. It is my hope that the decisions set out in this response will be welcomed by the profession and demonstrate our commitment to supporting advocates.
+There is, of course, much more to be done. Tackling the challenges facing our criminal courts will require sustained effort and close co-operation between the government, the judiciary, prosecutors and the defence profession. We have also agreed, in responding to Lord Leveson’s review, that there is merit in the idea of reviewing legal aid fees on a more regular basis, and will consider this further. By combining meaningful reform with investment in the people who make the system work, we can build stronger courts, reduce delays, and restore confidence in the justice system.
+Sarah Sackman KC MP
+Minister of State for Courts and Legal Services
+Executive summary
+The consultation paper ‘Criminal Legal Aid: Proposals for Advocates’ Graduated Fee Scheme Reform’ was published on 15 July 2026. It invited written responses on proposed increases to the criminal legal aid Advocates’ Graduated Fee Scheme (AGFS). This scheme remunerates criminal legal aid advocates for their work carried out in the Crown Court. We sought views through the consultation from anyone with an interest in criminal legal aid in England and Wales, including, but not limited to, members of the criminal defence profession and their representative bodies, defendants, academics, and others involved in the criminal justice system.
+The consultation period closed on 2 September 2026. We received a total of 10 responses. This report summarises the responses and sets out the policy decisions the government has taken following the consultation.
+Summary of the government’s proposals
+Following careful consideration of all consultation responses and wider evidence provided by stakeholders, the government will take forward the following measures:
+6% general uplift to AGFS fees – including Daily Attendance Fees (DAFs). This marks a change from the package proposed in the consultation.
+Uplifting basic fees for particular offences.
+Uplifting advocate fees for appeals.
+Uplifting the Plea and Trial Preparation Hearing (PTPH) fee.
+Uplifting the committal for sentence hearing fee.
+Uplifting fees for sentencing hearings – and, in a change from the package proposed in the consultation, allowing for advocates to make a claim to the Legal Aid Agency (LAA) for additional remuneration if they think the fixed fee is inappropriate given the particulars of the case.
+Uplifting fees for selected pre-trial and ancillary hearings.
+Advice for young people: widening the criteria for bands 1.1 and 1.2, to include cases where the victim or defendant is aged 17 years.
+The government will not be taking forward the following measure:
+Increasing the guilty plea to trial ratio from 50:100 to 65:100.
+More details on each of these proposals, as well as the full government response, can be found in the respective sections of this response document.
+An updated impact assessment and equalities statement have been published online alongside this consultation response paper.
+Immediate next steps
+The government intends to amend the Criminal Legal Aid (Remuneration) Regulations 2013 to reflect the decisions made on fee changes. The fee uplifts will commence on specified dates that will be aligned with the necessary digital and operational changes required. Fee increases will be applied to all new cases that start after the specified commencement dates. We anticipate laying regulations and bringing these changes into force within a few months of the publication of this consultation response.
+Introduction
+The consultation paper ‘Criminal Legal Aid: Proposals for Advocates’ Graduated Fee Scheme Reform’ was published on 15 July 2026. It invited written responses on proposed increases to the criminal legal aid Advocates’ Graduated Fee Scheme (AGFS). This scheme remunerates criminal legal aid advocates for their work carried out in the Crown Court. We sought views through the consultation from anyone with an interest in criminal legal aid in England and Wales, including, but not limited to, members of the criminal defence profession and their representative bodies, defendants, academics, and others involved in the criminal justice system.
+The consultation period closed on 2 September 2026, following a one-week extension. We received a total of 10 responses. Stakeholders who responded to the consultation included the Bar Council, the Criminal Bar Association (CBA), the Chartered Institute of Legal Executives (CILEX), and the Legal Aid Practitioners Group (LAPG). Of those who responded, seven were on behalf of an organisation and three were individuals.
+To support the consultation, we discussed the proposals at a meeting of the Criminal Legal Aid Advisory Board (CLAAB) on 29 July. The feedback received in this meeting has been taken into consideration within the government’s response.
+This has been an open and collaborative consultation. The Ministry of Justice (MoJ) is grateful to the CLAAB for their engagement and to the wide range of stakeholders who took the time to respond to the consultation or otherwise contribute to the consultation process.
+This report summarises the responses and our reflections. The report also sets out our policy decisions and the measures we are taking forward following consultation.
+Background
+In December 2025, the MoJ announced additional investment for criminal legal aid advocates, providing up to £34 million (including VAT) more a year once fully implemented and in steady state. [footnote 1]
+The proposals in the consultation paper were based on the recommendations of independent experts, and extensive engagement and collaboration with defence advocates.
+The first part of Lord Leveson’s Independent Review of the Criminal Courts (IRCC), published on 9 July 2025, proposed targeted adjustments to the AGFS to better reflect the work advocates undertake at key stages of a case, to promote earlier preparation and engagement, and encourage more timely resolution where appropriate.[footnote 2]
+The second part of the IRCC, published on 4 February 2026, made further recommendations on court efficiency. The proposals in the consultation aligned with themes across both parts of the IRCC.[footnote 3]
+The government published its full response[footnote 4] to the IRCC on 12 October 2026. This confirmed the government position on a number of legal aid measures, including some which form part of this £34m AGFS package such as expanded eligibility for wasted preparation fees, as well as on wider court reform measures.
+The investment proposals also built on the recommendations made by the Criminal Legal Aid Independent Review (CLAIR), chaired by Lord Bellamy KC,[footnote 5] and the then government’s interim and full responses.[footnote 6] In response to CLAIR, the MoJ increased all AGFS fees by 15% and subsequently provided further funding for section 28 cases[footnote 7] (those involving the pre-recording of cross-examination and giving of evidence) and special and wasted preparation. We established the Criminal Legal Aid Advisory Board (CLAAB) in October 2022 to support a more joined-up approach to criminal legal aid within the criminal justice system.
+Under the supervision of the CLAAB, an “AGFS sub-group” made up of representative body nominees[footnote 8] and MoJ officials progressed CLAIR’s recommendations on Crown Court advocacy. This included reviewing AGFS brief, hearing, and ancillary fees to assess whether they accurately reflect advocates’ preparatory work, as well as examining arrangements for special and wasted preparation claims and interim payments. In December 2024, the CLAAB’s first report recommended further investment to support the sustainability of criminal legal aid, including targeted funding for Rape and Serious Sexual Offences (RASSO) cases to better reflect their complexity and sensitivity.[footnote 9] The consultation proposals built on these recommendations and ongoing engagement with the CLAAB.
+A small proportion of the funding has been committed to resolving a shortfall in spending dating back to the 2022 funding settlement with the Bar. To address this, in July 2026 we implemented a package of expedited measures, detailed in the Statutory Instrument ‘The Criminal Legal Aid (Remuneration) (Amendment) (No. 2) Regulations 2026’[footnote 10]. These measures included extending eligibility for wasted preparation fees by reducing the minimum trial length threshold from five days to two days; expanding eligibility for the additional preparation fee so that it is available in cases that conclude by way of guilty plea, in addition to trials and cracked trials; and increasing the additional preparation fee from £62 to £81[footnote 11] (£74.40 to £97.20 inclusive of VAT) per case.
+The consultation also included a summary of the MoJ’s work to date considering potential reforms to the remuneration of Very High Cost Cases (VHCCs), and asked some high-level questions. While this document includes a summary of responses received, any reform to the remuneration of VHCCs will be subject to a fuller, more detailed consultation.
+Consulting on additional investment
+The consultation paper ‘Criminal Legal Aid: Proposals for Advocates’ Graduated Fee Scheme Reform’ summarised how we propose to invest the additional funding announced in December 2025. The proposals would distribute the additional funding across the AGFS, through a general uplift to AGFS fees, as well as targeted investment measures.
+The proposed measures were designed to deliver on crucial objectives for criminal legal aid and the wider justice system. They would support the sustainability of the criminal advocate sector, support the government’s wider reform objectives for the criminal courts, recognising the changing nature of criminal advocacy, and help ensure that fees more accurately represent the complexity, skill, and preparation required in criminal proceedings.
+Given the evidence that determined the level of investment and that underpinned the package of measures on which we consulted, we consider the broad shape of the investment package to remain the best way to meet our objectives – namely, to support the sustainability, resilience, and efficiency of the legal aid market. However, we have also considered feedback from respondents and will be making some amendments to the final proposals in light of this. We believe these amendments will better remunerate all advocates and support sector sustainability, particularly helping with retention.
+Approach to analysis
+The consultation asked a total of seven questions. Of these, two questions asked specifically about proposals for changes to the AGFS, whilst two related to equality impacts. The consultation also included three high level questions about future reforms to the remuneration of VHCCs.
+Both questions about the proposals asked respondents to indicate their view by stating ‘yes/no/maybe/do not know’, as well as providing free text for respondents to state their reasons why. When deciding how to take forward the policy proposals, we considered all parts of the responses, to provide insight into views on the proposal.
+The questions regarding the equality impacts were open-ended questions inviting views from respondents.
+Both quantitative (numerical data from closed ‘yes/no/maybe/do not know’ questions) and qualitative (insights from free text questions) have been used in analysing the responses to the consultation. Long-form stakeholder responses have also been considered in detail.
+Some statistics on the number of respondents answering a question will not necessarily add up to the total number of responses. This is because some respondents did not engage with all questions posed in the consultation.
+Some responses were not directly relevant to the question asked, or raised issues outside of the scope of this consultation. These responses have been noted and will help to inform the evidence base for future policy development in these areas.
+Responses to the consultation questions
+General uplift to AGFS fees
+The consultation proposed a 6% general uplift to AGFS fees, excluding DAFs.
+Question 1) Do you agree with the proposal to increase AGFS fees by 6%, excluding Daily Attendance Fees? Please state yes/no/maybe/do not know and provide reasons.
+Question 2) What do you consider to be the equalities impacts on individuals with particular protected characteristics of the proposal to increase AGFS fees by 6%, excluding Daily Attendance Fees? Are there any mitigations the government should consider? Please include which groups/individuals and explain your reasons. We would welcome examples, case studies, research or other types of evidence that support your views.
+A total of 10 responses to the consultation paper were submitted to question one.
+Of the 10 responses to this question, two were supportive of the 6% general uplift to AGFS fees as a means of supporting the criminal justice sector, and expressed that this uplift would appropriately remunerate advocates. Those who were in agreement with the proposals did, however, express some caveats to their answers, including concerns about monitoring the impact of excluding DAFs. The Law Society agreed with the majority of the proposals in the consultation paper, though expressed concerns that the remuneration for sentencing hearings should be higher to reflect the work required, and called for an independent fee review body to be established.
+Of the seven responses that did not agree with the proposal, the respondents were unanimous in expressing that the proposed remuneration would not bridge the impact of inflation on advocates’ pay. Six out of these seven also suggested the DAFs should be included in the uplift to reflect the impact of inflation on those fees. The CBA argued that DAFs “represent a significant proportion of remuneration in any contested case and even more so in longer and more complex cases”. The Bar Council also supported the inclusion of DAFs, given how “serious cases have increased in length due to additional evidence relied upon by the prosecution, including digital and forensic evidence”.
+Some respondents who opposed the proposals also suggested that uplifts should be applied to both new instructions and existing Crown Court cases.
+Some responses also raised equalities concerns regarding the impact that excluding DAFs (and increasing guilty plea fees) would have on women barristers, who they say undertake a larger proportion of rape and serious sexual offences trials. The Bar Council highlighted that across all offences, there is an average 33% incidence of guilty pleas which is more than double the recorded incidence of guilty pleas for Sexual Offences (Adult) cases, which stands at 14%. For this reason, women barristers who predominantly do RASSO trials would not benefit from a guilty plea fee increase and would be adversely affected by the exclusion of DAFs.
+The CBA noted that factors that apply to all barristers, such as the impact of inflation, “fall disproportionately on women, the socially disadvantaged, and BAME practitioners”.
+Government response
+The government acknowledges the strength of representations against the exclusion of DAFs from the proposed 6% general increase. In particular, we note the points made by consultation respondents that excluding DAFs could unfairly impact barristers working on RASSO trials, which could be to the particular detriment of female barristers. This could risk the smooth progression of RASSO cases through the courts. Taking account of the views expressed by respondents to the consultation, the government has decided to take forward the proposal to increase AGFS fees by 6%, including DAFs.
+This will mean that all advocates will receive a pay increase, regardless of the particular mix of cases they undertake, and that offences which tend to go to trial benefit more fully from the general uplift. It will also mean that trial advocacy benefits from increased pay. When combined with the targeted measures outlined below (and the measures in the July SI), this package represents an over 11% increase on 2024‑25 AGFS spend. Following the 15% increase implemented in 2022, we think this will support the workforce now and into the future: reinforcing the overall attractiveness of criminal defence work, and helping to maintain breadth within the criminal defence profession.
+This uplift will apply to all AGFS fees prescribed in Schedule 1 of the Remuneration Regulations. This includes uplifts to hourly rates, preparatory fees, trial advocacy, post‑trial hearings, sentencing hearings, and DAFs, recognising the full lifecycle of a criminal case.
+Targeted uplifts
+The consultation proposed the following targeted measures:
+Amending the guilty plea to trial ratio from 50:100 to 65:100.
+Uplifting basic fees for particular offences.
+Uplifting advocate fees for appeals.
+Uplifting the PTPH fee.
+Increasing the committal for sentence hearing fee.
+Uplifting fees for sentencing hearings.
+Uplifting fees for selected pre-trial and ancillary hearings.
+Advice for young people: widening the criteria for bands 1.1 and 1.2, to include cases where the victim or defendant is aged 17 years.
+These measures are intended to improve the alignment between fees and the volume of work required; support the sustainability of criminal advocacy; and contribute to the more effective progression of cases through the courts. The proposals were informed by evidence gathered through the CLAAB, which identified areas where fees did not fully reflect the preparation and advocacy work undertaken.
+The proposed targeted measures are in addition to the 6% general uplift for AGFS fees (with the exception of Court of Appeal fees – see paragraph 68).
+Question 3) Do you agree with the targeted investment proposals listed in this chapter? Please state yes/no/maybe/do not know and provide reasons.
+Question 4) What do you consider to be the equalities impacts on individuals with particular protected characteristics of the targeted proposals? Are there any mitigations the government should consider? Please include which groups/individuals and explain your reasons. We would welcome examples, case studies, research or other types of evidence that support your views.
+A total of seven responses were submitted to question three. Of these, one response expressed agreement with all of the targeted uplifts and six responses expressed broad agreement, with some exceptions to the targeted uplifts.
+Some respondents did not address all of the targeted uplifts in their response, which is why, with the exception of the guilty plea to trial ratio change, the summary of consultation responses has been grouped.
+The CBA expressed that “with the exception of the proposal to increase the guilty plea to trial ratio from 50:100 to 65:100, every other proposed increase is grounded in a rational, evidence-based justification albeit still produces a below inflation increase”. The CBA’s response here encapsulates the general theme of consultation responses to this question.
+Not all respondents provided answers to question four. Those that did generally referred back to their answer to question two.
+Amending the guilty plea to trial ratio from 50:100 to 65:100.
+The proposal to amend the guilty plea to trial fee ratio from 50:100 to 65:100 would mean that, for all offence categories, the basic fee payable for a guilty plea would increase from 50% to 65% of the equivalent trial fee. This is in addition to the 6% general uplift.
+While guilty plea cases conclude without a trial, they can involve significant work at the outset, much of which takes place before the decision to plead guilty is reached. This proposed change was intended to reflect the substantial preparatory work undertaken by advocates ahead of guilty pleas and recognises the role that early, well‑advised resolution plays.
+Of the seven responses to this question, all of which were broadly in support of the targeted measures as a whole, four disagreed with this proposed amendment to the guilty plea to trial ratio from 50:100 to 65:100, including the CBA and Bar Council.
+These four respondents raised concerns that by increasing the fee on a guilty plea, this may perpetuate an incorrect perception that early guilty pleas can be incentivised by advocates and the fees they receive, which would be incompatible with the Bar’s professional code of conduct. The CBA added that “in the majority of cases, the bulk of the evidence has not been served in time for the PTPH, and so the degree to which “substantial preparatory work” has been undertaken by that stage is extremely variable”. The Bar Council similarly state that there is “not sufficient evidence” to show that the ratio change would reflect the preparatory work undertaken by advocates ahead of guilty pleas.
+While the LAPG were supportive of the proposed increase, noting it was intended to support early case preparation, they also cited difficulties around changes in advocate as a concern. They noted that early preparatory work “undertaken prior to a returned brief goes unremunerated for the original advocate”. They suggested that without addressing this alongside the ratio adjustment, “the proposal will not achieve its goal of better reflecting and remunerating advocates for preparatory work”.
+Other proposed targeted measures
+As not all respondents addressed each targeted measure in their responses, the remaining measures have been grouped together for this summary section.
+Of the seven responses to Q3, all seven were broadly supportive of the targeted uplifts, excluding the guilty plea to trial ratio.
+On uplifting basic fees for particular offences, two respondents suggested that the uplifts were too low, with one respondent listing Adult Sexual Offences, Offences against the public interest, Burglary & Robbery, Exploitation / Human Trafficking Offences and Public Order Offences as examples.
+In regard to uplifting advocate fees for appeals heard at the Crown Court, two respondents said that the proposed fee uplift in addition to the general 6% uplift, was insufficient. LAPG highlighted that “appeal against conviction or sentence in the Crown Court is effectively a full re-hearing, often lasting one to two days and requiring a new advocate to master the evidence from scratch” which they say means that the “preparation time and workload is comparable to a full trial”. It is for this reason that the respondent suggests appeals should be remunerated as a Crown Court trial fee to ensure sustainable remuneration for practitioners.
+Overall, all respondents were supportive of uplifts to the PTPH fee.
+A majority of respondents were also supportive of the proposed uplift to the committal for sentence hearing fee. LAPG however suggested that committal for sentence hearings involving a Newton hearing should be remunerated by way of a guilty plea fee for the relevant offence category.
+Respondents were broadly supportive of the proposed uplift to sentencing hearings. The CBA, while supportive of the uplift, suggested that where a sentencing hearing is either listed for, or lasts longer than two hours, “it should be remunerated by way of a daily attendance fee”. One respondent expressed particular support for the recognition that “judges routinely direct the preparation of sentencing notes often requiring significant preparation time because these written notes are important pieces of work that are likely to be scrutinised by the Court of Appeal in the event of an appeal against sentence by either party”. They did however express a concern that the uplift would only apply to sentencing hearings following an effective trial.
+All respondents were supportive of the proposed increases to fees for selected pre-trial and ancillary hearings. However, CILEX said that the following hearing types are too low, even with the proposed amendments: proceedings related to a breach of a Crown Court Order; adjourned appeals; committals for sentence; breach hearings; and noting briefs.
+All respondents expressed support for widening the criteria for bands 1.1 and 1.2, to include cases where the victim or defendant is aged 17 years.
+Government response
+Having considered the responses received to the consultation, the government has decided to take forward the following targeted proposals:
+Uplifting basic fees for particular offences.
+Uplifting advocate fees for appeals.
+Uplifting the Plea and Trial Preparation Hearing fee.
+Increasing committal for sentence hearing fee.
+Uplifting fees for sentencing hearings. We will also allow for advocates to make a claim to the LAA if they think the fixed fee is inappropriate given the particulars of the case (similar to what already exists for committals for sentence and appeals hearings).
+Uplifting fees for selected pre-trial and ancillary hearings.
+Advice for young people: widening the criteria for bands 1.1 and 1.2, to include cases where the victim or defendant is aged 17 years.
+The government will not be taking forward the following proposal:
+Increasing the guilty plea to trial basic fee ratio from 50:100 to 65:100.
+Not being taken forward: increasing the guilty plea to trial basic fee ratio
+Following consideration of the consultation responses, the government will not increase the guilty plea to trial basic fee ratio from 50:100 to 65:100. The government recognises and has taken into account the Bar Council’s argument that there is “not sufficient evidence” to show that the ratio change would reflect the preparatory work undertaken by advocates ahead of a guilty plea.
+Uplifting basic fees for particular offences
+The government will uplift the basic fee for select offence bands, as per Table 1 below.
+The evidence gathered through collaboration with the Bar indicated that fees in certain offence classes were less reflective of the volume of work typically required to prepare the case, relative to other offence classes.
+These targeted uplifts to select offence bands will help ensure the fees better reflect the work undertaken and attract more advocates to cases of these types, potentially alleviating advocate supply issues (notably in RASSO matters). Moreover, uplifting RASSO fees also aligns with the government’s mission to reduce serious harm and halve Violence Against Women and Girls in a decade.
+Table 1: Increase in basic (“brief”) fees
+Offence Bands
+Offence Description
+Targeted percentage uplift
+(on top of the general 6% uplift)
+1.3
+All other cases of murder
+9%
+1.4
+All other cases of manslaughter
+9%
+Offence Band 3
+(3.1, 3.2, 3.3, 3.4, 3.5)
+Serious Violence
+7%
+Offence Band 4
+(4.1, 4.2, 4.3)
+Sexual Offences (children) – defendant or victim a child at the time of offence
+8%
+Offence Band 5
+(5.1, 5.2, 5.3)
+Sexual Offences (adult)
+7%
+Offence Band 8
+(8.1)
+Offences Against the Public Interest
+8%
+Offence Band 10 (10.1)
+Driving Offences
+5%
+Offence Band 11 (11.1, 11.2)
+Burglary & Robbery
+6%
+Offence Band 12 (12.1, 12.2, 12.3)
+Firearms Offences
+5%
+Offence Band 13 (13.1)
+Other offences against the person
+8%
+Offence Band 14 (14.1)
+Exploitation / human trafficking offences
+8%
+Offence Band 15 (15.1, 15.2, 15.3)
+Public Order Offences
+5%
+Uplifting advocate fees for appeals
+The government will uplift advocates fees for appeals as follows:
+for appeals from the magistrates’ courts, by 10% in addition to the 6% general uplift for the AGFS.
+for appeals in the Court of Appeal (CoA), by 10%.
+Whilst the consultation paper implied that both appeals from the magistrates’ court and appeals in the CoA would receive a 6% and 10% uplift, this was not the intention and the additional 6% was meant to apply only to appeals from the magistrates’ court. As such the uplift for fees for appeals in the CoA will only be 10% and this mirrors and is consistent with a 10% uplift recently delivered for solicitor fees.
+On appeals from the magistrates’ court, the government acknowledges the argument that remuneration should be even higher. However, the government does not agree that the workload is equivalent to a full trial. A route already exists for advocates to claim reasonable remuneration for additional work where, taking into account all of the relevant circumstances, it appears that the fixed fee would be inappropriate. Going further than the proposed uplift would also mean other uplifts put forward in the consultation would have to be reduced. It is for these reasons that the uplift for appeals from the magistrates’ court will remain at 6% plus 10%.
+The government hopes that this targeted uplift will better reflect the work involved in the appeals process. These fees play a critical role in ensuring that defendants have access to high-quality representation when seeking to challenge decisions made at first instance or on indictment.
+This change will help strengthen remuneration for appeals work, helping to make these cases more attractive for advocates to take on. Increases to fees for appeals to the Crown Court could also foster wider sector sustainability, as this work often constitutes an important part of a junior’s caseload.
+Uplifting the plea and trial preparation hearing fee
+The government will uplift advocate PTPH fees by 25%.
+The PTPH is a critical stage of Crown Court proceedings, requiring advocates to prepare thoroughly, including reviewing evidence, advising clients on plea, identifying issues in dispute and supporting effective case management. The evidence gathered by the CLAAB AGFS sub-group indicated that the existing fee does not adequately reflect the volume and complexity of work undertaken in advance of these hearings.
+This proposal also responded directly to a recommendation from the IRCC, which recommended “adjust[ing] fees to recognise the work advocates do in order to prepare for the Plea and Trial Preparation Hearing”.
+The uplift will therefore better align remuneration with the work undertaken by advocates at this key stage of proceedings, while supporting the government’s wider objective of supporting early engagement, effective case progression and a more efficient criminal justice system.
+Increasing the committal for sentence hearing fee
+The government will uplift advocate fees for committal for sentence hearings by 25%.
+The government recognises that committal for sentence hearings require advocates to consider the procedural history of a case, analyse sentencing issues and prepare submissions for the court. The increased uplift therefore will provide a more accurate reflection of the work involved in these hearings.
+Committals for sentence are also a significant source of income for junior advocates and those with fewer years of call, and improving remuneration will help support the long-term sustainability of the criminal Bar.
+The government has considered the LAPG proposal that committals for sentence involving a Newton hearing should attract an AGFS guilty plea basic fee, but is not persuaded of the need to make this change. There already exists a mechanism for the LAA to pay reasonable additional costs where the prescribed fixed hearing fee is “inappropriate” given the degree of work undertaken by the advocate, and we believe the number of such cases to be extremely low.
+Uplifting fees for trial sentencing hearings
+The government will uplift advocate fees for Crown Court sentencing hearings by 25% as well as establishing an escape mechanism whereby the advocate can apply for an additional payment where they consider the fixed fee to offer inappropriate remuneration given the amount of preparation undertaken.
+Evidence from the CLAAB suggests that, while the separate sentencing hearing itself might not require more than one hour’s advocacy, the volume of preparation required has increased significantly. Respondents noted that significant preparation time is spent on drafting sentencing notes as these are ‘likely to be scrutinised in a Court of Appeal in the event of an appeal by either party’.
+This substantial increase recognises the increasing levels of preparation now demanded of defence advocates by the court, and aims to promote the supply of advocates willing to undertake sentencing work.
+Improved remuneration will enable advocates to dedicate the necessary time to prepare sentencing submissions, enhancing the quality and timeliness of sentencing hearings, while also supporting the efficient conclusion of cases in the Crown Court.
+We can also confirm that this uplift will apply to all hearings that currently attract the sentencing hearing fee (that is, sentencing hearings that do not take place on the same day as the final day of trial or the hearing at which the defendant enters a guilty plea) – not just sentencing hearings following trials.
+The government agrees with the CBA that the fixed fee may, under certain circumstances, not offer remuneration commensurate with the workload undertaken by the advocate. However, we have not been able to establish a clear link between the length of the sentencing hearing and the amount of time committed to preparation and advocacy. We do not think that the CBA’s proposal to pay a DAF in hearings lasting (or listed) for more than two hours would effectively target the right cases (for example, in a case where the advocate is undertaking sentencing work without having been the trial advocate, the preparatory workload may be unusually high while the hearing itself is only of short length).
+Instead, we will implement an ‘escape’ mechanism allowing the advocate to claim additional sums where they can demonstrate to an assessor that the workload has exceeded a level for which the fixed fee offers appropriate recompense. Similar provision is already made in the regulations for advocates to make a claim where they can show that fixed fees for committals for sentence, appeals, and breach hearings are inappropriate.
+Uplifting selected pre-trial and ancillary hearings
+The government will uplift advocate fees for selected pre-trial and ancillary hearings, including legal argument (abuse of process hearings; hearings related to disclosure; hearings related to admissibility of evidence) and other ancillary hearings (ground rules hearings; hearings on withdrawal of guilty plea; further case management hearing; proceedings related to breach of Crown Court order; adjourned appeals, committals for sentence, breach hearings; second and subsequent days of an application to dismiss; and noting brief). The government will also be uplifting fees for mitigation of sentence hearings and bail applications, mentions and other applications in appeal, committals for sentence and breach hearings. Table 2 shows the percentage increases that will be implemented.
+Pre-trial and ancillary hearings play an important role in the effective management and progression of criminal cases. Evidence gathered through collaboration with the Bar demonstrated that a number of these hearings involve greater preparation and advocacy than is reflected in current remuneration arrangements. By increasing fees for these hearings, we aim to improve the alignment between fees and the work undertaken, while supporting earlier and more effective engagement by advocates, addressing evidenced gaps in the current AGFS structure.
+The government has taken the decision to include the mitigation of sentence fee, and the fee for bail applications, mentions and other applications in appeal, committals for sentence and breach hearings, as part of these targeted uplifts to better remunerate advocates. These uplifts will ensure alignment with the uplifts for sentencing hearings and adjourned appeals, committals for sentence, and breach hearings respectively.
+Table 2: Increases to pre-trial and ancillary hearings
+Ancillary hearing
+Targeted percentage uplift (on top of the general 6% uplift)
+Abuse of process
+50%
+Hearing relating to disclosure
+50%
+Admissibility of evidence
+50%
+Ground rules hearings
+50%
+Hearings on withdrawal of a guilty plea
+100%
+Further case management hearing
+25%
+Proceedings related to breach of Crown Court order
+10%
+Adjourned appeals, committals for sentence and breach hearings
+10%
+Second and subsequent days of an application to dismiss
+50%
+Noting brief
+10%
+Mitigation of sentence
+(new as compared to proposed package consulted on)
+25%
+Bail applications, mentions and other applications in appeal, committals for sentence and breach hearings
+(new as compared to proposed package consulted on)
+10%
+Advice for young people
+The government will widen the criteria for AGFS bands 1.1 and 1.2, the highest-gravity homicide bands, to include cases where the victim or defendant is aged 17 years.
+We recognise that cases involving 17-year-old victims or defendants raise issues of vulnerability, welfare and safeguarding comparable to those arising in cases involving younger children. The current position, under which 17-year-olds are treated as adults for AGFS remuneration purposes, does not adequately reflect these considerations. Extending the criteria will bring the scheme into closer alignment with the wider youth justice framework and internationally recognised definitions of childhood, while ensuring that advocates undertaking this complex and sensitive work are appropriately remunerated.
+Taken together, these targeted measures represent a balanced package of reform designed to ensure that fees more accurately reflect the work undertaken by advocates at key stages of criminal proceedings. The government considers that implementing all of the targeted measures will improve the fairness and sustainability of the AGFS, better recognise areas of particular complexity and responsibility, and support the effective operation of the criminal justice system.
+Very High Cost Cases
+The consultation asked for initial views on the way in which Very High Cost Cases (VHCCs) are currently remunerated and outlined two broad options for potential reform. The consultation also clarified that, following feedback to these initial questions, the MoJ would consult again on any proposed changes to VHCCs and that that consultation would include an impact assessment and consideration of the Public Sector Equality Duty.
+Question 5) Are there aspects of the current VHCC model that you think lead to inappropriate levels of remuneration? Please state yes/no/maybe/do not know and provide reasons.
+Question 6) Do you agree that we should change the way VHCC cases are currently remunerated? Please state yes/no/maybe/do not know and provide reasons.
+Question 7) From the descriptions provided, do you prefer adjustments to the Interim Fixed Fee Offer (IFFO) model, or a move towards more of a graduated fee structure model? Please provide reasons.
+A total of seven responses to the consultation paper were submitted to questions 5-7. In summary:
+Six respondents were in favour of changes to VHCC remuneration only if those changes meant increasing the legal aid fees for VHCCs. Only one respondent acknowledged that the current VHCC model could lead to inappropriate levels of remuneration but indicated that any changes to the scheme should follow a further ad hoc consultation on VHCCs.
+Four respondents, including the CBA and the Bar Council, opposed a move towards a graduated fee structure model for VHCCs. Only one respondent was in favour of this approach but subject to the outcome of an ad hoc consultation on VHCCs.
+Four respondents, including the CBA and the Bar Council, suggested that VHCC fees have fallen in real terms over the years. Three of these respondents, including the CBA and the Bar Council, also indicated that incremental changes to the current VHCC model might be possible. Two respondents, including the CBA, suggested that should any VHCC reforms lead to further cuts, there could be renewed disruptive action by advocates.
+Two respondents, the CBA and the Bar Council, suggested alternative ways to fund defence costs in VHCCs, rather than through legal aid.
+Government response
+The government will consider the initial views expressed by respondents in relation to potential VHCC reforms. As indicated in the consultation, should a decision be made to take forward any of these reforms, the MoJ would consult specifically on VHCCs, including an impact assessment and an equalities statement on any proposed changes.
+Financial summary
+The Impact Assessment accompanying this document provides a monetised statement of the anticipated impacts of implementing the measures provided in the chapters above. Implementing these proposals, alongside the expedited measures delivered through the July SI, will increase funding for advocate fees under the AGFS by over 11%.
+The measures the government will be taking forward, as well as the expedited measures, currently amount to a best estimate total of around £34 million per year, within a range of £31 million to £40 million per year, that reflects the uncertainty in the estimate, as changes in volumes and case mix could lead to higher or lower spend than the central estimate. The table below shows a breakdown of the expenditure in steady state. The accompanying Impact Assessment provides the full details behind these estimates.
+Table 3 – Steady state annual expenditure summary, best estimate including interactions and VAT, £m
+Summarised measures
+Estimated steady state annual costs based on 2024/25 data (£m)
+6% increase across AGFS fees, including DAFs
+18
+Increase the basic fees for particular offences
+5
+Uplift the PTPH fee by 25%
+1.9
+Increase fees for appeals from magistrates’ courts and appeals to the Court of Appeal by 10%
+0.3
+Increase committal for sentence hearing fee by 25%
+1.0
+Targeted uplifts of some pre-trial and ancillary hearings
+1.1
+Uplift fees for sentencing hearings by 25%, and ‘escape route’
+2.1
+Widen criteria for bands 1.1 and 1.2 to include cases where the victim or defendant is aged 17 years
+1.4
+Expedited measures (summer 2026 implementation)*
+3.6
+Total
+34
+Figures may not sum due to rounding
+Figures include VAT
+* Expanding the availability of wasted preparation fees and expanding and increasing the additional preparation fee was not consulted on, and came into force on 28 July 2026.
+Consultation principles
+The principles that government departments and other public bodies should adopt for engaging stakeholders when developing policy and legislation are set out in the Cabinet Office Consultation Principles 2018:
+https://assets.publishing.service.gov.uk/government/uploads/system/uploads/attachment_data/file/691383/Consultation_Principles__1_.pdf
+Deputy Prime Minister Written Statement 2 December 2025 https://questions-statements.parliament.uk/written-statements/detail/2025-12-02/HCWS1123#:~:text=In%20addition%20to%20the%20significant%20investment%20this%20Government,professionals%20do%20in%20delivering%20for%20our%20justice%20system. ↩
+IRCC Part 1 ↩
+IRCC Part 2 https://assets.publishing.service.gov.uk/media/6982095e8c1e89ed1e91bbc7/independent-review-criminal-courts-overview.pdf ↩
+Govt response to IRCC ↩
+Independent Review of Criminal Legal Aid – Report https://assets.publishing.service.gov.uk/government/uploads/system/uploads/attachment_data/file/1041117/clar-independent-review-report-2021.pdf ↩
+Government response to CLAIR https://assets.publishing.service.gov.uk/media/6387707d8fa8f5370fc9cbc2/clair-consultation-full-response.pdf ↩
+The Criminal Legal Aid (Remuneration) (Amendment) (No. 4) Regulations 2023 ↩
+Bodies represented at the ‘AGFS subgroup’ include the Bar Council, the Criminal Bar Association, the Law Society, and the London Criminal Courts Solicitors’ Association. ↩
+CLAAB Report (2024) https://assets.publishing.service.gov.uk/media/6735c97ef6920bfb5abc7ae8/Criminal_Legal_Aid_Advisory_Board_Annual_Report_2024_v3__web__3_.pdf ↩
+https://www.legislation.gov.uk/uksi/2026/744/made ↩
+These figures are before any of the proposals in this consultation, such as the 6% general uplift to AGFS fees, are taken into account. Following the 6% uplift, the additional preparation fee will be £86 excl. VAT. ↩
