@@ -1,0 +1,43 @@
+# Draft from automatic intake. Not published.
+# Editors: check the quote against the source, fill the card, move it to
+# content/promises/ (see content/README.md), or delete it.
+
+# The quote is source_span of sources/govuk-ofsted-announces-changes-to-school-inspections-to-alleviate-.txt beside this file
+# (JavaScript string offsets). pnpm validate re-checks it character for character.
+
+draft: llm_intake
+intake_date: "2026-12-08"
+source:
+  id: govuk-ofsted-announces-changes-to-school-inspections-to-alleviate-
+  kind: govuk_press_release
+  url: https://www.gov.uk/government/news/ofsted-announces-changes-to-school-inspections-to-alleviate-pressure-and-publishes-new-5-year-strategy
+  title: >-
+    Ofsted announces changes to school inspections to alleviate pressure, and publishes new 5-year
+    strategy
+  date: "2026-12-08"
+  venue_label: Press release (Ofsted)
+quote: >-
+  Ofsted will no longer carry out routine inspections of schools in the last week before Christmas
+  or the summer break, or during SATs week
+source_span: [104, 241]
+speaker:
+  name: HM Government
+  role: Ofsted
+  party: null
+  member_id: null
+  actor_id: hm-government
+  check: segment # the source's own data (or the uploader) says this person spoke these words
+# Unverified suggestions from the language model. Editors confirm each one at the source.
+suggested:
+  policy_area: education
+  who: state-funded schools, teachers and school leaders
+  how_much: null
+  when: null
+  funded_by: null
+  deadline: null
+why: >-
+  Ofsted commits to stop routine school inspections in the last week of term before the Christmas
+  and summer holidays and during SATs week, as part of a package of inspection changes.
+confidence: 0.72
+model: claude-opus-5-5
+status: to_review

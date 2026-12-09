@@ -1,0 +1,46 @@
+# Draft from automatic intake. Not published.
+# Editors: check the quote against the source, fill the card, move it to
+# content/promises/ (see content/README.md), or delete it.
+
+# The quote is source_span of sources/wms-hcws549.txt beside this file
+# (JavaScript string offsets). pnpm validate re-checks it character for character.
+
+draft: llm_intake
+intake_date: "2026-12-08"
+source:
+  id: wms-hcws549
+  kind: hansard_wms
+  url: https://questions-statements.parliament.uk/written-statements/detail/2026-12-08/HCWS549
+  title: Domestic Abuse Support and Intervention Courts
+  date: "2026-12-08"
+  venue_label: Written ministerial statement
+quote: >-
+  Building on the strengths of existing specialist domestic abuse courts, the DASIC model will be
+  tested in two magistrates’ courts initially and will strengthen multi-agency working, information
+  sharing and support for victims. Crucially, it will include a dedicated Independent Domestic
+  Violence Adviser who will be there at the court to provide victims with consistent, specialist
+  support.
+source_span: [435, 825]
+speaker:
+  name: Alex Davies-Jones
+  role: >-
+    Parliamentary Under-Secretary of State for Victims, Violence Against Women & Girls and
+    International Justice
+  party: Labour
+  member_id: 4849
+  actor_id: labour
+  check: segment # the source's own data (or the uploader) says this person spoke these words
+# Unverified suggestions from the language model. Editors confirm each one at the source.
+suggested:
+  policy_area: public_order
+  who: Victims of domestic abuse and offenders in two magistrates' courts
+  how_much: null
+  when: initially
+  funded_by: null
+  deadline: null
+why: >-
+  The government commits to piloting Domestic Abuse Support and Intervention Courts in two
+  magistrates' courts, each with a dedicated Independent Domestic Violence Adviser at court.
+confidence: 0.7
+model: claude-opus-5-5
+status: to_review

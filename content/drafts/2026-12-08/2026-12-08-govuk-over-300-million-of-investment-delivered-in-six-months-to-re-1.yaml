@@ -1,0 +1,45 @@
+# Draft from automatic intake. Not published.
+# Editors: check the quote against the source, fill the card, move it to
+# content/promises/ (see content/README.md), or delete it.
+
+# The quote is source_span of sources/govuk-over-300-million-of-investment-delivered-in-six-months-to-re.txt beside this file
+# (JavaScript string offsets). pnpm validate re-checks it character for character.
+
+draft: llm_intake
+intake_date: "2026-12-08"
+source:
+  id: govuk-over-300-million-of-investment-delivered-in-six-months-to-re
+  kind: govuk_press_release
+  url: https://www.gov.uk/government/news/over-300-million-of-investment-delivered-in-six-months-to-reindustrialise-britain-through-advanced-computing-hardware
+  title: >-
+    Over £300 million of investment delivered in six months to reindustrialise Britain through
+    advanced computing hardware
+  date: "2026-12-08"
+  venue_label: Press release (Cabinet Office)
+quote: >-
+  A £3 million Semiconductor Skills in Schools programme, delivered by the UK Electronic Skills
+  Foundation (UKESF) and launching in January, reaching at least 30,000 students and 1,500 teachers
+  across every nation and region of the United Kingdom.
+source_span: [3884, 4129]
+speaker:
+  name: HM Government
+  role: Cabinet Office
+  party: null
+  member_id: null
+  actor_id: hm-government
+  check: segment # the source's own data (or the uploader) says this person spoke these words
+# Unverified suggestions from the language model. Editors confirm each one at the source.
+suggested:
+  policy_area: education
+  who: >-
+    at least 30,000 students and 1,500 teachers across every nation and region of the United Kingdom
+  how_much: £3 million
+  when: launching in January
+  funded_by: null
+  deadline: "2027-01-31"
+why: >-
+  A £3 million schools semiconductor skills programme will launch in January and reach at least
+  30,000 students and 1,500 teachers across every nation and region of the UK.
+confidence: 0.7
+model: claude-opus-5-5
+status: to_review

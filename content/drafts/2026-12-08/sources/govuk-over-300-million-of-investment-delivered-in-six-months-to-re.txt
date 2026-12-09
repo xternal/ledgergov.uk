@@ -1,0 +1,61 @@
+Over £300 million of investment delivered in six months to reindustrialise Britain through advanced computing hardware
+Over £300 million delivered in six months to back British semiconductor startups, research into more energy efficient and secure AI hardware and skills to inspire the next generation of engineers.
+Government using its purchasing power to buy British technology, backing homegrown companies and investing in the specialist infrastructure and engineering talent they need to grow.
+All part of £1.1 billion public and private investment under the AI Hardware Plan, to unleash the semiconductor sector as an engine of reindustrialisation and a driver of good growth
+The Government is accelerating its drive to rebuild Britain’s industrial strength, with AI Minister Kanishka Narayan today (Tuesday 8 December) confirming that more than £300 million of investment has been delivered in advanced computing hardware in just six months.
+The investment forms part of the Government’s £1.1 billion AI Hardware Plan, bringing together public and private investment to build new industries here at home, create well paid jobs and reduce our reliance on overseas technology.
+Britain has historic strengths in computing and semiconductor technologies, from pioneering companies like Arm to established industrial clusters in South Wales, the North East and Scotland’s Central Belt. The Government is now taking a more active role in backing British companies to build on those strengths and compete globally.
+Six months of delivery
+Since launching the AI Hardware Plan in June, the Government has moved fast to deliver against its commitments:
+Buying British: Using the purchasing power of the state to create demand for British technologies, with more than £140 million in government contracts announced by the Business Secretary on Sunday for OLIX, Fractile and Lumai, helping bring pioneering British hardware into our national computing infrastructure.
+Backing British: Investing in homegrown hardware companies through Sovereign AI and the British Business Bank, supporting businesses including Fractile, OLIX, Callosum and Tendrils to attract private capital and grow.
+Further private sector backing announced this week includes up to £25 million in cloud credits from Amazon Web Services for British chip design companies.
+Training British: Building the domestic engineering workforce through a £48 million commitment to semiconductor skills, with 700 undergraduate students already receiving bursaries, alongside investment in postdoctoral fellowships and advanced chip design.
+Testing British: Establishing the ARIA-backed Scaling Inference Lab, which is already running real workloads on British hardware, alongside £35 million in research funding calls to develop more energy-efficient computing technologies.
+Building British: Advancing the £750 million commitment to a new heterogenous AI supercomputer incorporating different types of advanced computing hardware and working with trusted international partners, including India, to build more resilient technology supply chains.
+The AI Minister today announced further measures to help British companies bring their technologies to market:
+£25 million to expand the ARIA-backed Scaling Inference Lab, up from £20 million, giving British companies the specialist facilities they need to prove their technologies and bring them to market more quickly.
+£9.8 million for the AIRR Foundry at Durham University, a specialist supercomputer where British companies can demonstrate their hardware on real AI workloads to prospective customers and investors.
+A new Secure Hardware Lab, delivered by lowRISC as part of the Government’s £18 million Hardware Security R&D Programme, helping British companies develop technologies that are more resilient to cyber attacks and better protect our critical national infrastructure.
+A £3 million Semiconductor Skills in Schools programme, delivered by the UK Electronic Skills Foundation (UKESF) and launching in January, reaching at least 30,000 students and 1,500 teachers across every nation and region of the United Kingdom.
+AI Minister Kanishka Narayan said:
+Britain has an extraordinary opportunity to build the technologies on which the future of the world economy will depend.
+For too long, we have seen breakthroughs made by British scientists and engineers become great commercial successes elsewhere. We are now using the power of the British state to change that.
+Over the past six months, we have used the purchasing power of the government to back pioneering British technologies and given our companies and engineers more of the tools they need to compete with the rest of the world.
+I want the industries that emerge from this technological revolution to be built here in Britain, creating good jobs in communities from Newport to Northumberland and giving us greater control over how these technologies shape our lives.
+The AI Hardware Plan forms part of the Government’s Modern Industrial Strategy and its wider mission to reindustrialise Britain.
+By building our capabilities in the foundational technologies on which AI depends, Britain can reduce its reliance on overseas suppliers and strengthen its economic and national security. Developing more of these technologies here at home will also give Britain greater influence over how AI develops and ensure it better serves the interests of the British people.
+Notes to editors
+Investment and support under the AI Hardware Plan includes:
+Over £140 million through the AI Research Resource (AIRR) Advanced Market Commitment, using government purchasing power to give pioneering British hardware companies a major customer and support the commercial deployment of their technologies.
+£25 million for the ARIA-backed Scaling Inference Lab, increased from the £20 million originally announced. The lab helps start-ups and researchers test and validate emerging hardware technologies within complete computing systems. It is already running real AI workloads on British hardware, including technology developed by Lumai.
+£9.8 million for the AIRR Foundry at Durham University, enabling emerging hardware companies to integrate and test their technologies on real AI workloads and demonstrate their potential to customers and investors.
+£35 million in research funding calls now open through UK Research and Innovation’s (UKRI) R&D Missions Accelerator Programme, supporting the development of more energy-efficient AI hardware.
+Up to £25 million in cloud credits from Amazon Web Services for UK chip design companies.
+The £18 million Hardware Security R&D Programme, including the new Secure Hardware Lab delivered by the not-for-profit lowRISC. The lab will provide researchers and British start-ups with shared infrastructure to design, test and demonstrate secure hardware technologies, bridging the gap between research and commercial deployment.
+A £48 million commitment to semiconductor skills, including the £3 million Semiconductor Skills in Schools programme delivered by the UK Electronic Skills Foundation and an undergraduate bursary programme already supporting 700 students.
+A £17 million UKRI funding call to integrate quantum computing with AI and high-performance computing.
+About the AIRR Foundry
+AIRR Foundry will be a small Heterogeneous supercomputing system which will form part of the AIRR service, hosted at Durham University and delivered in partnership with the Scaling Inference Lab and CommonAI. It will provide a real compute environment to support early-stage experimentation and the development of hardware and software technologies towards larger-scale use.
+The specialist supercomputer will incorporate different types of advanced computing hardware, enabling emerging technologies to be tested on real AI workloads and used to deliver computing services.
+It will provide access for researchers, SMEs, technology developers and public-sector users, supporting the commercial deployment of novel hardware and informing future decisions about Britain’s national computing infrastructure.
+Support for the AI Hardware Plan:
+Sue Daley OBE, Director of Technology and Innovation, techUK
+The UK has world-leading strengths in chip design, research and start-ups. Six months on, it’s good to see the AI Hardware Plan’s mix of demand-side support, patient capital and skills investment starting to turn those strengths into jobs and market advantage. We look forward to working with Government and our members to build a resilient, secure and innovative UK semiconductor ecosystem.
+Professor Sarah Hainsworth, Pro-Vice-Chancellor (Research), at Durham University, said:
+This award recognises Durham University’s research excellence and our longstanding expertise in high-performance computing.
+>The new AIRR Foundry will put that expertise to work for the UK, helping researchers and businesses test new computing technologies and accelerate AI-driven discovery.
+High-performance computing is essential for AI-accelerated research into major global challenges, from developing new medicines and advanced materials to improving climate predictions.
+By bringing together pioneering research and UK innovation, the AIRR Foundry will help develop faster, more efficient technologies and give researchers, businesses and the public sector the capability to seize the opportunities of AI, strengthening the UK’s position in research and innovation.
+Andy McLean, CEO of the UK Semiconductor Centre said:
+Since the launch of the AI Hardware Plan six months ago, we have seen meaningful progress in turning the government’s ambitions for the UK semiconductor sector into results.
+It is particularly pleasing to see a multi-faceted approach being taken, combining grant funding with government procurement and national testbeds, allowing companies to validate their technologies, secure customers and scale commercially.
+It is equally encouraging to see the government’s continued investment in skills. Building a strong and sustainable talent pipeline will be fundamental to the UK’s ability to capitalise on the significant growth opportunities ahead.
+These interventions come at a time when we are seeing record levels of private investment in the UK semiconductor sector, reflecting growing confidence in our industry and its potential.
+The follow-on steps announced today are another positive step towards making the UK the best place for semiconductor businesses to start, scale and stay.
+Gavin Ferris, CEO of CommonAI CIC, said:
+With a strong cohort of AI hardware companies and a world-class research base, the UK has the opportunity to capture an outsized share of the growth in AI hardware. BIST’s support for CommonAI’s expansion of the Scaling Inference Lab, building on ARIA’s investment, will help us to realise the ambition set out in the UK AI Hardware Plan.
+The extended Lab will build the shared tools, infrastructure, data and industrial links that enable improved productivity of hardware, research efficiency and capital allocation, sustaining a centre of excellence that helps accelerate and retain hardware startups in the UK. And through our collaboration with the AIRR Foundry team, also announced today, we’re excited to be building a pathway for innovations proven in the Lab to reach greater scale and deployment within the UK’s AI Research Resource.
+Dan Cole, Chief Translation Officer at ARIA, said:
+The UK has the capacity to shape the next generation of AI hardware by becoming the place where teams with radically different ideas can test them and win their first customers. That is exactly why ARIA started the Scaling Inference Lab, so that a startup developing a new chiplet or a faster way to move data between chips can demonstrate whether its technology makes a whole AI system faster, cheaper to run or more energy-efficient. I’m excited to see the Lab expand and connect to the AIRR Foundry at Durham, because it means the best of these technologies can move from the test bench onto national AI infrastructure, be used by UK researchers, and compete for customers worldwide.
+ENDS
