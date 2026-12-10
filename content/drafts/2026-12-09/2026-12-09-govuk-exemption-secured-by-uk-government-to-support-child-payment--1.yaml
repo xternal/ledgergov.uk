@@ -1,0 +1,43 @@
+# Draft from automatic intake. Not published.
+# Editors: check the quote against the source, fill the card, move it to
+# content/promises/ (see content/README.md), or delete it.
+
+# The quote is source_span of sources/govuk-exemption-secured-by-uk-government-to-support-child-payment-.txt beside this file
+# (JavaScript string offsets). pnpm validate re-checks it character for character.
+
+draft: llm_intake
+intake_date: "2026-12-09"
+source:
+  id: govuk-exemption-secured-by-uk-government-to-support-child-payment-
+  kind: govuk_press_release
+  url: https://www.gov.uk/government/news/exemption-secured-by-uk-government-to-support-child-payment-pilot-in-wales
+  title: Exemption secured by UK Government to support child payment pilot in Wales
+  date: "2026-12-09"
+  venue_label: Press release (Wales Office)
+quote: >-
+  Agreement backed by Wales Office, DWP and Treasury secured exemption so that Cynnal payments will
+  not affect other benefits or taxation for families.
+source_span: [335, 484]
+speaker:
+  name: HM Government
+  role: Wales Office
+  party: null
+  member_id: null
+  actor_id: hm-government
+  check: segment # the source's own data (or the uploader) says this person spoke these words
+# Unverified suggestions from the language model. Editors confirm each one at the source.
+suggested:
+  policy_area: social_protection
+  who: >-
+    Households containing children and claiming Universal Credit in the Cynnal pilot local authority
+    areas in Wales
+  how_much: null
+  when: null
+  funded_by: The £10 a week payment is funded by the Welsh Government
+  deadline: null
+why: >-
+  The UK Government commits that Welsh Government Cynnal child payments will be disregarded for
+  benefit entitlement and taxation, so families keep the full value.
+confidence: 0.5
+model: claude-opus-5-5
+status: to_review

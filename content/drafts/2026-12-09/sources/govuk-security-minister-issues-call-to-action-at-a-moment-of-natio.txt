@@ -1,0 +1,57 @@
+Security Minister issues Call to Action at a moment of “national reckoning” on cyber security, as government launches National Cyber Action Plan
+The Security Minister is expected to urge all UK businesses large and small to take action, and protect themselves against state-backed and AI-enabled threats.
+World-first ransomware payment ban for public sector and critical national infrastructure providers is one of more than 40 measures to be unveiled on Wednesday in the National Cyber Action Plan.
+Other measures include a national Cyber Shield, using AI to strengthen our cyber defence, reform of the Computer Misuse Act to support law enforcement, and targeted business support during significant cyber incidents.
+The launch of the National Cyber Action Plan later today will set a new baseline for the UK’s cyber security “at a time of national reckoning”, Security Minister Dan Jarvis is expected to tell CEOs and industry leaders at Plexal in East London.
+The publication of the Plan comes as recent advances in AI show the scale of the threats facing organisations and the need for urgent action.
+Developed alongside intelligence agencies, law enforcement, and more than 500 businesses of all sizes across the UK, the National Cyber Action Plan sets out clear actions for businesses, public sector organisations and the Government.
+For the first time, the Government has put its key cyber security advice, guidance, and tools in one place so every organisation knows the steps they must follow to protect themselves and the country’s wider national security. These actions include signing up for the NCSC’s free Early Warning Service to receive alerts of vulnerabilities and ensuring organisations regularly practise recovery plans.
+Urging business leaders gathered in East London to act now, the Security Minister will say:
+Cyber security is the responsibility of every individual, every organisation and every business in the UK – as well as our responsibility as central government.
+One that should be top of the agenda in every boardroom, as well as being at the top of our agenda in government.
+Warning about the risks posed by AI, he will caution:
+AI is exposing chronic vulnerabilities that have existed for far too long.
+Those vulnerabilities are not fixed through greater guardrails on AI alone.
+They are fixed through driving up our collective cyber standards, across government and industry, to make us a much harder target for those who seek to do us harm.
+Among the most significant of the 40 measures in the plan is a world-first ransomware payment ban for public sector organisations and critical national infrastructure providers.
+The outright ban will be accompanied by mandatory ransomware reporting for medium to large-scale businesses to break criminals’ business model and deter hackers from targeting the UK.
+The plan will reform the Computer Misuse Act, including by introducing a statutory defence, so cyber security companies can test organisations’ defences without fear of prosecution.
+Law enforcement will also gain tougher powers. We will make it easier for officers to obtain evidence during investigations, and create a Cyber Risk Order to provide robust controls on the behaviour of cyber actors who pose a serious threat.
+The Security Minister will further commit to strengthening and scaling the UK’s offensive cyber capability to confront the UK’s adversaries and raise the cost of attacking the UK. This shift in posture is backed by £2.5 billion of investment over the next four years to strengthen the Ministry of Defence’s cyber capabilities.
+Explaining this sharpening of the UK’s approach, the Security Minister will say:
+Our offensive cyber posture will be strengthened and scaled to protect the UK against a host of national security threats led by our National Cyber Force.
+We will invest £2.5 billion over the next four years which will develop our defence capabilities stopping our adversaries at every turn.
+The Call to Action for businesses comes alongside major government action to strengthen the UK’s cyber defences, backed by £194 million in the Budget.
+This includes £60 million invested into a national Cyber Shield, using AI to strengthen the UK’s cyber defences.
+It also funds a new AI Cyber Security Centre of Excellence in Manchester to train and develop national expertise on cyber threats driven by AI, as part of a broader commitment to invest in the UK’s thriving cyber sector.
+The government will also appoint a Cyber Growth Leader to drive UK cyber capabilities, and help grow the £14.7bn UK cyber sector in every region of the country.
+This follows on from previous work under this government, including the Government Cyber Action Plan in 2026 to strengthen public sector cyber resilience, and the Cyber Security and Resilience Bill introduced earlier this year to raise baseline standards across our essential services.
+ENDS
+Further Supportive Quotes:
+Saj Huq, CEO at Plexal and member of the National Cyber Advisory Board, said:
+The National Cyber Action Plan recognises that cyber goes far beyond a technical challenge. It’s fundamental to our national security, economic prosperity and the resilience of our society.
+>The UK has considerable existing strengths in cyber innovation, talent and institutions, and the government has set out a clear call to action. But success will ultimately depend on how businesses and wider society step up to meet the challenge.
+>That requires strong leadership in boardrooms across the economy, willingness and urgency to confront risks we’ve tolerated for too long and a collective effort to address vulnerabilities that no organisation can tackle alone. Collective resilience cannot be built in silos.”
+Guy Ellis, CEO, NCC Group, said:
+The Government is right to put cyber resilience at the heart of the UK’s national and economic security. For business leaders, this is about much more than protecting systems: it’s about protecting their ability to operate, innovate and compete, while navigating the opportunities and risks of AI and emerging technologies with confidence and clear-eyed judgement.
+As a Manchester-headquartered, UK cyber security leader with global reach, NCC Group stands ready to help turn this ambition into action, working with government and industry to strengthen Britain’s resilience and secure its leadership in the technologies shaping our future.
+Rain Newton-Smith, CEO, Confederation of British Industry, said:
+Cyber attacks are no longer just a technology risk. Building a more cyber-resilient economy is about protecting the businesses, public services and everyday activities we all depend on, while giving firms the confidence to innovate and invest in the UK’s future.
+We welcome the Government’s National Cyber Action Plan and its recognition that strengthening the UK’s cyber resilience demands collective action. The focus on board-level leadership, practical support for smaller firms and harnessing innovation to strengthen our defences is particularly important.
+We all have a role to play. The CBI will continue working closely with government and the National Cyber Security Centre to help businesses understand the risks and strengthen their preparedness, and bring business insight into the design and delivery of government action. We look forward to building on that partnership to turn the Plan’s ambition into stronger resilience across the UK economy.
+Julian David, CEO, techUK and Co-Chair of the Cyber Growth Partnership, said:
+Technology and cyber companies underpin the UK’s security and resilience, and the National Cyber Action Plan rightly recognises the responsibility and opportunity this brings. techUK has long championed secure-by-design products and services and works to bring industry and government together to make cyber policy work in practice. We welcome the Plan’s ambition to keep pace with threats in the age of AI while strengthening the foundations of UK cyber resilience.
+Meeting future challenges, including new waves of AI-enabled threats, depends on a UK cyber sector that can keep innovating and thriving. We are pleased the Plan sets out measures to build globally competitive cyber security companies and to better connect cyber innovation to national resilience. The Cyber Growth Partnership looks forward to supporting development of the capabilities the UK needs, now and in future, and to holding the Plan to account on its measures of success for cyber growth.
+Tina McKenzie, National Chair, Federation of Small Businesses (FSB) said:
+Cyber crime can have serious consequences for small businesses, causing financial losses, reputational damage and significant disruption.
+Digital threats are becoming more and more sophisticated, and 41 per cent of small businesses are already concerned about AI-enabled crime. Having strong cyber security measures in place is vital to protecting data and allowing business owners to get ahead of emerging threats.
+Small firms often lack the resources and capacity to invest in cyber security and fraud prevention. We welcome the plan’s tailored advice for small businesses and its signposting to free resources which, alongside discounts for SMEs applying for Cyber Essentials certification, will help improve resilience for small firms.
+Professor Wyn Bowen, Head of the School of Security Studies, King’s College London, said:
+With the rapid advancement of technology and evolving state and non-state threats to the UK, the security landscape and the demands on national resilience are growing and changing at pace. As a world leader in security and defence research, King’s College London is at the forefront of developing the research and skills needed to respond to the complex cyber security challenges that the Cyber Security Plan is designed to address.
+It is essential we have a robust and responsive national plan in place and we welcome its ambitions to further strengthen national resilience and protect the UK.
+Alistair Wildman, CEO UK, Palo Alto Networks, said:
+The National Cyber Action Plan (NCAP) marks a decisive shift in how the UK defends itself in the age of AI. Cyber adversaries are increasingly using autonomous tools to exploit vulnerabilities at machine speed, disrupting critical national infrastructure, vital public services and essential supply chains.
+The NCAP is a welcome evolution of the government’s strategy, pairing clearer baseline standards with investments in public-private initiatives like the UK Cyber Shield and Active Cyber Defence 2.0.
+Now more than ever, industry and government must work in partnership to treat cyber security as a core operational priority and create the blueprint for a genuinely collective defence to keep the UK’s critical services and economy secure.
+Greg McCall, Chief Security and Networks Officer, BT Group, said:
+Connectivity underpins the country’s essential services and is critical to our resilience and security. Protecting our customers is our top priority. We’re constantly evolving our network security to strengthen our defences to stay ahead of emerging threats and support the actions in the UK’s National Cyber Action Plan. It’s vital that we all work together to protect the nation.

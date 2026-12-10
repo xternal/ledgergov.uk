@@ -1,0 +1,163 @@
+# Draft from automatic intake. Not published.
+# Editors: check the quote against the source, fill the card, move it to
+# content/promises/ (see content/README.md), or delete it.
+
+# The quote is source_span of sources/govuk-paper-national-cyber-action-plan-html.txt beside this file
+# (JavaScript string offsets). pnpm validate re-checks it character for character.
+
+draft: llm_intake
+intake_date: "2026-12-09"
+source:
+  id: govuk-paper-national-cyber-action-plan-html
+  kind: govuk_policy_paper
+  url: https://www.gov.uk/government/publications/national-cyber-action-plan/national-cyber-action-plan-html
+  title: National Cyber Action Plan (HTML)
+  date: "2026-12-09"
+  venue_label: Policy paper (Cabinet Office)
+quote: >-
+  We will invest £2.5 billion over the next four years to sustain and develop Defence’s cyber and
+  electromagnetic capabilities, including through the new Defence Cyber and Electromagnetic Force
+  within the Cyber and Specialist Operations Command.
+source_span: [19074, 19317]
+speaker:
+  name: HM Government
+  role: Cabinet Office
+  party: null
+  member_id: null
+  actor_id: hm-government
+  check: segment # the source's own data (or the uploader) says this person spoke these words
+# Unverified suggestions from the language model. Editors confirm each one at the source.
+suggested:
+  policy_area: defence
+  who: UK armed forces
+  how_much: £2.5 billion over the next four years
+  when: over the next four years
+  funded_by: null
+  deadline: null
+why: >-
+  Commits £2.5 billion over four years to Defence cyber and electromagnetic capabilities, including
+  a new Defence Cyber and Electromagnetic Force.
+# The same speaker's other commitments in this source, folded into this draft so one source
+# gives one draft. Each quote is exactly its source_span too. Decide each one: a card of its own,
+# part of another card, or dropped.
+also:
+  - quote: >-
+      We will introduce legislation to improve our understanding and disruption of ransomware
+      criminals, break their business model and deter them from attacking our essential services.
+      This will include banning ransomware payments for the public sector and select critical
+      national infrastructure organisations, and introducing mandatory reporting of ransomware
+      incidents and payments for large and medium-sized organisations, while working with smaller
+      organisations to increase the prevalence of voluntary reporting.
+    source_span: [20722, 21235]
+    suggested:
+      policy_area: public_order
+      who: >-
+        public sector, select critical national infrastructure organisations, large and medium-sized
+        organisations
+      how_much: null
+      when: null
+      funded_by: null
+      deadline: null
+    why: >-
+      Commits to legislation banning ransomware payments by the public sector and some critical
+      infrastructure operators and making reporting mandatory for large and medium-sized
+      organisations.
+    confidence: 0.8
+  - quote: >-
+      We will reform the Computer Misuse Act to increase sentences for certain offences. We will
+      give law enforcement new data preservation powers to strengthen their investigative toolkit.
+    source_span: [21414, 21597]
+    suggested:
+      policy_area: public_order
+      who: law enforcement; offenders under the Computer Misuse Act
+      how_much: null
+      when: null
+      funded_by: null
+      deadline: null
+    why: >-
+      Commits to amend the Computer Misuse Act to raise sentences for certain offences and give law
+      enforcement new data preservation powers.
+    confidence: 0.75
+  - quote: >-
+      We will strengthen AI security expertise outside London through the establishment of the new
+      NCSC AI Cyber Security Centre of Excellence in Manchester to provide national-scale expertise
+      in cyber threats driven by AI, cyber threats to AI and how to use AI for cyber defence.
+    source_span: [23433, 23707]
+    suggested:
+      policy_area: defence
+      who: null
+      how_much: null
+      when: null
+      funded_by: null
+      deadline: null
+    why: >-
+      Commits to set up a new NCSC AI Cyber Security Centre of Excellence in Manchester.
+    confidence: 0.55
+  - quote: >-
+      We will require public sector suppliers to hold active Cyber Essentials certification or
+      equivalent controls, and encourage sign up to NCSC’s Early Warning Service, and adherence to
+      the relevant Cyber Codes of Practice, while urging business leaders to do the same in their
+      supply chains.
+    source_span: [26274, 26562]
+    suggested:
+      policy_area: general_services
+      who: public sector suppliers
+      how_much: null
+      when: null
+      funded_by: null
+      deadline: null
+    why: >-
+      Commits to make active Cyber Essentials certification, or equivalent controls, a requirement
+      for public sector suppliers.
+    confidence: 0.7
+  - quote: >-
+      We will invest £40 million into a new National Agentic Security Unit to develop new
+      capabilities to detect, investigate and respond to incidents involving rogue or unsafe agentic
+      systems.
+    source_span: [29535, 29722]
+    suggested:
+      policy_area: defence
+      who: null
+      how_much: £40 million
+      when: null
+      funded_by: Budget 2026 funding
+      deadline: null
+    why: >-
+      Commits £40 million to create a National Agentic Security Unit; this restates funding first
+      announced at Budget 2026.
+    confidence: 0.55
+  - quote: >-
+      In its first stage, we will invest £70 million to establish a new National Exposure and
+      Real-Time Vulnerability Centre, using AI, data and national-scale insight to identify,
+      prioritise and help address cyber vulnerabilities across the UK’s critical national
+      infrastructure and wider economy.
+    source_span: [32862, 33154]
+    suggested:
+      policy_area: defence
+      who: critical national infrastructure and the wider economy
+      how_much: £70 million
+      when: null
+      funded_by: null
+      deadline: null
+    why: >-
+      Commits £70 million to set up a new National Exposure and Real-Time Vulnerability Centre.
+    confidence: 0.65
+  - quote: >-
+      We will work closely with devolved governments to deliver the TechFirst programme and, by
+      2029, provide 1 million children with industry workshops, rich curriculum-relevant content,
+      mentoring, and competitions.
+    source_span: [45066, 45276]
+    suggested:
+      policy_area: education
+      who: secondary school children across the UK
+      how_much: null
+      when: by 2029
+      funded_by: null
+      deadline: null
+    why: >-
+      Commits to reach 1 million children with TechFirst cyber workshops, content, mentoring and
+      competitions by 2029; this may restate an earlier TechFirst commitment.
+    confidence: 0.8
+confidence: 0.7
+model: claude-opus-5-5
+status: to_review

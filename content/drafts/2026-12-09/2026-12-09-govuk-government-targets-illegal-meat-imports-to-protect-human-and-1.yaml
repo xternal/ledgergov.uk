@@ -1,0 +1,42 @@
+# Draft from automatic intake. Not published.
+# Editors: check the quote against the source, fill the card, move it to
+# content/promises/ (see content/README.md), or delete it.
+
+# The quote is source_span of sources/govuk-government-targets-illegal-meat-imports-to-protect-human-and.txt beside this file
+# (JavaScript string offsets). pnpm validate re-checks it character for character.
+
+draft: llm_intake
+intake_date: "2026-12-09"
+source:
+  id: govuk-government-targets-illegal-meat-imports-to-protect-human-and
+  kind: govuk_press_release
+  url: https://www.gov.uk/government/news/government-targets-illegal-meat-imports-to-protect-human-and-animal-health-and-strengthen-national-security
+  title: >-
+    Government targets illegal meat imports to protect human and animal health and strengthen
+    national security
+  date: "2026-12-09"
+  venue_label: Press release (Department for Environment, Food & Rural Affairs)
+quote: >-
+  We will now give them a further £8.23 million in 2027 to 2028 so they can do more of this work.
+source_span: [1845, 1940]
+speaker:
+  name: HM Government
+  role: Department for Environment, Food & Rural Affairs
+  party: null
+  member_id: null
+  actor_id: hm-government
+  check: segment # the source's own data (or the uploader) says this person spoke these words
+# Unverified suggestions from the language model. Editors confirm each one at the source.
+suggested:
+  policy_area: public_order
+  who: Dover Port Health Authority
+  how_much: £8.23 million
+  when: 2027 to 2028
+  funded_by: null
+  deadline: null
+why: >-
+  Dover Port Health Authority will receive a further £8.23 million in 2027 to 2028 to find, seize
+  and destroy illegal meat and animal products.
+confidence: 0.6
+model: claude-opus-5-5
+status: to_review

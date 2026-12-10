@@ -1,0 +1,43 @@
+# Draft from automatic intake. Not published.
+# Editors: check the quote against the source, fill the card, move it to
+# content/promises/ (see content/README.md), or delete it.
+
+# The quote is source_span of sources/govuk-security-minister-issues-call-to-action-at-a-moment-of-natio.txt beside this file
+# (JavaScript string offsets). pnpm validate re-checks it character for character.
+
+draft: llm_intake
+intake_date: "2026-12-09"
+source:
+  id: govuk-security-minister-issues-call-to-action-at-a-moment-of-natio
+  kind: govuk_press_release
+  url: https://www.gov.uk/government/news/security-minister-issues-call-to-action-at-a-moment-of-national-reckoning-on-cyber-security-as-government-launches-national-cyber-action-plan
+  title: >-
+    Security Minister issues Call to Action at a moment of “national reckoning” on cyber security,
+    as government launches National Cyber Action Plan
+  date: "2026-12-09"
+  venue_label: Press release (Cabinet Office)
+quote: >-
+  We will invest £2.5 billion over the next four years which will develop our defence capabilities
+  stopping our adversaries at every turn.
+source_span: [3826, 3962]
+speaker:
+  name: Dan Jarvis
+  role: null
+  party: null
+  member_id: null
+  actor_id: null
+  check: unverified # only the model says so; check who said it
+# Unverified suggestions from the language model. Editors confirm each one at the source.
+suggested:
+  policy_area: defence
+  who: Ministry of Defence and the National Cyber Force
+  how_much: £2.5 billion over the next four years
+  when: over the next four years
+  funded_by: null
+  deadline: null
+why: >-
+  The government commits to invest £2.5 billion over four years to strengthen the Ministry of
+  Defence's offensive cyber capabilities.
+confidence: 0.6
+model: claude-opus-5-5
+status: to_review

@@ -1,0 +1,89 @@
+# Draft from automatic intake. Not published.
+# Editors: check the quote against the source, fill the card, move it to
+# content/promises/ (see content/README.md), or delete it.
+
+# The quote is source_span of sources/wms-hcws558.txt beside this file
+# (JavaScript string offsets). pnpm validate re-checks it character for character.
+
+draft: llm_intake
+intake_date: "2026-12-09"
+source:
+  id: wms-hcws558
+  kind: hansard_wms
+  url: https://questions-statements.parliament.uk/written-statements/detail/2026-12-09/HCWS558
+  title: Review of Professional Development for the Children’s Homes Workforce in England
+  date: "2026-12-09"
+  venue_label: Written ministerial statement
+quote: >-
+  We will establish a Residential Care Innovation Centre in early 2027, with initial start-up
+  funding in 2027–28.
+source_span: [2287, 2398]
+speaker:
+  name: Josh MacAlister
+  role: Parliamentary Under-Secretary of State (Minister for Children and Families)
+  party: Labour
+  member_id: 5033
+  actor_id: josh-macalister
+  check: segment # the source's own data (or the uploader) says this person spoke these words
+# Unverified suggestions from the language model. Editors confirm each one at the source.
+suggested:
+  policy_area: social_protection
+  who: children's homes workforce and registered managers
+  how_much: null
+  when: early 2027; start-up funding in 2027–28
+  funded_by: null
+  deadline: null
+why: >-
+  Commits to setting up a Residential Care Innovation Centre in early 2027, with start-up funding in
+  2027–28.
+# The same speaker's other commitments in this source, folded into this draft so one source
+# gives one draft. Each quote is exactly its source_span too. Decide each one: a card of its own,
+# part of another card, or dropped.
+also:
+  - quote: >-
+      We are investing in earlier help for families, strengthening kinship care and taking action to
+      create 10,000 more foster places by 2029.
+    source_span: [978, 1114]
+    suggested:
+      policy_area: social_protection
+      who: children in care and foster families
+      how_much: null
+      when: by 2029
+      funded_by: null
+      deadline: null
+    why: >-
+      Commits to creating 10,000 more foster places by 2029, likely restating an earlier government
+      commitment.
+    confidence: 0.7
+  - quote: >-
+      We will change the Children’s Homes (England) Regulations 2015 and associated statutory
+      guidance, update the quality standards and introduce a therapeutic care quality standard.
+    source_span: [1809, 1986]
+    suggested:
+      policy_area: social_protection
+      who: children's homes in England
+      how_much: null
+      when: null
+      funded_by: null
+      deadline: null
+    why: >-
+      Commits to amending the Children's Homes (England) Regulations 2015 and introducing a new
+      therapeutic care quality standard.
+    confidence: 0.5
+  - quote: >-
+      In 2027–28, we will work with Regional Care Cooperatives to establish a network of therapeutic
+      beacon homes to test and share evidence-informed practice.
+    source_span: [2762, 2915]
+    suggested:
+      policy_area: social_protection
+      who: children in residential care; Regional Care Cooperatives
+      how_much: null
+      when: 2027–28
+      funded_by: Department's capital programme for children with complex needs (in part)
+      deadline: null
+    why: >-
+      Commits to establishing a network of therapeutic beacon children's homes in 2027–28.
+    confidence: 0.6
+confidence: 0.75
+model: claude-opus-5-5
+status: to_review
