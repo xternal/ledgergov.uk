@@ -1,0 +1,65 @@
+# Draft from automatic intake. Not published.
+# Editors: check the quote against the source, fill the card, move it to
+# content/promises/ (see content/README.md), or delete it.
+
+# The quote is source_span of sources/govuk-paper-extension-to-the-cut-in-fuel-duty-rates-to-july-2027.txt beside this file
+# (JavaScript string offsets). pnpm validate re-checks it character for character.
+
+draft: llm_intake
+intake_date: "2026-12-10"
+source:
+  id: govuk-paper-extension-to-the-cut-in-fuel-duty-rates-to-july-2027
+  kind: govuk_policy_paper
+  url: https://www.gov.uk/government/publications/fuel-duty-extension-to-the-cut-in-rates-to-july-2027/extension-to-the-cut-in-fuel-duty-rates-to-july-2027
+  title: Extension to the cut in Fuel Duty rates to July 2027
+  date: "2026-12-10"
+  venue_label: Policy paper (HM Revenue & Customs)
+quote: >-
+  This measure extends the temporary 5 pence per litre (ppl) cut in the rates of Fuel Duty, first
+  introduced at Spring Statement in March 2022, until 30 June 2027. This will avoid a 3 ppl increase
+  on 1 January 2027 and a further 2 ppl increase on 1 March 2027.
+source_span: [275, 533]
+speaker:
+  name: HM Government
+  role: HM Revenue & Customs
+  party: null
+  member_id: null
+  actor_id: hm-government
+  check: segment # the source's own data (or the uploader) says this person spoke these words
+# Unverified suggestions from the language model. Editors confirm each one at the source.
+suggested:
+  policy_area: taxes
+  who: >-
+    Manufacturers, importers, distributors, retailers, households and business consumers of petrol,
+    diesel and other fuel products subject to Fuel Duty
+  how_much: Exchequer cost of £635 million in 2026 to 2027 and £810 million in 2027 to 2028
+  when: From 31 December 2026 until 30 June 2027
+  funded_by: null
+  deadline: "2027-06-30"
+why: >-
+  Fuel Duty main rates stay 5ppl below pre-March 2022 levels (e.g. 52.95p per litre on petrol and
+  diesel) until 30 June 2027, and the extra 3.7ppl cut on red diesel and other rebated fuels for
+  excepted machines continues to the same date; this restates the Budget 2026 announcement.
+# The same speaker's other commitments in this source, folded into this draft so one source
+# gives one draft. Each quote is exactly its source_span too. Decide each one: a card of its own,
+# part of another card, or dropped.
+also:
+  - quote: >-
+      On 1 July 2027, the temporary Fuel Duty cuts will end, and rates will return to their
+      pre-March 2022 levels before being increased in line with Retail Price Index (RPI) inflation.
+      The RPI increase for 2027 to 2028 has been delayed until that date.
+    source_span: [769, 1016]
+    suggested:
+      policy_area: taxes
+      who: Motorists and other fuel users
+      how_much: null
+      when: 1 July 2027
+      funded_by: null
+      deadline: "2027-07-01"
+    why: >-
+      Fuel Duty rates will rise on 1 July 2027 to pre-March 2022 levels plus RPI uprating, with the
+      main petrol and diesel rate anticipated at 60.59p per litre.
+    confidence: 0.55
+confidence: 0.85
+model: claude-opus-5-5
+status: to_review

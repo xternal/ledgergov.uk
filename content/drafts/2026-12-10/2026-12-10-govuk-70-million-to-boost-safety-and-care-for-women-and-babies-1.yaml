@@ -1,0 +1,146 @@
+# Draft from automatic intake. Not published.
+# Editors: check the quote against the source, fill the card, move it to
+# content/promises/ (see content/README.md), or delete it.
+
+# The quote is source_span of sources/govuk-70-million-to-boost-safety-and-care-for-women-and-babies.txt beside this file
+# (JavaScript string offsets). pnpm validate re-checks it character for character.
+
+draft: llm_intake
+intake_date: "2026-12-10"
+source:
+  id: govuk-70-million-to-boost-safety-and-care-for-women-and-babies
+  kind: govuk_press_release
+  url: https://www.gov.uk/government/news/70-million-to-boost-safety-and-care-for-women-and-babies
+  title: £70 million to boost safety and care for women and babies
+  date: "2026-12-10"
+  venue_label: Press release (Department of Health and Social Care)
+quote: >-
+  Every pregnant woman in England will be offered continuity of antenatal and postnatal care - more
+  consistent, personalised care during pregnancy and after birth from a named midwife and team,
+  including a named obstetrician if needed - as the government announces a £70 million package to
+  make maternity and neonatal services safer and more compassionate.
+source_span: [682, 1036]
+speaker:
+  name: HM Government
+  role: Department of Health and Social Care
+  party: null
+  member_id: null
+  actor_id: hm-government
+  check: segment # the source's own data (or the uploader) says this person spoke these words
+# Unverified suggestions from the language model. Editors confirm each one at the source.
+suggested:
+  policy_area: health
+  who: Every pregnant woman in England
+  how_much: £70 million package
+  when: null
+  funded_by: null
+  deadline: null
+why: >-
+  Every pregnant woman in England is to be offered continuity of care from a named midwife and team
+  before and after birth.
+# The same speaker's other commitments in this source, folded into this draft so one source
+# gives one draft. Each quote is exactly its source_span too. Decide each one: a card of its own,
+# part of another card, or dropped.
+also:
+  - quote: >-
+      As part of the package, the department will invest around £5 million to fund a midwifery
+      leader in every maternity unit in England to support the delivery of continuity of care, in
+      keeping with the Sure Start principles that the Secretary of State first introduced 25 years
+      ago.
+    source_span: [1541, 1819]
+    suggested:
+      policy_area: health
+      who: Every maternity unit in England
+      how_much: around £5 million
+      when: null
+      funded_by: null
+      deadline: null
+    why: >-
+      A midwifery leader is to be funded in every maternity unit in England to support continuity of
+      care.
+    confidence: 0.7
+  - quote: >-
+      To ensure all women and babies receive the safe care they deserve, and staff are supported to
+      deliver this, up to £50 million will be invested in maternity triage services which provide
+      urgent care during pregnancy.
+
+      A new performance standard will be trialled to ensure women with concerns around their
+      pregnancy will be seen within 15 minutes.
+    source_span: [1820, 2164]
+    suggested:
+      policy_area: health
+      who: Women with concerns around their pregnancy
+      how_much: up to £50 million
+      when: null
+      funded_by: null
+      deadline: null
+    why: >-
+      Up to £50 million is to be invested in maternity triage and a new standard trialled for women
+      with pregnancy concerns to be seen within 15 minutes.
+    confidence: 0.7
+  - quote: >-
+      To ensure there is more compassionate help and support for families if the worst does happen,
+      up to £15 million will be invested in improving bereavement support, expanding maternity
+      mental health support services and ensuring that bereaved women who were already receiving
+      specialist perinatal mental health support can carry on receiving support, rather than losing
+      help when they lose their baby.
+    source_span: [2621, 3020]
+    suggested:
+      policy_area: health
+      who: Bereaved families and women receiving specialist perinatal mental health support
+      how_much: up to £15 million
+      when: null
+      funded_by: null
+      deadline: null
+    why: >-
+      Up to £15 million is to fund bereavement support and ensure bereaved women in specialist
+      perinatal mental health care keep that support after losing a baby.
+    confidence: 0.6
+  - quote: >-
+      All maternity units will also implement the National Bereavement Care Pathway for stillbirth
+      and neonatal death.
+    source_span: [3021, 3133]
+    suggested:
+      policy_area: health
+      who: All maternity units
+      how_much: null
+      when: null
+      funded_by: null
+      deadline: null
+    why: >-
+      Every maternity unit is to implement the National Bereavement Care Pathway for stillbirth and
+      neonatal death.
+    confidence: 0.65
+  - quote: >-
+      To ensure families receive the answers they need if something does go wrong, every family will
+      have the right to request an independent investigation if they are not happy with the outcome.
+    source_span: [4639, 4828]
+    suggested:
+      policy_area: health
+      who: Families using maternity and neonatal services
+      how_much: null
+      when: null
+      funded_by: null
+      deadline: null
+    why: >-
+      Families are to gain a right to request an independent investigation into maternity care if
+      unhappy with the outcome.
+    confidence: 0.65
+  - quote: >-
+      This will include introduction of the modern service framework setting clear national
+      standards for maternity and neonatal care by summer 2027.
+    source_span: [5324, 5467]
+    suggested:
+      policy_area: health
+      who: Maternity and neonatal services
+      how_much: null
+      when: by summer 2027
+      funded_by: null
+      deadline: null
+    why: >-
+      A modern service framework setting national standards for maternity and neonatal care is to be
+      introduced by summer 2027.
+    confidence: 0.55
+confidence: 0.75
+model: claude-opus-5-5
+status: to_review

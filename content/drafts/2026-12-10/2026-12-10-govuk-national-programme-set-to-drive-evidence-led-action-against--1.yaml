@@ -1,0 +1,75 @@
+# Draft from automatic intake. Not published.
+# Editors: check the quote against the source, fill the card, move it to
+# content/promises/ (see content/README.md), or delete it.
+
+# The quote is source_span of sources/govuk-national-programme-set-to-drive-evidence-led-action-against-.txt beside this file
+# (JavaScript string offsets). pnpm validate re-checks it character for character.
+
+draft: llm_intake
+intake_date: "2026-12-10"
+source:
+  id: govuk-national-programme-set-to-drive-evidence-led-action-against-
+  kind: govuk_press_release
+  url: https://www.gov.uk/government/news/national-programme-set-to-drive-evidence-led-action-against-vawg
+  title: National Programme Set to Drive Evidence-Led Action Against VAWG
+  date: "2026-12-10"
+  venue_label: Press release (Cabinet Office)
+quote: >-
+  From January, victims of crime who sign an NDA will be able to speak freely about what happened to
+  them, including to police, family, friends, victim services or the media.
+source_span: [721, 893]
+speaker:
+  name: HM Government
+  role: Cabinet Office
+  party: null
+  member_id: null
+  actor_id: hm-government
+  check: segment # the source's own data (or the uploader) says this person spoke these words
+# Unverified suggestions from the language model. Editors confirm each one at the source.
+suggested:
+  policy_area: public_order
+  who: victims of crime who sign an NDA
+  how_much: null
+  when: From January
+  funded_by: null
+  deadline: "2027-01-31"
+why: >-
+  From January 2027, non-disclosure agreements will no longer stop crime victims from speaking about
+  what happened to them.
+# The same speaker's other commitments in this source, folded into this draft so one source
+# gives one draft. Each quote is exactly its source_span too. Decide each one: a card of its own,
+# part of another card, or dropped.
+also:
+  - quote: >-
+      This is part of the Government’s landmark mission to halve Violence Against Women and Girls in
+      a decade, as we shift power away from perpetrators and towards victims.
+    source_span: [554, 720]
+    suggested:
+      policy_area: public_order
+      who: women and girls
+      how_much: null
+      when: in a decade
+      funded_by: null
+      deadline: null
+    why: >-
+      Restates the Government's earlier commitment to halve violence against women and girls within
+      a decade; editors should quote the original.
+    confidence: 0.55
+  - quote: >-
+      The Government is already moving to safeguard young people online, including measures to
+      restrict social media access for under-16s from Spring 2027.
+    source_span: [2393, 2542]
+    suggested:
+      policy_area: general_services
+      who: under-16s
+      how_much: null
+      when: from Spring 2027
+      funded_by: null
+      deadline: null
+    why: >-
+      Restates an earlier commitment to restrict social media access for under-16s from spring 2027;
+      editors should quote the original.
+    confidence: 0.5
+confidence: 0.8
+model: claude-opus-5-5
+status: to_review

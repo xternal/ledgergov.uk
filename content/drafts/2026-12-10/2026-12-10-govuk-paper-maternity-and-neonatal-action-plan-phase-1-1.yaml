@@ -1,0 +1,161 @@
+# Draft from automatic intake. Not published.
+# Editors: check the quote against the source, fill the card, move it to
+# content/promises/ (see content/README.md), or delete it.
+
+# The quote is source_span of sources/govuk-paper-maternity-and-neonatal-action-plan-phase-1.txt beside this file
+# (JavaScript string offsets). pnpm validate re-checks it character for character.
+
+draft: llm_intake
+intake_date: "2026-12-10"
+source:
+  id: govuk-paper-maternity-and-neonatal-action-plan-phase-1
+  kind: govuk_policy_paper
+  url: https://www.gov.uk/government/publications/maternity-and-neonatal-action-plan-phase-1/maternity-and-neonatal-action-plan-phase-1
+  title: "Maternity and neonatal action plan: phase 1"
+  date: "2026-12-10"
+  venue_label: Policy paper (Department of Health and Social Care)
+quote: >-
+  NHS organisations will fully implement the National Maternity Triage Specification by July 2027,
+  including its existing expectation that women receive an initial triage assessment within 15
+  minutes.
+source_span: [42460, 42658]
+speaker:
+  name: HM Government
+  role: Department of Health and Social Care
+  party: null
+  member_id: null
+  actor_id: hm-government
+  check: segment # the source's own data (or the uploader) says this person spoke these words
+# Unverified suggestions from the language model. Editors confirm each one at the source.
+suggested:
+  policy_area: health
+  who: pregnant women with urgent concerns; NHS organisations
+  how_much: up to £50 million in triage facilities and equipment
+  when: by July 2027
+  funded_by: null
+  deadline: "2027-07-31"
+why: >-
+  All NHS organisations will fully implement the maternity triage specification, with an initial
+  assessment within 15 minutes, by July 2027; this is the core of the 24/7 maternity emergency
+  service backed by up to £50 million.
+# The same speaker's other commitments in this source, folded into this draft so one source
+# gives one draft. Each quote is exactly its source_span too. Decide each one: a card of its own,
+# part of another card, or dropped.
+also:
+  - quote: >-
+      Building on investment already underway and planned through the Estates Safety Fund, we will
+      invest up to £60 million in the 2026 to 2027 financial year in maternity and neonatal
+      facilities and equipment, alongside £11 million in revenue funding from 2027 to 2028.
+    source_span: [37322, 37586]
+    suggested:
+      policy_area: health
+      who: maternity and neonatal services
+      how_much: up to £60 million in 2026 to 2027, plus £11 million revenue from 2027 to 2028
+      when: 2026 to 2027 financial year
+      funded_by: null
+      deadline: "2027-03-31"
+    why: >-
+      The government will spend up to £60 million in 2026-27 on maternity and neonatal facilities
+      and equipment, plus £11 million revenue funding from 2027-28.
+    confidence: 0.75
+  - quote: >-
+      We will set specific national targets to achieve a 50% reduction in maternal mortality,
+      neonatal mortality, stillbirths, preterm birth and brain injury for all women and babies over
+      the next 10 years.
+    source_span: [38373, 38573]
+    suggested:
+      policy_area: health
+      who: all women and babies
+      how_much: null
+      when: over the next 10 years
+      funded_by: null
+      deadline: null
+    why: >-
+      The government commits to national targets to halve maternal mortality, neonatal mortality,
+      stillbirths, preterm birth and brain injury within 10 years.
+    confidence: 0.75
+  - quote: >-
+      By March 2029, every woman will have a named midwife who works in a small team and provides
+      care during pregnancy and after birth. For those women with medical and social needs, this
+      will be alongside a named obstetrician and the wider team.
+    source_span: [48808, 49049]
+    suggested:
+      policy_area: health
+      who: >-
+        every pregnant woman; women with medical and social needs also get a named obstetrician
+      how_much: £5 million
+      when: by March 2029
+      funded_by: null
+      deadline: "2029-03-31"
+    why: >-
+      Every pregnant woman in England will have a named midwife in a small team, providing antenatal
+      and postnatal care, by March 2029.
+    confidence: 0.85
+  - quote: >-
+      NHS England will publish new home birth standards by early 2027. NHS services will implement
+      these standards by December 2027 to improve informed choice and ensure more consistent,
+      equitable care and experiences for women who choose to give birth at home.
+    source_span: [50629, 50884]
+    suggested:
+      policy_area: health
+      who: women who choose to give birth at home
+      how_much: null
+      when: published early 2027; implemented by December 2027
+      funded_by: null
+      deadline: "2027-12-31"
+    why: >-
+      New home birth standards will be published in early 2027 and implemented by NHS services by
+      December 2027.
+    confidence: 0.7
+  - quote: >-
+      By August 2027, all NHS organisations will implement the National Bereavement Care Pathway for
+      stillbirth and neonatal death, providing more consistent, compassionate and personalised care
+      for bereaved families.
+    source_span: [52626, 52837]
+    suggested:
+      policy_area: health
+      who: bereaved families; NHS organisations
+      how_much: null
+      when: by August 2027
+      funded_by: null
+      deadline: "2027-08-31"
+    why: >-
+      All NHS organisations will implement the National Bereavement Care Pathway for stillbirth and
+      neonatal death by August 2027.
+    confidence: 0.8
+  - quote: >-
+      From April 2027, the Healthy Babies programme will be expanded to all local authorities,
+      alongside the roll-out of Best Start family hubs, setting the foundations for a broader Sure
+      Start style model of support.
+    source_span: [54047, 54258]
+    suggested:
+      policy_area: health
+      who: families in all local authority areas
+      how_much: null
+      when: from April 2027
+      funded_by: null
+      deadline: "2027-04-30"
+    why: >-
+      The Healthy Babies programme will be available in every local authority from April 2027.
+    confidence: 0.75
+  - quote: >-
+      For the first time, we will set a national target to reduce inequalities in maternity and
+      neonatal outcomes. Our ambition over 10 years is to eliminate these inequalities altogether.
+      As a first step towards this, we are setting a target to halve inequalities associated with
+      ethnicity and deprivation in maternal mortality, stillbirth, neonatal mortality, preterm birth
+      and brain injury over the next 5 years.
+    source_span: [62711, 63120]
+    suggested:
+      policy_area: health
+      who: women and babies affected by ethnicity and deprivation inequalities
+      how_much: null
+      when: over the next 5 years
+      funded_by: null
+      deadline: null
+    why: >-
+      The government sets a target to halve ethnic and deprivation inequalities in key maternity and
+      neonatal outcomes within 5 years.
+    confidence: 0.7
+confidence: 0.85
+model: claude-opus-5-5
+status: to_review
