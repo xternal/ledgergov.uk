@@ -1,0 +1,43 @@
+# Draft from automatic intake. Not published.
+# Editors: check the quote against the source, fill the card, move it to
+# content/promises/ (see content/README.md), or delete it.
+
+# The quote is source_span of sources/govuk-two-more-areas-take-the-next-step-towards-reorganisation.txt beside this file
+# (JavaScript string offsets). pnpm validate re-checks it character for character.
+
+draft: llm_intake
+intake_date: "2026-12-10"
+source:
+  id: govuk-two-more-areas-take-the-next-step-towards-reorganisation
+  kind: govuk_press_release
+  url: https://www.gov.uk/government/news/two-more-areas-take-the-next-step-towards-reorganisation
+  title: Two more areas take the next step towards reorganisation
+  date: "2026-12-10"
+  venue_label: Press release (Ministry of Housing, Communities and Local Government)
+quote: >-
+  Elections to new councils will take place in May 2028, followed by vesting on 1 April 2029. This
+  timetable applies across the programme apart from Surrey, where East Surrey and West Surrey
+  councils will go live on 1 April 2027.
+source_span: [2490, 2717]
+speaker:
+  name: HM Government
+  role: Ministry of Housing, Communities and Local Government
+  party: null
+  member_id: null
+  actor_id: hm-government
+  check: segment # the source's own data (or the uploader) says this person spoke these words
+# Unverified suggestions from the language model. Editors confirm each one at the source.
+suggested:
+  policy_area: general_services
+  who: >-
+    Councils and residents in areas undergoing local government reorganisation, including Surrey
+  how_much: null
+  when: Elections May 2028, vesting 1 April 2029; Surrey go-live 1 April 2027
+  funded_by: null
+  deadline: "2029-04-01"
+why: >-
+  New unitary councils in reorganisation areas will be elected in May 2028 and take over on 1 April
+  2029, with East and West Surrey councils going live on 1 April 2027.
+confidence: 0.65
+model: claude-opus-5-5
+status: to_review

@@ -1,0 +1,107 @@
+# Draft from automatic intake. Not published.
+# Editors: check the quote against the source, fill the card, move it to
+# content/promises/ (see content/README.md), or delete it.
+
+# The quote is source_span of sources/hansard-1daea783.txt beside this file
+# (JavaScript string offsets). pnpm validate re-checks it character for character.
+
+draft: llm_intake
+intake_date: "2026-12-10"
+source:
+  id: hansard-1daea783
+  kind: hansard_statement
+  url: https://hansard.parliament.uk/Commons/2026-12-10/debates/1DAEA783-1AAA-4992-B862-AEC31B294A4B/PatientSafetyMaternityServicesAndUrgentCare
+  title: "Patient Safety: Maternity Services and Urgent Care"
+  date: "2026-12-10"
+  venue_label: Commons statement
+quote: >-
+  We are making a few crucial changes straightaway, starting with our new maternity triage standard,
+  so that all women with urgent maternity concerns will receive an initial assessment within 15
+  minutes of arriving at hospital, no matter where they live. This will be implemented in full
+  everywhere by July.
+source_span: [1507, 1812]
+speaker:
+  name: Karin Smyth
+  role: Minister for Secondary Care
+  party: null
+  member_id: 4444
+  actor_id: karin-smyth
+  check: segment # the source's own data (or the uploader) says this person spoke these words
+# Unverified suggestions from the language model. Editors confirm each one at the source.
+suggested:
+  policy_area: health
+  who: all women with urgent maternity concerns
+  how_much: up to £50 million
+  when: by July
+  funded_by: null
+  deadline: "2027-07-31"
+why: >-
+  All women with urgent maternity concerns will be assessed within 15 minutes of arriving at
+  hospital, with the standard fully implemented everywhere by July 2027.
+# The same speaker's other commitments in this source, folded into this draft so one source
+# gives one draft. Each quote is exactly its source_span too. Decide each one: a card of its own,
+# part of another card, or dropped.
+also:
+  - quote: >-
+      Today I can confirm that for the whole journey of having a baby, from early pregnancy to
+      post-natal care, women will now be looked after by a single team with a named midwife, as well
+      as a named obstetrician if they need one. This will be a universal offer by March 2029, with
+      earlier roll-out in the most deprived communities.
+    source_span: [2605, 2932]
+    suggested:
+      policy_area: health
+      who: pregnant women, with earlier roll-out in the most deprived communities
+      how_much: null
+      when: universal by March 2029
+      funded_by: null
+      deadline: "2029-03-31"
+    why: >-
+      Every pregnant woman will be cared for by a single team with a named midwife throughout
+      pregnancy and post-natal care, universally available by March 2029.
+    confidence: 0.85
+  - quote: >-
+      So for the first time, under this Government, we are introducing a new, national target to
+      halve inequalities in key maternity and neonatal outcomes in the next five years, on the way
+      to eliminating them altogether within a decade.
+    source_span: [3321, 3552]
+    suggested:
+      policy_area: health
+      who: women and babies from different ethnic backgrounds, deprivation levels and areas
+      how_much: null
+      when: within five years; eliminated within a decade
+      funded_by: null
+      deadline: null
+    why: >-
+      Inequalities in key maternity and neonatal outcomes are to be halved within five years and
+      eliminated within ten.
+    confidence: 0.7
+  - quote: >-
+      We have given hospital leaders a timetable to end corridor care for good, by December 2028.
+    source_span: [6418, 6509]
+    suggested:
+      policy_area: health
+      who: hospital patients
+      how_much: null
+      when: by December 2028
+      funded_by: null
+      deadline: "2028-12-31"
+    why: Corridor care in NHS hospitals is to end by December 2028.
+    confidence: 0.85
+  - quote: >-
+      Hospitals will have to ensure that 95% of children are seen, treated and admitted or
+      discharged within four hours, by March 2028.
+    source_span: [6510, 6639]
+    suggested:
+      policy_area: health
+      who: children attending A&E
+      how_much: null
+      when: by March 2028
+      funded_by: null
+      deadline: "2028-03-31"
+    why: >-
+      95% of children attending A&E are to be seen, treated and admitted or discharged within four
+      hours by March 2028.
+    confidence: 0.85
+confidence: 0.9
+model: claude-opus-5-5
+status: to_review

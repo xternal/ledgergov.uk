@@ -1,0 +1,65 @@
+# Draft from automatic intake. Not published.
+# Editors: check the quote against the source, fill the card, move it to
+# content/promises/ (see content/README.md), or delete it.
+
+# The quote is source_span of sources/hansard-27581948.txt beside this file
+# (JavaScript string offsets). pnpm validate re-checks it character for character.
+
+draft: llm_intake
+intake_date: "2026-12-10"
+source:
+  id: hansard-27581948
+  kind: hansard_statement
+  url: https://hansard.parliament.uk/Commons/2026-12-10/debates/27581948-E291-49F4-8CC7-BB0A42CE81C0/NationalCyberActionPlan
+  title: National Cyber Action Plan
+  date: "2026-12-10"
+  venue_label: Commons statement
+quote: >-
+  Backed by the £194 million of investment in cyber-defence at the Budget, we will use the most
+  innovative AI to test and strengthen our own defences, including by establishing a new national
+  exposure and real-time vulnerability centre.
+source_span: [5137, 5371]
+speaker:
+  name: Dan Jarvis
+  role: Minister for Security
+  party: null
+  member_id: 4243
+  actor_id: null
+  check: segment # the source's own data (or the uploader) says this person spoke these words
+# Unverified suggestions from the language model. Editors confirm each one at the source.
+suggested:
+  policy_area: defence
+  who: null
+  how_much: £194 million
+  when: null
+  funded_by: £194 million of investment in cyber-defence at the Budget
+  deadline: null
+why: >-
+  The Government commits to establish a new national exposure and real-time vulnerability centre,
+  funded from £194 million of Budget cyber-defence investment.
+# The same speaker's other commitments in this source, folded into this draft so one source
+# gives one draft. Each quote is exactly its source_span too. Decide each one: a card of its own,
+# part of another card, or dropped.
+also:
+  - quote: >-
+      These three missions are at the heart of our national cyber action plan, and we will introduce
+      legislation to break the ransomware business model and to reform the Computer Misuse Act 1990.
+    source_span: [4332, 4521]
+    suggested:
+      policy_area: public_order
+      who: >-
+        public sector organisations, critical national infrastructure organisations and private
+        sector businesses
+      how_much: null
+      when: null
+      funded_by: null
+      deadline: null
+    why: >-
+      The Government commits to introduce legislation on ransomware and to reform the Computer
+      Misuse Act 1990. The Minister later described the ransomware measures as an outright ban on
+      ransom payments by public sector and critical national infrastructure bodies, plus mandatory
+      reporting for the private sector.
+    confidence: 0.75
+confidence: 0.6
+model: claude-opus-5-5
+status: to_review

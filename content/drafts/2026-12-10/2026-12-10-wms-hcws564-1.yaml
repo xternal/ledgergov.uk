@@ -1,0 +1,85 @@
+# Draft from automatic intake. Not published.
+# Editors: check the quote against the source, fill the card, move it to
+# content/promises/ (see content/README.md), or delete it.
+
+# The quote is source_span of sources/wms-hcws564.txt beside this file
+# (JavaScript string offsets). pnpm validate re-checks it character for character.
+
+draft: llm_intake
+intake_date: "2026-12-10"
+source:
+  id: wms-hcws564
+  kind: hansard_wms
+  url: https://questions-statements.parliament.uk/written-statements/detail/2026-12-10/HCWS564
+  title: Statement of Changes in Immigration Rules
+  date: "2026-12-10"
+  venue_label: Written ministerial statement
+quote: >-
+  The changes to the Skilled Work route being made via these rules mark the start of the phased
+  implementation of the Earned Settlement model, and will come into effect on 27 January 2027.
+
+  The changes increase the standard qualifying period for settlement as a Skilled Worker from five
+  to ten years.
+source_span: [380, 677]
+speaker:
+  name: Jo White
+  role: Parliamentary Under-Secretary of State for Migration and Citizenship
+  party: Labour
+  member_id: 5105
+  actor_id: labour
+  check: segment # the source's own data (or the uploader) says this person spoke these words
+# Unverified suggestions from the language model. Editors confirm each one at the source.
+suggested:
+  policy_area: general_services
+  who: >-
+    Skilled Workers seeking settlement; five-year pathway retained for those paid at least £50,271,
+    specified RQF 6+ public sector workers, and care and health and education workers below RQF 6
+    who entered before May 2025
+  how_much: null
+  when: 27 January 2027
+  funded_by: null
+  deadline: "2027-01-27"
+why: >-
+  The standard qualifying period for settlement on the Skilled Worker route will rise from five to
+  ten years from 27 January 2027, with five-year pathways kept for those paid at least £50,271 and
+  for specified groups.
+# The same speaker's other commitments in this source, folded into this draft so one source
+# gives one draft. Each quote is exactly its source_span too. Decide each one: a card of its own,
+# part of another card, or dropped.
+also:
+  - quote: >-
+      This penalty will result in the suspension of the grant of entry clearance to Eritrean
+      nationals under the Visit route and will come into force at 15:00 GMT today.
+    source_span: [1839, 2002]
+    suggested:
+      policy_area: public_order
+      who: Eritrean nationals applying under the Visit route
+      how_much: null
+      when: 15:00 GMT on 10 December 2026
+      funded_by: null
+      deadline: "2026-12-10"
+    why: >-
+      Visit visas for Eritrean nationals are suspended from 10 December 2026 until Eritrea
+      demonstrably resumes cooperation on returns.
+    confidence: 0.5
+  - quote: >-
+      These changes introduce a new Temporary Shortage List, as recommended in the MAC’s review, and
+      remove the previous lists. Reflecting the temporary nature of the new list, it will be in
+      place until 31 July 2028, with the inclusion of any occupations beyond that time subject to a
+      further MAC review.
+    source_span: [4617, 4915]
+    suggested:
+      policy_area: economic_affairs
+      who: Employers sponsoring Skilled Workers in medium-skilled shortage occupations
+      how_much: null
+      when: From 1 January 2027 until 31 July 2028
+      funded_by: null
+      deadline: "2027-01-01"
+    why: >-
+      The Immigration Salary List will be closed and replaced by a new Temporary Shortage List from
+      1 January 2027, which will last until 31 July 2028; this delivers a commitment first made in
+      the 2025 Immigration White Paper.
+    confidence: 0.6
+confidence: 0.75
+model: claude-opus-5-5
+status: to_review

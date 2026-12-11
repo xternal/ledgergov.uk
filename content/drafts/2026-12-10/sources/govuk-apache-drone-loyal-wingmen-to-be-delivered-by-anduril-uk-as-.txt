@@ -1,0 +1,25 @@
+Apache drone 'loyal wingmen' to be delivered by Anduril UK as Defence signs latest uncrewed contract
+Anduril UK has won the contract to develop autonomous aircraft with the intent to operate alongside the Army’s Apache attack helicopters, with 90% of funded work taking place in Britain.
+This capability will multiply Army Apache lethality and effectiveness do their job more effectively, which will help protect Apache crews on operations.
+The £27 million contract signed today is the latest milestone for Project NYX to deliver a capability demonstrator, after the Defence Investment Plan (DIP) committed £220 million to the programme.
+The contract signed today will see prototypes and autonomy software developed as part of the Army’s advancement of uncrewed air systems capable of operating as ‘loyal wingmen’ to helicopter crews.
+It shows how defence is investing in the latest technology for the Armed Forces, after the Defence Investment Plan committed £220m to the programme, known as Project NYX.
+The system will operate across a range of missions including reconnaissance, target acquisition and strike, as well as electronic warfare, augmenting crewed aviation to increase lethality and effectiveness.
+Defence Secretary Wes Streeting MP, said:
+We are putting cutting-edge autonomous technology alongside our Apache helicopters, while backing British industry here at home.
+This capability will spot threats earlier, help our crews strike more effectively and protect our personnel. It’s smarter, more lethal and keeps this country safe.
+The drones will be fully autonomous, with Apache pilots benefiting from the information they provide without needing to control them directly. All decisions which result in the use of weapons will continue to be made by a human.
+The programme aims to have this capability operating with Apaches in 2030. The announcement comes ahead of a formal unveiling of Anduril’s platform in 2027.
+Anduril UK, headquartered in London, was chosen from a competitive field to develop the autonomous technology. The tender was only open to UK registered companies and bidders had to show that over 90% of the funded work would be carried out in the UK.
+Anduril’s proposal is an attritable aircraft that flies fast, low and ahead of crewed platforms, with advanced perception capabilities. Lattice - the core operating software - allows pilots to see a broader operating picture and orchestrate task across multiple aircraft, without the need to control them manually, allowing crews to focus on the most important decisions.
+The Mission Autonomy - engineered here in the UK - allows Anduril’s platform to operate safely with crewed aircraft, while responding dynamically to real-time tasks and threats. As a sovereign capability, the UK can adapt the software over the lifetime of the programme.
+Defence Secretary Wes Streeting MP visited Salisbury Plain Training Area today where he visited some of the Army’s Apache helicopters.
+David Arthurton, Interim General Manager at Anduril UK said:
+We’re proud to have been chosen to take Project NYX forward. The Apache is a formidable aircraft and, paired with ours, can deliver the combat mass and wider effects the modern battlefield demands.
+Our work has already begun. From here, it’s further development and integration, working towards demonstrating the capability alongside the British Army on Exercise Steadfast Defender next year.
+We’re continuing to build out the warfighting capability with British engineers, suppliers, partners and a rapidly growing team here in the UK.
+Chief of the General Staff, General Sir Roly Walker, said:
+Project Nyx is about giving our Apache crews an unfair advantage. Combining the judgement and skill of our soldiers with increasingly autonomous systems to find, strike and defeat the enemy faster, harder and at greater range.
+This is what fifth-generation warfare demands. Not technology for its own sake but a more lethal, more survivable Army that can fight and win.
+The project shows how the MOD is delivering on the Strategic Defence Review, which placed a high importance on autonomous technology for the armed forces, as the DIP commits to £5 billion for autonomous capabilities over the next four years.
+Project NYX is an Army aviation-focused project, delivered in conjunction with UK Defence Innovation (UKDI) as the delivery agent. This builds on early funding and development work carried out by its team, and is one of the first steps towards greater British Army autonomy. UKDI is supporting the project, providing specialist delivery, commercial, engineering and safety expertise.
