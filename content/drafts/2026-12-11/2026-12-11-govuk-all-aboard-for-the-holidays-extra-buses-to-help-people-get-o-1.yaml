@@ -1,0 +1,42 @@
+# Draft from automatic intake. Not published.
+# Editors: check the quote against the source, fill the card, move it to
+# content/promises/ (see content/README.md), or delete it.
+
+# The quote is source_span of sources/govuk-all-aboard-for-the-holidays-extra-buses-to-help-people-get-o.txt beside this file
+# (JavaScript string offsets). pnpm validate re-checks it character for character.
+
+draft: llm_intake
+intake_date: "2026-12-11"
+source:
+  id: govuk-all-aboard-for-the-holidays-extra-buses-to-help-people-get-o
+  kind: govuk_press_release
+  url: https://www.gov.uk/government/news/all-aboard-for-the-holidays-extra-buses-to-help-people-get-out-and-about-this-christmas
+  title: >-
+    All aboard for the holidays: extra buses to help people get out and about this Christmas
+  date: "2026-12-11"
+  venue_label: Press release (Department for Transport)
+quote: >-
+  It’s part of our plans for better buses, including the upcoming £2 cap on single bus fares, and
+  free round-the-clock bus travel for disabled passengers, backed by over £1 billion every year.
+source_span: [3112, 3302]
+speaker:
+  name: Heidi Alexander
+  role: null
+  party: null
+  member_id: null
+  actor_id: heidi-alexander
+  check: nearby # the name is printed just before the quote; check it
+# Unverified suggestions from the language model. Editors confirm each one at the source.
+suggested:
+  policy_area: social_protection
+  who: disabled bus pass holders
+  how_much: null
+  when: beginning in April (2027)
+  funded_by: null
+  deadline: "2027-04-30"
+why: >-
+  Restates an earlier commitment to give disabled bus pass holders free bus travel at any time of
+  day, which the release says begins in April; editors should quote the original announcement.
+confidence: 0.65
+model: claude-opus-5-5
+status: to_review
