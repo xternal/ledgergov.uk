@@ -53,6 +53,11 @@ events:
     type: deadline
     text:
       en: School-age flu catch-up at pharmacies due to start on 1 December 2026
+  - date: 2026-12-12
+    type: deadline_missed
+    text:
+      en: The deadline passed with no evidence of delivery recorded. An editor confirms or corrects this within 30 days.
+    auto: true
 replies: []
 reviews:
   - by: AI Journalist
