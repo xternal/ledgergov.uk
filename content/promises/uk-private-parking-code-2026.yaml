@@ -9,7 +9,7 @@ venue_label:
   en: >-
     Private Parking Code of Practice: government response
 area: economic_affairs
-status: promised
+status: legislated
 status_note:
   en: >-
     The Code was laid before Parliament on 20 October 2026 for 40 days. The press release and the
@@ -63,6 +63,14 @@ events:
     type: deadline
     text:
       en: Private Parking Code of Practice due in force 21 days after issue on 30 November 2026
+  - date: "2026-12-02"
+    type: legislated
+    text:
+      en: >-
+        The government's Private Parking Code of Practice page says the Code was issued under the
+        Parking (Code of Practice) Act 2019 after its 40 days before Parliament, and comes into force
+        on 21 December 2026
+    evidence_url: https://www.gov.uk/government/publications/private-parking-code-of-practice
 replies: []
 reviews:
   - by: AI Journalist
