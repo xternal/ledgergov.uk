@@ -1,0 +1,76 @@
+format: openpromises/1
+id: uk-end-corridor-care-2028
+headline:
+  en: End corridor care in hospitals by December 2028
+actor_id: hm-government
+made_on: "2026-12-06"
+venue: press_release
+venue_label:
+  en: Press release (Department of Health and Social Care)
+area: health
+status: promised
+status_note:
+  en: >-
+    The plan brings forward the earlier aim to end corridor care by the end of this Parliament. The
+    release says NHS chief executives have a month to set out their plans, and that from April
+    corridor care cases will count as a key measure of hospital performance, with NHS England
+    publishing monthly trust-level figures. The Health Secretary's written statement of 7 December
+    adds that ending it should be validated as sustained by 31 March 2029. The card moves when the
+    monthly figures show trusts reaching zero corridor care.
+responsible:
+  actor_id: hm-government
+origin: llm_intake
+sources:
+  - title: >-
+      Department of Health and Social Care press release, 6 Dec 2026: Health Secretary sets out plan
+      for NHS to eradicate corridor care
+    url: https://www.gov.uk/government/news/health-secretary-sets-plan-for-nhs-to-eradicate-corridor-care
+  - title: "Written ministerial statement HCWS545, 7 Dec 2026: NHS Performance"
+    url: https://questions-statements.parliament.uk/written-statements/detail/2026-12-07/HCWS545
+  - title: >-
+      Hansard, House of Commons, 10 Dec 2026: Patient Safety: Maternity Services and Urgent Care
+      (Minister for Secondary Care's statement)
+    url: https://hansard.parliament.uk/Commons/2026-12-10/debates/1DAEA783-1AAA-4992-B862-AEC31B294A4B/PatientSafetyMaternityServicesAndUrgentCare
+versions:
+  - version: 1
+    text: >-
+      Under the new plan, 40 NHS trusts will be supported to reach zero corridor care in emergency
+      departments by March 2027, rising to 72 by March 2028, with all trusts expected to make
+      progress as quickly as possible and an ambition for the practice to be eradicated across
+      emergency departments and wards by December 2028.
+    recorded_on: "2026-12-06"
+    source_url: https://www.gov.uk/government/news/health-secretary-sets-plan-for-nhs-to-eradicate-corridor-care
+    quote_checked_on: "2026-12-13"
+    parameters:
+      who:
+        en: Patients in NHS emergency departments and wards in England
+      cost:
+        note:
+          en: No cost has been published.
+      when:
+        en: >-
+          40 trusts by March 2027, 72 by March 2028, all emergency departments and wards by December
+          2028
+      deadline: "2028-12-31"
+      funded_by: null
+events:
+  - date: "2026-12-06"
+    type: promised
+    text:
+      en: >-
+        The government sets targets for 40 NHS trusts to reach zero corridor care in emergency
+        departments by March 2027 and 72 by March 2028, with an ambition to end it everywhere by
+        December 2028
+  - date: "2028-12-31"
+    type: deadline
+    text:
+      en: Corridor care due to be eradicated across emergency departments and wards by December 2028
+replies: []
+reviews:
+  - by: AI Journalist
+    kind: automated
+    "on": "2026-12-13"
+    note:
+      en: >-
+        Quote checked word for word at the source; dates, figures and links checked against the
+        cited sources.
