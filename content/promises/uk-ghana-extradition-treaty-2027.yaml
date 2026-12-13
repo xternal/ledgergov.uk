@@ -1,0 +1,61 @@
+format: openpromises/1
+id: uk-ghana-extradition-treaty-2027
+headline:
+  en: Extradition treaty with Ghana by summer 2027
+actor_id: hm-government
+made_on: "2026-12-07"
+venue: press_release
+venue_label:
+  en: "Fourth UK-Ghana Security Dialogue 2026: joint communique"
+area: public_order
+status: promised
+status_note:
+  en: >-
+    A joint commitment by the UK and Ghana in the communique of their fourth security dialogue,
+    which also saw a memorandum of understanding on tackling fraud. "By summer 2027" is read here as
+    by 31 August 2027. The communique gives no detail of what the treaty will cover. The card moves
+    when the treaty is signed.
+responsible:
+  actor_id: hm-government
+origin: llm_intake
+sources:
+  - title: >-
+      Foreign, Commonwealth & Development Office, 7 Dec 2026: Fourth UK-Ghana Security Dialogue
+      2026: joint communique
+    url: https://www.gov.uk/government/publications/fourth-uk-ghana-security-dialogue-2026-joint-communique/fourth-uk-ghana-security-dialogue-2026-joint-communique
+versions:
+  - version: 1
+    text: >-
+      The UK and Ghana welcomed positive discussions on extradition and agreed to conclude a
+      bilateral extradition treaty by summer 2027.
+    recorded_on: "2026-12-07"
+    source_url: https://www.gov.uk/government/publications/fourth-uk-ghana-security-dialogue-2026-joint-communique/fourth-uk-ghana-security-dialogue-2026-joint-communique
+    quote_checked_on: "2026-12-13"
+    parameters:
+      who:
+        en: The UK and Ghana, for people wanted for crimes in either country
+      cost:
+        note:
+          en: No cost has been published.
+      when:
+        en: By summer 2027
+      deadline: "2027-08-31"
+      funded_by: null
+events:
+  - date: "2026-12-07"
+    type: promised
+    text:
+      en: The UK and Ghana agree to conclude a bilateral extradition treaty by summer 2027
+  - date: "2027-08-31"
+    type: deadline
+    text:
+      en: UK-Ghana extradition treaty due by summer 2027
+replies: []
+reviews:
+  - by: AI Journalist
+    kind: automated
+    "on": "2026-12-13"
+    note:
+      en: >-
+        Quote checked word for word at the source; dates, figures and links checked against the
+        cited sources.
