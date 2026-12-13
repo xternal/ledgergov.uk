@@ -83,6 +83,12 @@
     "checked_on": "2026-11-15",
     "sha256": "a6a8e9701173bc056ba866011e5d3443cd42362935a27546d2d388b4ab63988d"
   },
+  "07e0ff9a223ef0fbc024a2f32ff21713fe32c4988dee5cee085790996ba0d330|https://www.gov.uk/government/news/new-cctv-pilot-and-guidance-to-keep-children-safe-in-nurseries": {
+    "match": "exact",
+    "url": "https://www.gov.uk/government/news/new-cctv-pilot-and-guidance-to-keep-children-safe-in-nurseries",
+    "checked_on": "2026-12-06",
+    "sha256": "4eb00113092a612171a9dabc430a009e2b7b6dd0ce81a68a7b89d3784aa091db"
+  },
   "08716a1b877f172551f1c2db2d40b6f30d28eee44014db390b9b1041e047ee38|https://www.kemibadenoch.org.uk/news/kemi-badenoch-mp-net-zero-has-failed-and-made-your-electricity-more-expensive-heres-my-plan": {
     "match": "exact",
     "url": "https://www.kemibadenoch.org.uk/news/kemi-badenoch-mp-net-zero-has-failed-and-made-your-electricity-more-expensive-heres-my-plan",
@@ -251,6 +257,12 @@
     "checked_on": "2026-10-25",
     "sha256": "05c34603995fc9f555c471df2e1f6e678d40c1c32f38f09a010c1c35116d4758"
   },
+  "24002da35403bad3e8d15c634f25b90d29856e9d69f80e3928c40d1f26185681|https://questions-statements.parliament.uk/written-statements/detail/2026-12-02/HCWS531": {
+    "match": "exact",
+    "url": "https://questions-statements.parliament.uk/written-statements/detail/2026-12-02/HCWS531",
+    "checked_on": "2026-12-06",
+    "sha256": "cb6c00c7d87bf6fd01a90f043400c9d01ee7d4c6eaac14263f6188604e91a5a4"
+  },
   "2521be28333968466fbb33cd51a363d8046a60bbe5b006b66983a8d906adad65|https://questions-statements.parliament.uk/written-statements/detail/2026-10-13/HCWS366": {
     "match": "exact",
     "url": "https://questions-statements.parliament.uk/written-statements/detail/2026-10-13/HCWS366",
@@ -341,6 +353,12 @@
     "checked_on": "2026-11-22",
     "sha256": "ac9cdaeff8c63e3a954defd639b27392f9704a6749c374996e8ad57cff2f18a5"
   },
+  "2ee11a12c895ed01c10d7e4602d6cc8b6b14b2260a01752cace9b8b35bdb1a09|https://www.gov.uk/government/news/biggest-ever-order-of-new-great-british-railways-trains-for-better-journeys-on-countrys-busiest-commuter-lines": {
+    "match": "exact",
+    "url": "https://www.gov.uk/government/news/biggest-ever-order-of-new-great-british-railways-trains-for-better-journeys-on-countrys-busiest-commuter-lines",
+    "checked_on": "2026-12-06",
+    "sha256": "5d91369318975f3eeb7dffeae08c709043717d932d009c9f611b147a7aa6f5a2"
+  },
   "2f545534a102b8f3357402c266539acb2ee173cf2ff19902179eee4c3abe5bd0|https://www.gov.uk/government/publications/hope-on-the-high-street/hope-on-the-high-street": {
     "match": "exact",
     "url": "https://www.gov.uk/government/publications/hope-on-the-high-street/hope-on-the-high-street",
@@ -382,6 +400,12 @@
     "url": "https://questions-statements.parliament.uk/written-statements/detail/2026-11-12/HCWS470",
     "checked_on": "2026-11-15",
     "sha256": "556add3cb68696221b94e83deaa1b49b47c82a34c424676baa2fd4ba4e152697"
+  },
+  "387b53e342fd82ec3cdc0783134774024837e7320fc89571a8439c4023b4ce79|https://questions-statements.parliament.uk/written-statements/detail/2026-12-02/HCWS532": {
+    "match": "exact",
+    "url": "https://questions-statements.parliament.uk/written-statements/detail/2026-12-02/HCWS532",
+    "checked_on": "2026-12-06",
+    "sha256": "9308c06b3bac48a4b9096fa4117ff0a13f275c940d9d25cb282090308da45064"
   },
   "3972470cae0400c655bbddfd6f054ebb681819ddf0e913d427e93815cca820bc|https://www.gov.uk/government/news/britains-biggest-hospitality-brands-partner-with-government-to-deliver-100000-jobs-for-neet-young-people": {
     "match": "exact",
@@ -430,6 +454,12 @@
     "url": "https://www.gov.uk/government/news/technology-to-bolster-justice-for-victims-as-government-responds-to-leveson",
     "checked_on": "2026-10-13",
     "sha256": "524c3b9ea355c8047e01f63575643c78199a3cbb108737371f4143af61278d46"
+  },
+  "40b97159656700259b1487b273ec82f347187e7e808a9abb5738a0bd8832e950|https://hansard.parliament.uk/Commons/2026-12-02/debates/C49E4388-F994-4420-AD5D-1E55E0D3EBFE/Engagements": {
+    "match": "exact",
+    "url": "https://hansard.parliament.uk/Commons/2026-12-02/debates/C49E4388-F994-4420-AD5D-1E55E0D3EBFE/Engagements",
+    "checked_on": "2026-12-06",
+    "sha256": "afd87fa272367e25cbf4b2d1faef88d7d0893ac3e6af52d6e97476c82186e47a"
   },
   "419297ce4dbcf57e9212297e283ab9ce4e10f91cb603d877bea5270ed608606d|https://www.gov.uk/government/news/major-milestone-reached-in-ending-building-safety-crisis": {
     "match": "exact",
@@ -958,6 +988,12 @@
     "url": "https://www.gov.uk/government/consultations/improving-enforcement-of-council-tax/outcome/improving-enforcement-of-council-tax-government-response",
     "checked_on": "2026-10-18",
     "sha256": "5b769a71cbc5f0942b9cfb1963aa31631caa602bcb12f898a8947600c0045c45"
+  },
+  "89cf3801a27f1224ec495221983d2dd98ad97096b762ea554be78015b4003326|https://hansard.parliament.uk/Commons/2026-12-02/debates/C49E4388-F994-4420-AD5D-1E55E0D3EBFE/Engagements": {
+    "match": "exact",
+    "url": "https://hansard.parliament.uk/Commons/2026-12-02/debates/C49E4388-F994-4420-AD5D-1E55E0D3EBFE/Engagements",
+    "checked_on": "2026-12-06",
+    "sha256": "afd87fa272367e25cbf4b2d1faef88d7d0893ac3e6af52d6e97476c82186e47a"
   },
   "89ec528f7d6d263303d4cb490bc154d3aa4bbbf653548034480f1a1ddfcc83a7|https://questions-statements.parliament.uk/written-statements/detail/2026-11-19/HCWS492": {
     "match": "exact",
@@ -1576,6 +1612,12 @@
     "url": "https://www.gov.uk/government/news/140-million-boost-to-urgent-care-to-ease-winter-pressures-on-nhs",
     "checked_on": "2026-10-19",
     "sha256": "fe587e89a8b25967e4fea8b820b5b9272278caf7365a0881c20e6cb17e9606d3"
+  },
+  "dcf95b82e67b75317fff861ac74f9eb45950b9aadcddcd3d71c49d6a51868dec|https://www.gov.uk/government/news/new-cctv-pilot-and-guidance-to-keep-children-safe-in-nurseries": {
+    "match": "exact",
+    "url": "https://www.gov.uk/government/news/new-cctv-pilot-and-guidance-to-keep-children-safe-in-nurseries",
+    "checked_on": "2026-12-06",
+    "sha256": "4eb00113092a612171a9dabc430a009e2b7b6dd0ce81a68a7b89d3784aa091db"
   },
   "dd0016b3c0b3863e6f52c7df25daa60aedacb4781a2a9e077a56bfc487feae20|https://www.gov.uk/government/publications/trees-action-plan-for-england-2026-to-2030/trees-action-plan-for-england-2026-to-2030-html-version": {
     "match": "exact",
