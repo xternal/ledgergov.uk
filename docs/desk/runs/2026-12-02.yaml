@@ -34,8 +34,8 @@ cards:
 reworded: []
 dropped:
   - { draft: 2026-12-02-govuk-flu-hospitalisations-almost-double-1, quote: quote, code: existing, note: "£40 million for GPs to support up to 300,000 frail and vulnerable patients is uk-gp-winter-proactive-care-2027" }
-  - { draft: 2026-12-02-govuk-flu-hospitalisations-almost-double-1, quote: also[0], code: existing, note: "25 new or expanded urgent care sites this winter is uk-urgent-care-25-sites-winter-2027" }
+  - { draft: 2026-12-02-govuk-flu-hospitalisations-almost-double-1, quote: "also[0]", code: existing, note: "25 new or expanded urgent care sites this winter is uk-urgent-care-25-sites-winter-2027" }
   - { draft: 2026-12-02-govuk-new-cross-boundary-areas-confirmed-to-join-up-new-homes-jobs-1, quote: quote, code: process, note: "funding for authorities preparing spatial strategies, details “later this financial year”: a step inside government; the coverage aim is uk-spatial-strategies-full-coverage-2026" }
   - { draft: 2026-12-02-hansard-c49e4388-1, quote: quote, code: existing, note: "an offer of accommodation to every person sleeping rough before Christmas is uk-rough-sleepers-route-off-street-2026" }
-  - { draft: 2026-12-02-hansard-c49e4388-1, quote: also[0], code: existing, note: "parity of legal funding for bereaved families is part of the Hillsborough law, uk-hillsborough-law-2025 (Keir Starmer's card); the Prime Minister restates it" }
-  - { draft: 2026-12-02-hansard-c49e4388-1, quote: also[2], code: existing, note: "removing standing charges from gas bills next year is uk-gas-standing-charges-2027 (John Healey's card); the Prime Minister restates it" }
+  - { draft: 2026-12-02-hansard-c49e4388-1, quote: "also[0]", code: existing, note: "parity of legal funding for bereaved families is part of the Hillsborough law, uk-hillsborough-law-2025 (Keir Starmer's card); the Prime Minister restates it" }
+  - { draft: 2026-12-02-hansard-c49e4388-1, quote: "also[2]", code: existing, note: "removing standing charges from gas bills next year is uk-gas-standing-charges-2027 (John Healey's card); the Prime Minister restates it" }
