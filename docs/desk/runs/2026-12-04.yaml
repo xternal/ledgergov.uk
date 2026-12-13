@@ -31,6 +31,6 @@ cards:
 reworded: []
 dropped:
   - { draft: 2026-12-04-govuk-industry-leaders-join-35m-government-drive-to-back-the-next--1, quote: quote, code: duplicate, note: "the same release as the 2026-12-03 intake; the Young Entrepreneurs Allowance is uk-young-entrepreneurs-allowance-2027 (intake 2026-12-03)" }
-  - { draft: 2026-12-04-govuk-industry-leaders-join-35m-government-drive-to-back-the-next--1, quote: also[0], code: duplicate, note: "£5 million Youth Guarantee: Enterprise Support pilots, already dropped as grant in the 2026-12-03 run" }
+  - { draft: 2026-12-04-govuk-industry-leaders-join-35m-government-drive-to-back-the-next--1, quote: "also[0]", code: duplicate, note: "£5 million Youth Guarantee: Enterprise Support pilots, already dropped as grant in the 2026-12-03 run" }
   - { draft: 2026-12-04-govuk-joint-statement-uk-and-south-africa-agree-ambitious-new-prog-1, quote: quote, code: done, note: "the loan guarantee for South Africa's energy transition “would be extended to December 2027”: took effect when announced" }
   - { draft: 2026-12-04-govuk-uks-future-tech-stars-crowned-in-first-ever-techfirst-girls--1, quote: quote, code: existing, note: "TechFirst to reach 1 million young people by 2028 is uk-techfirst-one-million-2028" }
