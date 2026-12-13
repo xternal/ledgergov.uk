@@ -33,10 +33,10 @@ cards:
 reworded: []
 dropped:
   - { draft: 2026-12-03-govuk-government-to-make-uk-hardest-place-in-the-world-to-conduct--1, quote: quote, code: broad, note: "£90 million of investment so small and medium-sized businesses can use NCSC services: no outcome to check" }
-  - { draft: 2026-12-03-govuk-industry-leaders-join-35m-government-drive-to-back-the-next--1, quote: also[0], code: grant, note: "£5 million for Youth Guarantee: Enterprise Support pilots delivered through Mayoral Strategic Authorities" }
+  - { draft: 2026-12-03-govuk-industry-leaders-join-35m-government-drive-to-back-the-next--1, quote: "also[0]", code: grant, note: "£5 million for Youth Guarantee: Enterprise Support pilots delivered through Mayoral Strategic Authorities" }
   - { draft: 2026-12-03-govuk-more-help-for-people-sleeping-rough-1, quote: quote, code: existing, note: "a route off the street by Christmas is uk-rough-sleepers-route-off-street-2026" }
-  - { draft: 2026-12-03-govuk-more-help-for-people-sleeping-rough-1, quote: also[0], code: broad, note: "an additional £9 million for drug and alcohol treatment over three years: no outcome to check" }
-  - { draft: 2026-12-03-govuk-more-help-for-people-sleeping-rough-1, quote: also[1], code: existing, note: "over 1,000 longer-term settled accommodation units is uk-rough-sleeping-settled-homes-2026, the same sentence" }
+  - { draft: 2026-12-03-govuk-more-help-for-people-sleeping-rough-1, quote: "also[0]", code: broad, note: "an additional £9 million for drug and alcohol treatment over three years: no outcome to check" }
+  - { draft: 2026-12-03-govuk-more-help-for-people-sleeping-rough-1, quote: "also[1]", code: existing, note: "over 1,000 longer-term settled accommodation units is uk-rough-sleeping-settled-homes-2026, the same sentence" }
   - { draft: 2026-12-03-govuk-paper-industrial-and-capability-cooperation-annex-1, quote: quote, code: broad, note: "the UK “expects to initiate relevant UK-funded industrial activities involving Norwegian industry” in the first half of 2027: no measure" }
   - { draft: 2026-12-03-govuk-paper-lunna-house-first-anniversary-joint-ministerial-statement-1, quote: quote, code: broad, note: "extending Royal Marines training in Norway and doubling the troops: no baseline or date" }
   - { draft: 2026-12-03-wms-hcws533-1, quote: quote, code: duplicate, note: "the Security Minister's statement of the same ransomware ban; added as a source to uk-ransomware-payment-ban-2026" }
