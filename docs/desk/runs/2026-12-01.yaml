@@ -34,8 +34,8 @@ reworded: []
 dropped:
   - { draft: 2026-12-01-govuk-almost-5000-jobs-protected-as-government-and-combined-author-1, quote: quote, code: existing, note: "restates the £2 bus fare cap, free bus fares for children and free 24/7 bus travel for disabled passengers; the cap is uk-bus-cap-2-2026" }
   - { draft: 2026-12-01-govuk-rape-victims-protected-from-victim-blaming-in-the-courtroom-1, quote: quote, code: existing, note: "a rape courtroom in every Crown Court by 2028 is uk-rape-courtroom-every-crown-court-2028 (deadline 15 October 2028); nothing new in substance" }
-  - { draft: 2026-12-01-hansard-82be72d9-1, quote: also[0], code: broad, note: "“implementing all the review’s recommendations” on Ajax and other platforms: no way to tell when it is met" }
+  - { draft: 2026-12-01-hansard-82be72d9-1, quote: "also[0]", code: broad, note: "“implementing all the review’s recommendations” on Ajax and other platforms: no way to tell when it is met" }
   - { draft: 2026-12-01-wms-hcws522-1, quote: quote, code: broad, note: "accepts the Angiolini Inquiry recommendations directed at government; the halving target is uk-halve-vawg-2035" }
   - { draft: 2026-12-01-wms-hcws525-1, quote: quote, code: process, note: "extend the Food Standards Agency's Cell-Cultivated Products Sandbox to March 2028 and widen it to precision-fermented products: a regulator's programme step" }
-  - { draft: 2026-12-01-wms-hcws525-1, quote: also[0], code: process, note: "continue the Engineering Biology Sandbox Fund to 2030 with further rounds for regulators" }
-  - { draft: 2026-12-01-wms-hcws525-1, quote: also[1], code: broad, note: "“The Ricardo Fund will support engineering biology to 2029”: no measure" }
+  - { draft: 2026-12-01-wms-hcws525-1, quote: "also[0]", code: process, note: "continue the Engineering Biology Sandbox Fund to 2030 with further rounds for regulators" }
+  - { draft: 2026-12-01-wms-hcws525-1, quote: "also[1]", code: broad, note: "“The Ricardo Fund will support engineering biology to 2029”: no measure" }
