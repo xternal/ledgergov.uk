@@ -1,0 +1,64 @@
+format: openpromises/1
+id: uk-children-stranger-contact-rules-2027
+headline:
+  en: Rules on strangers contacting children online by May
+actor_id: lisa-nandy
+made_on: "2026-12-08"
+venue: parliament
+venue_label:
+  en: Commons statement
+area: culture
+status: promised
+status_note:
+  en: >-
+    The Culture Secretary said parents' two biggest fears were children being contacted by strangers
+    and children livestreaming themselves. She told the Commons exemptions would be made only where
+    the government is satisfied the features can be managed safely for children. The statement does
+    not say what the regulations will require. "No later than May" is read as by 31 May 2027. The
+    card moves when the regulations are laid.
+responsible:
+  actor_id: hm-government
+origin: llm_intake
+sources:
+  - title: >-
+      Hansard, House of Commons, 8 Dec 2026: Social Media: Age of Access (Culture Secretary's
+      statement)
+    url: https://hansard.parliament.uk/Commons/2026-12-08/debates/03AA62D2-258B-4292-B687-162BEE7E6257/SocialMediaAgeOfAccess
+versions:
+  - version: 1
+    text: >-
+      I can therefore confirm today that, no later than May, I will lay further regulations in this
+      House to restrict stranger communication and livestreaming.
+    recorded_on: "2026-12-08"
+    source_url: https://hansard.parliament.uk/Commons/2026-12-08/debates/03AA62D2-258B-4292-B687-162BEE7E6257/SocialMediaAgeOfAccess
+    quote_checked_on: "2026-12-13"
+    parameters:
+      who:
+        en: Children using social media and other online services
+      cost:
+        note:
+          en: No cost has been published.
+      when:
+        en: No later than May 2027
+      deadline: "2027-05-31"
+      funded_by: null
+events:
+  - date: "2026-12-08"
+    type: promised
+    text:
+      en: >-
+        The Culture Secretary says she will lay regulations to restrict stranger communication and
+        livestreaming no later than May
+  - date: "2027-05-31"
+    type: deadline
+    text:
+      en: Regulations restricting stranger contact and livestreaming due to be laid by May 2027
+replies: []
+reviews:
+  - by: AI Journalist
+    kind: automated
+    "on": "2026-12-13"
+    note:
+      en: >-
+        Quote checked word for word at the source; dates, figures and links checked against the
+        cited sources.
