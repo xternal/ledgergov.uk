@@ -305,6 +305,12 @@
     "checked_on": "2026-11-29",
     "sha256": "0604d3d122ad29d4948e54ce68ad7013145ffd92befbb7978f5727b695ddabc0"
   },
+  "2a3aba82ebbd2611f1b84638c53b638765f71fbfde6c0a3d316ea2b0a5f4c096|https://www.gov.uk/government/news/britain-steps-up-push-to-lead-next-generation-of-global-financial-marke": {
+    "match": "exact",
+    "url": "https://www.gov.uk/government/news/britain-steps-up-push-to-lead-next-generation-of-global-financial-marke",
+    "checked_on": "2026-12-13",
+    "sha256": "6e4663a613e11e76b5133c9934a9bccb50f8513100b02c1247b68701192704bc"
+  },
   "2acfb65f51c9ebc9fe6ab26aca0ff2dae58adf78fe936e77b1d8cd4b4b0620dd|https://www.gov.uk/government/publications/mobilising-private-finance-for-local-nature-recovery/growing-places-mobilising-private-finance-for-local-nature-recovery": {
     "match": "exact",
     "url": "https://www.gov.uk/government/publications/mobilising-private-finance-for-local-nature-recovery/growing-places-mobilising-private-finance-for-local-nature-recovery",
@@ -665,6 +671,12 @@
     "checked_on": "2026-10-13",
     "sha256": "1a6105f8d1f3f504689cf82b0ba404154f9632e3b15dc4c19a7440ed38941786"
   },
+  "59e58334e6dea0741d3a742ed8932121f67f72d96d88fef1abf50875455432d6|https://www.gov.uk/government/news/britain-steps-up-push-to-lead-next-generation-of-global-financial-marke": {
+    "match": "exact",
+    "url": "https://www.gov.uk/government/news/britain-steps-up-push-to-lead-next-generation-of-global-financial-marke",
+    "checked_on": "2026-12-13",
+    "sha256": "6e4663a613e11e76b5133c9934a9bccb50f8513100b02c1247b68701192704bc"
+  },
   "59fd874709d4aeb443b7332d93e23171460fc830d757b8502f8ac2aefbc3e529|https://www.gov.uk/government/consultations/moving-to-commonhold-banning-leasehold-for-new-flats/outcome/moving-to-commonhold-banning-leasehold-for-new-flats-summary-of-consultation-responses-and-uk-government-response": {
     "match": "exact",
     "url": "https://www.gov.uk/government/consultations/moving-to-commonhold-banning-leasehold-for-new-flats/outcome/moving-to-commonhold-banning-leasehold-for-new-flats-summary-of-consultation-responses-and-uk-government-response",
@@ -1019,6 +1031,12 @@
     "checked_on": "2026-10-25",
     "sha256": "69c607a764da8bf7ead51467df49260babd52986800adac08a64c44c15a3782c"
   },
+  "8efa2f156c3b935f6414f769601cb0f75532d6702b9cd64f929aa11dbde9a33c|https://www.gov.uk/government/publications/fourth-uk-ghana-security-dialogue-2026-joint-communique/fourth-uk-ghana-security-dialogue-2026-joint-communique": {
+    "match": "exact",
+    "url": "https://www.gov.uk/government/publications/fourth-uk-ghana-security-dialogue-2026-joint-communique/fourth-uk-ghana-security-dialogue-2026-joint-communique",
+    "checked_on": "2026-12-13",
+    "sha256": "0f9cfcd4483fb14e1884e01e16170a2932cc80c500b7113a7abdf26bfc12eac4"
+  },
   "90ccfe4d6da2888797125eff23e7cbb19bfa856d9d0fab3462e2afaa1b5c0458|https://www.gov.uk/government/publications/the-older-peoples-housing-taskforce-report-government-response/the-older-peoples-housing-taskforce-report-government-response": {
     "match": "exact",
     "url": "https://www.gov.uk/government/publications/the-older-peoples-housing-taskforce-report-government-response/the-older-peoples-housing-taskforce-report-government-response",
@@ -1162,6 +1180,12 @@
     "url": "https://www.gov.uk/government/news/plan-to-drive-down-homelessness-for-young-people-leaving-care",
     "checked_on": "2026-11-08",
     "sha256": "d864e8e8df58a9613bb426b798203417e1aac397405de9fce35be348952301c0"
+  },
+  "a451a9d37c923ba2bc52acd81124f48a3bf7ec6eef7828ecb23c64c67b66c9fc|https://www.gov.uk/government/publications/creative-industries-jobs-plan/creative-industries-job-plan": {
+    "match": "exact",
+    "url": "https://www.gov.uk/government/publications/creative-industries-jobs-plan/creative-industries-job-plan",
+    "checked_on": "2026-12-13",
+    "sha256": "ed29dbf1d3f6c7fac597d2a912501c13eb5b3290c7f8c8d6544afb09a6067766"
   },
   "a76e942022b580621c315fde49a3fc060937b639cc4837c5bf909c2c748539f9|https://hansard.parliament.uk/Commons/2026-10-12/debates/BAD9E091-76DE-478A-AD67-00B68C6E7FEE/NationalSecurity": {
     "match": "exact",
@@ -1426,6 +1450,12 @@
     "url": "https://www.gov.uk/government/news/new-online-tool-to-help-parents-choose-the-right-school",
     "checked_on": "2026-11-15",
     "sha256": "95fe5e3d9a85171c82d555d12b5540b2f8f317ecae21266df4574d225a7a83f8"
+  },
+  "c9f9639309e3b993d2a2ab07e12dec066360ce700aca8f8e04590b4b1a5a6839|https://www.gov.uk/government/news/defence-jobs-plan-to-tackle-youth-unemployment": {
+    "match": "exact",
+    "url": "https://www.gov.uk/government/news/defence-jobs-plan-to-tackle-youth-unemployment",
+    "checked_on": "2026-12-13",
+    "sha256": "f35dda077129bb0c2fe3f7460476e5486ea3bb41006b1d1397eafabdb77dbda8"
   },
   "ca549c83f23ffc43d5e2f02677332d77892cb5cbd9ca5f241531be2b22593f2b|https://www.gov.uk/government/speeches/pm-words-on-gaza-29-july-2025": {
     "match": "exact",
@@ -1732,6 +1762,12 @@
     "url": "https://www.gov.uk/government/publications/uk-clean-electrification-roadmap/the-uks-clean-electrification-roadmap",
     "checked_on": "2026-11-15",
     "sha256": "a6a8e9701173bc056ba866011e5d3443cd42362935a27546d2d388b4ab63988d"
+  },
+  "f39d58c29e6dec14676824bd6f8a8ae7b8ec250112f51dbfc0b79a105180c3ff|https://www.gov.uk/government/publications/creative-industries-jobs-plan/creative-industries-job-plan": {
+    "match": "exact",
+    "url": "https://www.gov.uk/government/publications/creative-industries-jobs-plan/creative-industries-job-plan",
+    "checked_on": "2026-12-13",
+    "sha256": "ed29dbf1d3f6c7fac597d2a912501c13eb5b3290c7f8c8d6544afb09a6067766"
   },
   "f49158d68adc06ca2a406227b3a64c3bbe969530fe3ba9ef28a4a5517a9d0e12|https://questions-statements.parliament.uk/written-statements/detail/2026-11-12/HCWS470": {
     "match": "exact",

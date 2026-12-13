@@ -1,0 +1,63 @@
+format: openpromises/1
+id: uk-digit-digital-gilt-2027
+headline:
+  en: Issue DIGIT digital government debt by March 2027
+actor_id: hm-government
+made_on: "2026-12-07"
+venue: press_release
+venue_label:
+  en: Press release (HM Treasury)
+area: economic_affairs
+status: promised
+status_note:
+  en: >-
+    DIGIT is the government's own pilot of digitally native debt. The release says the government is
+    working towards issuing it in the first quarter of 2027, read here as by 31 March 2027, and is
+    working with DIGIT's lead managers on pricing and secondary trading. It gives no size for the
+    issue. The card moves when DIGIT is issued.
+responsible:
+  actor_id: hm-government
+origin: llm_intake
+sources:
+  - title: >-
+      HM Treasury press release, 7 Dec 2026: Britain steps up push to lead next generation of global
+      financial markets
+    url: https://www.gov.uk/government/news/britain-steps-up-push-to-lead-next-generation-of-global-financial-marke
+versions:
+  - version: 1
+    text: >-
+      The government is putting the technology into practice itself through DIGIT, which it is
+      working towards issuing in the first quarter of 2027.
+    recorded_on: "2026-12-07"
+    source_url: https://www.gov.uk/government/news/britain-steps-up-push-to-lead-next-generation-of-global-financial-marke
+    quote_checked_on: "2026-12-13"
+    parameters:
+      who:
+        en: Investors and financial firms using digital securities
+      cost:
+        note:
+          en: No cost has been published.
+      when:
+        en: First quarter of 2027
+      deadline: "2027-03-31"
+      funded_by: null
+events:
+  - date: "2026-12-07"
+    type: promised
+    text:
+      en: >-
+        The Treasury says it is working towards issuing DIGIT, its digitally native debt pilot, in
+        the first quarter of 2027
+  - date: "2027-03-31"
+    type: deadline
+    text:
+      en: DIGIT due to be issued in the first quarter of 2027
+replies: []
+reviews:
+  - by: AI Journalist
+    kind: automated
+    "on": "2026-12-13"
+    note:
+      en: >-
+        Quote checked word for word at the source; dates, figures and links checked against the
+        cited sources.
