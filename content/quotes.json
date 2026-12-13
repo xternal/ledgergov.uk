@@ -1,4 +1,10 @@
 {
+  "00b34dc99291a71a5a94a7814f1827f8006b57f763c27f8d7e54a3e0a77ef17f|https://hansard.parliament.uk/Commons/2026-12-01/debates/82BE72D9-32C0-45E1-BECD-93B5CDF01F0E/ArmouredCavalryProgramme": {
+    "match": "exact",
+    "url": "https://hansard.parliament.uk/Commons/2026-12-01/debates/82BE72D9-32C0-45E1-BECD-93B5CDF01F0E/ArmouredCavalryProgramme",
+    "checked_on": "2026-12-06",
+    "sha256": "7d8882edf47f90f4b186acfad5f35dc762fc062bde71ce05abd3ad561187bad7"
+  },
   "019db6d88a58d0066d232be0660c2ae9d3b6e343fab5ada4fd2e86e8219606cf|https://www.gov.uk/government/news/new-one-stop-shop-for-flood-preparedness-launched-as-we-approach-more-weather-whiplash": {
     "match": "exact",
     "url": "https://www.gov.uk/government/news/new-one-stop-shop-for-flood-preparedness-launched-as-we-approach-more-weather-whiplash",
@@ -221,6 +227,12 @@
     "checked_on": "2026-10-13",
     "sha256": "12f66a4458e80cb6ce35efcb12e2c5848c6f87481294083558663b53e21e54c6"
   },
+  "22517ed05be37a9b1a913a42d54679f0ce24a647e717cfc0392a126ff0cb11cf|https://www.gov.uk/government/news/ticket-touting-to-be-banned-as-prime-minister-accelerates-law": {
+    "match": "exact",
+    "url": "https://www.gov.uk/government/news/ticket-touting-to-be-banned-as-prime-minister-accelerates-law",
+    "checked_on": "2026-12-06",
+    "sha256": "c75c7f14cd3e13755ba595268df206a0491db7db4bf85f4dd53ad2b44ac54fb6"
+  },
   "22b8af330fc1634e0ac43d51b317d1a21ab73bc3d8a4ba7a4f8d1ffe2f24475e|https://www.kemibadenoch.org.uk/news/kemi-badenoch-mp-we-will-deport-every-illegal-immigrant-our-country-our-home-not-hotel": {
     "match": "exact",
     "url": "https://www.kemibadenoch.org.uk/news/kemi-badenoch-mp-we-will-deport-every-illegal-immigrant-our-country-our-home-not-hotel",
@@ -280,6 +292,12 @@
     "url": "https://www.gov.uk/government/news/first-uk-defence-secretary-to-visit-kharkiv-as-uk-ramps-up-support-for-ukraine",
     "checked_on": "2026-11-29",
     "sha256": "56b02494487f23de2ecb44342c50400cef33526fbaa0d4ea165e15b1303afb21"
+  },
+  "27e06e2aa84cb0d96e2e18cb8073b47bace9036635a731a1d6562a2ae0f8379f|https://www.gov.uk/government/news/rape-victims-protected-from-victim-blaming-in-the-courtroom": {
+    "match": "exact",
+    "url": "https://www.gov.uk/government/news/rape-victims-protected-from-victim-blaming-in-the-courtroom",
+    "checked_on": "2026-12-06",
+    "sha256": "ce02f379092d262a5c57923df9b6be05b3815bc94f4a7e84afb66180a5750ea3"
   },
   "27f2c6524886a4bb32b8f2c5c2ca6b3ab3e5e3dae6ed04faa616a526b19b1e5c|https://www.gov.uk/government/publications/local-government-finance-policy-statement-2027-to-2028/local-government-finance-policy-statement-2027-to-2028": {
     "match": "exact",
@@ -514,6 +532,12 @@
     "url": "https://www.gov.uk/government/news/government-unleashes-12-billion-crackdown-as-part-of-anti-fraud-drive",
     "checked_on": "2026-10-27",
     "sha256": "3cdf8bdcbce0297b1d525909f127959c89e0bac931697320ec1abc5517dea14b"
+  },
+  "470f671645ea00d2adbf549ac275bdc7e5e1539e4473db7d6afb8e65c910c33b|https://www.gov.uk/government/news/free-training-to-help-small-businesses-support-employee-health-and-tackle-workplace-sickness": {
+    "match": "exact",
+    "url": "https://www.gov.uk/government/news/free-training-to-help-small-businesses-support-employee-health-and-tackle-workplace-sickness",
+    "checked_on": "2026-12-06",
+    "sha256": "fc7f048265fea9b6f5507b5914465446ce65c4bde6c4e4fb370caaa5a78b79a5"
   },
   "4814f5200fa17e28d61b8dc572e8d16675ba558d383bf4f8263eb6d61b819f40|https://www.gov.uk/government/publications/reduce-the-main-rate-writing-down-allowance-and-increase-the-main-rate-first-year-allowance/capital-allowances-reduce-the-main-rate-writing-down-allowance-and-increase-the-main-rate-first-year-allowance": {
     "match": "exact",
@@ -959,6 +983,12 @@
     "checked_on": "2026-10-18",
     "sha256": "5b769a71cbc5f0942b9cfb1963aa31631caa602bcb12f898a8947600c0045c45"
   },
+  "8960d1c05237ca680ef3bb9f2b8ecb20346fdb466144678e5bb24bd3f41bc59c|https://www.gov.uk/government/news/rape-victims-protected-from-victim-blaming-in-the-courtroom": {
+    "match": "exact",
+    "url": "https://www.gov.uk/government/news/rape-victims-protected-from-victim-blaming-in-the-courtroom",
+    "checked_on": "2026-12-06",
+    "sha256": "ce02f379092d262a5c57923df9b6be05b3815bc94f4a7e84afb66180a5750ea3"
+  },
   "89ec528f7d6d263303d4cb490bc154d3aa4bbbf653548034480f1a1ddfcc83a7|https://questions-statements.parliament.uk/written-statements/detail/2026-11-19/HCWS492": {
     "match": "exact",
     "url": "https://questions-statements.parliament.uk/written-statements/detail/2026-11-19/HCWS492",
@@ -1312,6 +1342,12 @@
     "url": "https://hansard-api.parliament.uk/debates/debate/3C01A9B5-6F3F-4C82-95F2-21BDCBEBF7AC.json",
     "checked_on": "2026-10-30",
     "sha256": "80fd9d265ccd097e0329e35a53cd6c3cc6f93a408ac9c5afd8ffe6a6505c8e32"
+  },
+  "bbc9fe95428b5011275042ac3ce58fd9fbdab903ea88b0d95c04f7873e757b41|https://www.gov.uk/government/news/bill-to-deliver-truth-for-victims-and-better-protections-for-veterans-of-the-northern-ireland-troubles-returns-to-parliament-tomorrow": {
+    "match": "exact",
+    "url": "https://www.gov.uk/government/news/bill-to-deliver-truth-for-victims-and-better-protections-for-veterans-of-the-northern-ireland-troubles-returns-to-parliament-tomorrow",
+    "checked_on": "2026-12-06",
+    "sha256": "3a2e0fc80677fa76e655f41bb75fd207af54801ff47a6ff6afdd3dbe121855a9"
   },
   "bbfd7a4e6f1053f18cf51589f313412289f9c59588c85ccf562e84f9c1e68c6a|https://www.gov.uk/government/news/tax-code-notices-go-online-for-millions": {
     "match": "exact",
