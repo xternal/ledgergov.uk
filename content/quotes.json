@@ -185,6 +185,12 @@
     "checked_on": "2026-11-01",
     "sha256": "b5cfad47789028d89f8334db78b6756409db2999b58711a6b26c8f7042661797"
   },
+  "1bbcae5033fcff0843a0328b9c9887d12c0d9fb7c44f7eb8e6a7fca21b7ea8e7|https://www.gov.uk/government/news/new-legal-package-to-make-justice-more-affordable": {
+    "match": "exact",
+    "url": "https://www.gov.uk/government/news/new-legal-package-to-make-justice-more-affordable",
+    "checked_on": "2026-12-13",
+    "sha256": "110f71055f119a0559426ef9c1b7dcca0e890ba57d408e25e3d1bc3436458897"
+  },
   "1cf5fe849c032f02f92caa45d284871a08e41b10f8516b3f373f756b23683fd8|https://questions-statements.parliament.uk/written-statements/detail/2026-10-12/HCWS364": {
     "match": "exact",
     "url": "https://questions-statements.parliament.uk/written-statements/detail/2026-10-12/HCWS364",
@@ -262,6 +268,12 @@
     "url": "https://www.gov.uk/government/news/over-half-a-million-households-to-get-help-with-water-bills",
     "checked_on": "2026-11-29",
     "sha256": "319e595db9b52197e20f2a19d8606c5f300f54c6b4ab4ccdf77e954ce00f51b9"
+  },
+  "26daaf88ccc9d67ce668d15577ad207a5a9abc4aef517ebd82aeaa4ba40dc34a|https://hansard.parliament.uk/Commons/2026-12-08/debates/03AA62D2-258B-4292-B687-162BEE7E6257/SocialMediaAgeOfAccess": {
+    "match": "exact",
+    "url": "https://hansard.parliament.uk/Commons/2026-12-08/debates/03AA62D2-258B-4292-B687-162BEE7E6257/SocialMediaAgeOfAccess",
+    "checked_on": "2026-12-13",
+    "sha256": "041dc9239585b85f0a67eaf72ec2baae92354f9bf974a7a323520161dba7d6df"
   },
   "273225b85024306a77deb3ce15d8f22efa5142b02b9523d4623a7c1ae2042c5d|https://www.gov.uk/government/publications/digital-and-technologies-jobs-plan/digital-and-technologies-jobs-plan": {
     "match": "exact",
@@ -899,6 +911,12 @@
     "checked_on": "2026-11-01",
     "sha256": "0ef6213d2915adebb81d1882b3d2f1f411732953884aecf342e43cf8597eea8b"
   },
+  "7e876ab6afb00b1cacca8dfaa0482a89ae312ab3ec1065188b853b61ff109f4b|https://www.gov.uk/government/news/new-legal-package-to-make-justice-more-affordable": {
+    "match": "exact",
+    "url": "https://www.gov.uk/government/news/new-legal-package-to-make-justice-more-affordable",
+    "checked_on": "2026-12-13",
+    "sha256": "110f71055f119a0559426ef9c1b7dcca0e890ba57d408e25e3d1bc3436458897"
+  },
   "7fd84c04efcff103fea7b89b0a79880038e59dedaaa4cf0b50917ee74441c577|https://hansard.parliament.uk/Commons/2026-11-02/debates/09F388D2-539E-4B0A-ABE2-D3195B14AF0E/ImmigrationEarnedSettlement": {
     "match": "exact",
     "url": "https://hansard.parliament.uk/Commons/2026-11-02/debates/09F388D2-539E-4B0A-ABE2-D3195B14AF0E/ImmigrationEarnedSettlement",
@@ -922,6 +940,12 @@
     "url": "https://hansard-api.parliament.uk/debates/debate/3C01A9B5-6F3F-4C82-95F2-21BDCBEBF7AC.json",
     "checked_on": "2026-10-30",
     "sha256": "80fd9d265ccd097e0329e35a53cd6c3cc6f93a408ac9c5afd8ffe6a6505c8e32"
+  },
+  "821287d7a791564fbe0016cf0e85616424bc5c756e0448d3368bafbdbfd1db9f|https://hansard.parliament.uk/Commons/2026-12-08/debates/03AA62D2-258B-4292-B687-162BEE7E6257/SocialMediaAgeOfAccess": {
+    "match": "exact",
+    "url": "https://hansard.parliament.uk/Commons/2026-12-08/debates/03AA62D2-258B-4292-B687-162BEE7E6257/SocialMediaAgeOfAccess",
+    "checked_on": "2026-12-13",
+    "sha256": "041dc9239585b85f0a67eaf72ec2baae92354f9bf974a7a323520161dba7d6df"
   },
   "82588c4dbaebe67e2d4b67bb13b1e90141b9a5ad13b791f19d38170edc34a9a6|https://www.kemibadenoch.org.uk/news/conservatives-pledge-10000-more-police-officers": {
     "match": "exact",
