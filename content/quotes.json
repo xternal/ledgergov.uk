@@ -1319,6 +1319,12 @@
     "checked_on": "2026-11-29",
     "sha256": "9658d754fb001f0e2bb9de4b86fc1992be2a0030f165856e256bb0921a7c8727"
   },
+  "bc2f727368d651d73a2e7827fd5c3ae28ee97ebdc8b3f434bf6d880903e30f42|https://www.gov.uk/government/publications/tackling-fraud-in-the-digital-age/tackling-fraud-in-the-digital-age": {
+    "match": "exact",
+    "url": "https://www.gov.uk/government/publications/tackling-fraud-in-the-digital-age/tackling-fraud-in-the-digital-age",
+    "checked_on": "2026-12-13",
+    "sha256": "228d0332f0be0d173cdaafb976cf2c1f48675ade760da5132d11f93053db6eb8"
+  },
   "bcbd7e09f8412be32f4e2f0d9fdca060c2f8a4872419eb353e968df317cdbd95|https://www.gov.uk/government/news/pm-were-capping-ground-rents-at-250": {
     "match": "exact",
     "url": "https://www.gov.uk/government/news/pm-were-capping-ground-rents-at-250",
