@@ -1,0 +1,41 @@
+# Draft from automatic intake. Not published.
+# Editors: check the quote against the source, fill the card, move it to
+# content/promises/ (see content/README.md), or delete it.
+
+# The quote is source_span of sources/govuk-made-in-derby-nuclear-reactors-get-600-million-boost--2.txt beside this file
+# (JavaScript string offsets). pnpm validate re-checks it character for character.
+
+draft: llm_intake
+intake_date: "2026-12-14"
+source:
+  id: govuk-made-in-derby-nuclear-reactors-get-600-million-boost--2
+  kind: govuk_press_release
+  url: https://www.gov.uk/government/news/made-in-derby-nuclear-reactors-get-600-million-boost--2
+  title: ‘Made in Derby’ nuclear reactors get £600 million boost
+  date: "2026-12-14"
+  venue_label: Press release (Ministry of Defence)
+quote: >-
+  Steel is planned to be cut on the first UK submarine in 2027, with entry into Royal Navy service
+  in the late 2030s.
+source_span: [2849, 2964]
+speaker:
+  name: HM Government
+  role: Ministry of Defence
+  party: null
+  member_id: null
+  actor_id: hm-government
+  check: segment # the source's own data (or the uploader) says this person spoke these words
+# Unverified suggestions from the language model. Editors confirm each one at the source.
+suggested:
+  policy_area: defence
+  who: Royal Navy
+  how_much: null
+  when: 2027; late 2030s
+  funded_by: null
+  deadline: null
+why: >-
+  Construction of the first UK SSN-AUKUS submarine is to begin in 2027, with the submarine entering
+  Royal Navy service in the late 2030s; this restates an existing programme plan.
+confidence: 0.5
+model: claude-opus-5-5
+status: to_review

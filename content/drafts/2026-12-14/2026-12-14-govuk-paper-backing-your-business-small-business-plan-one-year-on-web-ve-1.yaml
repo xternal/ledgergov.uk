@@ -1,0 +1,124 @@
+# Draft from automatic intake. Not published.
+# Editors: check the quote against the source, fill the card, move it to
+# content/promises/ (see content/README.md), or delete it.
+
+# The quote is source_span of sources/govuk-paper-backing-your-business-small-business-plan-one-year-on-web-ve.txt beside this file
+# (JavaScript string offsets). pnpm validate re-checks it character for character.
+
+draft: llm_intake
+intake_date: "2026-12-14"
+source:
+  id: govuk-paper-backing-your-business-small-business-plan-one-year-on-web-ve
+  kind: govuk_policy_paper
+  url: https://www.gov.uk/government/publications/backing-your-business-small-business-plan-one-year-on/backing-your-business-small-business-plan-one-year-on-web-version
+  title: "Backing your business: Small Business Plan one year on (web version)"
+  date: "2026-12-14"
+  venue_label: Policy paper (Department for Business and Trade)
+quote: >-
+  We are committing to increase direct and indirect defence spending with SMEs by £2.5 billion to
+  £7.5 billion by May 2028, as set out in the Defence Investment Plan.
+source_span: [38653, 38817]
+speaker:
+  name: HM Government
+  role: Department for Business and Trade
+  party: null
+  member_id: null
+  actor_id: hm-government
+  check: segment # the source's own data (or the uploader) says this person spoke these words
+# Unverified suggestions from the language model. Editors confirm each one at the source.
+suggested:
+  policy_area: defence
+  who: Small and medium-sized enterprises in the defence supply chain
+  how_much: £2.5 billion increase to £7.5 billion
+  when: by May 2028
+  funded_by: null
+  deadline: "2028-05-31"
+why: >-
+  Direct and indirect defence spending with SMEs will rise by £2.5 billion to £7.5 billion by May
+  2028. This restates a commitment in the Defence Investment Plan.
+# The same speaker's other commitments in this source, folded into this draft so one source
+# gives one draft. Each quote is exactly its source_span too. Decide each one: a card of its own,
+# part of another card, or dropped.
+also:
+  - quote: >-
+      We are reducing the burden of regulation on businesses by 25%, by designing the system with
+      SMEs.
+    source_span: [11334, 11431]
+    suggested:
+      policy_area: economic_affairs
+      who: Businesses, particularly SMEs
+      how_much: null
+      when: null
+      funded_by: null
+      deadline: null
+    why: The burden of regulation on businesses will be cut by 25%.
+    confidence: 0.5
+  - quote: >-
+      Building on the successful implementation of MTD for VAT, MTD for income tax has already been
+      rolled out to those with qualifying income over £50,000.
+
+      It will extend to those with income over £30,000 from April 2027 and over £20,000 from April
+      2028, supporting more timely and accurate tax reporting while reducing avoidable errors.
+    source_span: [12939, 13271]
+    suggested:
+      policy_area: taxes
+      who: >-
+        Self-employed people and landlords with qualifying income over £30,000, then over £20,000
+      how_much: null
+      when: from April 2027 and April 2028
+      funded_by: null
+      deadline: "2027-04-30"
+    why: >-
+      Making Tax Digital for income tax will extend to people with income over £30,000 from April
+      2027 and over £20,000 from April 2028. This restates an earlier commitment.
+    confidence: 0.7
+  - quote: >-
+      The government will require all VAT invoices to be issued in a specified electronic format
+      from April 2029, and the government will work with stakeholders to develop an implementation
+      roadmap to be published at Budget 2026.
+    source_span: [13497, 13720]
+    suggested:
+      policy_area: taxes
+      who: VAT-registered businesses
+      how_much: null
+      when: from April 2029
+      funded_by: null
+      deadline: "2029-04-30"
+    why: >-
+      All VAT invoices will have to be issued in a specified electronic format from April 2029.
+    confidence: 0.75
+  - quote: >-
+      We are expanding the Growth Guarantee Scheme so it supports an additional £2 billion of SME
+      lending per year by 2028 to 2029, bringing total SME lending supported through the scheme to
+      £3.35 billion per year.
+    source_span: [17612, 17820]
+    suggested:
+      policy_area: economic_affairs
+      who: SMEs seeking lending
+      how_much: additional £2 billion of SME lending per year, total £3.35 billion per year
+      when: by 2028 to 2029
+      funded_by: null
+      deadline: null
+    why: >-
+      The Growth Guarantee Scheme will support £3.35 billion of SME lending a year by 2028 to 2029.
+      That is an extra £2 billion a year.
+    confidence: 0.75
+  - quote: >-
+      We are expanding access to finance for new and growing businesses through the Start Up Loans
+      Programme which will deliver at least 85,000 loans over the next 5 years and broaden
+      eligibility to include businesses trading for up to 5 years.
+    source_span: [20109, 20347]
+    suggested:
+      policy_area: economic_affairs
+      who: New and growing businesses trading for up to 5 years
+      how_much: null
+      when: over the next 5 years
+      funded_by: null
+      deadline: null
+    why: >-
+      The Start Up Loans Programme will deliver at least 85,000 loans over five years. Eligibility
+      will widen to businesses that have been trading for up to five years.
+    confidence: 0.65
+confidence: 0.8
+model: claude-opus-5-5
+status: to_review
