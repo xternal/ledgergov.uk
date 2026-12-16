@@ -1,0 +1,159 @@
+# Draft from automatic intake. Not published.
+# Editors: check the quote against the source, fill the card, move it to
+# content/promises/ (see content/README.md), or delete it.
+
+# The quote is source_span of sources/govuk-paper-government-response-to-the-2026-fiscal-risks-and-sustainabil.txt beside this file
+# (JavaScript string offsets). pnpm validate re-checks it character for character.
+
+draft: llm_intake
+intake_date: "2026-12-15"
+source:
+  id: govuk-paper-government-response-to-the-2026-fiscal-risks-and-sustainabil
+  kind: govuk_policy_paper
+  url: https://www.gov.uk/government/publications/government-response-to-the-2026-fiscal-risks-and-sustainability-report/government-response-to-the-2026-fiscal-risks-and-sustainability-report
+  title: Government Response to the 2026 Fiscal Risks and Sustainability Report
+  date: "2026-12-15"
+  venue_label: Policy paper (HM Treasury)
+quote: >-
+  That is why the government is making those gains permanent by adjusting the Triple Lock from April
+  2030 so that the State Pension rises each year by the highest of 2.5%, inflation, or the amount
+  required to maintain its value relative to earnings as reached in April 2029.
+source_span: [13218, 13490]
+speaker:
+  name: HM Government
+  role: HM Treasury
+  party: null
+  member_id: null
+  actor_id: hm-government
+  check: segment # the source's own data (or the uploader) says this person spoke these words
+# Unverified suggestions from the language model. Editors confirm each one at the source.
+suggested:
+  policy_area: social_protection
+  who: State Pension recipients
+  how_much: >-
+    estimated to reduce State Pension spending by £15 billion a year by the late 2030s, and by £50
+    billion a year by the late 2040s
+  when: from April 2030
+  funded_by: null
+  deadline: "2030-04-30"
+why: >-
+  From April 2030 the State Pension uprating rule will change so the earnings element is replaced by
+  maintaining its April 2029 value relative to earnings.
+# The same speaker's other commitments in this source, folded into this draft so one source
+# gives one draft. Each quote is exactly its source_span too. Decide each one: a card of its own,
+# part of another card, or dropped.
+also:
+  - quote: >-
+      As set out in the Fiscal Devolution Roadmap, the government will replace some grants with a
+      share of business rates from April 2027 and assigned income tax from April 2028.
+    source_span: [6978, 7150]
+    suggested:
+      policy_area: general_services
+      who: mayors and local and regional government in England
+      how_much: null
+      when: April 2027 and April 2028
+      funded_by: null
+      deadline: "2028-04-30"
+    why: >-
+      Some grants to English local and regional government will be replaced with a share of business
+      rates from April 2027 and assigned income tax from April 2028; restates the Fiscal Devolution
+      Roadmap.
+    confidence: 0.65
+  - quote: >-
+      In line with the government’s commitment to the Triple Lock throughout this Parliament, the
+      State Pension will continue to rise by the highest of 2.5%, inflation or earnings growth each
+      year through to April 2029.
+    source_span: [12639, 12852]
+    suggested:
+      policy_area: social_protection
+      who: State Pension recipients
+      how_much: full new State Pension to increase by more than £2,000 over the Parliament
+      when: each year through to April 2029
+      funded_by: null
+      deadline: "2029-04-30"
+    why: >-
+      The State Pension will be uprated by the Triple Lock each year up to April 2029; this restates
+      the existing Triple Lock commitment for the Parliament.
+    confidence: 0.65
+  - quote: >-
+      As announced at Budget 2025, the government will introduce Electric Vehicle Excise Duty
+      (eVED), a new mileage-based charge for electric and plug-in hybrid cars, from April 2028.
+    source_span: [18169, 18346]
+    suggested:
+      policy_area: taxes
+      who: owners of electric and plug-in hybrid cars
+      how_much: null
+      when: from April 2028
+      funded_by: null
+      deadline: "2028-04-30"
+    why: >-
+      A new mileage-based duty on electric and plug-in hybrid cars will start in April 2028; this
+      restates a Budget 2025 commitment.
+    confidence: 0.8
+  - quote: >-
+      The government is also tackling fast-growing tax reliefs, including by capping the amount of
+      pension contributions that can be salary sacrificed before attracting National Insurance
+      contributions at £2,000 a year from April 2029.
+    source_span: [18551, 18780]
+    suggested:
+      policy_area: taxes
+      who: employees using pension salary sacrifice
+      how_much: £2,000 a year cap
+      when: from April 2029
+      funded_by: null
+      deadline: "2029-04-30"
+    why: >-
+      From April 2029 salary-sacrificed pension contributions above £2,000 a year will attract
+      National Insurance contributions.
+    confidence: 0.8
+  - quote: >-
+      This includes helping fund support to households with the cost of energy by temporarily
+      increasing the Bank Corporation Tax Surcharge from 3% to 6% for 15 months from 1 January 2027
+      to 31 March 2028.
+    source_span: [20488, 20687]
+    suggested:
+      policy_area: taxes
+      who: banks
+      how_much: null
+      when: 1 January 2027 to 31 March 2028
+      funded_by: null
+      deadline: "2027-01-01"
+    why: >-
+      The Bank Corporation Tax Surcharge will rise from 3% to 6% for 1 January 2027 to 31 March 2028.
+    confidence: 0.75
+  - quote: >-
+      This will be directly provided to up to 20 million households via the Council Tax system,
+      through a £100 payment for households in bands A-D in England from January 2027.
+    source_span: [20853, 21023]
+    suggested:
+      policy_area: social_protection
+      who: up to 20 million households in council tax bands A-D in England
+      how_much: £100 per household; £2.6 billion in total
+      when: from January 2027
+      funded_by: temporary increase in the Bank Corporation Tax Surcharge from 3% to 6%
+      deadline: "2027-01-31"
+    why: >-
+      Households in council tax bands A-D in England will receive a £100 Household Energy Payment
+      from January 2027, as announced at Budget 2026.
+    confidence: 0.8
+  - quote: >-
+      Budget 2026 also announced an increase in Machine Games Duty on higher-stakes machines from
+      20% to 25% from April 2027, raising revenue to help fund a freeze in business rates for
+      retail, hospitality and leisure properties, so that no property in those sectors faces a
+      real-terms increase.
+    source_span: [21165, 21454]
+    suggested:
+      policy_area: taxes
+      who: >-
+        operators of higher-stakes gaming machines; retail, hospitality and leisure properties
+      how_much: null
+      when: from April 2027
+      funded_by: increase in Machine Games Duty
+      deadline: "2027-04-30"
+    why: >-
+      Machine Games Duty on higher-stakes machines will rise from 20% to 25% from April 2027 to fund
+      a business rates freeze for retail, hospitality and leisure.
+    confidence: 0.7
+confidence: 0.85
+model: claude-opus-5-5
+status: to_review

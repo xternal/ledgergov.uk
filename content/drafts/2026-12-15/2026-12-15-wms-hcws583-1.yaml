@@ -1,0 +1,46 @@
+# Draft from automatic intake. Not published.
+# Editors: check the quote against the source, fill the card, move it to
+# content/promises/ (see content/README.md), or delete it.
+
+# The quote is source_span of sources/wms-hcws583.txt beside this file
+# (JavaScript string offsets). pnpm validate re-checks it character for character.
+
+draft: llm_intake
+intake_date: "2026-12-15"
+source:
+  id: wms-hcws583
+  kind: hansard_wms
+  url: https://questions-statements.parliament.uk/written-statements/detail/2026-12-15/HCWS583
+  title: Disclosure of Industry Payments to the Healthcare Sector
+  date: "2026-12-15"
+  venue_label: Written ministerial statement
+quote: >-
+  Data collection will begin on 1 July 2027. The first disclosures will cover payments made between
+  July and December 2027 and will be published in early 2028.
+source_span: [2738, 2895]
+speaker:
+  name: James Frith
+  role: Parliamentary Under-Secretary of State
+  party: Labour
+  member_id: 4637
+  actor_id: labour
+  check: segment # the source's own data (or the uploader) says this person spoke these words
+# Unverified suggestions from the language model. Editors confirm each one at the source.
+suggested:
+  policy_area: health
+  who: >-
+    Manufacturers and commercial suppliers of medicinal products, medical devices and borderline
+    substances; patients and the public
+  how_much: null
+  when: >-
+    Data collection from 1 July 2027; first disclosures published early 2028; full calendar-year
+    reporting from 2028 payments
+  funded_by: null
+  deadline: "2027-07-01"
+why: >-
+  Pharmaceutical and medical technology companies' payments to the healthcare sector will start
+  being collected from 1 July 2027 under new UK-wide disclosure guidance, with the first disclosures
+  published in early 2028.
+confidence: 0.6
+model: claude-opus-5-5
+status: to_review
