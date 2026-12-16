@@ -1,0 +1,142 @@
+Supplementary note - Business Asset Disposal Relief (BADR)
+Business Asset Disposal Relief (BADR): Reduce the lifetime limit to £500,000 from 6 April 2027
+Measure description
+Business Asset Disposal Relief (BADR) provides a reduced rate of Capital Gains Tax (CGT) on qualifying gains made by individuals disposing of eligible business assets. From 6 April 2027, the measure reduces the amount of qualifying gains on which an individual can claim BADR over their lifetime from £1 million to £500,000.
+Gains within the revised £500,000 lifetime limit will continue to qualify for the reduced 18% BADR rate provided the existing qualifying conditions are met. Qualifying gains above that limit will instead be charged at the applicable headline CGT rate, which is 24% for Higher Rate taxpayers and 18% for any gains that fall within an individual’s unused Basic Rate band.
+The cost/tax base and data
+The tax base is the value of chargeable capital gains that are eligible for BADR. The baseline is projected over the forecast period from the latest available 2024-25 tax year data with growth rates from the OBR’s baseline CGT forecast. The costing identifies the portion of these gains that would have qualified for BADR under the existing £1 million lifetime limit but now exceed the new £500,000 limit, giving a central estimate of 32%.
+The key data sources are:
+HMRC administrative data: 2024-25 taxpayer level data is used to estimate BADR-eligible gains and identify taxpayers who have BADR-eligible gains in excess of £500,000.
+Baseline CGT forecast: The CGT forecast is used to project the 2024-25 BADR gains across the scorecard period.
+Static costing
+The static costing applies the pre- and post-measure tax regimes to the affected tax base. Gains between the new £500,000 lifetime limit and the existing £1 million lifetime limit are now taxed at the applicable headline CGT rate, which is 24% for gains falling above an individual’s unused Basic Rate band. This is equivalent to an additional 6 percentage points of tax raised for the majority of taxpayers given few BADR claimants have an unused Basic Rate band.
+Skip past table 1
+£m
+2026-27
+2027-28
+2028-29
+2029-30
+2030-31
+2031-32
+Baseline BADR tax base
+12,095
+14,325
+15,715
+17,220
+18,890
+20,655
+Share of BADR gains above £500,000
+32%
+32%
+32%
+32%
+32%
+32%
+Affected tax base: BADR gains above new threshold
+0
+4,555
+5,000
+5,480
+6,010
+6,570
+Counterfactual tax rate
+18%
+18%
+18%
+18%
+18%
+18%
+Policy tax rate
+18%
+24%
+24%
+24%
+24%
+24%
+Static costing, accruals
+0
++275
++300
++330
++360
++395
+Static costing, National Accounts Basis (NABs)
+0
+0
++260
++295
++325
++355
+Behavioural response
+There are three key direct behavioural responses assumed within this costing:
+Forestalling
+Some taxpayers are expected to bring qualifying business disposals forward into 2026-27, ahead of the reduction in the BADR lifetime limit from £1 million to £500,000, to benefit from the higher lifetime limit available in that year. However, due to the nature of these transactions, the ability to forestall across multiple years is likely to be limited. The costing assumes a forestalling rate of 0.25% multiplied by the 6 percentage point difference in tax rates and 5 months between announcement and implementation. This results in 8% of affected gains that would otherwise have been realised in 2027-28 being brought forward into 2026-27.
+Capital Gains Tax realisation response
+Affected taxpayers are expected to realise fewer gains in response to the higher effective CGT rate, including retaining assets for longer. The costing applies a retention elasticity of 1.4. This reflects the one-off nature of many BADR disposals, which gives taxpayers less scope to defer or restructure disposals than for other capital gains. An elasticity of 1.4 produces an estimated 10% reduction in realised affected gains at these rates.
+Income-to-gains shifting
+The smaller difference between CGT and Income Tax rates is expected to reduce the incentive to structure returns as capital gains rather than income. The costing assumes that 12.5% of the estimated behavioural effect of changes in Higher and Additional Income Tax rates relates to gains-to-income switching. It reflects the change in the rate differential, apportions the Income Tax effect between PAYE at 20% and Self Assessment at 80%, and adjusts for the greater opportunity for switching among BADR taxpayers. This increases Income Tax receipts and the overall Exchequer yield.
+Final costing
+Skip past table 2
+£m
+2026-27
+2027-28
+2028-29
+2029-30
+2030-31
+2031-2032
+Static costing, accruals
+0
++275
++300
++330
++360
++395
+Behavioural response, accruals
++60
+-125
+-45
+-50
+-60
+-70
+Of which forestalling
+60
+-85
+0
+0
+0
+0
+Of which CGT realisation response
+0
+-110
+-125
+-136
+-145
+-160
+Of which income-to-gains switching
+0
+80
+85
+90
+95
+100
+Post-behavioural costings, accruals
++60
++145
++255
++275
++300
++325
+Post-behavioural costing, National Accounts
++5
++60
++180
++255
++280
++305
+Uncertainties
+The OBR has assigned the costing an overall ‘Medium’ uncertainty rating with behavioural uncertainty identified as the most important component. The OBR have certified this costing as reasonable and central, with both upside and downside risks.
+The main uncertainties are:
+The share of BADR gains affected. This uses 2024-25 data and the share is assumed to continue to apply over the scorecard period.
+Forestalling. There is uncertainty around taxpayers’ ability and willingness to accelerate business disposals ahead of implementation. This is particularly difficult to estimate because business sales can take time to arrange and the scope to change their timing will vary between taxpayers.
+Capital Gains Tax realisation response. There is uncertainty around the extent to which taxpayers will reduce or defer disposals in response to the higher effective CGT rate.
+Gains-to-income switching. There is uncertainty over the extent to which the smaller differential between BADR and Income Tax rates reduces taxpayers’ incentive to take returns as capital gains rather than income.

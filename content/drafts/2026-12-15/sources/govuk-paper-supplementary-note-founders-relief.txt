@@ -1,0 +1,149 @@
+Supplementary note - Founders' Relief
+Founders’ Relief: Introduce a new CGT relief for qualifying founders of high-growth, innovative companies from 6 April 2027
+Measure description
+This measure is costed as announced on 28 October 2026. This design has been subject to a short technical consultation post-Budget and, following this, a final design will be confirmed in due course.
+The measure as announced on 28 October 2026 introduces a 10% Capital Gains Tax (CGT) rate on qualifying disposals of shares or securities by eligible founders and early investors of high-growth, innovative companies, from 6 April 2027, up to a £10 million lifetime gains limit per individual.
+The following conditions must be met:
+Individuals must have owned at least 25% of ordinary share capital at the point when the trading activity for which the company was formed commenced, or the preparation for that trade commenced; held the shares or securities for at least five tax years before disposal and been UK resident for at least five continuous tax years before disposal.
+The company or group must remain a qualifying trading business within UK Corporation Tax, continuing its original trade and not be undertaking excluded activities.[footnote 1]
+The company must have a substantial UK presence for five accounting periods before disposal, and at least £10 million turnover and 15 qualifying full-time equivalent employees in the relevant pre-disposal accounting period.
+The Company must also meet at least two of three growth and innovation tests:
+Average annual compound turnover growth of 25%, starting from at least £10 million.
+Average annual compound growth in qualifying employees of 25%, starting from at least 15.
+At least £1.5 million of qualifying R&D expenditure on which R&D tax relief was claimed over the three years before disposal.
+The growth tests apply over three consecutive accounting periods within the ten years before disposal.
+The static tax base and data
+The costing below considers the policy as announced 28 October 2026, prior to technical consultation.
+The key data sources used to cost this policy include:
+HMRC administrative data from Corporation Tax returns – including company level-turnover and employee information used to identify companies meeting the relevant growth tests and other qualifying conditions. The analysis uses returns for still-active companies between 2014-15 and 2024-25, providing a ten-year company history.
+Moody’s FAME database – provides company financial information, including turnover, employee numbers and company valuation inputs.
+HMRC administrative data from research & development (R&D) claims data – used to identify companies meeting the innovation condition.
+Companies House Persons of Significant Control (PSC) data – used to estimate the number of qualifying founders per company and the proportion who are UK residents.
+HMRC administrative data from Capital Gains Tax returns. Including data on asset holding periods.
+The tax base is the gains on qualifying share disposals by eligible founders. The costing identifies the tax base as follows:
+identify companies that meet the measure’s size, growth and innovation conditions, giving a stock of 4,000 qualifying companies.
+use 1.5 UK-resident qualifying founders per company, giving a stock of 6,000 individuals.
+use a 15-year average holding period to estimate an annual flow of 400 individual beneficiaries on a static basis.
+the costing estimates an average qualifying gain of £3.6 million per beneficiary.
+The tax base is grown across the forecast horizon using the Office for Budget Responsibility’s financial Capital Gains Tax (CGT) accruals forecast, which is mainly driven by the OBR’s economy forecast for equity prices.
+Static costing
+Before behavioural responses, the measure represents an Exchequer cost on a National Accounts Basis of £245 million in 2028-29, rising to £295 million in 2031-32.
+The static costing is calculated by applying the 14-percentage point reduction in CGT, from 24% to 10%, to the qualifying gains tax base with an adjustment for gains that would otherwise have benefited from BADR. The adjustment reflects the 18% rate that would otherwise apply to the first £500,000 of gains for individuals eligible for Business Asset Disposal Relief (BADR).
+Static Costing = qualifying gains x change in CGT rate, adjusted for the BADR interaction
+Skip past table 1
+Item
+2026-27
+2027-28
+2028-29
+2029-30
+2030-31
+2031-32
+Affected tax base (£ million)
+1,800
+1,900
+2,000
+2,100
+2,200
+2,300
+Counterfactual CGT rate*
+24%
+24%
+24%
+24%
+24%
+24%
+Policy CGT rate (2026-27 subject to BADR adjustment)
+24%
+10%
+10%
+10%
+10%
+10%
+Static costing — accruals basis (£ million)
+-
+-255
+-270
+-285
+-295
+-310
+Static costing — National Accounts Basis (£ million)
+-
+0
+-245
+-270
+-280
+-295
+Behavioural response
+There are four key direct behavioural responses assumed within this costing:
+Restructuring to qualify for the relief – some companies close to the qualifying criteria are expected to change their activities or structure so that their founders can access the relief, increasing the number of qualifying disposals and therefore the Exchequer cost. There is little evidence available on the proportion of companies close to qualifying that would change their activities or structure to meet the eligibility conditions.
+Capital Gains Tax realisation response – some qualifying founders will be encouraged by the lower CGT rate to realise more gains, including by bringing forward disposals or through not using behavioural avenues, that otherwise reduce capital gains liabilities, such as leaving the UK or holding assets until death. The costing estimates this using the existing retention-rate elasticity for tax reliefs, which is used as a proxy for the response of founders. An elasticity of 1.4 produces an estimated 26% increase in realisations relative to static estimates.
+Stalling disposals – this is a one-time effect where some founders are expected to delay disposals between announcement and implementation so that their gains can qualify for the new 10% CGT rate. The costing uses a stalling response of 0.75 multiplied by the difference in liability rates and the number of months between announcement and implementation. With a five-month interval and a 14 percentage-point rate reduction, 53% of eligible gains are assumed to be stalled.
+Income-to-gains shifting – The larger differential between Founders Relief and Income Tax rates increases taxpayers’ incentive to take returns as capital gains rather than income. The central estimate uses established behavioural impacts from Income Tax rate changes and starts from the standard assumption that 12.5% of the estimated effect relates to income-to-gains switching. A further downward adjustment is made to reflect that the companies in scope are, on average, larger.
+On a post-behavioural basis there are an estimated 400 businesses benefitting each year. With an estimated 1.5 qualifying founders per company this is estimated to affect 600 individuals per year.
+Final costing
+After behavioural responses, the measure represents a National Accounts Basis cost of £260 million in 2027-28 and £300 million in 2031-32. The table below presents the accruals costing, with the final row showing the corresponding figures on a National Accounts Basis.
+Skip past table 2
+£ million
+2026-27
+2027-28
+2028-29
+2029-30
+2030-31
+2031-32
+Static costing
+0
+-255
+-270
+-285
+-300
+-315
+Plus behaviours:
+Restructuring
+0
+-45
+-45
+-50
+-50
+-55
+CGT realisation response
+0
++55
++60
++65
++65
++70
+Stalling
+-260
++95
++10
++5
+0
+0
+Income-to-gains shifting
+0
+-25
+-25
+- 25
+- 25
+- 25
+Post-behavioural costing
+-260
+-170
+-265
+-285
+-300
+-315
+Final costing — National Accounts Basis
+-
+-260
+-180
+-260
+-285
+-300
+Note: All figures are in £ million, rounded to the nearest £5 million. All rows are on an accruals basis except “Final costing — National Accounts Basis”. Negative figures represent Exchequer costs and positive figures represent Exchequer savings. Components and totals are rounded independently and may not sum exactly. Unrounded monetary estimates are retained in the explanatory text.
+Uncertainties
+The OBR has assigned this measure an overall medium-high uncertainty rating.[footnote 2]
+The OBR have certified this costing as reasonable and central, with both upside and downside risks.
+The main uncertainties are the number of founders who qualify, how often they dispose of their shares and the size of their gains. Ownership records are incomplete, and qualifying gains cannot be identified directly in CGT data. There is also limited evidence on how founders and companies will respond to the relief. Some receipts from disposals brought forward may be offset by lower receipts beyond the forecast period.
+Excluded activities are designed with reference to EIS and can be found here. ↩
+A breakdown of how this is assessed can be found here ↩
