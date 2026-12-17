@@ -1,0 +1,44 @@
+# Draft from automatic intake. Not published.
+# Editors: check the quote against the source, fill the card, move it to
+# content/promises/ (see content/README.md), or delete it.
+
+# The quote is source_span of sources/govuk-paper-our-national-broadcaster-personal-local-universal-the-bbc-ro.txt beside this file
+# (JavaScript string offsets). pnpm validate re-checks it character for character.
+
+draft: llm_intake
+intake_date: "2026-12-16"
+source:
+  id: govuk-paper-our-national-broadcaster-personal-local-universal-the-bbc-ro
+  kind: govuk_policy_paper
+  url: https://www.gov.uk/government/publications/our-national-broadcaster-personal-local-universal-the-bbc-royal-charter-review-white-paper/our-national-broadcaster-personal-local-universal-the-bbc-royal-charter-review-white-paper
+  title: >-
+    Our National Broadcaster: Personal, Local, Universal- the BBC Royal Charter Review White Paper
+  date: "2026-12-16"
+  venue_label: Policy paper (Department for Digital, Culture, Media and Sport)
+quote: >-
+  We will also introduce a £100 basic tier, which we will consult on in the coming months. This
+  means people on the basic rate will pay less than £8.50 a month.
+source_span: [1638, 1796]
+speaker:
+  name: Lisa Nandy
+  role: null
+  party: null
+  member_id: null
+  actor_id: null
+  check: unverified # only the model says so; check who said it
+# Unverified suggestions from the language model. Editors confirm each one at the source.
+suggested:
+  policy_area: culture
+  who: >-
+    Some households, possibly under-25s, households unable to fully use BBC services and those in
+    hardship
+  how_much: £100 a year
+  when: Consultation in the coming months
+  funded_by: null
+  deadline: null
+why: >-
+  Introduces a cheaper £100 basic tier of the national media licence, with its scope to be decided
+  through consultation.
+confidence: 0.55
+model: claude-opus-5-5
+status: to_review

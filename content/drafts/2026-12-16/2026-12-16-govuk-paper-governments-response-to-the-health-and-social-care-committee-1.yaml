@@ -1,0 +1,83 @@
+# Draft from automatic intake. Not published.
+# Editors: check the quote against the source, fill the card, move it to
+# content/promises/ (see content/README.md), or delete it.
+
+# The quote is source_span of sources/govuk-paper-governments-response-to-the-health-and-social-care-committee.txt beside this file
+# (JavaScript string offsets). pnpm validate re-checks it character for character.
+
+draft: llm_intake
+intake_date: "2026-12-16"
+source:
+  id: govuk-paper-governments-response-to-the-health-and-social-care-committee
+  kind: govuk_policy_paper
+  url: https://www.gov.uk/government/publications/government-response-to-hsccs-report-on-fixing-the-food-environment/governments-response-to-the-health-and-social-care-committees-report-fixing-the-food-environment
+  title: >-
+    Government's response to the Health and Social Care Committee's report: 'Fixing the food
+    environment'
+  date: "2026-12-16"
+  venue_label: Policy paper (Department of Health and Social Care)
+quote: >-
+  Following consultation, and as confirmed at Budget 2025, from 1 January 2028 the government will:
+
+  remove the exemption for milk-based and milk substitute drinks with added sugar
+
+  reduce the threshold at which the SDIL applies from 5g to 4.5g total sugars per 100ml
+source_span: [27463, 27726]
+speaker:
+  name: HM Government
+  role: Department of Health and Social Care
+  party: null
+  member_id: null
+  actor_id: hm-government
+  check: segment # the source's own data (or the uploader) says this person spoke these words
+# Unverified suggestions from the language model. Editors confirm each one at the source.
+suggested:
+  policy_area: taxes
+  who: >-
+    Soft drink producers, including makers of milk-based and milk substitute drinks with added sugar
+  how_much: null
+  when: from 1 January 2028
+  funded_by: null
+  deadline: "2028-01-01"
+why: >-
+  Restates the Budget 2025 commitment to extend the Soft Drinks Industry Levy to sugary milk-based
+  drinks and to lower its threshold to 4.5g sugar per 100ml from 1 January 2028.
+# The same speaker's other commitments in this source, folded into this draft so one source
+# gives one draft. Each quote is exactly its source_span too. Decide each one: a card of its own,
+# part of another card, or dropped.
+also:
+  - quote: >-
+      The government is committed to introducing healthier food reporting before the end of this
+      Parliament, in line with the 10YHP commitment. This will be for all large businesses in the
+      sector and is a core aim to ensure all parts of the food sector are included to create a level
+      playing field.
+    source_span: [12324, 12616]
+    suggested:
+      policy_area: health
+      who: All large businesses in the food sector
+      how_much: null
+      when: before the end of this Parliament
+      funded_by: null
+      deadline: null
+    why: >-
+      Restates the 10 Year Health Plan commitment to make healthier food sales reporting mandatory
+      for all large food businesses before the end of this Parliament.
+    confidence: 0.7
+  - quote: >-
+      Therefore, the government has committed to not make any further changes to the design of the
+      SDIL this Parliament.
+    source_span: [28721, 28835]
+    suggested:
+      policy_area: taxes
+      who: Soft drink producers
+      how_much: null
+      when: this Parliament
+      funded_by: null
+      deadline: null
+    why: >-
+      The government commits that the design of the Soft Drinks Industry Levy will not be changed
+      again during this Parliament.
+    confidence: 0.7
+confidence: 0.8
+model: claude-opus-5-5
+status: to_review
