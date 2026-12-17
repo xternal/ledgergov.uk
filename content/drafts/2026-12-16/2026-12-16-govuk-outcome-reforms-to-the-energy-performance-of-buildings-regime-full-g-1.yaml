@@ -1,0 +1,131 @@
+# Draft from automatic intake. Not published.
+# Editors: check the quote against the source, fill the card, move it to
+# content/promises/ (see content/README.md), or delete it.
+
+# The quote is source_span of sources/govuk-outcome-reforms-to-the-energy-performance-of-buildings-regime-full-g.txt beside this file
+# (JavaScript string offsets). pnpm validate re-checks it character for character.
+
+draft: llm_intake
+intake_date: "2026-12-16"
+source:
+  id: govuk-outcome-reforms-to-the-energy-performance-of-buildings-regime-full-g
+  kind: govuk_consultation_outcome
+  url: https://www.gov.uk/government/consultations/reforms-to-the-energy-performance-of-buildings-regime/outcome/reforms-to-the-energy-performance-of-buildings-regime-full-government-response
+  title: Reforms to the Energy Performance of Buildings regime – full government response
+  date: "2026-12-16"
+  venue_label: Consultation outcome (Ministry of Housing, Communities and Local Government)
+quote: >-
+  Reformed domestic EPCs will be implemented in England and Wales in the second half of 2027,
+  subject to readiness across the regime.
+source_span: [5935, 6066]
+speaker:
+  name: HM Government
+  role: Ministry of Housing, Communities and Local Government
+  party: null
+  member_id: null
+  actor_id: hm-government
+  check: segment # the source's own data (or the uploader) says this person spoke these words
+# Unverified suggestions from the language model. Editors confirm each one at the source.
+suggested:
+  policy_area: housing_env
+  who: Buyers, sellers, tenants and landlords of homes in England and Wales
+  how_much: null
+  when: second half of 2027
+  funded_by: null
+  deadline: "2027-12-31"
+why: >-
+  Restates the March 2026 commitment that reformed domestic Energy Performance Certificates, with
+  four headline metrics, will come into use in England and Wales in the second half of 2027.
+# The same speaker's other commitments in this source, folded into this draft so one source
+# gives one draft. Each quote is exactly its source_span too. Decide each one: a card of its own,
+# part of another card, or dropped.
+also:
+  - quote: >-
+      We will introduce a new EPC trigger for a building or building unit where a room within it is
+      marketed or let as living or sleeping accommodation, but does not constitute a separate
+      building unit, subject to specified exclusions. This will bring HMOs, lodger arrangements,
+      short-term room lettings and other comparable room-based accommodation into scope.
+    source_span: [13761, 14116]
+    suggested:
+      policy_area: housing_env
+      who: Landlords of HMOs, lodger arrangements and short-term room lettings
+      how_much: null
+      when: null
+      funded_by: null
+      deadline: null
+    why: >-
+      EPCs will become required where rooms are marketed or let as living or sleeping accommodation,
+      bringing HMOs, lodgers and short-term room lets into scope; this refines a January 2026
+      partial-response commitment.
+    confidence: 0.6
+  - quote: >-
+      We will also remove the exemption for residential buildings that are only used, or intended to
+      be used, for limited periods of the year.
+    source_span: [15804, 15940]
+    suggested:
+      policy_area: housing_env
+      who: >-
+        Owners of short-term rental properties and intermittently or seasonally used homes
+      how_much: null
+      when: null
+      funded_by: null
+      deadline: null
+    why: >-
+      The EPC exemption for residential buildings used only part of the year will be removed, so
+      short-term lets and seasonal homes will need EPCs.
+    confidence: 0.5
+  - quote: >-
+      As proposed in the consultation, we will increase key penalties across the EPB regime.
+      Penalties relating to EPCs and Display Energy Certificates will be updated broadly in line
+      with inflation, while the penalty for failing to obtain an Air Conditioning Inspection Report
+      will increase from £300 to £800.
+    source_span: [35936, 36240]
+    suggested:
+      policy_area: housing_env
+      who: >-
+        Owners and operators of buildings with air-conditioning systems; those subject to EPC and
+        DEC requirements
+      how_much: ACIR penalty increased from £300 to £800
+      when: null
+      funded_by: null
+      deadline: null
+    why: >-
+      The penalty for failing to obtain an Air Conditioning Inspection Report will rise from £300 to
+      £800, and EPC and DEC penalties will rise broadly in line with inflation.
+    confidence: 0.7
+  - quote: >-
+      We will also proceed with the proposed extension of the enforcement period from six to
+      eighteen months. This will give local authorities more time to investigate and act on
+      potential breaches that may only come to light after they occur.
+    source_span: [36245, 36482]
+    suggested:
+      policy_area: housing_env
+      who: Local authorities enforcing EPB requirements
+      how_much: null
+      when: null
+      funded_by: null
+      deadline: null
+    why: >-
+      The time limit for taking enforcement action on Energy Performance of Buildings breaches will
+      be extended from six to eighteen months.
+    confidence: 0.65
+  - quote: >-
+      We will therefore reduce the validity of DECs and their recommendation reports from ten to
+      seven years for public buildings between 250m² and 1,000m². For public buildings over 1,000m²,
+      where DECs are already required annually, recommendation reports will be valid for five rather
+      than seven years.
+    source_span: [37382, 37680]
+    suggested:
+      policy_area: housing_env
+      who: Public buildings over 250m²
+      how_much: null
+      when: null
+      funded_by: null
+      deadline: null
+    why: >-
+      Display Energy Certificate validity will be cut from ten to seven years for mid-sized public
+      buildings, and recommendation report validity from seven to five years for larger ones.
+    confidence: 0.55
+confidence: 0.75
+model: claude-opus-5-5
+status: to_review

@@ -1,0 +1,107 @@
+# Draft from automatic intake. Not published.
+# Editors: check the quote against the source, fill the card, move it to
+# content/promises/ (see content/README.md), or delete it.
+
+# The quote is source_span of sources/govuk-first-cut-to-licence-fee-in-history-brings-price-down-for-mi.txt beside this file
+# (JavaScript string offsets). pnpm validate re-checks it character for character.
+
+draft: llm_intake
+intake_date: "2026-12-16"
+source:
+  id: govuk-first-cut-to-licence-fee-in-history-brings-price-down-for-mi
+  kind: govuk_press_release
+  url: https://www.gov.uk/government/news/first-cut-to-licence-fee-in-history-brings-price-down-for-millions-of-households
+  title: First cut to licence fee in history brings price down for millions of households
+  date: "2026-12-16"
+  venue_label: Press release (Department for Digital, Culture, Media and Sport)
+quote: >-
+  For the first time, the BBC will also be given a permanent Charter, ending the uncertainty over
+  its future every decade while protecting its independence. The new Charter will take effect on 1
+  January 2028.
+source_span: [3788, 3994]
+speaker:
+  name: HM Government
+  role: Department for Digital, Culture, Media and Sport
+  party: null
+  member_id: null
+  actor_id: hm-government
+  check: segment # the source's own data (or the uploader) says this person spoke these words
+# Unverified suggestions from the language model. Editors confirm each one at the source.
+suggested:
+  policy_area: culture
+  who: The BBC
+  how_much: null
+  when: 1 January 2028
+  funded_by: null
+  deadline: "2028-01-01"
+why: >-
+  The BBC will get a permanent Charter, with targeted reviews every 10 years, taking effect on 1
+  January 2028.
+# The same speaker's other commitments in this source, folded into this draft so one source
+# gives one draft. Each quote is exactly its source_span too. Decide each one: a card of its own,
+# part of another card, or dropped.
+also:
+  - quote: >-
+      The government has today announced plans to introduce a National Media Licence paid by all
+      households. This will be £150, reducing the cost for 23 million existing licence fee payers
+      from around £15 to £12.50 a month - less than a standard ad-free Netflix subscription.
+    source_span: [799, 1068]
+    suggested:
+      policy_area: culture
+      who: All households; 23 million existing licence fee payers
+      how_much: >-
+        £150 a year (£12.50 a month), saving at least £30 a year for households currently paying
+      when: null
+      funded_by: null
+      deadline: null
+    why: >-
+      The TV licence will be replaced by a National Media Licence paid by all households at a
+      standard charge of £150 a year, cutting the cost for existing payers.
+    confidence: 0.85
+  - quote: >-
+      A new £100 basic tier will also be introduced to make the BBC more affordable for those who
+      need it most, costing less than £8.50 a month, with eligibility and scope to be determined
+      through consultation.
+    source_span: [1473, 1677]
+    suggested:
+      policy_area: culture
+      who: Those who need it most; eligibility to be determined through consultation
+      how_much: £100 a year (less than £8.50 a month)
+      when: null
+      funded_by: null
+      deadline: null
+    why: >-
+      A cheaper £100-a-year basic tier of the licence will be introduced for those who need it most,
+      with eligibility set after consultation.
+    confidence: 0.7
+  - quote: >-
+      Existing concessions will remain in place, ensuring that no one loses the support they already
+      receive.
+    source_span: [1889, 1992]
+    suggested:
+      policy_area: culture
+      who: Households currently receiving licence fee concessions
+      how_much: null
+      when: null
+      funded_by: null
+      deadline: null
+    why: >-
+      Existing TV licence fee concessions will be kept under the new National Media Licence.
+    confidence: 0.6
+  - quote: >-
+      The National Media Licence will remain separate from central government taxation and will not
+      be distributed by the Treasury, protecting the BBC’s independence.
+    source_span: [8025, 8185]
+    suggested:
+      policy_area: culture
+      who: The BBC; licence payers
+      how_much: null
+      when: null
+      funded_by: null
+      deadline: null
+    why: >-
+      The new licence will be kept outside general taxation and not distributed through the Treasury.
+    confidence: 0.5
+confidence: 0.8
+model: claude-opus-5-5
+status: to_review
