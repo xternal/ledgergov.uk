@@ -1,0 +1,154 @@
+# Draft from automatic intake. Not published.
+# Editors: check the quote against the source, fill the card, move it to
+# content/promises/ (see content/README.md), or delete it.
+
+# The quote is source_span of sources/hansard-4c0d357f.txt beside this file
+# (JavaScript string offsets). pnpm validate re-checks it character for character.
+
+draft: llm_intake
+intake_date: "2026-12-17"
+source:
+  id: hansard-4c0d357f
+  kind: hansard_statement
+  url: https://hansard.parliament.uk/Commons/2026-12-17/debates/4C0D357F-BEBA-434B-A49D-0C8BC4AA7E6D/Government10YearPlan
+  title: Government 10-year Plan
+  date: "2026-12-17"
+  venue_label: Commons statement
+quote: >-
+  The expanded fund will launch in April 2028 and, as well as enabling the improvement of existing
+  homes, it will support the building of a new generation of council homes across all parts of
+  England—green homes that are both cheaper to rent and cheaper to run, and a real answer to both
+  the housing crisis and the cost of living crisis.
+source_span: [3326, 3661]
+speaker:
+  name: Andy Burnham
+  role: Prime Minister
+  party: null
+  member_id: 1427
+  actor_id: andy-burnham
+  check: segment # the source's own data (or the uploader) says this person spoke these words
+# Unverified suggestions from the language model. Editors confirm each one at the source.
+suggested:
+  policy_area: housing_env
+  who: councils and people on housing waiting lists in England
+  how_much: £60 billion
+  when: launch in April 2028
+  funded_by: >-
+    reprioritisation within the existing envelope and not proceeding with capital funding for carbon
+    capture and storage clusters beyond those already committed
+  deadline: "2028-04-30"
+why: >-
+  A £60 billion council housing delivery fund, including the existing social and affordable homes
+  programme, will launch in April 2028 to buy, improve and build council homes across England.
+# The same speaker's other commitments in this source, folded into this draft so one source
+# gives one draft. Each quote is exactly its source_span too. Decide each one: a card of its own,
+# part of another card, or dropped.
+also:
+  - quote: >-
+      Next year, standing charges on gas bills will be abolished, and in 2028 we will reform
+      electricity standing charges.
+    source_span: [4950, 5066]
+    suggested:
+      policy_area: housing_env
+      who: gas and electricity bill payers
+      how_much: null
+      when: gas next year (2027); electricity in 2028
+      funded_by: null
+      deadline: null
+    why: >-
+      Standing charges on gas bills will be abolished in 2027, and electricity standing charges will
+      be reformed in 2028; the gas measure may restate an earlier announcement.
+    confidence: 0.7
+  - quote: >-
+      As I was saying, we will bring an end to rip-off fares by introducing a 60p per mile cap on
+      long-distance journeys, cutting over £60 off an anytime ticket from London to Bristol and £97
+      off one from Brighton to Manchester.
+    source_span: [6947, 7169]
+    suggested:
+      policy_area: economic_affairs
+      who: long-distance rail passengers
+      how_much: null
+      when: with the launch of Great British Railways next year
+      funded_by: savings from spending on quangos and consultants
+      deadline: null
+    why: >-
+      A 60p per mile cap on long-distance rail fares in England, tied to the launch of Great British
+      Railways next year.
+    confidence: 0.75
+  - quote: >-
+      We will reintroduce the £2 cap on bus fares next month and, over the timeline of this plan,
+      bring all bus services in England back under public control.
+    source_span: [7170, 7322]
+    suggested:
+      policy_area: economic_affairs
+      who: bus passengers in England
+      how_much: null
+      when: next month (January 2027); public control over the timeline of the plan
+      funded_by: savings from spending on quangos and consultants
+      deadline: "2027-01-31"
+    why: >-
+      The £2 bus fare cap returns in January 2027, and all bus services in England are to come under
+      public control within the ten-year plan.
+    confidence: 0.8
+  - quote: >-
+      In a world that is more volatile, the plan confirms our NATO commitments to invest in defence
+      and strengthen our security, with a target date of 3.5% by 2035.
+    source_span: [9682, 9840]
+    suggested:
+      policy_area: defence
+      who: null
+      how_much: 3.5% (of GDP)
+      when: by 2035
+      funded_by: changes in this plan to move Britain to be a more preventive country
+      deadline: null
+    why: Restates the earlier NATO commitment to spend 3.5% of GDP on defence by 2035.
+    confidence: 0.55
+  - quote: >-
+      Alongside that, we will introduce the first ever fair pay agreement for adult social care
+      workers in England, coming into force from April 2028.
+    source_span: [11266, 11410]
+    suggested:
+      policy_area: social_protection
+      who: adult social care workers in England
+      how_much: null
+      when: from April 2028
+      funded_by: null
+      deadline: "2028-04-30"
+    why: >-
+      A fair pay agreement for adult social care workers in England will come into force from April
+      2028.
+    confidence: 0.85
+  - quote: >-
+      To help every young person in England access opportunity as they leave secondary school, and
+      to raise levels of aspiration across all our teenagers in all places, from April 2028 we will
+      introduce free bus travel for all 16 and 17-year-olds in England.
+    source_span: [12387, 12639]
+    suggested:
+      policy_area: economic_affairs
+      who: all 16 and 17-year-olds in England
+      how_much: null
+      when: from April 2028
+      funded_by: savings from spending on quangos and consultants
+      deadline: "2028-04-30"
+    why: Free bus travel for every 16 and 17-year-old in England from April 2028.
+    confidence: 0.9
+  - quote: >-
+      That is why we will bring forward legislation to replace the House of Lords with a senate of
+      the nations and regions derived from votes cast at the next general election for this House,
+      for a country where everyone’s voice is heard and all places are equally represented in our
+      national Parliament.
+    source_span: [12934, 13232]
+    suggested:
+      policy_area: general_services
+      who: null
+      how_much: null
+      when: before the next general election
+      funded_by: null
+      deadline: null
+    why: >-
+      Legislation to replace the House of Lords with a senate of the nations and regions elected
+      from votes at the next general election.
+    confidence: 0.7
+confidence: 0.85
+model: claude-opus-5-5
+status: to_review

@@ -1,0 +1,541 @@
+Crynodeb o ymatebion i'r ymgynghoriad ac ymateb y llywodraeth
+Rhagarweiniad
+Cynhaliwyd yr ymgynghoriad pedair gwlad ar ddiwygiadau i’r system nodyn ailgylchu gwastraff pecynnu (PRN) a nodyn ailgylchu gwastraff pecynnu a allforir (PERN) rhwng 24 Mawrth a 5 Mai 2026.
+Yn dilyn ymgynghoriadau a gynhaliwyd yn 2021 a 2022, cyflwynwyd diwygiadau i’r system PRN o 1 Ionawr 2026 ymlaen. Er bod y newidiadau hyn yn gam pwysig tuag at gryfhau’r system, nodwyd gwelliannau pellach i sicrhau ei bod yn parhau i weithredu’n deg, yn dryloyw ac yn effeithiol. Nod yr ymgynghoriad diweddaraf oedd ceisio barn ar set bellach o fesurau, a ddatblygwyd ar y cyd â rhanddeiliaid ac arbenigwyr yn y diwydiant, gyda’r nod o greu amodau mwy cyfartal rhwng proseswyr gwastraff pecynnu yn y DU ac allforwyr, gan leihau’r risg o dwyll a gwallau o fewn y system ar yr un pryd.
+Gofynnwyd am farn ar y cynigion canlynol yn yr ymgynghoriad:
+sicrhau bod protocolau cenedlaethol a graddau diwydiant y cytunwyd arnynt gan asiantaethau (AAIGau) yn parhau i fod yn gyfredol drwy ei gwneud yn ofynnol iddynt gael eu hadolygu a’u diweddaru’n rheolaidd neu eu tynnu’n ôl o ddefnydd
+canslo PRNau a PERNau a gyhoeddwyd yn amhriodol i helpu i leihau twyll, gan gefnogi buddsoddiad mewn ailbroseswyr ac allforwyr (RE ac EX) cyfreithlon
+cyflwyno mecanwaith cydymffurfio i’w ddefnyddio mewn amgylchiadau eithriadol lle bydd prinder anochel o PRNau neu PERNau yn y farchnad, sy’n golygu na fydd modd cydymffurfio â thargedau ailgylchu
+gwella tryloywder data drwy gyhoeddi gwybodaeth atodol ynghylch atal neu ganslo achrediad a’i gwneud yn ofynnol i lwyfannau masnachu a broceriaid gofrestru gyda rheoleiddwyr
+Crynodeb lefel uchel o’r ymatebion
+Dangosodd yr ymatebion i’r ymgynghoriad gefnogaeth eang ymhlith yr ymatebwyr i fesurau i wella cywirdeb, tryloywder a chyfanrwydd y system PRN neu PERN, yn enwedig lle gwelwyd bod cynigion yn cryfhau ansawdd tystiolaeth a goruchwyliaeth reoleiddiol. Roedd y mwyafrif yn cefnogi gwneud protocolau ac AAIGau y cytunwyd arnynt yn genedlaethol yn gyfyngedig o ran amser, eu hadolygu’n rheolaidd, cynyddu tryloywder ynghylch camau rheoleiddiol, a chyflwyno gofynion cofrestru ar gyfer broceriaid a llwyfannau masnachu.
+Fodd bynnag, pwysleisiodd llawer o’r ymatebwyr yn gyson yr angen am hyblygrwydd, cymesuredd a sicrwydd rheoleiddiol. Er bod cefnogaeth i leihau gor-hawlio a galluogi rheoleiddwyr i ymateb i amodau newidiol y farchnad, rhybuddiodd llawer o randdeiliaid yn erbyn cynigion a ystyrid yn rhagnodol a allai leihau argaeledd PRN neu PERN, cynyddu costau, neu greu anwadalrwydd diangen yn y farchnad.
+Roedd yr ymatebion ar ganslo PRN neu PERN a gyhoeddwyd yn amhriodol yn llawer mwy rhanedig. Yn gyffredinol, cefnogodd yr ymatebwyr gamau gweithredu yn erbyn twyll a chyhoeddi amhriodol ond mynegwyd pryderon mawr ynghylch canlyniadau anfwriadol canslo, yn enwedig lle casglwyd tystiolaeth yn ddidwyll.
+Mynegodd yr ymatebwyr bryderon y gallai’r cynigion arwain at:
+costau cydymffurfio uwch
+ansefydlogrwydd y farchnad
+risgiau o beidio â chydymffurfio yn ôl-weithredol
+effeithiau ar hyder cynhyrchwyr
+O ganlyniad, roedd yr ymatebwyr yn tueddu i ffafrio dulliau dewisol yn hytrach na gofynion gorfodol, gyda mesurau diogelwch cryf a chanllawiau clir.
+Roedd y safbwyntiau ar y mecanweithiau cydymffurfio arfaethedig yn gymysg yn yr un modd. Er bod llawer yn derbyn y gallai fod angen mecanwaith mewn amgylchiadau eithriadol, pwysleisiodd yr ymatebwyr y dylai unrhyw fecanwaith weithredu fel dewis olaf yn unig, cael ei reoli’n dynn, ac osgoi tanseilio egwyddorion craidd y system PRN neu PERN sy’n seiliedig ar y farchnad. Nid oedd unrhyw ddewis clir rhwng mecanwaith sy’n seiliedig ar ffioedd ac estyniad diwedd blwyddyn, gyda’r gefnogaeth wedi’i rhannu’n gymharol gyfartal.
+Ar draws pob maes, galwodd yr ymatebwyr yn gyson am wneud penderfyniadau sy’n seiliedig ar dystiolaeth, llywodraethu tryloyw, ymgysylltu ystyrlon â rhanddeiliaid, a fframweithiau gweithredu clir i gynnal hyder yn y system PRN neu PERN wrth gefnogi ei diwygio parhaus.
+Ymateb y Llywodraeth i’r ymgynghoriad
+Yn dilyn dadansoddiad manwl o’r ymatebion i’r ymgynghoriad, mae’r pedair llywodraeth yn bwrw ymlaen â’r mesurau canlynol:
+protocolau cenedlaethol (NPau) ac AAIGau sydd â therfyn amser, ac sy’n gofyn am dystiolaeth wedi’i diweddaru er mwyn parhau â chymeradwyaeth
+mwy o dryloywder o ran penderfyniadau rheoleiddiol, gan gynnwys cyhoeddi’r rhesymau dros atal a chanslo
+cofrestru broceriaid a llwyfannau masnachu
+Bydd gan y mesurau hyn yr effaith gyfunol o gryfhau ansawdd tystiolaeth a goruchwyliaeth reoleiddiol i wella hyder yn y system.
+Ni fydd angen newid deddfwriaethol ar gynnig yr NP na’r AAIG. Fodd bynnag, bydd yn ei gwneud yn ofynnol i gyrff sector perthnasol gomisiynu tystiolaeth i gefnogi diweddaru protocolau a chyflwyno protocolau wedi’u diweddaru i reoleiddwyr i’w craffu a’u cymeradwyo. Yn gynnar yn 2027, bydd rheoleiddwyr yn gosod disgwyliadau clir ynghylch pryd y bydd protocolau’n dod i ben a’r broses y gall cyrff diwydiant ddatblygu a cheisio cytundeb ar gyfer protocolau wedi’u diweddaru drwyddi. Bydd Asiantaeth yr Amgylchedd (EA) yn datblygu cynllun cyflawni gyda rheoleiddwyr amgylcheddol y 4 gwlad.
+Mae cyhoeddi’r rhesymau dros ataliadau a chanslo, a chofrestru broceriaid a llwyfannau masnachu, yn gofyn am welliannau i Reoliadau Rhwymedigaethau Cyfrifoldeb Cynhyrchwyr (Pecynnu a Gwastraff Pecynnu) 2024 (y rheoliadau). Byddwn yn gwneud y newidiadau hyn drwy offeryn statudol (SI) diwygiol yng ngwanwyn 2027. Yn dilyn y gwelliannau hyn, bydd rheoleiddwyr yn cael cyhoeddi’r rhesymau dros ataliadau a chanslo o ddechrau blwyddyn gydymffurfio 2028, a bydd gofyn i froceriaid a llwyfannau masnachu wneud cais i gofrestru yn hydref 2027 ar gyfer blwyddyn gydymffurfio 2028.
+Ar ôl ystyried yr ystod o safbwyntiau a fynegwyd a’r materion a godwyd ynghylch eu gweithredu a’u dyluniad, nid ydym yn cynnwys y mesurau canlynol yn yr SI diwygiol 2027. Yn hytrach, bydd y materion a godwyd yn llywio ystyriaeth o ba fesurau yn y dyfodol y gellir eu mabwysiadu:
+diddymu PRNau neu PERNau a gyhoeddwyd yn amhriodol
+mecanwaith cydymffurfio ar gyfer prinder PRNau neu PERNau
+Datblygu polisi yn y dyfodol
+Yn yr ymgynghoriad, fe wnaethom ni egluro fod y rheoliadau wedi’u bwriadu i sicrhau mai dim ond ar wastraff pecynnu sy’n barod i fynd i mewn i’r broses ailgylchu derfynol y byddai tystiolaeth ailgylchu (PRN neu PERN) yn cael ei chyhoeddi. Mae hyn yn golygu cyfrif am golledion sy’n deillio o ddidoli, glanhau a phrosesu arall i gael gwared ar ddeunydd nad yw’n darged a halogion cyn y cam hwnnw. Cydnabu’r ymgynghoriad hefyd ein bod wedi dod yn ymwybodol bod gwahanol ddehongliadau o’r gofynion hyn wedi dod i’r amlwg.
+Ar ôl ystyried y sefyllfa ymhellach, rydym yn egluro’r gofynion mewn perthynas â mater PRN neu PERN gwydr wedi’i ail-doddi trwy welliannau i’r rheoliadau. Rydym wedi ei gwneud yn glir bod yn rhaid i ailbroseswyr ac allforwyr, wrth gyfrifo’r gyfran ailgylchadwy mewn perthynas â’r PRN neu PERN gwydr wedi’i ail-doddi, ddidynnu’r golled proses wydr fel rhan o’r cyfrifiad hwnnw (ochr yn ochr â deunydd nad yw’n ddeunydd pecynnu, deunydd nad yw’n darged a halogiad). Mae hyn yn sicrhau mai dim ond pwysau’r gwydr sy’n mynd i mewn i’r gweithrediad ailgylchu terfynol y mae PRN neu PERN gwydr wedi’i ail-doddi yn ei adlewyrchu, ac nid gwydr a gollwyd cyn y cam hwnnw. Colled proses wydr yw pwysau gwydr nad yw, ar ôl mynd trwy’r holl wirio, didoli a gweithrediadau rhagarweiniol angenrheidiol eraill, yn mynd i mewn i’r gweithrediad ailgylchu terfynol lle mae’r gwydr yn cael ei doddi cyn ei ailffurfio’n gynnyrch, deunydd neu sylwedd.
+Bwriad y gwelliannau yw darparu mwy o eglurder rheoleiddiol a chyd-fynd â gweithrediad y system PRN â bwriad polisi. Rydym yn cydnabod bod prosesau ailgylchu yn amrywio rhwng deunyddiau a bod gan y gwahaniaethau hyn oblygiadau ymarferol ar gyfer gweithrediad y system PRN. Bydd dealltwriaeth bellach o’r materion hyn yn llywio esblygiad y system yn y dyfodol.
+Mae gwaith ar y gweill i sicrhau bod targedau ailgylchu pecynnu diwygiedig ar gyfer 2027 i 2030 yn parhau i fod yn briodol yng nghyd-destun newidiadau i’r dirwedd pecynnu ehangach. Mae hyn yn cynnwys cyfrif am gyflwyno’r Cynllun Dychwelyd Blaendal, yr oedi wrth gasglu ffilmiau plastig yn Lloegr a diweddariadau i dystiolaeth a rhagdybiaethau sylfaenol sydd ar gael.
+Roedd yr ymgynghoriad hwn yn rhan o raglen barhaus o ddiwygiadau. Byddwn yn casglu tystiolaeth, yn cynnal dadansoddiad ac yn ymgysylltu â rhanddeiliaid i lywio datblygiad polisi, gan edrych yn ehangach ar sut mae’r farchnad PRN neu PERN yn gweithredu a diwygio a gwella pellach posibl. Yn y tymor byr, bydd y pedair gwlad yn parhau i wella effeithiolrwydd ac uniondeb y system bresennol. Bydd hyn yn cynnwys y mesurau a nodir yn yr ymateb hwn, yn ogystal â gwelliannau ymarferol i gryfhau hyder, cynyddu tryloywder a goruchwyliaeth, ac atal twyll a gwallau.
+Crynodeb o ymatebion i’r ymgynghoriad
+Ymatebwyr
+Derbyniwyd cyfanswm o 80 o ymatebion unigol i’r ymgynghoriad. Roedd y rhain yn cynnwys 77 o ymatebion a gyflwynwyd drwy holiadur ar-lein Citizen Space, a 3 ymateb a gyflwynwyd drwy e-bost.
+Ceir dadansoddiad o’r ymatebwyr yn y tabl isod; cyrff masnach a chynhyrchwyr pecynnu sy’n ffurfio’r gyfran fwyaf o’r ymatebwyr. Mae rhestr o’r sefydliadau a ymatebodd i’w gweld yn Atodiad A. Nid yw’r rhestr hon yn cynnwys unigolion a ymatebodd, na’r rhai a ofynnodd am anhysbysrwydd.
+Tabl 1: Dadansoddiad o’r ymatebwyr
+Skip past table 1
+Opsiwn
+Cyfanswm
+Canran
+Ailbrosesydd
+6
+8%
+Allforiwr
+5
+6%
+Cynllun cydymffurfio pecynnu
+10
+13%
+Corff masnach neu gynrychioliadol
+18
+23%
+Cynhyrchydd pecynnu
+20
+25%
+Cwmni rheoli gwastraff
+1
+1%
+Llywodraeth leol
+0
+0%
+Grŵp cymunedol
+0
+0%
+Sefydliad anllywodraethol
+1
+1%
+Elusen neu fenter gymdeithasol
+1
+1%
+Cwmni ymgynghori
+2
+3%
+Sector academaidd neu ymchwil
+2
+3%
+Unigolyn
+2
+3%
+Arall
+12
+15%
+Heb ateb
+0
+0%
+Roedd yr 80 ymatebydd hyn yn unigolion neu’n sefydliadau a ddewisodd ymateb yn wirfoddol i’r ymgynghoriad hwn; ni atebwyd pob cwestiwn gan bob ymatebydd.
+Lefelu’r cae chwarae (cwestiynau 8 i 11)
+Cwestiwn 8
+FA ydych yn cytuno neu’n anghytuno y dylid gosod protocolau ac AAIGau, sydd wedi’u cytuno ar lefel genedlaethol, ar ben isaf yr ystod a adroddir gan ailbroseswyr ac allforwyr sydd wedi defnyddio data gwirioneddol ynghyd â chynlluniau samplu ac archwilio? Rhowch resymau dros eich ymateb.
+Skip past table 2
+Dewisiadau ymateb
+Nifer yr ymatebwyr
+Cytuno
+43
+Ddim yn cytuno nac yn anghytuno
+27
+Anghytuno
+7
+Heb ateb
+3
+Ffigur 1. Barn yr ymatebwyr ar osod protocolau ac AAIGau y cytunwyd arnynt yn genedlaethol ar yr ystod isaf o’r hyn a adroddir gan ailbroseswyr ac allforwyr a ddefnyddiodd ddata gwirioneddol, a chynlluniau samplu ac arolygu. Mae’r siart yn dangos y nifer a gytunodd ac a anghytunodd.
+Cawsom 77 o ymatebion i’r cwestiwn hwn. Cytunodd pedwar deg tri o’r ymatebwyr y dylid gosod protocolau ac AAIGau y cytunwyd arnynt yn genedlaethol ar yr ystod isaf o’r hyn a adroddir gan ailbroseswyr ac allforwyr a ddefnyddiodd ddata gwirioneddol, a chynlluniau samplu ac arolygu. Anghytunodd saith ymatebydd (gweler Ffigur 1).
+Crynodeb o’r prif themâu
+Cefnogodd llawer o ymatebwyr y cynnig mewn egwyddor. Roeddent yn ei ystyried yn ffordd o leihau’r risg o or-hawlio tunelledd, gwella hygrededd tystiolaeth PRN neu PERN, a chreu maes chwarae mwy cyfartal rhwng ailbroseswyr domestig ac allforwyr. Yn aml, ystyriwyd bod dull is yn gymhelliant i ddefnyddio data gwirioneddol cadarn ac yn annog gweithredwyr o ansawdd gwaeth i beidio â chwyddo ffigurau.
+Fodd bynnag, roedd sawl ymatebydd naill ai’n anghytuno neu’n mynegi amheuon ynghylch cymhwyso’r ystod is fel rhagosodiad. Dadleuodd yr ymatebwyr hyn y gallai dull cyffredinol danamcangyfrif perfformiad ailgylchu gwirioneddol, cosbi gweithredwyr cydymffurfiol yn annheg, a methu ag adlewyrchu amrywiad rhwng deunyddiau, prosesau ac amodau’r farchnad. Roedd llawer o blaid dull mwy cynrychioliadol neu wedi’i arwain gan ddata, fel defnyddio gwerthoedd canolbwynt, cyfartaleddau, neu asesiadau penodol i ddeunyddiau, yn hytrach na llinell sylfaen geidwadol sefydlog.
+Thema gyson ar draws yr ymatebion oedd pwysigrwydd cynnal hyblygrwydd. Cefnogodd llawer o ymatebwyr ganiatáu i ailbroseswyr ac allforwyr ddefnyddio eu data samplu wedi’i wirio eu hunain lle mae hyn yn dangos cynnyrch uwch, gyda phrotocolau’n gweithredu fel sail wrth gefn yn hytrach na’r sail sylfaenol. Pwysleisiodd sawl un hefyd y dylai protocolau fod yn benodol i ddeunyddiau a chael eu hadolygu’n rheolaidd, yn hytrach na chymhwyso rheol unffurf ar draws pob ffrwd.
+Roedd pryderon hefyd ynghylch effeithiau ehangach ar y system. Tynnodd nifer fach o ymatebwyr sylw at y risg y gallai gosod gwerthoedd yn rhy isel leihau argaeledd cyffredinol PRN neu PERN, gan gynyddu prisiau o bosibl, codi costau cydymffurfio, ac effeithio ar y gallu i gyrraedd targedau ailgylchu. Nododd eraill yr angen i sicrhau bod protocolau’n parhau i fod yn gydnaws â gwelliannau perfformiad yn y byd go iawn ac nad ydynt yn anfwriadol yn digalonni buddsoddiad neu effeithlonrwydd.
+Pwysleisiodd ymatebwyr yn gyson bwysigrwydd dulliau cadarn, sy’n seiliedig ar dystiolaeth, wedi’u hategu gan gynlluniau samplu ac arolygu o ansawdd uchel, diffiniadau clir, a thryloywder yn y ffordd y mae gwerthoedd yn cael eu gosod.
+Yn gyffredinol, er bod cefnogaeth i wella cywirdeb ac atal gor-hawlio, roedd llawer o ymatebwyr o blaid methodoleg fwy cytbwys a hyblyg yn hytrach na dull ‘ystod is’ diofyn.
+Cwestiwn 9
+Ydych chi’n cytuno neu’n anghytuno â’r cynnig i osod terfyn amser ar brotocolau cenedlaethol ac AAIGau? Rhowch resymau dros eich ymateb.
+Skip past table 3
+Dewisiadau ymateb
+Nifer yr ymatebwyr
+Cytuno
+69
+Ddim yn cytuno nac yn anghytuno
+9
+Anghytuno
+0
+Heb ateb
+3
+Ffigur 2. Nifer yr ymatebwyr i’r arolwg a gytunodd neu a anghytunodd â’r cynnig i wneud protocolau cenedlaethol ac AAIGau yn gyfyngedig o ran amser.
+Cawsom 78 o ymatebion i’r cwestiwn hwn. Cytunodd y mwyafrif â’r cynnig i wneud protocolau cenedlaethol ac AAIGau yn gyfyngedig o ran amser. Ni anghytunodd yr un o’r ymatebwyr, ond roedd 9 nad oeddent yn cytuno nac yn anghytuno â’r cynnig (gweler Ffigur 2).
+Crynodeb o’r prif themâu
+Roedd cefnogaeth eang ymhlith yr ymatebwyr i wneud protocolau ac AAIGau a gytunwyd yn genedlaethol yn gyfyngedig o ran amser, gan gydnabod yr angen i’r mesurau hyn barhau i fod yn gydnaws ag amodau’r farchnad sy’n esblygu. Thema gyson ar draws yr ymatebion oedd bod protocolau statig mewn perygl o fynd yn hen ffasiwn, yn enwedig yng nghyd-destun newidiadau parhaus mewn dylunio pecynnu, technolegau ailgylchu ac ymddygiad defnyddwyr. Tynnodd yr ymatebwyr sylw yn bennaf at bwysigrwydd cylchoedd adolygu rheolaidd i sicrhau bod protocolau’n parhau i adlewyrchu perfformiad a chyfansoddiad deunyddiau yn y byd go iawn.
+Ystyriodd llawer o’r ymatebwyr y byddai protocolau cyfyngu amser yn cefnogi mwy o dryloywder ac yn sicrhau bod penderfyniadau’n seiliedig ar dystiolaeth gyfoes. Wrth wneud hynny, awgrymwyd y gallai’r dull hwn wella hyder yn y system PRN neu PERN ac annog gwelliannau mewn ansawdd data, dulliau samplu ac arferion gweithredol ar draws ailbroseswyr domestig ac allforwyr.
+Fodd bynnag, roedd cefnogaeth i’r cynnig yn aml yn amodol. Pwysleisiodd yr ymatebwyr yr angen i gydbwyso hyblygrwydd â sicrwydd rheoleiddiol, gan nodi y gallai newidiadau rhy aml neu newidiadau a gyfathrebir yn wael gynyddu’r baich gweinyddol, creu pwysau cost a chyflwyno anwadalrwydd i’r farchnad. Nodwyd yn eang fod cylchoedd adolygu clir, cyfnodau rhybudd digonol ac ymgysylltiad ystyrlon â’r diwydiant yn hanfodol i liniaru’r risgiau hyn.
+Cwestiwn 10
+Ydych chi’n cytuno neu’n anghytuno y dylid adolygu a diweddaru protocolau ac AAIGau, yn ôl yr angen, o leiaf bob 3 blynedd? Rhowch resymau dros eich ymateb.
+Skip past table 4
+Dewisiadau ymateb
+Nifer yr ymatebwyr
+Cytuno
+61
+Ddim yn cytuno nac yn anghytuno
+10
+Anghytuno
+5
+Heb ateb
+4
+Ffigur 3. Nifer yr ymatebwyr i’r arolwg a gytunodd neu a anghytunodd y dylid adolygu a diweddaru protocolau ac AAIGau yn ôl yr angen o leiaf bob 3 blynedd.
+Cawsom 76 o ymatebion i’r cwestiwn caeedig hwn. Cytunodd chwe deg un o’r ymatebwyr y dylid adolygu a diweddaru AAIGau yn ôl yr angen o leiaf bob 3 blynedd, tra bod 10 yn ansicr a 5 yn anghytuno â’r cynnig (gweler Ffigur 3).
+Crynodeb o’r prif themâu
+Ar y cyfan, roedd cefnogaeth eang i adolygu protocolau ac AAIGau yn rheolaidd, gyda’r rhan fwyaf o’r ymatebwyr yn ystyried bod cylchred 3 blynedd yn llinell sylfaen resymol a chymesur. Ystyriwyd hyn yn eang fel cydbwysedd rhwng yr angen i gadw protocolau’n gyfredol â’r awydd i osgoi baich gweinyddol diangen. Nododd y rhan fwyaf o’r ymatebwyr fod 3 blynedd yn caniatáu digon o amser i gasglu tystiolaeth gadarn wrth sicrhau bod protocolau’n parhau i fod yn gydnaws â newidiadau yng nghyfansoddiad gwastraff, technolegau ailgylchu ac amodau’r farchnad. Ystyriwyd hefyd ei fod yn darparu rhagweladwyedd defnyddiol i gynhyrchwyr a chynlluniau cydymffurfio.
+Thema allweddol ar draws yr ymatebion oedd yr angen am hyblygrwydd o fewn y dull hwn. Pwysleisiodd llawer o ymatebwyr y dylid trin 3 blynedd fel cyfnod gwaelodlin neu ddiofyn, gyda’r gallu i ddod ag adolygiadau ymlaen lle mae newidiadau sylweddol mewn polisi, marchnad neu dechnoleg. Nododd rhai hefyd, mewn meysydd mwy sefydlog, y gallai adolygiadau fod yn llai aml neu’n ysgafnach eu cyffyrddiad, er enghraifft ymestyn hyd at 5 mlynedd neu ddibynnu ar fonitro interim yn hytrach nag ailasesiad llawn.
+Ystyriodd grŵp bach o ymatebwyr fod 3 blynedd yn rhy hir o ystyried cyflymder y newid yn y sector, gan ddadlau y gallai fod angen adolygiadau amlach (fel bob 1 i 2 flynedd, neu’n flynyddol) i sicrhau bod protocolau’n parhau i fod yn gywir. Mewn cyferbyniad, teimlai lleiafrif y gallai hyd yn oed cylch 3 blynedd fod yn ddiangen o feichus mewn rhai achosion, yn enwedig ar gyfer ffrydiau deunydd sefydlog, ac roeddent o blaid cyfnodau hirach neu fecanweithiau adolygu mwy cymesur.
+Pwysleisiodd ymatebwyr yn gyson y dylai’r broses adolygu ei hun fod yn seiliedig ar dystiolaeth, yn gymesur, yn dryloyw ac yn ymgynghorol, gyda methodolegau clir a digon o rybudd i randdeiliaid.
+Cwestiwn 11
+A ydych chi’n credu y dylai rheoleiddwyr gael disgresiwn i fyrhau’r cyfnod hwn lle bo angen? Rhowch resymau dros eich ymateb.
+Skip past table 5
+Dewisiadau ymateb
+Nifer yr ymatebwyr
+Cytuno
+56
+Ddim yn cytuno nac yn anghytuno
+15
+Anghytuno
+6
+Heb ateb
+3
+Ffigur 4. Nifer yr ymatebwyr i’r arolwg a gytunodd neu a anghytunodd y dylai rheoleiddwyr gael disgresiwn i fyrhau’r cyfnod y dylid adolygu protocolau ac AAIGau lle bo angen.
+Cawsom 77 o ymatebion i’r cwestiwn caeedig hwn. Cytunodd chwech a phum deg y dylai rheoleiddwyr gael disgresiwn i fyrhau’r cyfnod y dylid adolygu a diweddaru AAIGau lle bo angen. Ni chytunodd nac anghytunodd pymtheg o ymatebwyr, ac anghytunodd chwech â’r cynnig hwn (gweler Ffigur 4).
+Crynodeb o’r prif themâu
+Ar y cyfan, roedd y rhan fwyaf o’r ymatebwyr yn cefnogi rhoi disgresiwn i reoleiddwyr fyrhau’r cyfnod adolygu, gan weld hyn fel mecanwaith pwysig i sicrhau bod protocolau ac AAIGau yn parhau i fod yn gywir ac yn ymatebol i newidiadau. Roedd hyn yn gysylltiedig yn arbennig â sefyllfaoedd lle mae tystiolaeth glir o anghywirdebau, risgiau i uniondeb y system (er enghraifft twyll neu gamadrodd), neu ddiwygiadau sylweddol fel cyfrifoldeb cynhyrchydd estynedig (EPR) neu gynllun dychwelyd blaendal (DRS).
+Fodd bynnag, roedd y gefnogaeth hon yn amodol iawn. Pwysleisiodd y rhan fwyaf o’r ymatebwyr mai dim ond mewn amgylchiadau eithriadol neu wedi’u diffinio’n glir y dylid defnyddio disgresiwn o’r fath. Galwodd y rhan fwyaf o’r ymatebion am feini prawf clir, ymgysylltiad â’r diwydiant a mesurau diogelwch i osgoi ymyriadau mympwyol neu rhy aml.
+Pryder allweddol oedd yr effaith bosibl ar sefydlogrwydd a chynllunio’r farchnad. Tynnodd llawer o ymatebwyr sylw at y ffaith y gallai adolygiadau cynnar neu annisgwyl greu ansicrwydd, amharu ar weithrediadau a chynyddu anwadalrwydd prisiau PRN neu PERN. O ganlyniad, fe wnaethant bwysleisio pwysigrwydd cyfnodau rhybudd digonol (fel arfer o leiaf 12 mis) a chyfathrebu clir i ganiatáu i randdeiliaid addasu.
+Gwrthwynebodd cyfran fach o’r ymatebwyr y cynnig, gan ddadlau y gallai caniatáu disgresiwn danseilio rhagweladwyedd a hyder yn y system, gyda chylchoedd adolygu sefydlog yn cael eu ffafrio ar gyfer sefydlogrwydd.
+Canslo PRNau (cwestiynau 12 i 17)
+Cwestiwn 12
+Ydych chi’n cytuno neu’n anghytuno â’r cynnig i osod dyletswydd ar reoleiddwyr i ddiddymu PRNau neu PERNau y penderfynir y cawsant eu cyhoeddi’n amhriodol? Rhowch resymau dros eich ymateb.
+Skip past table 6
+Dewisiadau ymateb
+Nifer yr ymatebwyr
+Cytuno
+36
+Ddim yn cytuno nac yn anghytuno
+10
+Anghytuno
+32
+Heb ateb
+2
+Ffigur 5. Nifer yr ymatebwyr i’r arolwg a gytunodd neu a anghytunodd â’r cynnig i osod dyletswydd ar reoleiddwyr i ganslo PRNau neu PERNau y penderfynir y cawsant eu cyhoeddi’n amhriodol.
+Cawsom 78 o ymatebion i’r cwestiwn caeedig hwn. Dangosodd yr ymatebion niferoedd tebyg o’r rhai a gytunodd ac a anghytunodd â’r cynnig i osod dyletswydd ar reoleiddwyr i ganslo PRNau neu PERNau y penderfynir y cawsant eu cyhoeddi’n amhriodol, gyda 10 o ymatebwyr yn ansicr (gweler Ffigur 5).
+Crynodeb o’r prif themâu
+Ar y cyfan, roedd yr ymatebwyr yn gefnogol iawn i gamau cryf i gael gwared ar PRNau neu PERNau a gyhoeddwyd yn amhriodol, gan gydnabod twyll fel mater sylweddol sy’n tanseilio’r system. Cytunodd llawer na ddylai tystiolaeth amhriodol aros mewn cylchrediad ac roeddent yn gweld canslo fel offeryn gorfodi pwysig.
+Fodd bynnag, roedd rhaniad clir ynghylch a ddylai hyn fod yn ddyletswydd orfodol. Er bod rhai yn cefnogi dyletswydd ar y sail y byddai’n gyrru cysondeb, yn cryfhau gorfodi ac yn sicrhau bod tystiolaeth dwyllodrus yn cael ei dileu bob amser, cododd llawer o ymatebion bryderon ynghylch gofyniad awtomatig i ganslo ym mhob achos. Dadleuodd yr ymatebwyr hyn y gallai dyletswydd sefydlog greu canlyniadau anfwriadol sylweddol, yn enwedig i gynhyrchwyr a chynlluniau cydymffurfio sydd wedi prynu PRNau neu PERNau yn ddidwyll ac sydd â gallu cyfyngedig i wirio gweithgaredd blaenorol.
+Pryder allweddol oedd y gallai canslo gorfodol drosglwyddo risg i ffwrdd o gyhoeddwyr ac i ran prynwyr cydymffurfiol, a allai arwain at ddiffyg cydymffurfio ôl-weithredol, taliad dwbl am dystiolaeth newydd, a mwy o amlygiad i anwadalrwydd prisiau. Tynnodd sawl ymatebydd sylw at y risg o ganslo cam hwyr o fewn blwyddyn cydymffurfio, a allai amharu ar farchnadoedd, lleihau’r dystiolaeth sydd ar gael a chynyddu costau.
+Felly, roedd yn well gan lawer o ymatebwyr ddull mwy cymesur, dewisol. Byddai hyn yn caniatáu i reoleiddwyr ystyried ffactorau megis difrifoldeb a bwriad y toriad, boed yn ymwneud â thwyll neu wall gweinyddol, amseriad y darganfyddiad, a lefel y diwydrwydd dyladwy a wnaed gan brynwyr. Roedd llawer o alwadau i gyfyngu canslo i doriadau bwriadol neu ddifrifol, gyda throthwyon tystiolaethol uwch, diffiniadau clir o ‘wedi’u cyhoeddi’n amhriodol’, a phrosesau cadarn gan gynnwys tryloywder, apeliadau a chyfathrebu â rhanddeiliaid. Ar draws pob barn, pwysleisiodd yr ymatebwyr bwysigrwydd mesurau diogelwch cryf a phrosesau clir ar waith.
+Cwestiwn 13
+Os felly, a fyddech chi’n dal i gefnogi cyflwyno’r ddyletswydd hon pe bai angen cyflwyno mecanwaith cydymffurfio? Rhowch resymau dros eich ymateb.
+Skip past table 7
+Dewisiadau ymateb
+Nifer yr ymatebwyr
+Byddwn
+23
+Na fyddwn
+33
+Dim yn gwybod
+20
+Heb ateb
+4
+Ffigur 6. Nifer yr ymatebwyr i’r arolwg a fyddai’n dal i gefnogi cyflwyno dyletswydd ar reoleiddwyr i ganslo PRNau neu PERNau y penderfynir y cawsant eu cyhoeddi’n amhriodol, pe bai’n gofyn am gyflwyno mecanwaith cydymffurfio.
+Cawsom 76 o ymatebion i’r cwestiwn caeedig hwn. Roedd tri deg tri yn anghytuno â chyflwyno dyletswydd ar reoleiddwyr i ganslo PRNau neu PERNau y penderfynir y cawsant eu cyhoeddi’n amhriodol, pe bai’n gofyn am gyflwyno mecanwaith cydymffurfio. Cytunodd tri ar hugain â’r cynnig ac roedd 20 yn ansicr (gweler Ffigur 6).
+Crynodeb o’r prif themâu
+Ar y cyfan, roedd y safbwyntiau’n gymysg ac yn aml yn amodol ar ddyluniad unrhyw fecanwaith cydymffurfio. Cefnogodd rhai ymatebwyr y syniad mewn egwyddor, gan nodi y gallai mecanwaith helpu i liniaru effeithiau canslo drwy ganiatáu i gynhyrchwyr a chynlluniau cydymffurfio sy’n gweithredu’n ddidwyll barhau i gydymffurfio lle tynnir tystiolaeth yn ôl.
+Fodd bynnag, roedd llawer o ymatebwyr yn parhau i wrthwynebu, gan adlewyrchu pryderon ehangach ynghylch dyletswydd canslo gorfodol. Dadleuodd yr ymatebwyr hyn na fyddai mecanwaith cydymffurfio yn mynd i’r afael â materion craidd fel costau cynyddol, trosglwyddo risg annheg i brynwyr, a chymhlethdod system ychwanegol. Cododd rhai bryderon hefyd y gallai ystumio’r farchnad neu wanhau cymhellion i brynu PRNau neu PERNau cyfreithlon.
+Ymhlith y rhai a oedd yn agored i fecanwaith, roedd pwyslais cryf y dylid ei reoli’n llym, ei ddefnyddio dim ond fel dewis olaf mewn amgylchiadau eithriadol, a pheidio â gweithredu fel dewis arall rhatach neu arferol i PRNau neu PERNau. Pwysleisiodd llawer o ymatebwyr yr angen am fesurau diogelwch, gan gynnwys amddiffyn prynwyr didwyll rhag talu dwbl a sicrhau rheolau clir ar fynediad a defnydd.
+Thema gyffredin ar draws yr ymatebion oedd y risg o faich gweinyddol ychwanegol a’r diffyg manylion a ddarparwyd. Nododd llawer y byddai cefnogaeth yn dibynnu ar ddyluniad cliriach, gan gynnwys sut y byddai’r mecanwaith yn cael ei sbarduno a sut y byddai canlyniadau anfwriadol yn cael eu rheoli.
+Cwestiwn 14
+Ydych chi’n cytuno neu’n anghytuno â’r cynnig i roi pwerau disgresiynol i’r rheoleiddwyr i ddiddymu PRN/PERNau y penderfynir y cawsant eu cyhoeddi’n amhriodol? Rhowch resymau dros eich ymateb.
+Skip past table 8
+Dewisiadau ymateb
+Nifer yr ymatebwyr
+Cytuno
+39
+Ddim yn cytuno nac yn anghytuno
+11
+Anghytuno
+28
+Heb ateb
+2
+Ffigur 7. Nifer yr ymatebwyr i’r arolwg a gytunodd neu a anghytunodd â’r cynnig i roi pwerau disgresiynol i’r rheoleiddwyr ganslo PRNau neu PERNau y penderfynir y cawsant eu cyhoeddi’n amhriodol.
+Cawsom 78 o ymatebion i’r cwestiwn caeedig hwn. Cytunodd tri deg naw o ymatebwyr â’r cynnig i roi pwerau disgresiynol i’r rheoleiddwyr ganslo PRNau neu PERNau y penderfynir y cawsant eu cyhoeddi’n amhriodol. Anghytunodd dau ddeg wyth o ymatebwyr, ac roedd 11 yn ansicr (gweler Ffigur 7).
+Crynodeb o’r prif themâu
+Yn gyffredinol, roedd y safbwyntiau’n gymysg ynghylch rhoi pwerau disgresiynol i reoleiddwyr i ganslo PRNau neu PERNau, er bod mwy o ymatebwyr yn ffafrio’r dull hwn o’i gymharu â dyletswydd orfodol. Roedd llawer o ymatebwyr yn gweld disgresiwn fel offeryn mwy cymesur a hyblyg, gan ganiatáu i reoleiddwyr ystyried amgylchiadau penodol pob achos, gan gynnwys difrifoldeb a bwriad y toriad, amseriad y darganfyddiad, a lefel y diwydrwydd dyladwy a wneir gan gynhyrchwyr a chynlluniau cydymffurfio. Gwelwyd hyn fel rhywbeth sy’n helpu i fynd i’r afael â thwyll wrth leihau’r risg o effeithiau annheg ar brynwyr ffyddlon ac osgoi aflonyddwch diangen yn y farchnad.
+Fodd bynnag, roedd y gefnogaeth hon yn gyson yn amodol. Pwysleisiodd llawer o ymatebwyr yr angen am ddiffiniadau clir o’r hyn sy’n golygu ‘eu cyhoeddi’n amhriodol’, trothwyon tystiolaethol cadarn, a thryloywder. Galwodd y rhan fwyaf o ymatebwyr am ganllawiau wedi’u cyhoeddi, meini prawf clir, a phrosesau apelio effeithiol i sicrhau tegwch a chynnal hyder yn y system.
+Gwrthwynebodd lleiafrif o ymatebwyr bwerau disgresiynol, yn bennaf oherwydd pryderon ynghylch anghysondeb a goddrychedd yn y ffordd y gellid eu cymhwyso. Dadleuodd yr ymatebwyr hyn y gallai disgresiwn arwain at orfodi anwastad ar draws rheoleiddwyr, lleihau sicrwydd, ac o bosibl danseilio hyder yn y farchnad. Roedd rhai yn ffafrio dyletswydd orfodol ar y sail y byddai’n darparu mwy o eglurder a chysondeb, yn enwedig mewn achosion o dwyll a brofwyd.
+Ar draws yr holl ymatebwyr, roedd pryderon yn parhau ynghylch effaith bosibl canslo ar gyfranogwyr y farchnad sy’n cydymffurfio, yn enwedig lle mae tystiolaeth wedi’i chaffael yn ddidwyll. O ganlyniad, pwysleisiodd llawer o ymatebwyr fod yn rhaid i unrhyw ddull, boed yn ddewisol neu fel arall, sicrhau mesurau diogelwch priodol i osgoi effeithiau anghymesur.
+Cwestiwn 15
+Os felly, a fyddech chi’n dal i gefnogi cyflwyno’r pwerau hyn pe bai angen cyflwyno mecanwaith cydymffurfio? Rhowch resymau dros eich ymateb.
+Skip past table 9
+Dewisiadau ymateb
+Nifer yr ymatebwyr
+Byddwn
+28
+Na fyddwn
+25
+Dim yn gwybod
+19
+Heb ateb
+8
+Ffigur 8. Nifer yr ymatebwyr i’r arolwg a fyddai’n dal i gefnogi rhoi pwerau disgresiynol i’r rheoleiddwyr ganslo PRNau neu PERNau y penderfynir y cawsant eu cyhoeddi’n amhriodol pe bai’n gofyn am gyflwyno mecanwaith cydymffurfio.
+Cawsom 72 o ymatebion i’r cwestiwn caeedig hwn. Byddai wyth ar hugain o ymatebwyr yn cefnogi rhoi pwerau disgresiynol i’r rheoleiddwyr ganslo PRNau neu PERNau y penderfynir y cawsant eu cyhoeddi’n amhriodol, pe bai’n gofyn am gyflwyno mecanwaith cydymffurfio. Roedd pump ar hugain o ymatebwyr yn anghytuno â’r cynnig hwn, ac roedd 19 yn ansicr (gweler Ffigur 8).
+Crynodeb o’r prif themâu
+Ar y cyfan, roedd y safbwyntiau’n gymysg ac yn aml yn amodol ar ddyluniad unrhyw fecanwaith cydymffurfio. Nododd sawl ymatebydd y gallent gefnogi pwerau canslo dewisol lle mae’r rhain yn cyd-fynd â mecanwaith i liniaru effeithiau, yn enwedig i sicrhau nad yw cynhyrchwyr a chynlluniau cydymffurfio sy’n gweithredu’n ddidwyll yn cael eu gadael yn methu â chyflawni eu rhwymedigaethau yn dilyn canslo. Yn y cyd-destun hwn, gwelwyd mecanwaith cydymffurfio fel amddiffyniad pwysig i gynnal parhad y system a lleihau amlygiad i risgiau diwedd y flwyddyn.
+Fodd bynnag, roedd cyfran sylweddol o ymatebwyr yn parhau i fod yn wrthwynebus neu’n ofalus. Ailadroddodd llawer o ymatebwyr bryderon y byddai cyflwyno mecanwaith cydymffurfio yn ychwanegu cost, baich gweinyddol a chymhlethdod pellach, heb fynd i’r afael â materion sylfaenol fel atal cyhoeddi amhriodol yn y ffynhonnell. Dadleuodd rhai ymatebwyr hefyd y gallai ystumio cymhellion y farchnad, lleihau’r galw am PRNau neu PERNau cyfreithlon, neu greu cyfleoedd ar gyfer hapchwarae pe bai’n dod yn ddewis arall hygyrch neu gost is i gydymffurfio.
+Ymhlith y rhai a oedd yn agored i’r cynnig, roedd pwyslais cryf y dylid rheoli unrhyw fecanwaith cydymffurfio yn llym a’i ddefnyddio dim ond fel dewis olaf mewn amgylchiadau eithriadol. Pwysleisiodd yr ymatebwyr na ddylai fod yn haws nac yn rhatach na chyflawni rhwymedigaethau drwy’r farchnad, a dylai gynnwys mesurau diogelwch megis meini prawf cymhwysedd clir, amddiffyniad i brynwyr ffyddlon, a llywodraethu cryf i osgoi canlyniadau anfwriadol.
+Thema a oedd yn codi dro ar ôl tro oedd yr angen am lawer mwy o eglurder ynghylch sut y byddai mecanwaith o’r fath yn gweithredu’n ymarferol, gan gynnwys sbardunau, costau, a rhyngweithio â systemau presennol.
+Cwestiwn 16
+A ydych yn rhagweld unrhyw ganlyniadau neu effeithiau anfwriadol os caiff PRNau neu PERNau, a gyhoeddwyd yn amhriodol, eu canslo? Rhowch resymau dros eich ymateb.
+Skip past table 10
+Dewisiadau ymateb
+Nifer yr ymatebwyr
+Ydw
+65
+Nac ydw
+3
+Heb ateb
+12
+Ffigur 9. Nifer yr ymatebwyr i’r arolwg a allai ragweld unrhyw ganlyniadau neu effeithiau anfwriadol pe bai PRNau neu PERNau a gyhoeddwyd yn amhriodol yn cael eu canslo.
+O’r 68 ymateb i’r cwestiwn caeedig hwn, dywedodd y rhan fwyaf o’r ymatebwyr y byddent yn rhagweld canlyniadau anfwriadol o ganslo PRNau neu PERNau a gyhoeddwyd yn amhriodol. Dim ond 3 ymatebydd na ragwelodd ganlyniadau anfwriadol (gweler Ffigur 9).
+Crynodeb o’r prif themâu
+Tynnodd y rhan fwyaf o’r ymatebwyr sylw cyson at y ffaith y gallai canslo PRNau neu PERNau a gyhoeddwyd yn amhriodol gael canlyniadau anfwriadol sylweddol, yn enwedig lle mae tystiolaeth wedi’i chaffael yn ddidwyll. Un pryder canolog yw y gallai cynhyrchwyr a chynlluniau cydymffurfio wynebu colledion ariannol, gan gynnwys yr angen i ailbrynu tystiolaeth, gan dalu ddwywaith i bob pwrpas. Teimlai llawer y byddai hyn yn symud atebolrwydd yn annheg oddi wrth gyhoeddwyr ac i fusnesau cydymffurfiol.
+Mynegodd ymatebwyr bryder cryf ynghylch pan fydd canslo’n digwydd yn hwyr yn y flwyddyn gydymffurfio, neu ar ôl y flwyddyn gydymffurfio, efallai na fydd cynhyrchwyr a chynlluniau’n gallu cyflawni eu rhwymedigaethau cyfreithiol er gwaethaf gweithredu’n briodol. Gallai hyn eu hamlygu i orfodaeth a niwed i’w henw da. Ar ben hynny, pe bai gwerth PRNau yn cynyddu’n sylweddol yn ystod y cyfnod hwnnw, byddai’n rhaid iddynt ailbrynu am gost llawer uwch a allai greu pwysau ariannol i fusnesau a chreu heriau gyda chyllidebu.
+Pwysleisiodd llawer o ymatebwyr y risg o ansefydlogrwydd yn y farchnad. Gallai tynnu PRNau neu PERNau o’r farchnad, yn enwedig ar raddfa fawr neu ar fyr rybudd, leihau’r cyflenwad, gan arwain at godiadau sydyn mewn prisiau. Gallai’r ansicrwydd hwn amharu ar ymddygiad prynu arferol a gweithrediad ehangach y farchnad.
+Rhybuddiodd ymatebwyr hefyd y gallai’r effeithiau hyn danseilio hyder yn y system PRN. Os yw PRNau neu PERNau yn cael eu hystyried yn annibynadwy, gall hyn leihau ymddiriedaeth, cyfranogiad a buddsoddiad, yn enwedig mewn seilwaith ailgylchu.
+Nododd sawl ymatebydd hefyd ystod o heriau gweithredol a rheoleiddiol, gan gynnwys ansicrwydd ynghylch atebolrwydd, y driniaeth o drafodion a gynhelir trwy froceriaid neu lwyfannau masnachu, a’r potensial ar gyfer prosesau apelio hir neu aneglur. Gallai beichiau gweinyddol gynyddu, yn enwedig lle mae angen i sefydliadau adolygu safbwyntiau cydymffurfio neu ymateb i gamau gorfodi ar ôl y ffaith.
+Cwestiwn 17
+Pe bai’r ddyletswydd ar reoleiddwyr i ddiddymu PRNau neu PERNau a gyhoeddwyd yn amhriodol yn cael ei gweithredu, pa gostau neu ofynion ychwanegol y byddai eich sefydliad yn disgwyl eu hwynebu? Rhowch resymau dros eich ymateb.
+Skip past table 11
+Dewisiadau ymateb
+Nifer yr ymatebwyr
+Staffio
+33
+Hyfforddiant
+34
+Ymgyfarwyddo
+38
+Arall
+51
+Heb ateb
+11
+Ffigur 10. Nifer yr ymatebwyr i’r arolwg a oedd yn disgwyl i’w sefydliad wynebu’r costau a nodwyd neu ofynion ychwanegol, pe bai’r ddyletswydd ar reoleiddwyr i ganslo PRNau neu PERNau a gyhoeddwyd yn amhriodol yn cael ei gweithredu.
+Cawsom 69 o ymatebion i’r cwestiwn caeedig hwn. Gallai ymatebwyr ddewis yr holl opsiynau a oedd yn berthnasol. Fel y dengys Ffigur 10, yr ymateb a ddewiswyd amlaf oedd ‘Arall’ (51 o ymatebwyr), ac yna ymgyfarwyddo (38), hyfforddiant (34) a staffio (33). Ni atebodd 11 ymatebydd arall y cwestiwn.
+Crynodeb o’r prif themâu
+Fel y mae Ffigur 10 yn ei ddangos, roedd dyletswydd i ganslo PRNau neu PERNau a gyhoeddwyd yn amhriodol yn cael ei hystyried yn gyffredinol fel rhywbeth sy’n debygol o gynyddu costau, baich gweinyddol a risg cydymffurfio ar draws y system dystiolaeth pecynnu. Cefnogodd llawer o ymatebwyr y nod o wella uniondeb a lleihau twyll, ond pwysleisiodd fod yn rhaid i’r gweithrediad fod yn gymesur, yn seiliedig ar risg ac wedi’i gefnogi gan ganllawiau rheoleiddio clir.
+Yr effeithiau a nodwyd amlaf oedd:
+costau ychwanegol yn ymwneud â staffio, hyfforddiant ac ymgyfarwyddo
+diwydrwydd dyladwy estynedig mewn perthynas ag ailbroseswyr, allforwyr, broceriaid a chyflenwyr PRN neu PERN
+mwy o archwilio, monitro a chadw cofnodion
+dibyniaeth fwy ar wasanaethau cyfreithiol, cynghori a sicrwydd
+Disgwylid i gynlluniau cydymffurfio a chynhyrchwyr wynebu costau ychwanegol wrth wirio dibynadwyedd cyflenwyr, adolygu contractau, rheoli caffael tystiolaeth a chyfleu risgiau i aelodau neu gwsmeriaid.
+Pryder rheolaidd oedd yr amlygiad ariannol a grëwyd gan ganslo ôl-weithredol, yn enwedig yn hwyr yn y flwyddyn gydymffurfio. Rhybuddiodd llawer o ymatebwyr y gallai tystiolaeth a ganslwyd olygu bod angen prynu tystiolaeth newydd ar fyr rybudd, o bosibl am brisiau llawer uwch neu pan nad oes tystiolaeth ar gael. Gwelwyd bod hyn yn creu anwadalrwydd costau, ystumio’r farchnad, risg i enw da a diffyg cydymffurfio posibl i bartïon a oedd wedi prynu tystiolaeth yn ddidwyll.
+Soniodd sawl ymatebydd nad oes gan gynhyrchwyr a chynlluniau cydymffurfio fynediad bob amser at y wybodaeth reoleiddiol sydd ei hangen i wirio a yw ailbroseswyr neu allforwyr yn gweithredu o fewn amodau achredu. Felly, roeddent yn ystyried ei bod yn annheg symud risg ymhellach ar hyd y gadwyn heb dryloywder cryfach, mynediad at archwilio a sicrwydd dan arweiniad rheoleiddwyr.
+Dywedodd nifer fach o ymatebwyr y byddai’r effeithiau’n fach iawn lle mae systemau cadarn eisoes yn bodoli, tra bod eraill yn gweld manteision posibl i weithredwyr cyfreithlon trwy lai o dwyll a marchnad PRN fwy credadwy.
+Mecanweithiau cydymffurfio (cwestiynau 18 i 24)
+Cwestiwn 18
+Pa un o’r mecanweithiau cydymffurfio a gynigir fyddech chi’n eu cefnogi? Rhowch resymau dros eich ymateb.
+Skip past table 12
+Dewisiadau ymateb
+Nifer yr ymatebwyr
+Mecanwaith ffioedd
+15
+Estyniad blwyddyn
+11
+Y ddau
+24
+Dim un ohonynt
+25
+Heb ateb
+5
+Ffigur 11. Nifer yr ymatebwyr i’r arolwg a fyddai’n cefnogi’r mecanweithiau cydymffurfio arfaethedig.
+Cafwyd 75 o ymatebion i’r cwestiwn caeedig hwn. Gallai ymatebwyr ddewis yr holl opsiynau oedd yn berthnasol iddynt. Fel y dengys Ffigur 11, yr ymateb a ddewiswyd amlaf oedd ‘Dim un ohonynt’ (25 ymatebydd), ac yn agos ar ei ôl roedd ‘Y ddau’ (24). Dewisodd 15 ymatebydd arall y mecanwaith ffioedd yn unig, tra dewisodd 11 ohonynt estyniad o flwyddyn.
+Crynodeb o’r prif themâu
+Mynegodd yr ymatebwyr safbwyntiau cymysg ond ystyriol ar y cynnig i gyflwyno mecanweithiau cydymffurfio. Er bod mwyafrif yn cefnogi cael rhyw fath o fecanwaith ar gael, roedd consensws gan yr ymatebwyr y dylai unrhyw fecanwaith weithredu fel dewis olaf yn unig, yn hytrach nag fel llwybr safonol i gydymffurfio.
+Roedd llawer o’r ymatebwyr yn cefnogi cadw mecanwaith ffioedd ac estyniad diwedd blwyddyn, gyda rhai’n dweud eu bod yn rhoi hyblygrwydd o fewn y system, ac yn nodi y gallai pob un fynd i’r afael â gwahanol fathau o aflonyddwch yn y farchnad, megis problemau amseru dros dro neu ddiffygion mwy strwythurol yn y cyflenwad tystiolaeth. Fodd bynnag, roedd yr ymatebion yn gyson yn tynnu sylw at yr angen am ddiogelwch clir, sbardunau tryloyw, a llywodraethu cadarn, gyda mecanweithiau’n cael eu gweithredu mewn amgylchiadau eithriadol yn unig lle na ellir cyflawni cydymffurfiaeth yn rhesymol drwy’r farchnad.
+Codwyd pryderon y gallai mecanwaith ffioedd ystumio signalau’r farchnad, gwanhau cymhellion ar gyfer buddsoddi mewn ailgylchu, a chyflwyno costau a chymhlethdod ychwanegol. Yn aml, ystyriwyd bod yr estyniad diwedd blwyddyn yn fwy cyson â chynnal canlyniadau amgylcheddol, er bod rhai ymatebwyr yn rhybuddio y gallai ohirio yn hytrach na datrys diffygion cyflenwad.
+Cwestiwn 19
+Pe bai dim ond un mecanwaith cydymffurfio yn cael ei roi ar waith, pa un fyddech chi’n ei ffafrio? Rhowch resymau dros eich ymateb.
+Skip past table 13
+Dewisiadau ymateb
+Nifer yr ymatebwyr
+Mecanwaith ffioedd
+25
+Mecanwaith estyniad blwyddyn
+23
+Dim ffafriaeth
+26
+Heb ateb
+6
+Ffigur 12. Nifer yr ymatebwyr i’r arolwg a fyddai’n well ganddynt y mathau gwahanol o fecanwaith cydymffurfio.
+Roedd y 74 ymateb wedi’u rhannu’n gyfartal iawn rhwng dim ffafriaeth a’r naill opsiwn mecanwaith cydymffurfio a’r llall (gweler Ffigur 12).
+Crynodeb o’r prif themâu
+Roedd y rhan fwyaf o’r ymatebwyr yn cydnabod yr angen am ryw fath o fecanwaith cydymffurfio eithriadol, ond roedd y safbwyntiau’n gymysg ynghylch a fyddai mecanwaith ffioedd neu estyniad diwedd blwyddyn yn well. Canolbwyntiodd cefnogaeth i estyniad blwyddyn ar y farn y dylai cydymffurfiaeth barhau i fod yn gysylltiedig â gweithgaredd ailgylchu wedi’i wirio a chaffael PRNau neu PERNau cyfreithlon. Awgrymodd ymatebwyr y byddai hyn yn cadw cyfanrwydd y system bresennol, yn cynnal signalau buddsoddi ar gyfer ailgylchu ac ailbrosesu, ac yn osgoi creu llwybr talu amgen a allai wanhau egwyddor cyfrifoldeb cynhyrchwyr. Roedd rhai hefyd yn ystyried ei fod yn symlach ac yn llai aflonyddgar na chyflwyno mecanwaith newydd yn seiliedig ar ffioedd.
+Yn gyffredinol, roedd cefnogwyr mecanwaith ffioedd yn ystyried ei fod yn fwy ymarferol ar gyfer cau blwyddyn gydymffurfio ac osgoi’r risg y bydd rhwymedigaethau heb eu cyflawni yn cael eu cario ymlaen, gan waethygu prinder a chreu anwadalrwydd mewn blynyddoedd diweddarach. Fodd bynnag, pwysleisiodd llawer na ddylai unrhyw ffi fod yn rhatach nac yn haws na chydymffurfiaeth lawn. Dylid defnyddio’r ffi hefyd fel dewis olaf yn unig, a dylai fod yn destun meini prawf cymhwysedd clir, llywodraethu, gofynion tystiolaeth a mesurau diogelwch yn erbyn trin y farchnad neu ddiffyg cydymffurfio strategol. Dywedodd sawl ymatebydd hefyd y dylid cyfeirio incwm ffioedd yn ôl i seilwaith ailgylchu yn hytrach na’i drin fel refeniw cyffredinol. Nid oedd mwyafrif yr ymatebwyr yn cefnogi’r naill fecanwaith arfaethedig na’r llall, gan nodi:
+manylion annigonol
+cymhlethdod gweinyddol
+risgiau twyll posibl
+ansicrwydd ynghylch cyfrifo ffioedd
+Roedd ganddynt bryderon hefyd bod y ddau opsiwn yn rheoli canlyniadau canslo tystiolaeth, yn hytrach na mynd i’r afael â’r achosion sylfaenol. Yn gyffredinol, pwysleisiodd yr ymatebion y dylai unrhyw fecanwaith fod yn eithriadol, wedi’i reoli’n llym, yn dryloyw, ac yn cyd-fynd â chynnal hyder yn system PRN neu PERN ac amcanion ehangach EPR.
+Cwestiwn 20
+Pa feini prawf neu amodau penodol ddylai fod yn berthnasol er mwyn sbarduno defnydd o un o’r mecanweithiau? Rhowch y rhesymau dros eich ymateb yn y blwch testun rhydd.
+Galwodd y rhan fwyaf o’r ymatebwyr am i fecanweithiau gael eu sbarduno mewn amgylchiadau gwirioneddol eithriadol yn unig, lle na ellir datrys diffyg amlwg, system gyfan mewn tystiolaeth PRN neu PERN trwy weithgarwch arferol y farchnad. Pwysleisiodd yr ymatebwyr y dylai sbardunau fod yn seiliedig ar ddangosyddion gwrthrychol, sy’n seiliedig ar dystiolaeth. Mae enghreifftiau o’r dangosyddion hyn yn cynnwys bylchau wedi’u gwirio rhwng cyflenwad a rhwymedigaeth tystiolaeth, canslo PRNau ar raddfa fawr, neu aflonyddwch allanol sylweddol sy’n effeithio ar gapasiti ailbrosesu neu lif deunyddiau.
+Thema a oedd yn codi dro ar ôl tro oedd na ddylai signalau prisiau yn unig fod yn sbardun, gan fod hyn yn peryglu tanseilio natur y system PRN sy’n seiliedig ar y farchnad a gallai gyflwyno cymhellion neu ystumiau anfwriadol. Yn lle hynny, pwysleisiodd llawer o ymatebwyr bwysigrwydd asesu amodau sylfaenol y farchnad, gan gynnwys argaeledd cyflenwad ac achosion unrhyw brinder.
+Tynnodd llawer o ymatebwyr sylw hefyd at yr angen i ymgeiswyr ddangos ymdrechion ‘didwyll’ i gydymffurfio, gan gynnwys tystiolaeth o gaffael gweithredol drwy gydol y flwyddyn gydymffurfio a diwydrwydd dyladwy priodol wrth gaffael PRNau neu PERNau. Ystyriwyd bod tryloywder a goruchwyliaeth reoleiddiol yn hanfodol, gyda galwadau am drothwyon wedi’u diffinio’n glir, cymhwysiad cyson ar draws deunyddiau, a phrosesau gwneud penderfyniadau wedi’u cyhoeddi.
+Er bod rhai ymatebwyr yn cefnogi meini prawf sbarduno wedi’u diffinio, rhybuddiodd eraill yn erbyn rheolau rhy ragnodol, gan nodi cymhlethdod ac amrywioldeb amodau’r farchnad. Roedd yr ymatebwyr hyn o blaid dull mwy hyblyg, wedi’i seilio ar dystiolaeth, gan gyfuno egwyddorion clir â disgresiwn rheoleiddiol wedi’i lywio gan ddata cadarn a mewnbwn y diwydiant.
+Cwestiwn 21
+Pa feini prawf neu amodau penodol ddylai fod yn berthnasol i weithredwr y mecanwaith cydymffurfio? Rhowch y rheswm dros eich ymateb yn y blwch testun rhydd.
+Thema gyffredin ar draws yr ymatebion oedd, os cyflwynir mecanwaith cydymffurfio, bod yn rhaid rheoli ei weithredwr yn llym i gadw ymddiriedaeth ac osgoi tanseilio’r system PRN. Gwrthododd grŵp bach yr angen am unrhyw weithredwr o gwbl, gan ddadlau na ddylid defnyddio unrhyw fecanwaith (neu ddewisiadau eraill fel cario’n ôl yn unig). Fodd bynnag, dim ond fel diogelwch olaf y byddai’r rhan fwyaf o’r ymatebwyr yn derbyn mecanwaith gan bwysleisio y byddai dewis a dyluniad y gweithredwr yn arbennig o hanfodol.
+Cytunodd mwyafrif yr ymatebwyr fod yn rhaid i’r gweithredwr fod yn annibynnol ac yn ddiduedd, yn enwedig o gynlluniau cydymffurfio, masnachwyr PRN ac ailbroseswyr, gyda sawl un yn awgrymu y dylai fod o fewn goruchwyliaeth y llywodraeth neu oruchwyliaeth reoleiddiol uniongyrchol. Tynnodd ymatebwyr sylw at faterion cysylltiedig eraill gan gynnwys llywodraethu cadarn, tryloywder ac atebolrwydd, gan gynnwys rheolau cyhoeddedig clir, prosesau gwneud penderfyniadau archwiliadwy, a gwelededd llawn gwybodaeth ariannol a’r defnydd o arian. Pwysleisiodd llawer o ymatebwyr fod yn rhaid i benderfyniadau fod yn seiliedig ar dystiolaeth, cael eu cymhwyso’n gyson, a bod yn destun apêl neu adolygiad, er mwyn sicrhau tegwch a rhagweladwyedd i bartïon rhwymedig.
+Soniodd sawl ymatebydd am yr angen am gymhwysedd ac arbenigedd sector y gellir ei ddangos, gyda disgwyl i weithredwyr ddeall dynameg marchnad PRN neu PERN a chael eu hasesu’n ffurfiol fel rhai sy’n gallu gweinyddu’r mecanwaith yn effeithiol. Pwysleisiodd yr ymatebwyr hefyd y dylai’r mecanwaith fod yn gyfyngedig iawn o ran cwmpas (wedi’i gyfyngu gan amser, yn benodol i ddeunydd ac yn cael ei actifadu mewn amgylchiadau gwirioneddol eithriadol yn unig) er mwyn ei atal rhag dod yn ddewis arall arferol i gydymffurfiaeth â’r farchnad. Yn ogystal, roedd cefnogaeth gref i glustnodi unrhyw arian a godir a’i gyfeirio at seilwaith ailgylchu domestig neu welliannau i systemau.
+Cwestiwn 22
+Pe bai mecanwaith y ffi gydymffurfio yn cael ei roi ar waith, pa gostau neu ofynion ychwanegol y byddai eich sefydliad yn disgwyl eu hwynebu? Rhowch resymau dros eich ymateb.
+Skip past table 14
+Dewisiadau ymateb
+Nifer yr ymatebwyr
+Staffio
+22
+Hyfforddiant
+26
+Ymgyfarwyddo
+29
+Arall
+43
+Heb ateb
+18
+Ffigur 13. Nifer yr ymatebwyr i’r arolwg a oedd yn disgwyl i’w sefydliad wynebu’r costau a nodwyd neu ofynion ychwanegol pe bai cynllun cydymffurfio yn cael ei weithredu.
+Cawsom 62 ymateb i’r cwestiwn caeedig hwn. Gallai ymatebwyr ddewis yr holl opsiynau a oedd yn berthnasol, gan gynnwys staffio, hyfforddiant, ymgyfarwyddo ac eraill. Fel y mae Ffigur 13 yn ei ddangos, yr opsiwn a ddewiswyd amlaf oedd ‘arall’ (43 o ymatebwyr).
+Dywedodd llawer o ymatebwyr y gallai cyflwyno mecanwaith ffioedd cydymffurfio arwain at gostau ychwanegol a gwaith ychwanegol i gynhyrchwyr, cynlluniau cydymffurfio ac eraill sy’n ymwneud â’r system PRN neu PERN (gweler Ffigur 13). Ymhlith y pryderon mwyaf cyffredin roedd amser staff, hyfforddiant ac ymgyfarwyddo ag unrhyw reolau newydd. Dywedodd sefydliadau y gallai fod angen iddynt ddeall pryd y gellid defnyddio’r mecanwaith, pa dystiolaeth fyddai ei hangen, sut y byddai penderfyniadau’n cael eu gwneud, a sut y byddai’r broses yn cyd-fynd â phrynu PRN neu PERN arferol.
+Roedd sawl ymatebydd yn disgwyl costau ehangach, gan gynnwys:
+cyngor cyfreithiol
+gwiriadau archwilio
+newidiadau i systemau
+cadw cofnodion yn fwy manwl
+ymgysylltu ychwanegol â rheoleiddwyr neu weithredwyr trydydd parti
+Dywedodd rhai y byddai’r costau hyn yn y pen draw yn cael eu trosglwyddo i gynhyrchwyr, gan ychwanegu at y pwysau cost presennol o dan ddiwygiadau pecynnu. Roedd nifer fach o ymatebwyr hefyd yn bryderus am y risg o dalu ddwywaith, er enghraifft lle roedd PRNau neu PERNau wedi’u prynu’n ddidwyll ond wedi’u canslo’n ddiweddarach.
+Pwysleisiodd llawer o ymatebwyr na ddylai’r mecanwaith danseilio’r farchnad PRN neu PERN bresennol. Rhybuddiodd ymatebwyr, pe bai ffi yn dod yn ddewis arall haws neu ratach i brynu PRNau neu PERNau, y gallai leihau cymhellion i sicrhau tystiolaeth ailgylchu ac effeithio ar incwm i ailbroseswyr ac allforwyr. Teimlai rhai mai dim ond mewn amgylchiadau eithriadol y dylid defnyddio’r mecanwaith, a dylid ei gynllunio fel bod llwybrau cydymffurfio arferol yn parhau i fod y dewis a ffefrir.
+Dywedodd grŵp bach o ymatebwyr y byddai’r effaith arnynt yn gyfyngedig neu ddim yn uniongyrchol berthnasol.
+Cwestiwn 23
+Os caiff y mecanwaith ffi cydymffurfio ei sbarduno, pa amcangyfrif o dunelledd fyddech chi’n disgwyl i’r mecanwaith gwmpasu (y diffyg tystiolaeth a ragwelir)? Cwestiwn agored.
+Roedd yr ymatebion yn cael eu dominyddu gan y farn nad yw’n bosibl amcangyfrif ymlaen llaw faint o dunelli y byddai angen i fecanwaith ffi cydymffurfio ei gwmpasu. Cyfeiriodd llawer o ymatebwyr at ansicrwydd sylweddol ynghylch amodau’r farchnad yn y dyfodol, argaeledd tystiolaeth benodol i ddeunyddiau, canslo PRN neu PERN, camau rheoleiddio, perfformiad ailgylchu, ffactorau geo-wleidyddol ac amseriad unrhyw ymyrraeth. Felly, dadleuodd sawl ymatebydd y dylid pennu unrhyw dunelli a gwmpesir gan ddefnyddio tystiolaeth gadarn o’r diffyg gwirioneddol ar y pwynt y caiff y mecanwaith ei sbarduno yn hytrach na thrwy amcangyfrif wedi’i ddiffinio ymlaen llaw.
+Tynnodd llawer o ymatebwyr sylw at y ffaith, pe bai’n cael ei gyflwyno, y dylai’r mecanwaith weithredu fel dewis olaf yn unig a pheidio â chwmpasu mwy na’r bwlch tystiolaeth wedi’i wirio sy’n ofynnol i gyflawni cydymffurfiaeth. Pwysleisiodd llawer o ymatebwyr y dylai fod yn gyfyngedig iawn, yn eithriadol ei natur ac na ddylai ddod yn ddewis arall arferol i gaffael PRN neu PERN drwy’r farchnad. Nododd sawl un na ddylai system PRN sy’n gweithredu’n dda fod angen mecanwaith o’r fath o gwbl ac y dylid cyfyngu’r cwmpas i’r union ddiffyg, heb unrhyw or-ddigolledu.
+Lle darparodd ymatebwyr amcangyfrifon, roedd y rhain yn gyffredinol yn isel. Roedd yr awgrymiadau’n cynnwys:
+uchafswm o 1%
+1–2%
+tua 2%
+llai na 5%
+dim mwy na 5% o symiau’r farchnad fasnachu
+canran isel (un digid) o rwymedigaethau blynyddol
+Dadleuodd nifer bach o ymatebwyr y dylai’r mecanwaith gwmpasu’r diffyg cyfan y mae tystiolaeth ohono, waeth beth yw ei faint, tra roedd eraill o’r farn y byddai angen asesu hyn fesul achos neu yn seiliedig ar y deunydd dan sylw.
+Cwestiwn 24
+Pe bai’r estyniad diwedd blwyddyn yn cael ei roi ar waith, pa gostau neu ofynion ychwanegol y byddai eich sefydliad yn disgwyl eu hwynebu?
+Skip past table 15
+Dewisiadau ymateb
+Nifer yr ymatebwyr
+Staffio
+18
+Hyfforddiant
+24
+Ymgyfarwyddo
+35
+Arall
+35
+Heb ateb
+22
+Ffigur 14. Nifer yr ymatebwyr i’r arolwg a fyddai’n disgwyl i’w sefydliad wynebu’r costau a nodwyd neu’r gofynion ychwanegol pe bai estyniad diwedd blwyddyn yn cael ei weithredu.
+Cawsom 58 o ymatebion i’r cwestiwn caeedig hwn. Gallai ymatebwyr ddewis yr holl opsiynau a oedd yn berthnasol, gan gynnwys staffio, hyfforddiant, ymgyfarwyddo, ac eraill. Fel y mae Ffigur 14 yn ei ddangos, yr opsiynau a ddewiswyd amlaf oedd ‘arall’ ac ‘ymgyfarwyddo’ (35).
+Fel y dangosir yn Ffigur 14, roedd y rhan fwyaf o’r ymatebwyr yn disgwyl i fecanwaith estyniad diwedd blwyddyn greu beichiau gweinyddol a gweithredol ychwanegol, yn bennaf trwy’r angen i reoli gweithgaredd cydymffurfio dros gyfnod hirach. Roedd yr effeithiau a nodwyd yn gyffredin yn cynnwys mwy o amser staff ar gyfer caffael tystiolaeth, monitro cydymffurfiaeth, adrodd, ymgysylltu â chynlluniau a rheoleiddwyr cydymffurfio, a chynnal prosesau llywodraethu a sicrwydd y tu hwnt i’r cylch cydymffurfio arferol.
+Amlygwyd hyfforddiant ac ymgyfarwyddo yn aml hefyd. Roedd ymatebwyr yn rhagweld yr angen i ddeall amserlenni newydd, meini prawf cymhwysedd, prosesau ymgeisio a gofynion adrodd, yn enwedig lle gellid cario rhwymedigaethau drosodd i’r flwyddyn gydymffurfio ganlynol. Roedd rhai hefyd yn disgwyl costau sy’n gysylltiedig â diweddaru systemau mewnol, gweithdrefnau, rhagweld, cyllidebu a chyfathrebu ag aelodau.
+Thema gyffredin oedd pryder ynghylch effeithiau ar y farchnad. Dadleuodd llawer o ymatebwyr y gallai ymestyn cydymffurfiaeth i’r flwyddyn ganlynol gynyddu ansicrwydd, ystumio marchnadoedd PRN neu PERN, effeithio ar brisiau a newid ymddygiad caffael arferol. Rhybuddiodd rhai y gallai galw gael ei drosglwyddo i’r cyfnod cydymffurfio nesaf, gan greu effeithiau canlyniadol ar gyfer rhwymedigaethau yn y dyfodol a gwneud cyllidebu a chynllunio cydymffurfiaeth yn fwy heriol. Awgrymodd sawl un hefyd y gallai fod angen i sefydliadau gynyddu monitro’r farchnad a gweithgaredd diwydrwydd dyladwy i ymateb i’r newidiadau hyn.
+Yn ogystal, nodwyd costau:
+cymorth cyfreithiol a chynghori
+newidiadau i’r system TG
+dyddiadau cau adrodd diwygiedig
+rheoli llif arian
+yr angen posibl i ddatblygu strategaethau caffael tystiolaeth newydd, ar gyfer cynlluniau cydymffurfio
+Roedd rhai ymatebwyr yn pryderu y gallai defnyddio estyniadau dro ar ôl tro waethygu rhwymedigaethau dros nifer o flynyddoedd, ac effeithio’n andwyol ar hyder yn y system PRN.
+Tryloywder (cwestiynau 25 i 26)
+Cwestiwn 25
+Ydych chi’n cytuno neu’n anghytuno â’r cynnig i ddarparu rhagor o wybodaeth am natur y tor-reol, neu ddifrifoldeb y tor-reol, neu’r ddau? Rhowch y rheswm dros eich ymateb.
+Skip past table 16
+Dewisiadau ymateb
+Nifer yr ymatebwyr
+Cytuno
+75
+Ddim yn cytuno nac yn anghytuno
+2
+Anghytuno
+0
+Heb ateb
+3
+Ffigur 15. Nifer yr ymatebwyr i’r arolwg a gytunodd neu a anghytunodd â’r cynnig i ddarparu rhagor o wybodaeth am natur neu ddifrifoldeb y toriad diogelwch, neu’r ddau.
+O’r 77 o ymatebion i’r cwestiwn hwn, dywedodd 75 eu bod yn cytuno â’r cynnig i ddarparu rhagor o wybodaeth am doriad diogelwch, gyda 0 yn anghytuno a 2 yn ansicr (gweler Ffigur 15).
+Crynodeb o’r prif themâu
+Roedd cefnogaeth bron yn gyffredinol i’r cynnig i gyhoeddi mwy o wybodaeth am natur a difrifoldeb y toriadau. Yn gyffredinol, roedd yr ymatebwyr yn credu y byddai mwy o dryloywder yn gwella hyder yn y system PRN neu PERN, yn cefnogi diwydrwydd dyladwy mwy effeithiol gan gynhyrchwyr a chynlluniau cydymffurfio ac yn helpu prynwyr i wneud penderfyniadau prynu mwy gwybodus.
+Thema arbennig o gyffredin oedd pwysigrwydd gwahaniaethu rhwng camymddwyn difrifol neu fwriadol a thoriadau gweinyddol neu dechnegol bach. Teimlai’r ymatebwyr y byddai darparu mwy o gyd-destun yn lleihau dyfalu, dibyniaeth ar sibrydion y diwydiant a niwed diangen i enw da gweithredwyr cyfreithlon lle mae ataliadau’n ymwneud â materion cymharol fach. Ystyriodd llawer hefyd y gallai mwy o welededd o gamau gorfodi atal arfer gwael a helpu i nodi gweithredwyr ailadroddus neu sy’n wynebu risg uwch.
+Pwysleisiodd sawl ymatebydd y dylai unrhyw wybodaeth a gyhoeddir fod yn ffeithiol, yn gymesur, yn gyson ac yn hygyrch. Roedd cefnogaeth i gategoreiddio difrifoldeb y toriadau’n glir, cyhoeddi gwybodaeth yn amserol, a diweddariadau lle mae ataliadau’n cael eu codi, apeliadau’n cael eu cyflwyno, neu benderfyniadau’n cael eu gwrthdroi. Tynnodd rhai ymatebwyr sylw hefyd at yr angen i osgoi cyhoeddi gwybodaeth anghyflawn a allai ragfarnu ymchwiliadau neu niweidio busnesau’n annheg.
+Awgrymodd sawl ymatebydd y dylai mwy o dryloywder ategu, yn hytrach na disodli, goruchwyliaeth reoleiddiol. Er y byddai gwybodaeth ychwanegol yn helpu cyfranogwyr y farchnad i ymgymryd â diwydrwydd dyladwy, roedd yr ymatebwyr yn gyffredinol o’r farn y dylai’r cyfrifoldeb dros sicrhau cydymffurfiaeth aros gyda’r rheoleiddwyr.
+Cwestiwn 26
+Ydych chi’n cytuno neu’n anghytuno â’r cynnig i’w gwneud yn ofynnol i froceriaid a llwyfannau masnachu gofrestru? Rhowch resymau dros eich ymateb, os gwelwch yn dda.
+Skip past table 17
+Dewisiadau ymateb
+Nifer yr ymatebwyr
+Cytuno
+70
+Ddim yn cytuno nac yn anghytuno
+5
+Anghytuno
+2
+Heb ateb
+3
+Ffigur 16. Nifer yr ymatebwyr i’r arolwg a gytunodd neu a anghytunodd â’r cynnig i’w gwneud yn ofynnol i froceriaid a llwyfannau masnachu gofrestru.
+O’r 77 o ymatebion i’r cwestiwn caeedig hwn, cytunodd 70 â’r cynnig hwn i’w gwneud yn ofynnol i froceriaid a masnachwyr gofrestru, ac anghytunodd 2 (gweler Ffigur 16).
+Crynodeb o’r prif themâu
+Roedd yr ymatebion yn gefnogol iawn i’r syniad o fynnu bod broceriaid a llwyfannau masnachu yn cofrestru, gyda’r rhan fwyaf o’r ymatebwyr yn ystyried hyn yn gam angenrheidiol a chymesur i fynd i’r afael â bwlch sylweddol yn y fframwaith rheoleiddio presennol. Thema ganolog oedd bod broceriaid yn chwarae rhan bwysig wrth hwyluso trafodion PRN neu PERN ond ar hyn o bryd maent yn gweithredu gyda goruchwyliaeth gyfyngedig. Teimlai’r ymatebwyr y byddai eu cynnwys yn y cwmpas yn gwella tryloywder, olrhain ac atebolrwydd ar draws y system. Pwysleisiodd llawer y byddai cofrestru yn cryfhau uniondeb y farchnad, yn cefnogi diwydrwydd dyladwy gan gynhyrchwyr a chynlluniau cydymffurfio, ac yn helpu rheoleiddwyr i ganfod ac atal twyll yn well. Ystyriwyd hyn hefyd yn bwysig ar gyfer cynyddu hyder yn y system, yn enwedig i weithredwyr llai sy’n dibynnu’n fawr ar gyfryngwyr ac sydd â llai o gapasiti i asesu gwrthbartïon.
+Tynnodd llawer o ymatebion sylw at bwysigrwydd creu maes chwarae teg, gyda broceriaid a llwyfannau yn ddarostyngedig i ddisgwyliadau rheoleiddio tebyg i gyfranogwyr eraill y farchnad. Cefnogodd sawl un hefyd fesurau cyflenwol fel:
+cofrestri cyhoeddus
+profion i benderfynu a yw person yn addas ac yn briodol
+codau ymddygiad
+y gallu i reoleiddwyr gymryd camau gorfodi, gan gynnwys atal cofrestriad dros dro neu ei ddileu lle bo angen
+Yn ogystal, galwodd rhai ymatebwyr am fwy o dryloywder ynghylch gwelededd trafodion, gan gynnwys datgelu gwrthbartïon yn gynharach ac adnabod broceriaid yn gliriach o fewn dogfennaeth PRN neu PERN.
+Fodd bynnag, roedd rhai amheuon. Roedd y prif bryderon yn ymwneud â’r potensial am fwy o faich gweinyddol, costau a biwrocratiaeth, gydag ofnau y gallai’r rhain gael eu trosglwyddo i gynhyrchwyr neu leihau hyblygrwydd y farchnad, yn enwedig os yw’r gofynion yn rhy gymhleth neu’n ddyblyg. Cwestiynodd eraill sut y byddai’r system yn gweithredu’n ymarferol, gan gynnwys cwmpas y gofynion adrodd a thrin data sensitif yn fasnachol. Mynegodd lleiafrif bach amheuaeth ynghylch gwerth cofrestru yn unig, gan awgrymu y gallai gwell defnydd o ddata presennol neu orfodaeth gryfach fod yn fwy effeithiol.
+Camau nesaf
+Fel y nodwyd yn ymateb y llywodraeth, rydym yn bwrw ymlaen â’r mesurau canlynol o’r ymgynghoriad hwn:
+NPau ac AAIGau sydd â therfyn amser, ac sy’n gofyn am dystiolaeth wedi’i diweddaru er mwyn parhau i gael eu cymeradwyo
+mwy o dryloywder o ran penderfyniadau rheoleiddiol, gan gynnwys y disgresiwn i gyhoeddi rhesymau dros ataliadau a diddymiadau
+cofrestru broceriaid a llwyfannau masnachu
+Ni fyddwn yn bwrw ymlaen â’r mesurau canlynol yn ein hofferyn statudol diwygio. Yn hytrach, bydd y materion a godwyd drwy’r ymgynghoriad yn llywio ein hystyriaethau yn y dyfodol ynghylch sut mae system y PRN neu’r PERN yn gweithredu:
+diddymu PRNau neu PERNau a gyhoeddwyd yn amhriodol
+mechanwaith cydymffurfio ar gyfer prinder PRNau neu PERNau
+Mae’r pedair gwlad yn ddiolchgar i bawb a ymatebodd i’r ymgynghoriad. Mae’r dystiolaeth a’r safbwyntiau a dderbyniwyd wedi rhoi mewnwelediad gwerthfawr i weithrediad y system PRN, ac wedi llywio ein penderfyniadau ynghylch y cynigion a amlinellir yn yr ymateb hwn.
+Atodiad: sefydliadau a ymatebodd
+Sefydliadau a ymatebodd:
+Aluminium Packaging Recycling Organisation (Alupro)
+Asda
+AVA: The Vending & Automated Retail Association
+Benders Paper Cups
+Beyondly Global Ltd
+Brightgreen Plastics Limited
+Cymdeithas Gwneuthurwyr Aerosol Prydain Cyf
+Cymdeithas Cwrw a Thafarndai Prydain
+Cymdeithas Ailgylchu Metelau Prydain
+Ffederasiwn Plastigau Prydain
+Carlsberg Britvic
+Sefydliad Siartredig Rheoli Gwastraff (CIWM)
+Chase Plastics Limited
+CIWM Scotland
+Clearpoint Recycling Ltd
+Cydffederasiwn y Diwydiannau Papur
+Danone
+Ecosurety
+English Cheesecake Company
+Cymdeithas Gwasanaethau Amgylcheddol
+Envirovert Ltd
+ERP UK Limited
+Faerch UK Ltd
+Ffederasiwn Bwyd a Diod
+Haltermann Carless UK ltd
+Harborough Energy
+Hollister Incorporated
+Cyngor Diwydiant ar gyfer Pecynnu a’r Amgylchedd (INCPEN)
+Kite Environmental Solutions Ltd
+Kite Packaging Limited
+Land Energy Girvan Ltd
+Love Waste Limited
+MCO Consultancy Ltd
+Cymdeithas Cynhyrchwyr Pecynnu Metel (MPMA)
+Cymdeithas Cynhyrchion Mwynau Cyf.
+MKD32 / MKD8
+Molson Coors Beverage Company
+Nestlé UK
+Ailgylchu Casnewydd Cyf.
+NSWA
+Packaging Matters
+Paperpak Ltd
+Queens University Belfast UK
+RECOUP
+Resource Management Association Scotland (RMAS)
+ReZorce Ltd
+Smart Comply Ltd
+SUEZ Recycling & Recovery UK ltd
+Tata Steel UK
+Y Gyfnewidfa Amgylcheddol
+Cymdeithas Pecynnu Gwasanaethau Bwyd
+Sefydliad Deunyddiau, Mwynau a Mwyngloddio (IOM3)
+Y Gymdeithas Ailgylchu
+Prifysgol Manceinion
+The Wastepack Group
+Cymdeithas Ailgylchu Pren (WRA)
+URM UK Ltd
+Whyte and Mackay Ltd
+Winfibre (U.K.) Company Limited
+Yn ogystal, gofynnodd 20 o sefydliadau i’w hymatebion gael eu hystyried yn gyfrinachol.
