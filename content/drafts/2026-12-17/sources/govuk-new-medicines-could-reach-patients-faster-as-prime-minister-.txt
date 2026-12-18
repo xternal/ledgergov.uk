@@ -1,0 +1,34 @@
+New medicines could reach patients faster as Prime Minister puts AI to work on drug discovery
+34.5 million to be invested to harness AI for drug discovery
+Prime Minister backs the UK’s Mission One goal to cut pre-clinical drug discovery to just 100 days by 2030 – helping promising treatments reach clinical trials, and patients, sooner
+Wellcome, EMBL-EBI, Boltz, Recursion and MHRA leaders are first members of Mission One Council, bringing together world-leading science, regulatory and industry expertise
+Patients could benefit from new medicines sooner, as the Prime Minister sets out how the UK will harness artificial intelligence to transform the way new drugs are discovered.
+Finding a promising new drug candidate and readying it for clinical trials is slow, painstaking work – and many candidates fall along the way. AI is changing that. Models that can predict how molecules behave, which candidates are most likely to succeed, and where problems might emerge are already helping scientists test ideas in a fraction of the time.
+Through Mission One, set out in the Government’s AI for Science Strategy, the UK has committed to a bold national goal: to speed up pre-clinical drug discovery to within 100 days by 2030. Today’s package brings together the UK’s world-class strengths in life sciences and AI to make that goal a reality – with the potential to get treatments to the patients who need them faster.
+World-leading experts to drive the mission
+The Prime Minister will convene a new Mission One Council to advise government on how to achieve the 100-day goal. Its first members will come from Wellcome, EMBL-EBI, Boltz, Recursion and the MHRA – including David Hallett of Recursion, the Government’s AI Life Sciences Champion – bringing together expertise in science, regulation and industry. More members will follow.
+The Prime Minister said:
+AI has the power to change lives, and there are few places where that is clearer than in the search for new medicines. Every day we can shave off the journey from lab to clinic is a day sooner that patients could get the treatments they need.
+Britain has some of the best scientists and AI companies in the world. By bringing them together behind one clear mission, we can make the UK the place where the medicines of the future are discovered faster than ever before.
+Business, Innovation, Science and Trade Secretary Jonathan Reynolds said:
+When we talk about AI as a transformative technology, drug discovery is one of the areas that stands out, and we’re already seeing British companies and researchers leading the charge in the search for new treatments.
+The Mission One award and Council will help bring the best of our expertise across academia and industry together to get new medicines into the hands of health workers and patients – improving lives up and down the country.
+Building the tools scientists need
+To give researchers the foundations they need, 34.5 million will be invested through UK Research and Innovation (UKRI) in a Mission One award. This will back a UK-led consortium to build open datasets, AI models and tools that any scientist can use to find and test promising drug candidates faster.
+Notes to editors
+Mission One is a national goal, announced in the AI for Science Strategy in November 2025, to reduce pre-clinical drug discovery timelines to 100 days by 2030.
+The 34.5 million Mission One award will be delivered via UKRI, funding a UKRI-eligible lead and supporting consortium to develop open, pre-competitive assets for AI-led pre-clinical drug discovery. Further details on the call will be published by UKRI in January.
+Wellcome, Boltz, Recursion, MHRA and EMBL-EBI will be represented on the Mission One Council by Professor Rachel McKendry, Dr Gabriele Corso, David Hallett, Dr Jacob George and Jo McEntyre, respectively.
+Annex
+Professor Rachel McKendry, Executive Director of Discovery at the Wellcome Trust, said:
+“The UK leads world-class R&D and holds a strong track record in drug discovery. Recent advances in AI present an exciting opportunity to accelerate the preclinical phase and bring better treatments to patients sooner. I’m delighted to join the Mission One Council, helping to shape effective and responsible use of AI tools to realise the potential for breakthrough discovery research and ultimately improve lives.”
+Dr Gabriele Corso, CEO and Co-Founder of Boltz, said:
+“At Boltz, we’re building foundation models to rapidly accelerate drug discovery. By helping scientists explore more ideas on a computer and decide which molecules to make and test. These models can make a real difference to outcomes in preclinical research. We’re excited to help deliver Mission One and learn, alongside researchers, how to put these tools to best use.”
+Dr Jo McEntyre, Joint Director of EMBL’s European Bioinformatics Institute (EMBL-EBI), said:
+“EMBL-EBI is the leading European centre for archiving, curating and sharing biomolecular data produced by researchers around the world. Our data resources are open for anyone to use, and play a foundational role in drug discovery and the development of AI tools for the life sciences. I’m delighted to join the Mission One Council and look forward to bringing EMBL-EBI’s expertise in data management and bioinformatics to the UK’s goal of reducing preclinical drug development to 100 days by 2030.”
+Dr Dave Hallett, Chief Scientific Officer at techbio company Recursion and AI Sector Champion for Life Sciences, said:
+“Mission One sets the right level of ambition for the UK: using AI to bring trial-ready drugs to patients far faster. Drawing on my work at Recursion and as AI Champion for Life Sciences, I look forward to working with the Council to help make the UK the best place in the world to discover and develop new medicines.”
+Professor Jacob George, Chief Medical and Scientific Officer, at MHRA, said:
+“Mission One represents an exciting opportunity to harness the potential of AI to transform medicines discovery and development, helping bring safe and effective treatments to patients sooner.
+“As a global leader in science-led regulation, the MHRA has a vital role in shaping regulatory approaches that keep pace with innovation, providing the clarity and confidence needed to translate scientific advances into real benefits for patients, while maintaining the highest standards of safety and public trust.
+“I’m delighted to join the Mission One Council and work with partners across government, academia and industry to help realise this ambition.”
