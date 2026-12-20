@@ -1,4 +1,10 @@
 {
+  "00179968b6d46bcd0869b77d7bf9a62cb0df4f65a7dee2d9a2e0b3f73422e609|https://www.gov.uk/government/news/first-cut-to-licence-fee-in-history-brings-price-down-for-millions-of-households": {
+    "match": "exact",
+    "url": "https://www.gov.uk/government/news/first-cut-to-licence-fee-in-history-brings-price-down-for-millions-of-households",
+    "checked_on": "2026-12-20",
+    "sha256": "6901dad6b802bec31c2e121ec64c1b0b047c463f8c852d17c2f557647641aac1"
+  },
   "00b34dc99291a71a5a94a7814f1827f8006b57f763c27f8d7e54a3e0a77ef17f|https://hansard.parliament.uk/Commons/2026-12-01/debates/82BE72D9-32C0-45E1-BECD-93B5CDF01F0E/ArmouredCavalryProgramme": {
     "match": "exact",
     "url": "https://hansard.parliament.uk/Commons/2026-12-01/debates/82BE72D9-32C0-45E1-BECD-93B5CDF01F0E/ArmouredCavalryProgramme",
@@ -88,6 +94,12 @@
     "url": "https://www.gov.uk/government/publications/uk-clean-electrification-roadmap/the-uks-clean-electrification-roadmap",
     "checked_on": "2026-11-15",
     "sha256": "a6a8e9701173bc056ba866011e5d3443cd42362935a27546d2d388b4ab63988d"
+  },
+  "07566743b03f9a4bfed7b6e06aa57e0d9b76a08bd3487f83180c29f9b453c29e|https://www.gov.uk/government/news/on-the-right-track-transport-secretary-doubles-hs2-jobs-targets-after-original-goals-smashed": {
+    "match": "exact",
+    "url": "https://www.gov.uk/government/news/on-the-right-track-transport-secretary-doubles-hs2-jobs-targets-after-original-goals-smashed",
+    "checked_on": "2026-12-20",
+    "sha256": "58584d35443bea2e6df1eddc4a3cd0bbc1ad9ae89650451d90851828e38b8bde"
   },
   "07e0ff9a223ef0fbc024a2f32ff21713fe32c4988dee5cee085790996ba0d330|https://www.gov.uk/government/news/new-cctv-pilot-and-guidance-to-keep-children-safe-in-nurseries": {
     "match": "exact",
@@ -286,6 +298,12 @@
     "url": "https://hansard.parliament.uk/Commons/2026-11-02/debates/09F388D2-539E-4B0A-ABE2-D3195B14AF0E/ImmigrationEarnedSettlement",
     "checked_on": "2026-11-08",
     "sha256": "5c0bcefd4b0fa357a6db32e706aaeeb2a1fbc7954eb58cc1c4f3f6d40cb5da6d"
+  },
+  "2209187cb3a54dcc8003fa2a96d1e4ee2141a60fb40ca772c0303779dbc36911|https://www.gov.uk/government/publications/our-national-broadcaster-personal-local-universal-the-bbc-royal-charter-review-white-paper/our-national-broadcaster-personal-local-universal-the-bbc-royal-charter-review-white-paper": {
+    "match": "exact",
+    "url": "https://www.gov.uk/government/publications/our-national-broadcaster-personal-local-universal-the-bbc-royal-charter-review-white-paper/our-national-broadcaster-personal-local-universal-the-bbc-royal-charter-review-white-paper",
+    "checked_on": "2026-12-20",
+    "sha256": "6d5fb9e8c35ba926d9d4af882147447734c6083d191e11fd433e5a580e6be874"
   },
   "2233934dac3589b330766775dea13314bd4cf7b0b6062444081a781a0fc58389|https://www.gov.uk/government/news/new-one-stop-shop-for-flood-preparedness-launched-as-we-approach-more-weather-whiplash": {
     "match": "exact",
@@ -508,6 +526,12 @@
     "url": "https://www.gov.uk/government/news/curriculum-overhaul-to-re-engage-pupils-in-vital-early-secondary-years",
     "checked_on": "2026-11-15",
     "sha256": "c3f27836d29725fed0af4328cfa5032d6a186d276ee41e000852ec157d70b17b"
+  },
+  "36a9adca5bc346d6f6f96234015d9a38a7c8dc88c5b08d452bee91241561d8e3|https://www.gov.uk/government/consultations/home-energy-model-energy-performance-certificates/outcome/home-energy-model-energy-performance-certificates-consultation-government-response": {
+    "match": "exact",
+    "url": "https://www.gov.uk/government/consultations/home-energy-model-energy-performance-certificates/outcome/home-energy-model-energy-performance-certificates-consultation-government-response",
+    "checked_on": "2026-12-20",
+    "sha256": "66027fb9a006ff20a9f9eb13d4e2a57c819da984c15c452b0993375f003cc2d5"
   },
   "3731911329b3f60784bb6f41a5b440e0e00392367bc451bff5f3acd7fe0f92f3|https://assets.publishing.service.gov.uk/media/6b23ea91151adcdc01d0ca17/Hope_for_Britain.pdf#page=194": {
     "match": "exact",
@@ -737,6 +761,12 @@
     "checked_on": "2026-10-20",
     "sha256": "457492381f7ff3ed6a8ab410000421be41c5b349a249eee58e2ed8c841d9851e"
   },
+  "4d23c3de33e9da776c49eba36ce88c85a9ccd3d9d7ecaeb150091ba6d9b3e447|https://www.gov.uk/government/publications/government-response-to-hsccs-report-on-fixing-the-food-environment/governments-response-to-the-health-and-social-care-committees-report-fixing-the-food-environment": {
+    "match": "exact",
+    "url": "https://www.gov.uk/government/publications/government-response-to-hsccs-report-on-fixing-the-food-environment/governments-response-to-the-health-and-social-care-committees-report-fixing-the-food-environment",
+    "checked_on": "2026-12-20",
+    "sha256": "70347ba048406f7e1278aa418eeccc7db782730e7c1ff00ea27a64b7ea88ce2a"
+  },
   "4e0e060751ae15797ecce89f76aff3e3891bbaceb1843d9ff9ac2061d6426252|https://www.gov.uk/government/news/uk-cracks-down-on-online-abuse-ahead-of-international-summitseeking-to-end-violence-against-women-and-girls": {
     "match": "exact",
     "url": "https://www.gov.uk/government/news/uk-cracks-down-on-online-abuse-ahead-of-international-summitseeking-to-end-violence-against-women-and-girls",
@@ -784,6 +814,12 @@
     "url": "https://questions-statements.parliament.uk/written-statements/detail/2026-10-12/HCWS364",
     "checked_on": "2026-10-13",
     "sha256": "87f1b462d759dab2c7aeac0aeab23c2af51589e9784c62f51a7bdc4b7989e8bb"
+  },
+  "51848770034a23c104078a3e068408e7f28c18a37f52b0aa419d29ea88064413|https://www.gov.uk/government/publications/electoral-commissions-report-on-the-2026-mayoral-and-local-elections-government-response/electoral-commissions-report-on-the-2026-mayoral-and-local-elections-government-response": {
+    "match": "exact",
+    "url": "https://www.gov.uk/government/publications/electoral-commissions-report-on-the-2026-mayoral-and-local-elections-government-response/electoral-commissions-report-on-the-2026-mayoral-and-local-elections-government-response",
+    "checked_on": "2026-12-20",
+    "sha256": "00565c763dcd13a14d50c0ec7009dc25ce1d21c9261fd20b5a101e4bfadcf6ed"
   },
   "51d27939cce7786307dfb70115e4db90c5a27185bc85b66326fad2b6d8860708|https://www.gov.uk/government/news/major-national-curriculum-overhaul-to-equip-young-people-for-their-fast-changing-future-not-some-bygone-past-with-the-knowledge-skills-know-how-and-ap": {
     "match": "exact",
@@ -928,6 +964,12 @@
     "url": "https://www.gov.uk/government/news/cosmetic-cowboys-crackdown-continues-with-new-restrictions",
     "checked_on": "2026-10-25",
     "sha256": "f2978101dc9e4b5e372a12a53fdc0957a615426656d30a6ba9236e718b128fcb"
+  },
+  "5eca63057e5a9331ab759126c206f846dc67e2a84621a22e5740ea3daf3889d7|https://hansard.parliament.uk/Commons/2026-12-16/debates/A248E49E-7FD7-4327-8362-22C1A86DC291/Engagements": {
+    "match": "exact",
+    "url": "https://hansard.parliament.uk/Commons/2026-12-16/debates/A248E49E-7FD7-4327-8362-22C1A86DC291/Engagements",
+    "checked_on": "2026-12-20",
+    "sha256": "8ae1b9729829518e23a0d87dd200aa1764635eaf7510ffe29af59e33ee3464b0"
   },
   "5ecb31ad9f15c40e3745bced483bb1973eb988ecf91eb9ba2e23dad648f11e97|https://www.kemibadenoch.org.uk/news/kemi-sets-out-major-plan-defend-our-country": {
     "match": "exact",
@@ -1265,6 +1307,12 @@
     "checked_on": "2026-12-20",
     "sha256": "e828b057ffa13b0c540d0a60298b7f01c2e7c4407edb5bf1e36a4598fc240c0e"
   },
+  "8852bc70b128eb3d696e3b6c4462edaf340b14c112b0a96cfb327c2f0b6ca705|https://www.gov.uk/government/publications/our-national-broadcaster-personal-local-universal-the-bbc-royal-charter-review-white-paper/our-national-broadcaster-personal-local-universal-the-bbc-royal-charter-review-white-paper": {
+    "match": "exact",
+    "url": "https://www.gov.uk/government/publications/our-national-broadcaster-personal-local-universal-the-bbc-royal-charter-review-white-paper/our-national-broadcaster-personal-local-universal-the-bbc-royal-charter-review-white-paper",
+    "checked_on": "2026-12-20",
+    "sha256": "6d5fb9e8c35ba926d9d4af882147447734c6083d191e11fd433e5a580e6be874"
+  },
   "88c00637285472da1815e0ec96913b6022e4f78f7124f133d3b46f9b74a9ddcd|https://assets.publishing.service.gov.uk/media/6b23ea91151adcdc01d0ca17/Hope_for_Britain.pdf#page=136": {
     "match": "exact",
     "url": "https://assets.publishing.service.gov.uk/media/6b23ea91151adcdc01d0ca17/Hope_for_Britain.pdf#page=136",
@@ -1312,6 +1360,12 @@
     "url": "https://www.gov.uk/government/publications/revenue-and-customs-brief-14-2026-vat-treatment-of-a-deputy-for-a-medical-practitioner-repeal-of-item-5-of-group-7-of-schedule-9-of-the-vat-act-1994/vat-treatment-for-supplies-of-a-deputy-for-a-medical-practitioner-repeal-of-item-5-of-group-7-of-schedule-9-of-the-vat-act-1994",
     "checked_on": "2026-11-15",
     "sha256": "1df664de01d64c35f65f9a07ffd4b52e371ae3f0c9ddc512120a3e22a6bcf342"
+  },
+  "8b39235d99bb4bb094171f91cab2d4edaeb0845e028ff730d69ebcb2c8d50f80|https://www.gov.uk/government/consultations/home-energy-model-energy-performance-certificates/outcome/home-energy-model-energy-performance-certificates-consultation-government-response": {
+    "match": "exact",
+    "url": "https://www.gov.uk/government/consultations/home-energy-model-energy-performance-certificates/outcome/home-energy-model-energy-performance-certificates-consultation-government-response",
+    "checked_on": "2026-12-20",
+    "sha256": "66027fb9a006ff20a9f9eb13d4e2a57c819da984c15c452b0993375f003cc2d5"
   },
   "8b3bfe8f62e5eddb258eed12e801bca5e8c5a19a4f5fa16f4efa9438bd38c938|https://questions-statements.parliament.uk/written-statements/detail/2026-10-26/HCWS412": {
     "match": "exact",
@@ -1361,6 +1415,12 @@
     "checked_on": "2026-12-13",
     "sha256": "0f9cfcd4483fb14e1884e01e16170a2932cc80c500b7113a7abdf26bfc12eac4"
   },
+  "90640a9dc5d01d336ea3ad4b4f63055bb985150d84aa8eb2c0696fde6c9d0e09|https://www.gov.uk/government/news/new-super-nature-reserve-opens-in-bunyans-backyard": {
+    "match": "exact",
+    "url": "https://www.gov.uk/government/news/new-super-nature-reserve-opens-in-bunyans-backyard",
+    "checked_on": "2026-12-20",
+    "sha256": "61dd7bd2fb15f82a541e8d273b10c6cd58215e1b6d3425d69d1b0da50a20bd46"
+  },
   "90ccfe4d6da2888797125eff23e7cbb19bfa856d9d0fab3462e2afaa1b5c0458|https://www.gov.uk/government/publications/the-older-peoples-housing-taskforce-report-government-response/the-older-peoples-housing-taskforce-report-government-response": {
     "match": "exact",
     "url": "https://www.gov.uk/government/publications/the-older-peoples-housing-taskforce-report-government-response/the-older-peoples-housing-taskforce-report-government-response",
@@ -1384,6 +1444,12 @@
     "url": "https://www.gov.uk/government/news/major-drive-to-restore-churches-and-revitalise-heritage-buildings-in-communities-across-england-announced",
     "checked_on": "2026-10-18",
     "sha256": "0031fe57b80f0ce6c64a16342e24d535ed1ff6952e8baf2696c792dd421cb9eb"
+  },
+  "936232a99fbb2f19628dc5a19df98b50f5ace7f908e233342a70c36f378616c4|https://www.gov.uk/government/news/first-cut-to-licence-fee-in-history-brings-price-down-for-millions-of-households": {
+    "match": "exact",
+    "url": "https://www.gov.uk/government/news/first-cut-to-licence-fee-in-history-brings-price-down-for-millions-of-households",
+    "checked_on": "2026-12-20",
+    "sha256": "6901dad6b802bec31c2e121ec64c1b0b047c463f8c852d17c2f557647641aac1"
   },
   "95bea5747bb6f021c6691f1f1ae7b0a9911585d53a7a54a68fdf704162c73c97|https://www.kemibadenoch.org.uk/news/kemi-sets-out-major-plan-defend-our-country": {
     "match": "exact",
@@ -1661,6 +1727,12 @@
     "checked_on": "2026-11-01",
     "sha256": "412a7208b7243b309a0dbe5f3c82348dcb519837794dfa49bcbf8824089c0e5a"
   },
+  "b4a8cbf774691294b17a9989348569358f494b70e99ac28215e9c05c5317b966|https://www.gov.uk/government/publications/government-response-to-hsccs-report-on-fixing-the-food-environment/governments-response-to-the-health-and-social-care-committees-report-fixing-the-food-environment": {
+    "match": "exact",
+    "url": "https://www.gov.uk/government/publications/government-response-to-hsccs-report-on-fixing-the-food-environment/governments-response-to-the-health-and-social-care-committees-report-fixing-the-food-environment",
+    "checked_on": "2026-12-20",
+    "sha256": "70347ba048406f7e1278aa418eeccc7db782730e7c1ff00ea27a64b7ea88ce2a"
+  },
   "b52ae36c68cbedaced3d116adf597a6749879f732f0b6f6df391e116b684b3a8|https://labour.org.uk/updates/stories/andy-burnhams-speech-to-labour-party-conference-2026/": {
     "match": "exact",
     "url": "https://labour.org.uk/updates/stories/andy-burnhams-speech-to-labour-party-conference-2026/",
@@ -1841,6 +1913,12 @@
     "checked_on": "2026-11-29",
     "sha256": "f640e219d3b190ef9ec5626bf4e00b6a4f58468f33ff50ea4cbcaf237ad91039"
   },
+  "c50afa86fdd5d1c920e6a1980e1d8ddd4472816848fcd14c9769b327f34b7a15|https://www.gov.uk/government/news/pms-10-year-plan-for-britain-to-set-out-major-change-in-housing-policy-starting-with-neglected-homes-to-be-handed-back-to-communities": {
+    "match": "exact",
+    "url": "https://www.gov.uk/government/news/pms-10-year-plan-for-britain-to-set-out-major-change-in-housing-policy-starting-with-neglected-homes-to-be-handed-back-to-communities",
+    "checked_on": "2026-12-20",
+    "sha256": "bfcc8b20d2087c35ca70330a856f7fe95a5ed0c259844059142a6a91ab0b3a96"
+  },
   "c758150182e9261b938f8aba9764df755c11aad31b9f87c116748209dfe3db46|https://www.gov.uk/government/news/social-media-to-be-banned-for-under-16s-in-landmark-government-move-to-givekids-their-childhood-back": {
     "match": "exact",
     "url": "https://www.gov.uk/government/news/social-media-to-be-banned-for-under-16s-in-landmark-government-move-to-givekids-their-childhood-back",
@@ -1888,6 +1966,12 @@
     "url": "https://assets.publishing.service.gov.uk/media/6b23ea91151adcdc01d0ca17/Hope_for_Britain.pdf#page=71",
     "checked_on": "2026-12-20",
     "sha256": "e828b057ffa13b0c540d0a60298b7f01c2e7c4407edb5bf1e36a4598fc240c0e"
+  },
+  "cbf18c7c4c7a0a951022e3e6df43cb8d760554b7eb3a670a34779fba1d5aa526|https://www.gov.uk/government/news/first-cut-to-licence-fee-in-history-brings-price-down-for-millions-of-households": {
+    "match": "exact",
+    "url": "https://www.gov.uk/government/news/first-cut-to-licence-fee-in-history-brings-price-down-for-millions-of-households",
+    "checked_on": "2026-12-20",
+    "sha256": "6901dad6b802bec31c2e121ec64c1b0b047c463f8c852d17c2f557647641aac1"
   },
   "cc24013ff1d89d0a167ed2a79933fd083f1aa8c1bc320ababa54fa89dacd6925|https://assets.publishing.service.gov.uk/media/6b23ea91151adcdc01d0ca17/Hope_for_Britain.pdf#page=40": {
     "match": "exact",

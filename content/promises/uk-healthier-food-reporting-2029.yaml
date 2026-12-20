@@ -1,0 +1,64 @@
+format: openpromises/1
+id: uk-healthier-food-reporting-2029
+headline:
+  en: "Make big food firms report healthier sales"
+actor_id: hm-government
+made_on: "2026-12-16"
+venue: press_release
+venue_label:
+  en: "Policy paper (Department of Health and Social Care)"
+area: health
+status: promised
+status_note:
+  en: >-
+    From the government's response to the Health and Social Care Committee, 16 December 2026, in
+    line with the NHS ten-year health plan. Mandatory healthier food sales reporting for all
+    large food businesses will be introduced before the end of this Parliament, read as 9 July
+    2029 when it must dissolve. The card moves when the reporting rules are laid.
+responsible:
+  actor_id: hm-government
+origin: llm_intake
+sources:
+  - title: >-
+      Policy paper (Department of Health and Social Care), 16 Dec 2026: Government's response
+      to the Health and Social Care Committee's report: 'Fixing the food environment'
+    url: https://www.gov.uk/government/publications/government-response-to-hsccs-report-on-fixing-the-food-environment/governments-response-to-the-health-and-social-care-committees-report-fixing-the-food-environment
+versions:
+  - version: 1
+    text: >-
+      The government is committed to introducing healthier food reporting before the end of
+      this Parliament, in line with the 10YHP commitment. This will be for all large
+      businesses in the sector and is a core aim to ensure all parts of the food sector are
+      included to create a level playing field.
+    recorded_on: "2026-12-16"
+    source_url: https://www.gov.uk/government/publications/government-response-to-hsccs-report-on-fixing-the-food-environment/governments-response-to-the-health-and-social-care-committees-report-fixing-the-food-environment
+    quote_checked_on: "2026-12-20"
+    parameters:
+      who:
+        en: "Large food businesses and their customers"
+      cost:
+        note:
+          en: "No cost has been published."
+      when:
+        en: "Before the end of this Parliament (read as 9 July 2029)"
+      deadline: "2029-07-09"
+events:
+  - date: "2026-12-16"
+    type: promised
+    text:
+      en: >-
+        The government says mandatory healthier food reporting for large food businesses
+        will come in before the end of this Parliament
+  - date: "2029-07-09"
+    type: deadline
+    text:
+      en: "Healthier food reporting due before the end of this Parliament"
+replies: []
+reviews:
+  - by: AI Journalist
+    kind: automated
+    "on": "2026-12-20"
+    note:
+      en: >-
+        Quote checked word for word at the source; dates, figures and links checked against the
+        cited sources.

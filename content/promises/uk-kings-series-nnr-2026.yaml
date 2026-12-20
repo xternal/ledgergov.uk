@@ -50,6 +50,24 @@ versions:
         en: By 2027, as stated; Natural England's March 2026 notice says 2028
       deadline: "2027-12-31"
       funded_by: null
+  - version: 2
+    text: >-
+      The King’s Series will see 25 new National Nature Reserves created by 2028.
+    recorded_on: "2026-12-16"
+    source_url: https://www.gov.uk/government/news/new-super-nature-reserve-opens-in-bunyans-backyard
+    quote_checked_on: "2026-12-20"
+    parameters:
+      who:
+        en: >-
+          People and wildlife around new National Nature Reserves in England, and the landowners
+          and partners who manage them
+      cost:
+        note:
+          en: No costing published in the release.
+      when:
+        en: By 2028
+      deadline: "2028-12-31"
+      funded_by: null
 events:
   - date: "2026-10-07"
     type: promised
@@ -68,6 +86,17 @@ events:
     type: deadline
     text:
       en: 25 new or extended National Nature Reserves due (by 2027, as stated)
+  - date: "2026-12-16"
+    type: reworded
+    text:
+      en: >-
+        Natural England now says the King's Series will see 25 new National Nature Reserves created
+        by 2028, a year later than the 2027 it gave in October
+    evidence_url: https://www.gov.uk/government/news/new-super-nature-reserve-opens-in-bunyans-backyard
+  - date: "2028-12-31"
+    type: deadline
+    text:
+      en: 25 new National Nature Reserves due (by 2028, as restated)
 replies: []
 reviews:
   - by: AI Journalist

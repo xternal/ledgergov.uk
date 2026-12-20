@@ -1,0 +1,73 @@
+format: openpromises/1
+id: uk-media-licence-150-2028
+headline:
+  en: "Cut the licence fee to £150"
+actor_id: hm-government
+made_on: "2026-12-16"
+venue: press_release
+venue_label:
+  en: "Press release (Department for Digital, Culture, Media and Sport)"
+area: culture
+status: promised
+status_note:
+  en: >-
+    From the DCMS release and policy paper of 16 December 2026, also announced by the First
+    Secretary of State at Prime Minister's Questions. A National Media Licence paid by all
+    households will cost £150, down from about £15 a month to £12.50, from the start of the new
+    Charter and rising with inflation after that; existing concessions stay. The card moves when
+    the licence is set in law and again when bills fall.
+responsible:
+  actor_id: hm-government
+origin: llm_intake
+sources:
+  - title: >-
+      Press release (Department for Digital, Culture, Media and Sport), 16 Dec 2026: First cut
+      to licence fee in history brings price down for millions of households
+    url: https://www.gov.uk/government/news/first-cut-to-licence-fee-in-history-brings-price-down-for-millions-of-households
+  - title: >-
+      Policy paper (Department for Digital, Culture, Media and Sport), 16 Dec 2026: Our
+      National Broadcaster: Personal, Local, Universal- the BBC Royal Charter Review White
+      Paper
+    url: https://www.gov.uk/government/publications/our-national-broadcaster-personal-local-universal-the-bbc-royal-charter-review-white-paper/our-national-broadcaster-personal-local-universal-the-bbc-royal-charter-review-white-paper
+  - title: >-
+      Prime Minister's Questions, 16 Dec 2026: Engagements
+    url: https://hansard.parliament.uk/Commons/2026-12-16/debates/A248E49E-7FD7-4327-8362-22C1A86DC291/Engagements
+versions:
+  - version: 1
+    text: >-
+      The government has today announced plans to introduce a National Media Licence paid by
+      all households. This will be £150, reducing the cost for 23 million existing licence fee
+      payers from around £15 to £12.50 a month - less than a standard ad-free Netflix
+      subscription.
+    recorded_on: "2026-12-16"
+    source_url: https://www.gov.uk/government/news/first-cut-to-licence-fee-in-history-brings-price-down-for-millions-of-households
+    quote_checked_on: "2026-12-20"
+    parameters:
+      who:
+        en: "About 23 million households that pay the licence fee, and all households under the new licence"
+      cost:
+        note:
+          en: "Not a government cost: the licence is paid by households to fund the BBC."
+      when:
+        en: "At the start of the new Charter (1 January 2028)"
+      deadline: "2028-01-01"
+events:
+  - date: "2026-12-16"
+    type: promised
+    text:
+      en: >-
+        DCMS says a National Media Licence of £150, paid by all households, will replace the
+        licence fee
+  - date: "2028-01-01"
+    type: deadline
+    text:
+      en: "£150 National Media Licence due from the start of the new Charter"
+replies: []
+reviews:
+  - by: AI Journalist
+    kind: automated
+    "on": "2026-12-20"
+    note:
+      en: >-
+        Quote checked word for word at the source; dates, figures and links checked against the
+        cited sources.
