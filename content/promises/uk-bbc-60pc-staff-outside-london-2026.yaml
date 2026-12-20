@@ -1,0 +1,58 @@
+format: openpromises/1
+id: uk-bbc-60pc-staff-outside-london-2026
+headline:
+  en: "60% of BBC staff outside London"
+actor_id: hm-government
+made_on: "2026-12-16"
+venue: press_release
+venue_label:
+  en: "Policy paper (Department for Digital, Culture, Media and Sport)"
+area: culture
+status: promised
+status_note:
+  en: >-
+    From the DCMS policy paper on the BBC's future, 16 December 2026. The new Charter will
+    require at least 60% of the BBC's senior leaders and at least 60% of all its staff to be
+    based outside London; it will also require the BBC's main headquarters to be outside London.
+    It gives no date. The card moves when the Charter is published with this requirement.
+responsible:
+  actor_id: hm-government
+origin: llm_intake
+sources:
+  - title: >-
+      Policy paper (Department for Digital, Culture, Media and Sport), 16 Dec 2026: Our
+      National Broadcaster: Personal, Local, Universal- the BBC Royal Charter Review White
+      Paper
+    url: https://www.gov.uk/government/publications/our-national-broadcaster-personal-local-universal-the-bbc-royal-charter-review-white-paper/our-national-broadcaster-personal-local-universal-the-bbc-royal-charter-review-white-paper
+versions:
+  - version: 1
+    text: >-
+      Alongside this, the new Charter will require the BBC to have at least 60% of its senior
+      leadership and at least 60% of its workforce based outside London.
+    recorded_on: "2026-12-16"
+    source_url: https://www.gov.uk/government/publications/our-national-broadcaster-personal-local-universal-the-bbc-royal-charter-review-white-paper/our-national-broadcaster-personal-local-universal-the-bbc-royal-charter-review-white-paper
+    quote_checked_on: "2026-12-20"
+    parameters:
+      who:
+        en: "BBC staff and the places they work"
+      cost:
+        note:
+          en: "No cost has been published."
+      when:
+        en: "Not stated"
+events:
+  - date: "2026-12-16"
+    type: promised
+    text:
+      en: >-
+        DCMS says the new Charter will require at least 60% of BBC staff and senior leaders
+        to be outside London
+replies: []
+reviews:
+  - by: AI Journalist
+    kind: automated
+    "on": "2026-12-20"
+    note:
+      en: >-
+        Quote checked word for word at the source; dates, figures and links checked against the
+        cited sources.

@@ -1,0 +1,63 @@
+format: openpromises/1
+id: uk-bbc-basic-tier-100-2026
+headline:
+  en: "£100 basic tier for the BBC"
+actor_id: hm-government
+made_on: "2026-12-16"
+venue: press_release
+venue_label:
+  en: "Press release (Department for Digital, Culture, Media and Sport)"
+area: culture
+status: promised
+status_note:
+  en: >-
+    From the DCMS release of 16 December 2026; the Culture Secretary's foreword to the policy
+    paper says the same. A basic tier costing £100 a year, under £8.50 a month, will be
+    introduced, with who qualifies and what it covers set by a consultation in the coming
+    months. The card moves when the consultation is published.
+responsible:
+  actor_id: hm-government
+origin: llm_intake
+sources:
+  - title: >-
+      Press release (Department for Digital, Culture, Media and Sport), 16 Dec 2026: First cut
+      to licence fee in history brings price down for millions of households
+    url: https://www.gov.uk/government/news/first-cut-to-licence-fee-in-history-brings-price-down-for-millions-of-households
+  - title: >-
+      Policy paper (Department for Digital, Culture, Media and Sport), 16 Dec 2026: Our
+      National Broadcaster: Personal, Local, Universal- the BBC Royal Charter Review White
+      Paper
+    url: https://www.gov.uk/government/publications/our-national-broadcaster-personal-local-universal-the-bbc-royal-charter-review-white-paper/our-national-broadcaster-personal-local-universal-the-bbc-royal-charter-review-white-paper
+versions:
+  - version: 1
+    text: >-
+      A new £100 basic tier will also be introduced to make the BBC more affordable for those
+      who need it most, costing less than £8.50 a month, with eligibility and scope to be
+      determined through consultation.
+    recorded_on: "2026-12-16"
+    source_url: https://www.gov.uk/government/news/first-cut-to-licence-fee-in-history-brings-price-down-for-millions-of-households
+    quote_checked_on: "2026-12-20"
+    parameters:
+      who:
+        en: "Households that need a cheaper BBC licence"
+      cost:
+        note:
+          en: "Not a government cost: the licence is paid by households to fund the BBC."
+      when:
+        en: "Not stated; eligibility to be consulted on"
+events:
+  - date: "2026-12-16"
+    type: promised
+    text:
+      en: >-
+        DCMS says a £100 basic tier of the BBC licence will be introduced, with eligibility
+        set by consultation
+replies: []
+reviews:
+  - by: AI Journalist
+    kind: automated
+    "on": "2026-12-20"
+    note:
+      en: >-
+        Quote checked word for word at the source; dates, figures and links checked against the
+        cited sources.

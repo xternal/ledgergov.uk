@@ -1,0 +1,64 @@
+format: openpromises/1
+id: uk-sugar-levy-milkshakes-2028
+headline:
+  en: "Extend the sugar levy to milkshakes"
+actor_id: hm-government
+made_on: "2026-12-16"
+venue: press_release
+venue_label:
+  en: "Policy paper (Department of Health and Social Care)"
+area: health
+status: promised
+status_note:
+  en: >-
+    From the government's response to the Health and Social Care Committee, 16 December 2026,
+    restating a Budget 2025 decision. From 1 January 2028 the Soft Drinks Industry Levy will
+    cover milk-based and milk-substitute drinks with added sugar, and the threshold falls from
+    5g to 4.5g of sugar per 100ml. The card moves when the change takes effect.
+responsible:
+  actor_id: hm-government
+origin: llm_intake
+sources:
+  - title: >-
+      Policy paper (Department of Health and Social Care), 16 Dec 2026: Government's response
+      to the Health and Social Care Committee's report: 'Fixing the food environment'
+    url: https://www.gov.uk/government/publications/government-response-to-hsccs-report-on-fixing-the-food-environment/governments-response-to-the-health-and-social-care-committees-report-fixing-the-food-environment
+versions:
+  - version: 1
+    text: >-
+      Following consultation, and as confirmed at Budget 2025, from 1 January 2028 the
+      government will: remove the exemption for milk-based and milk substitute drinks with
+      added sugar reduce the threshold at which the SDIL applies from 5g to 4.5g total sugars
+      per 100ml
+    recorded_on: "2026-12-16"
+    source_url: https://www.gov.uk/government/publications/government-response-to-hsccs-report-on-fixing-the-food-environment/governments-response-to-the-health-and-social-care-committees-report-fixing-the-food-environment
+    quote_checked_on: "2026-12-20"
+    parameters:
+      who:
+        en: "Makers and buyers of sugary soft drinks, including milk-based drinks"
+      cost:
+        note:
+          en: "The response gives no revenue figure."
+      when:
+        en: "From 1 January 2028"
+      deadline: "2028-01-01"
+events:
+  - date: "2026-12-16"
+    type: promised
+    text:
+      en: >-
+        The government says the sugar levy will cover sweetened milk drinks and start at
+        4.5g per 100ml from 1 January 2028
+  - date: "2028-01-01"
+    type: deadline
+    text:
+      en: "Sugar levy changes due on 1 January 2028"
+replies: []
+reviews:
+  - by: AI Journalist
+    kind: automated
+    "on": "2026-12-20"
+    note:
+      en: >-
+        Quote checked word for word at the source; dates, figures and links checked against the
+        cited sources.

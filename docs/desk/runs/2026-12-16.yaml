@@ -1,0 +1,222 @@
+# One editor's desk run over one intake pull request (docs/desk/ROUTINE.md, step 7).
+# `candidates` counts quotes (each draft's `quote` and each of its `also`); the outcomes add up to it.
+intake_date: '2026-12-16'
+triaged_on: '2026-12-20'
+by: Claude as AI Journalist (asked by Pavel, 20 December 2026)
+pull_request: 287
+drafts: 23
+candidates: 59
+outcomes:
+  card: 13
+  reworded: 1
+  duplicate: 9
+  existing: 12
+  grant: 2
+  done: 1
+  process: 15
+  broad: 2
+  event: 0
+  cap: 3
+  other: 1
+quotes_exact: 14
+new_actors: []
+cards:
+- uk-bbc-permanent-charter-2028
+- uk-media-licence-150-2028
+- uk-bbc-basic-tier-100-2026
+- uk-hs2-apprenticeships-jobs-doubled-2026
+- uk-epc-reform-2027
+- uk-rented-homes-energy-standards-2030
+- uk-voter-id-bank-cards-2026
+- uk-sugar-levy-milkshakes-2028
+- uk-healthier-food-reporting-2029
+- uk-bbc-65pc-tv-spend-outside-london-2026
+- uk-bbc-60pc-staff-outside-london-2026
+- uk-longer-landlord-bans-2026
+- uk-homeless-placements-far-away-ban-2026
+reworded:
+- uk-kings-series-nnr-2026
+dropped:
+- draft: 2026-12-16-govuk-first-cut-to-licence-fee-in-history-brings-price-down-for-mi-1
+  quote: also[2]
+  code: duplicate
+  note: uk-media-licence-150-2028 (concessions kept)
+- draft: 2026-12-16-govuk-first-cut-to-licence-fee-in-history-brings-price-down-for-mi-1
+  quote: also[3]
+  code: broad
+  note: 'licence kept separate from taxation: nothing to check'
+- draft: 2026-12-16-govuk-flu-hit-hospitals-to-get-30-million-boost-1
+  quote: quote
+  code: existing
+  note: 'uk-end-corridor-care-2028: "a third of trusts by March, all within two years" matches its targets'
+- draft: 2026-12-16-govuk-flu-hit-hospitals-to-get-30-million-boost-1
+  quote: also[0]
+  code: grant
+  note: £30m for short-term care packages
+- draft: 2026-12-16-govuk-flu-hit-hospitals-to-get-30-million-boost-1
+  quote: also[1]
+  code: existing
+  note: uk-neighbourhood-care-half-million-2027
+- draft: 2026-12-16-govuk-outcome-home-energy-model-energy-performance-certificates-consultati-1
+  quote: also[1]
+  code: process
+  note: fuel price assumptions reviewed every six months
+- draft: 2026-12-16-govuk-outcome-reforms-to-the-energy-performance-of-buildings-regime-full-g-1
+  quote: quote
+  code: duplicate
+  note: uk-epc-reform-2027
+- draft: 2026-12-16-govuk-outcome-reforms-to-the-energy-performance-of-buildings-regime-full-g-1
+  quote: also[0]
+  code: process
+  note: new EPC trigger for rooms let as living accommodation
+- draft: 2026-12-16-govuk-outcome-reforms-to-the-energy-performance-of-buildings-regime-full-g-1
+  quote: also[1]
+  code: process
+  note: exemption removed for part-year residential buildings
+- draft: 2026-12-16-govuk-outcome-reforms-to-the-energy-performance-of-buildings-regime-full-g-1
+  quote: also[2]
+  code: process
+  note: EPC penalties raised
+- draft: 2026-12-16-govuk-outcome-reforms-to-the-energy-performance-of-buildings-regime-full-g-1
+  quote: also[3]
+  code: process
+  note: enforcement period extended to 18 months
+- draft: 2026-12-16-govuk-outcome-reforms-to-the-energy-performance-of-buildings-regime-full-g-1
+  quote: also[4]
+  code: process
+  note: shorter validity of Display Energy Certificates
+- draft: 2026-12-16-govuk-oxfordshire-prison-expanded-by-nearly-250-places-to-keep-pub-1
+  quote: quote
+  code: existing
+  note: uk-prison-places-14000-2031
+- draft: 2026-12-16-govuk-paper-electoral-commissions-report-on-the-2026-mayoral-and-local-e-1
+  quote: quote
+  code: other
+  note: votes at 16, quoted as a manifesto commitment; the speaker is unverified (only the model names Florence
+    Eshalomi), for an editor
+- draft: 2026-12-16-govuk-paper-electoral-commissions-report-on-the-2026-mayoral-and-local-e-2
+  quote: also[0]
+  code: process
+  note: pilots of direct voter registration
+- draft: 2026-12-16-govuk-paper-electoral-commissions-report-on-the-2026-mayoral-and-local-e-2
+  quote: also[1]
+  code: existing
+  note: uk-information-defence-centre-2026
+- draft: 2026-12-16-govuk-paper-government-response-to-the-ethics-and-integrity-commissions--1
+  quote: quote
+  code: process
+  note: develop proposals for an activity-based lobbying register
+- draft: 2026-12-16-govuk-paper-governments-response-to-the-health-and-social-care-committee-1
+  quote: also[1]
+  code: broad
+  note: no further changes to the sugar levy this Parliament
+- draft: 2026-12-16-govuk-paper-managing-a-robust-and-resilient-supply-of-medicines-2026-upd-1
+  quote: quote
+  code: process
+  note: DaSH portal expanded
+- draft: 2026-12-16-govuk-paper-managing-a-robust-and-resilient-supply-of-medicines-2026-upd-1
+  quote: also[0]
+  code: process
+  note: Category 2 medicines rules in Northern Ireland
+- draft: 2026-12-16-govuk-paper-managing-a-robust-and-resilient-supply-of-medicines-2026-upd-1
+  quote: also[1]
+  code: process
+  note: Project Revive tender
+- draft: 2026-12-16-govuk-paper-managing-a-robust-and-resilient-supply-of-medicines-2026-upd-1
+  quote: also[2]
+  code: process
+  note: value-based procurement for generics
+- draft: 2026-12-16-govuk-paper-managing-a-robust-and-resilient-supply-of-medicines-2026-upd-1
+  quote: also[3]
+  code: cap
+  note: four aseptic manufacturing hubs from 2026 and 2027, for an editor to revive
+- draft: 2026-12-16-govuk-paper-our-national-broadcaster-personal-local-universal-the-bbc-ro-1
+  quote: quote
+  code: duplicate
+  note: uk-bbc-basic-tier-100-2026
+- draft: 2026-12-16-govuk-paper-our-national-broadcaster-personal-local-universal-the-bbc-ro-2
+  quote: quote
+  code: duplicate
+  note: uk-media-licence-150-2028
+- draft: 2026-12-16-govuk-paper-our-national-broadcaster-personal-local-universal-the-bbc-ro-2
+  quote: also[0]
+  code: duplicate
+  note: uk-bbc-60pc-staff-outside-london-2026 (headquarters outside London)
+- draft: 2026-12-16-govuk-paper-our-national-broadcaster-personal-local-universal-the-bbc-ro-2
+  quote: also[3]
+  code: duplicate
+  note: uk-bbc-permanent-charter-2028
+- draft: 2026-12-16-govuk-paper-our-national-broadcaster-personal-local-universal-the-bbc-ro-2
+  quote: also[4]
+  code: duplicate
+  note: uk-media-licence-150-2028 (concessions kept)
+- draft: 2026-12-16-govuk-paper-technical-note-3-further-information-on-inheritance-tax-and--1
+  quote: quote
+  code: process
+  note: inheritance tax payment notice, a technical change
+- draft: 2026-12-16-govuk-pms-10-year-plan-for-britain-to-set-out-major-change-in-hous-1
+  quote: quote
+  code: existing
+  note: uk-private-rented-cpo-law-2027
+- draft: 2026-12-16-govuk-provisional-tariff-imposed-on-us-imports-of-lldpe-1
+  quote: quote
+  code: done
+  note: provisional anti-dumping duty already imposed
+- draft: 2026-12-16-hansard-a248e49e-1
+  quote: quote
+  code: existing
+  note: uk-household-energy-payment-2027
+- draft: 2026-12-16-hansard-a248e49e-1
+  quote: also[0]
+  code: existing
+  note: uk-hmo-conversion-rights-consultation-2027
+- draft: 2026-12-16-hansard-a248e49e-1
+  quote: also[2]
+  code: duplicate
+  note: uk-media-licence-150-2028
+- draft: 2026-12-16-hansard-a248e49e-1
+  quote: also[3]
+  code: existing
+  note: uk-defence-3pc-2030 and uk-nato-5pc-2035-2025
+- draft: 2026-12-16-wms-hcws592-1
+  quote: quote
+  code: existing
+  note: uk-ticket-touting-ban-2026
+- draft: 2026-12-16-wms-hcws595-1
+  quote: quote
+  code: cap
+  note: Fair Work Agency to take holiday pay cases from late 2027; needs a new actor (Sarah Sackman), for an editor
+    to revive
+- draft: 2026-12-16-wms-hcws595-1
+  quote: also[0]
+  code: process
+  note: revised code in force in summer 2027
+- draft: 2026-12-16-wms-hcws598-1
+  quote: quote
+  code: existing
+  note: uk-rail-public-ownership-2027
+- draft: 2026-12-16-wms-hcws598-1
+  quote: also[0]
+  code: duplicate
+  note: uk-hs2-apprenticeships-jobs-doubled-2026
+- draft: 2026-12-16-wms-hcws598-1
+  quote: also[1]
+  code: grant
+  note: £15m HS2 community funds and £21m for local roads
+- draft: 2026-12-16-wms-hcws601-1
+  quote: quote
+  code: cap
+  note: monthly publication of ministers' gifts, hospitality and meetings; needs a new actor (Mark Ferguson), for
+    an editor to revive
+- draft: 2026-12-16-wms-hcws601-1
+  quote: also[0]
+  code: process
+  note: secondary legislation on consultant lobbyists
+- draft: 2026-12-16-wms-hcws602-1
+  quote: quote
+  code: existing
+  note: uk-grenfell-recommendations-2029
+- draft: 2026-12-16-wms-hcws602-1
+  quote: also[0]
+  code: existing
+  note: uk-grenfell-recommendations-2029

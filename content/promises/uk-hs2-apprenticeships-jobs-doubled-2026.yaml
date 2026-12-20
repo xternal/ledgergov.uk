@@ -1,0 +1,62 @@
+format: openpromises/1
+id: uk-hs2-apprenticeships-jobs-doubled-2026
+headline:
+  en: "HS2 to add 2,000 apprenticeships"
+actor_id: hm-government
+made_on: "2026-12-16"
+venue: press_release
+venue_label:
+  en: "Press release (Department for Transport)"
+area: economic_affairs
+status: promised
+status_note:
+  en: >-
+    From a Department for Transport release and the Transport Secretary's written statement, 16
+    December 2026. HS2 Ltd's targets are doubled: a further 2,000 apprenticeships and 5,000
+    roles for unemployed people, after the project met its original goals. No date is given. The
+    card moves when HS2 Ltd reports progress against the new targets.
+responsible:
+  actor_id: hm-government
+origin: llm_intake
+sources:
+  - title: >-
+      Press release (Department for Transport), 16 Dec 2026: On the right track: Transport
+      Secretary doubles HS2 jobs targets after original goals smashed
+    url: https://www.gov.uk/government/news/on-the-right-track-transport-secretary-doubles-hs2-jobs-targets-after-original-goals-smashed
+  - title: >-
+      Written ministerial statement, 16 Dec 2026: HS2 6-monthly report to Parliament: December
+      2026
+    url: https://questions-statements.parliament.uk/written-statements/detail/2026-12-16/HCWS598
+versions:
+  - version: 1
+    text: >-
+      The Transport Secretary has today (16 December 2026) doubled HS2 Ltd’s skills and
+      employment targets, aiming for a further 2,000 apprenticeships and 5,000 roles for
+      unemployed people, after the project smashed its original goals.
+    recorded_on: "2026-12-16"
+    source_url: https://www.gov.uk/government/news/on-the-right-track-transport-secretary-doubles-hs2-jobs-targets-after-original-goals-smashed
+    quote_checked_on: "2026-12-20"
+    parameters:
+      who:
+        en: "Apprentices and unemployed people near the HS2 route"
+      cost:
+        note:
+          en: "The release gives no cost."
+      when:
+        en: "Not stated"
+events:
+  - date: "2026-12-16"
+    type: promised
+    text:
+      en: >-
+        The Transport Secretary doubles HS2's targets to a further 2,000 apprenticeships and
+        5,000 jobs for unemployed people
+replies: []
+reviews:
+  - by: AI Journalist
+    kind: automated
+    "on": "2026-12-20"
+    note:
+      en: >-
+        Quote checked word for word at the source; dates, figures and links checked against the
+        cited sources.

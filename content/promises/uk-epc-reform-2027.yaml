@@ -1,0 +1,66 @@
+format: openpromises/1
+id: uk-epc-reform-2027
+headline:
+  en: "Reformed energy certificates for homes in 2027"
+actor_id: hm-government
+made_on: "2026-12-16"
+venue: press_release
+venue_label:
+  en: "Consultation outcome (Department for Energy Security and Net Zero)"
+area: housing_env
+status: promised
+status_note:
+  en: >-
+    From two consultation responses of 16 December 2026, by DESNZ and MHCLG. Reformed Energy
+    Performance Certificates for homes, based on the new Home Energy Model, will launch in
+    England and Wales in the second half of 2027, "subject to readiness". The card moves when
+    the new certificates go live.
+responsible:
+  actor_id: hm-government
+origin: llm_intake
+sources:
+  - title: >-
+      Consultation outcome (Department for Energy Security and Net Zero), 16 Dec 2026: Home
+      Energy Model: Energy Performance Certificates consultation – government response
+    url: https://www.gov.uk/government/consultations/home-energy-model-energy-performance-certificates/outcome/home-energy-model-energy-performance-certificates-consultation-government-response
+  - title: >-
+      Consultation outcome (Ministry of Housing, Communities and Local Government), 16 Dec
+      2026: Reforms to the Energy Performance of Buildings regime – full government response
+    url: https://www.gov.uk/government/consultations/reforms-to-the-energy-performance-of-buildings-regime/outcome/reforms-to-the-energy-performance-of-buildings-regime-full-government-response
+versions:
+  - version: 1
+    text: >-
+      We will launch EPC reforms in the second half of 2027, subject to readiness across the
+      regime.
+    recorded_on: "2026-12-16"
+    source_url: https://www.gov.uk/government/consultations/home-energy-model-energy-performance-certificates/outcome/home-energy-model-energy-performance-certificates-consultation-government-response
+    quote_checked_on: "2026-12-20"
+    parameters:
+      who:
+        en: "Home buyers, renters, landlords and sellers in England and Wales"
+      cost:
+        note:
+          en: "No cost has been published."
+      when:
+        en: "Second half of 2027, subject to readiness"
+      deadline: "2027-12-31"
+events:
+  - date: "2026-12-16"
+    type: promised
+    text:
+      en: >-
+        DESNZ and MHCLG say reformed home energy certificates will launch in the second half
+        of 2027
+  - date: "2027-12-31"
+    type: deadline
+    text:
+      en: "Reformed EPCs due in the second half of 2027"
+replies: []
+reviews:
+  - by: AI Journalist
+    kind: automated
+    "on": "2026-12-20"
+    note:
+      en: >-
+        Quote checked word for word at the source; dates, figures and links checked against the
+        cited sources.

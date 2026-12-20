@@ -1,0 +1,58 @@
+format: openpromises/1
+id: uk-longer-landlord-bans-2026
+headline:
+  en: "Longer bans for rogue landlords"
+actor_id: hm-government
+made_on: "2026-12-16"
+venue: press_release
+venue_label:
+  en: "Press release (Prime Minister's Office, No 10)"
+area: housing_env
+status: promised
+status_note:
+  en: >-
+    From a No 10 release of 16 December 2026 ahead of the ten-year plan. The government will
+    legislate to extend minimum banning orders for landlords who behave unacceptably; bans now
+    start at 12 months and are usually five years or less. It does not give the new minimum or a
+    date. The card moves when a Bill sets the new minimum.
+responsible:
+  actor_id: hm-government
+origin: llm_intake
+sources:
+  - title: >-
+      Press release (Prime Minister's Office, No 10), 16 Dec 2026: PM’s 10-year plan for
+      Britain to set out major change in housing policy - starting with neglected homes to be
+      handed back to communities
+    url: https://www.gov.uk/government/news/pms-10-year-plan-for-britain-to-set-out-major-change-in-housing-policy-starting-with-neglected-homes-to-be-handed-back-to-communities
+versions:
+  - version: 1
+    text: >-
+      The government will also legislate to extend minimum bans for landlords who behave
+      unacceptably. Bans currently start at 12 months and are typically five years or less in
+      practice.
+    recorded_on: "2026-12-16"
+    source_url: https://www.gov.uk/government/news/pms-10-year-plan-for-britain-to-set-out-major-change-in-housing-policy-starting-with-neglected-homes-to-be-handed-back-to-communities
+    quote_checked_on: "2026-12-20"
+    parameters:
+      who:
+        en: "Private renters in England, and landlords who break the rules"
+      cost:
+        note:
+          en: "No cost has been published."
+      when:
+        en: "Not stated"
+events:
+  - date: "2026-12-16"
+    type: promised
+    text:
+      en: >-
+        No 10 says it will legislate for longer minimum bans on rogue landlords
+replies: []
+reviews:
+  - by: AI Journalist
+    kind: automated
+    "on": "2026-12-20"
+    note:
+      en: >-
+        Quote checked word for word at the source; dates, figures and links checked against the
+        cited sources.

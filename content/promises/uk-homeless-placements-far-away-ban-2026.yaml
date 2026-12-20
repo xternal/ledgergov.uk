@@ -1,0 +1,57 @@
+format: openpromises/1
+id: uk-homeless-placements-far-away-ban-2026
+headline:
+  en: "Stop placing homeless families far away"
+actor_id: louise-haigh
+made_on: "2026-12-16"
+venue: parliament
+venue_label:
+  en: "Prime Minister's Questions"
+area: housing_env
+status: promised
+status_note:
+  en: >-
+    Said by the First Secretary of State at Prime Minister's Questions on 16 December 2026. The
+    government will ban placing homeless families hundreds of miles from their communities, and
+    block new children's homes in areas with a history of poor outcomes for children. No date or
+    law is given. The card moves when the rule is published.
+responsible:
+  actor_id: hm-government
+origin: llm_intake
+sources:
+  - title: >-
+      Prime Minister's Questions, 16 Dec 2026: Engagements
+    url: https://hansard.parliament.uk/Commons/2026-12-16/debates/A248E49E-7FD7-4327-8362-22C1A86DC291/Engagements
+versions:
+  - version: 1
+    text: >-
+      We will ban the current approach, whereby homeless families are placed hundreds of miles
+      from their communities, and we will block new children’s homes in areas with a history
+      of poor outcomes for children.
+    recorded_on: "2026-12-16"
+    source_url: https://hansard.parliament.uk/Commons/2026-12-16/debates/A248E49E-7FD7-4327-8362-22C1A86DC291/Engagements
+    quote_checked_on: "2026-12-20"
+    parameters:
+      who:
+        en: "Homeless families in temporary accommodation, and children in care"
+      cost:
+        note:
+          en: "No cost has been published."
+      when:
+        en: "Not stated"
+events:
+  - date: "2026-12-16"
+    type: promised
+    text:
+      en: >-
+        Louise Haigh says the government will ban placing homeless families hundreds of
+        miles away and block new children's homes in poorly performing areas
+replies: []
+reviews:
+  - by: AI Journalist
+    kind: automated
+    "on": "2026-12-20"
+    note:
+      en: >-
+        Quote checked word for word at the source; dates, figures and links checked against the
+        cited sources.

@@ -1,0 +1,67 @@
+format: openpromises/1
+id: uk-bbc-permanent-charter-2028
+headline:
+  en: "Permanent BBC Charter from 2028"
+actor_id: hm-government
+made_on: "2026-12-16"
+venue: press_release
+venue_label:
+  en: "Press release (Department for Digital, Culture, Media and Sport)"
+area: culture
+status: promised
+status_note:
+  en: >-
+    From the DCMS release and policy paper on the BBC's future, 16 December 2026. The BBC is to
+    get a permanent Charter with no end date, taking effect on 1 January 2028, ending the
+    ten-yearly renewal. The card moves when the new Charter is approved and again when it takes
+    effect.
+responsible:
+  actor_id: hm-government
+origin: llm_intake
+sources:
+  - title: >-
+      Press release (Department for Digital, Culture, Media and Sport), 16 Dec 2026: First cut
+      to licence fee in history brings price down for millions of households
+    url: https://www.gov.uk/government/news/first-cut-to-licence-fee-in-history-brings-price-down-for-millions-of-households
+  - title: >-
+      Policy paper (Department for Digital, Culture, Media and Sport), 16 Dec 2026: Our
+      National Broadcaster: Personal, Local, Universal- the BBC Royal Charter Review White
+      Paper
+    url: https://www.gov.uk/government/publications/our-national-broadcaster-personal-local-universal-the-bbc-royal-charter-review-white-paper/our-national-broadcaster-personal-local-universal-the-bbc-royal-charter-review-white-paper
+versions:
+  - version: 1
+    text: >-
+      For the first time, the BBC will also be given a permanent Charter, ending the
+      uncertainty over its future every decade while protecting its independence. The new
+      Charter will take effect on 1 January 2028.
+    recorded_on: "2026-12-16"
+    source_url: https://www.gov.uk/government/news/first-cut-to-licence-fee-in-history-brings-price-down-for-millions-of-households
+    quote_checked_on: "2026-12-20"
+    parameters:
+      who:
+        en: "The BBC and everyone who uses it"
+      cost:
+        note:
+          en: "No cost has been published."
+      when:
+        en: "From 1 January 2028"
+      deadline: "2028-01-01"
+events:
+  - date: "2026-12-16"
+    type: promised
+    text:
+      en: >-
+        DCMS says the BBC will get a permanent Charter taking effect on 1 January 2028
+  - date: "2028-01-01"
+    type: deadline
+    text:
+      en: "Permanent BBC Charter due to take effect on 1 January 2028"
+replies: []
+reviews:
+  - by: AI Journalist
+    kind: automated
+    "on": "2026-12-20"
+    note:
+      en: >-
+        Quote checked word for word at the source; dates, figures and links checked against the
+        cited sources.

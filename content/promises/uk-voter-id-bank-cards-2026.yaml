@@ -1,0 +1,58 @@
+format: openpromises/1
+id: uk-voter-id-bank-cards-2026
+headline:
+  en: "Accept bank cards as voter ID"
+actor_id: hm-government
+made_on: "2026-12-16"
+venue: press_release
+venue_label:
+  en: "Policy paper (Ministry of Housing, Communities and Local Government)"
+area: general_services
+status: promised
+status_note:
+  en: >-
+    From the government's response to the Electoral Commission's report on the 2026 elections,
+    16 December 2026. UK-issued bank cards will be added to the list of accepted voter ID. It
+    gives no date or election from which they count. The card moves when the change is made in
+    law.
+responsible:
+  actor_id: hm-government
+origin: llm_intake
+sources:
+  - title: >-
+      Policy paper (Ministry of Housing, Communities and Local Government), 16 Dec 2026:
+      Electoral Commission's report on the 2026 mayoral and local elections: government
+      response
+    url: https://www.gov.uk/government/publications/electoral-commissions-report-on-the-2026-mayoral-and-local-elections-government-response/electoral-commissions-report-on-the-2026-mayoral-and-local-elections-government-response
+versions:
+  - version: 1
+    text: >-
+      We are therefore bringing forward changes to add UK-authorised bank cards to the list of
+      accepted IDs. This will allow a greater proportion of legitimate electors to more easily
+      meet the voter identification requirements.
+    recorded_on: "2026-12-16"
+    source_url: https://www.gov.uk/government/publications/electoral-commissions-report-on-the-2026-mayoral-and-local-elections-government-response/electoral-commissions-report-on-the-2026-mayoral-and-local-elections-government-response
+    quote_checked_on: "2026-12-20"
+    parameters:
+      who:
+        en: "Voters in elections that require photo ID"
+      cost:
+        note:
+          en: "No cost has been published."
+      when:
+        en: "Not stated"
+events:
+  - date: "2026-12-16"
+    type: promised
+    text:
+      en: >-
+        MHCLG says UK bank cards will be added to the accepted forms of voter ID
+replies: []
+reviews:
+  - by: AI Journalist
+    kind: automated
+    "on": "2026-12-20"
+    note:
+      en: >-
+        Quote checked word for word at the source; dates, figures and links checked against the
+        cited sources.
