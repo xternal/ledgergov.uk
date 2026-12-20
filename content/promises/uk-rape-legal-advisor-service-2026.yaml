@@ -1,0 +1,61 @@
+format: openpromises/1
+id: uk-rape-legal-advisor-service-2026
+headline:
+  en: A national legal advice service for rape victims
+actor_id: hm-government
+made_on: "2026-12-01"
+venue: press_release
+venue_label:
+  en: Press release (Ministry of Justice)
+area: public_order
+status: promised
+status_note:
+  en: >-
+    The release, dated 1 December 2026, says a new national independent Legal Advisor Service will
+    be rolled out "in the new year", read here as 2027, to help rape victims understand and uphold
+    their rights; it gives no exact date and no cost, so the card has no deadline. The same sentence
+    says the Prime Minister will bring together a group of experts on rape myths. The card moves
+    when the service opens.
+responsible:
+  actor_id: hm-government
+origin: llm_intake
+sources:
+  - title: >-
+      Ministry of Justice press release, 1 Dec 2026: Rape victims protected from victim blaming in
+      the courtroom
+    url: https://www.gov.uk/government/news/rape-victims-protected-from-victim-blaming-in-the-courtroom
+versions:
+  - version: 1
+    text: >-
+      The Prime Minister has committed to bringing together a group of experts to tackle rape myths
+      across the justice system and, in the new year, the government will also roll out a new
+      national independent Legal Advisor Service to help rape victims understand and uphold their
+      rights.
+    recorded_on: "2026-12-01"
+    source_url: https://www.gov.uk/government/news/rape-victims-protected-from-victim-blaming-in-the-courtroom
+    quote_checked_on: "2026-12-06"
+    parameters:
+      who:
+        en: Rape victims in England and Wales
+      cost:
+        note:
+          en: No cost has been published.
+      when:
+        en: In the new year (2027); no exact date given
+      funded_by: null
+events:
+  - date: "2026-12-01"
+    type: promised
+    text:
+      en: >-
+        The government says it will roll out a new national independent Legal Advisor Service for
+        rape victims in the new year
+replies: []
+reviews:
+  - by: AI Journalist
+    kind: automated
+    "on": "2026-12-06"
+    note:
+      en: >-
+        Quote checked word for word at the source; dates, figures and links checked against the
+        cited sources.

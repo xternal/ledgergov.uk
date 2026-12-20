@@ -1,0 +1,36 @@
+# One weekly editor's desk run over one intake pull request (docs/desk/ROUTINE.md, step 7).
+# Since 19 October 2026 `candidates` counts quotes (each draft's `quote` and each of its `also`) and
+# `drafts` counts draft files; every quote has exactly one outcome, so the outcomes add up to `candidates`.
+intake_date: "2026-12-11"
+triaged_on: "2026-12-13"
+by: Claude as AI Journalist (weekly ledger desk, Pavel's Mac)
+pull_request: 281
+sources_read: 6
+drafts: 8
+candidates: 9
+outcomes:
+  card: 1
+  reworded: 0
+  duplicate: 0
+  existing: 3
+  grant: 0
+  done: 2
+  process: 0
+  broad: 2
+  event: 0
+  cap: 1
+  other: 0
+quotes_exact: 1
+new_actors: []
+cards:
+  - uk-fraud-victims-charter-2027
+reworded: []
+dropped:
+  - { draft: 2026-12-11-govuk-all-aboard-for-the-holidays-extra-buses-to-help-people-get-o-1, quote: "quote", code: existing, note: "the £2 bus fare cap is uk-bus-cap-2-2026 and free bus travel for disabled passengers is uk-disabled-bus-pass-2026" }
+  - { draft: 2026-12-11-govuk-all-aboard-for-the-holidays-extra-buses-to-help-people-get-o-2, quote: "quote", code: existing, note: "the £2 bus fare cap from 1 January 2027 is uk-bus-cap-2-2026; free disabled bus travel from April is uk-disabled-bus-pass-2026" }
+  - { draft: 2026-12-11-govuk-free-training-for-council-staff-to-cut-costs-and-deliver-loc-1, quote: "quote", code: done, note: "training places for council staff are available now" }
+  - { draft: 2026-12-11-govuk-national-rollout-of-youth-hubs-to-help-young-people-into-wor-1, quote: "quote", code: existing, note: "360 Youth Hubs is uk-youth-hub-every-area-2029; 180 now open is progress on that card" }
+  - { draft: 2026-12-11-govuk-paper-joint-statement-14th-india-uk-economic-and-financial-dialogu-1, quote: "quote", code: cap, note: "British International Investment’s ambition to invest £1.7 billion in India in 2026-2031 (14th India-UK Economic and Financial Dialogue joint statement)" }
+  - { draft: 2026-12-11-govuk-platform-for-change-great-western-railway-moves-into-public--1, quote: "quote", code: done, note: "Welsh-language announcements start at three stations this weekend" }
+  - { draft: 2026-12-11-govuk-platform-for-change-great-western-railway-moves-into-public--1, quote: "also[0]", code: broad, note: "41,500 improved seats and refreshed interiors, no date" }
+  - { draft: 2026-12-11-govuk-platform-for-change-great-western-railway-moves-into-public--2, quote: "quote", code: broad, note: "22,000 extra seats a week, no date" }

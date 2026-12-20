@@ -1,0 +1,65 @@
+format: openpromises/1
+id: uk-defence-youth-opportunities-2030
+headline:
+  en: 40,000 defence opportunities a year for young people
+actor_id: hm-government
+made_on: "2026-12-08"
+venue: press_release
+venue_label:
+  en: Press release (Ministry of Defence)
+area: defence
+status: promised
+status_note:
+  en: >-
+    The Defence Jobs Plan counts apprenticeships, work experience and placements, jobs and graduate
+    and undergraduate routes. The Business Secretary's written statement of 7 December gave the same
+    figure for the end of 2030. The 14,000 defence apprenticeships by 2035 in the same plan are a
+    separate card. The card moves when the government reports how many opportunities defence offered
+    young people in a year.
+responsible:
+  actor_id: hm-government
+origin: llm_intake
+sources:
+  - title: >-
+      Ministry of Defence press release, 8 Dec 2026: Defence Jobs Plan to tackle youth unemployment
+    url: https://www.gov.uk/government/news/defence-jobs-plan-to-tackle-youth-unemployment
+  - title: "Written ministerial statement HCWS540, 7 Dec 2026: Reindustrialisation Delivery"
+    url: https://questions-statements.parliament.uk/written-statements/detail/2026-12-07/HCWS540
+versions:
+  - version: 1
+    text: >-
+      The three-year plan, agreed jointly between government and industry, sets out to deliver
+      40,000 opportunities a year for young people by 2030, rising to 50,000 a year by 2035.
+    recorded_on: "2026-12-08"
+    source_url: https://www.gov.uk/government/news/defence-jobs-plan-to-tackle-youth-unemployment
+    quote_checked_on: "2026-12-13"
+    parameters:
+      who:
+        en: Young people seeking apprenticeships, placements and jobs in defence
+      cost:
+        note:
+          en: No cost has been published.
+      when:
+        en: 40,000 a year by 2030, rising to 50,000 a year by 2035
+      deadline: "2030-12-31"
+      funded_by: null
+events:
+  - date: "2026-12-08"
+    type: promised
+    text:
+      en: >-
+        The Defence Jobs Plan sets out to deliver 40,000 opportunities a year for young people by
+        2030, rising to 50,000 a year by 2035
+  - date: "2030-12-31"
+    type: deadline
+    text:
+      en: 40,000 defence opportunities a year for young people due by 2030
+replies: []
+reviews:
+  - by: AI Journalist
+    kind: automated
+    "on": "2026-12-13"
+    note:
+      en: >-
+        Quote checked word for word at the source; dates, figures and links checked against the
+        cited sources.

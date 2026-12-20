@@ -18,10 +18,12 @@
  *
  *   pnpm harvest -- stale [--today YYYY-MM-DD] [--days 7]
  *       Name every intake branch (origin/intake/<date>, from the last
- *       `git fetch`) more than seven days old that still holds drafts while
- *       origin/main has no desk run file for its day, so the weekly desk
- *       decides them (docs/desk/ROUTINE.md, step 1). Only prints; in GitHub
- *       Actions each line is a warning on the run.
+ *       `git fetch`) more than seven days old whose day has no desk run file
+ *       on origin/main: "not triaged" while it still holds drafts (the weekly
+ *       desk decides them, docs/desk/ROUTINE.md, step 1), "waiting for
+ *       approval" once its own run file is on the branch but it is not merged
+ *       into origin/main (an editor approves its pull request). Only prints;
+ *       in GitHub Actions each line is a warning on the run.
  *
  *   --dry-run writes nothing and prints the report.
  *
@@ -50,6 +52,7 @@ import {
   writeDrafts,
   type ExtractClient,
   type HarvestReport,
+  type IntakeBranch,
   type SourceDoc,
 } from "../packages/server/src/harvest/index";
 
@@ -120,8 +123,17 @@ function actors(): ActorFile[] {
 
 const plural = (n: number, one: string, many = `${one}s`) => `${n} ${n === 1 ? one : many}`;
 
+/** One GitHub warning per source that failed, so a green run still shows it (12 Nov 2026: GOV.UK answered 503 and nobody saw). */
+function warnSourceErrors(date: string, errors: HarvestReport["errors"]): void {
+  if (process.env.GITHUB_ACTIONS !== "true") return;
+  // Workflow commands end at a newline; % starts an escape.
+  const esc = (s: string) => s.replace(/%/g, "%25").replace(/\r/g, "%0D").replace(/\n/g, "%0A");
+  for (const e of errors) console.log(`::warning title=Intake source failed::${esc(`${e.sourceId} on ${date}: ${e.message}. Read it again for this day (docs/OPERATIONS.md §10, "Source errors").`)}`);
+}
+
 async function run(date: string, fetched: { docs: SourceDoc[]; errors: HarvestReport["errors"] }): Promise<void> {
   const { docs } = fetched;
+  warnSourceErrors(date, fetched.errors);
   const client = claudeClient();
   if (!client) {
     for (const e of fetched.errors) console.error(`error  ${e.sourceId}: ${e.message}`);
@@ -171,16 +183,21 @@ function failIfNothingWorked(docs: SourceDoc[], report: HarvestReport): void {
   }
 }
 
-/** Intake branches from the last fetch (origin/intake/*): how many drafts each still holds, and whether main has the day's desk run file. */
-function intakeBranches(): { name: string; drafts: number; logged: boolean }[] {
+/**
+ * Intake branches from the last fetch (origin/intake/*): how many drafts each still holds, whether main has the
+ * day's desk run file, whether the branch has its own run file (triaged), and whether it is merged into main.
+ */
+function intakeBranches(): IntakeBranch[] {
   const git = (...a: string[]) => execFileSync("git", a, { cwd: root, encoding: "utf8" });
   const refs = git("for-each-ref", "--format=%(refname:short)", "refs/remotes/origin/intake/").split("\n").filter(Boolean);
+  const merged = new Set(git("for-each-ref", "--merged=origin/main", "--format=%(refname:short)", "refs/remotes/origin/intake/").split("\n").filter(Boolean));
   const runs = new Set(git("ls-tree", "--name-only", "origin/main", "docs/desk/runs/").split("\n").map((f) => f.split("/").pop()));
   return refs.flatMap((ref) => {
     const date = intakeDate(ref);
     if (!date) return [];
     const files = git("ls-tree", "--name-only", ref, `${DRAFTS_DIR}/${date}/`).split("\n");
-    return [{ name: ref, drafts: files.filter((f) => f.endsWith(".yaml")).length, logged: runs.has(`${date}.yaml`) }];
+    const triaged = git("ls-tree", "--name-only", ref, `docs/desk/runs/${date}.yaml`).trim() !== "";
+    return [{ name: ref, drafts: files.filter((f) => f.endsWith(".yaml")).length, logged: runs.has(`${date}.yaml`), triaged, merged: merged.has(ref) }];
   });
 }
 
@@ -191,13 +208,14 @@ function stale(): void {
   if (!Number.isInteger(days) || days < 0) usage("--days must be a whole number of days");
   const old = staleIntakeBranches(intakeBranches(), today, days);
   if (!old.length) {
-    console.log(`No open intake branch is more than ${plural(days, "day")} old.`);
+    console.log(`No intake branch more than ${plural(days, "day")} old is waiting: none untriaged, none waiting for approval.`);
     return;
   }
   for (const s of old) {
     const line = staleLine(s);
     // In GitHub Actions, a warning on the workflow run, so it shows without opening the log. Never fails the run.
-    console.log(process.env.GITHUB_ACTIONS === "true" ? `::warning title=Old intake branch::${line}` : line);
+    const title = s.state === "waiting for approval" ? "Intake branch waiting for approval" : "Old intake branch not triaged";
+    console.log(process.env.GITHUB_ACTIONS === "true" ? `::warning title=${title}::${line}` : line);
   }
 }
 

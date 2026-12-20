@@ -1,0 +1,66 @@
+format: openpromises/1
+id: uk-no-new-ccs-cluster-funding-2027
+headline:
+  en: "No new funding for more carbon capture clusters"
+actor_id: hm-government
+made_on: "2026-12-17"
+venue: parliament
+venue_label:
+  en: >-
+    Command Paper presented to Parliament by the Prime Minister: Hope for Britain (CP 1734)
+area: housing_env
+status: in_plan
+status_note:
+  en: >-
+    CCS is carbon capture and storage. The plan says existing contracts will be honoured and the
+    expansion of Track 1 will go on, subject to approvals. It is a promise not to spend; the card
+    shows Not met if new capital funding or a government guarantee goes to a further cluster.
+responsible:
+  actor_id: hm-government
+origin: llm_intake
+sources:
+  - title: >-
+      Cabinet Office, 17 Dec 2026: Hope for Britain: A ten year plan to take back control (CP 1734), page 192
+    url: https://assets.publishing.service.gov.uk/media/6b23ea91151adcdc01d0ca17/Hope_for_Britain.pdf#page=194
+versions:
+  - version: 1
+    text: >-
+      But given the current fiscal, readiness, and delivery environment, we will not provide new
+      capital funding or use the government’s balance sheet for further CCS clusters.
+    recorded_on: "2026-12-17"
+    source_url: https://assets.publishing.service.gov.uk/media/6b23ea91151adcdc01d0ca17/Hope_for_Britain.pdf#page=194
+    quote_checked_on: "2026-12-20"
+    parameters:
+      who:
+        en: >-
+          Carbon capture and storage projects beyond Track 1, such as Viking and Acorn
+      cost:
+        note:
+          en: >-
+            No cost has been published.
+      when:
+        en: >-
+          Ahead of the 2027 Spending Review
+      funded_by: null
+events:
+  - date: "2026-12-17"
+    type: promised
+    text:
+      en: >-
+        The government sets this out in Hope for Britain, its ten-year plan presented to Parliament
+        by the Prime Minister (page 192)
+  - date: "2026-12-17"
+    type: in_plan
+    text:
+      en: >-
+        Named in an official plan: Hope for Britain, Command Paper CP 1734
+    evidence_url: https://assets.publishing.service.gov.uk/media/6b23ea91151adcdc01d0ca17/Hope_for_Britain.pdf#page=194
+replies: []
+reviews:
+  - by: AI Journalist
+    kind: automated
+    "on": "2026-12-20"
+    note:
+      en: >-
+        Quote checked word for word at the source; dates, figures and links checked against the
+        cited sources.

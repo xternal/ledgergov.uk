@@ -157,3 +157,7 @@ Pavel's reply ("Ruminator as recommended") to a recommendation on where his othe
 - No line above the header.
 - No placement or variation on any page about Russia, defence or NATO, or on any particular promise, party or person: the card is never chosen per page. One standard for everyone (invariant 6).
 - No Ruminator figures, no images or logos, and no query strings or campaign tags in the links. Links carry `rel="noopener noreferrer"` (and `target="_blank"`, as the site's other outside links do). Nothing is counted or tracked (invariant 7).
+
+## Pages for government plans (20 Dec 2026)
+
+Pavel asked for a page for Hope for Britain (CP 1734), the government's ten-year plan of 17 December 2026. It lives at `/promises/plan/hope-for-britain` and gathers every card that quotes the plan (its current version's source is the PDF) or cites it as evidence on its timeline, with nothing added to the cards themselves. The list of plans is `apps/web/lib/plans.ts`; another plan is one more entry there. Site-only for now, like the Budget pages, because it groups by a UK document and needs no change to the card format; it moves to OpenPromises if a second site wants pages by source document.

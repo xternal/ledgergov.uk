@@ -1,0 +1,72 @@
+format: openpromises/1
+id: uk-heat-pump-cost-20pc-2028
+headline:
+  en: "Cut heat pump upfront cost by 20%"
+actor_id: hm-government
+made_on: "2026-12-17"
+venue: parliament
+venue_label:
+  en: >-
+    Command Paper presented to Parliament by the Prime Minister: Hope for Britain (CP 1734)
+area: housing_env
+status: in_plan
+status_note:
+  en: >-
+    “Within 18 months” is counted from the plan's publication on 17 December 2026. The plan does not
+    say what the 20% is measured against.
+responsible:
+  actor_id: hm-government
+origin: llm_intake
+sources:
+  - title: >-
+      Cabinet Office, 17 Dec 2026: Hope for Britain: A ten year plan to take back control (CP 1734), page 85
+    url: https://assets.publishing.service.gov.uk/media/6b23ea91151adcdc01d0ca17/Hope_for_Britain.pdf#page=87
+versions:
+  - version: 1
+    text: >-
+      We are driving down the cost of clean technology for households, legalising plug-in solar
+      panels and working with industry to slash the upfront cost of a heat pump by 20% within 18
+      months.
+    recorded_on: "2026-12-17"
+    source_url: https://assets.publishing.service.gov.uk/media/6b23ea91151adcdc01d0ca17/Hope_for_Britain.pdf#page=87
+    quote_checked_on: "2026-12-20"
+    parameters:
+      who:
+        en: >-
+          Households installing a heat pump
+      cost:
+        note:
+          en: >-
+            No cost has been published.
+      when:
+        en: >-
+          Within 18 months, read as by June 2028
+      deadline: "2028-06-30"
+      funded_by: null
+events:
+  - date: "2026-12-17"
+    type: promised
+    text:
+      en: >-
+        The government sets this out in Hope for Britain, its ten-year plan presented to Parliament
+        by the Prime Minister (page 85)
+  - date: "2026-12-17"
+    type: in_plan
+    text:
+      en: >-
+        Named in an official plan: Hope for Britain, Command Paper CP 1734
+    evidence_url: https://assets.publishing.service.gov.uk/media/6b23ea91151adcdc01d0ca17/Hope_for_Britain.pdf#page=87
+  - date: "2028-06-30"
+    type: deadline
+    text:
+      en: >-
+        Upfront cost of a heat pump due to be 20% lower
+replies: []
+reviews:
+  - by: AI Journalist
+    kind: automated
+    "on": "2026-12-20"
+    note:
+      en: >-
+        Quote checked word for word at the source; dates, figures and links checked against the
+        cited sources.
