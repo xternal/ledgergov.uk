@@ -1,0 +1,58 @@
+format: openpromises/1
+id: uk-oil-gas-revenue-levy-2026
+headline:
+  en: Permanent Oil and Gas Revenue Levy
+actor_id: hm-government
+made_on: "2026-12-17"
+venue: press_release
+venue_label:
+  en: Policy paper (Department for Energy Security and Net Zero)
+area: taxes
+status: promised
+status_note:
+  en: >-
+    From the gas policy paper published with Hope for Britain on 17 December 2026. It says the
+    new levy will replace the Energy Profits Levy, stay as a permanent part of the tax system
+    and apply only when prices are unusually high. It gives no start date, rate or price
+    threshold. The card moves when legislation for the levy is published.
+responsible:
+  actor_id: hm-government
+origin: llm_intake
+sources:
+  - title: >-
+      Policy paper (Department for Energy Security and Net Zero), 17 Dec 2026: Policy paper on
+      gas: future market arrangements for supply and power generation
+    url: https://www.gov.uk/government/publications/future-market-arrangements-for-gas-supply-and-power-generation/policy-paper-on-gas-future-market-arrangements-for-supply-and-power-generation
+versions:
+  - version: 1
+    text: >-
+      The Oil and Gas Revenue Levy will replace the Energy Profits Levy and will become a
+      permanent feature of the tax regime, applying when prices are unusually high.
+    recorded_on: "2026-12-17"
+    source_url: https://www.gov.uk/government/publications/future-market-arrangements-for-gas-supply-and-power-generation/policy-paper-on-gas-future-market-arrangements-for-supply-and-power-generation
+    quote_checked_on: "2026-12-20"
+    parameters:
+      who:
+        en: Oil and gas producers in the UK
+      cost:
+        note:
+          en: >-
+            No cost or revenue figure has been published.
+      when:
+        en: Not stated
+events:
+  - date: "2026-12-17"
+    type: promised
+    text:
+      en: >-
+        The government says an Oil and Gas Revenue Levy will replace the Energy Profits Levy
+        and become permanent
+replies: []
+reviews:
+  - by: AI Journalist
+    kind: automated
+    "on": "2026-12-20"
+    note:
+      en: >-
+        Quote checked word for word at the source; dates, figures and links checked against the
+        cited sources.

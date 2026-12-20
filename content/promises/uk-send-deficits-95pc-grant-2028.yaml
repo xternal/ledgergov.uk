@@ -1,0 +1,84 @@
+format: openpromises/1
+id: uk-send-deficits-95pc-grant-2028
+headline:
+  en: "Cover 95% of councils' SEND deficits"
+actor_id: hm-government
+made_on: "2026-12-17"
+venue: press_release
+venue_label:
+  en: Press release (Ministry of Housing, Communities and Local Government)
+area: education
+status: promised
+status_note:
+  en: >-
+    Announced with the provisional local government finance settlement on 17 December 2026. The
+    minister, Jim McMahon, told the Commons and confirmed in a written statement that every
+    council with a SEND deficit can get a further high-needs stability grant in 2027-28, worth
+    more than £4 billion and covering 95% of 2026-27 deficits. Details come at the final
+    settlement. The card moves when the final settlement sets out the grant, and again when it
+    is paid.
+responsible:
+  actor_id: hm-government
+origin: llm_intake
+sources:
+  - title: >-
+      Press release (Ministry of Housing, Communities and Local Government), 17 Dec 2026: Over
+      £80 billion for councils to deliver vital services
+    url: https://www.gov.uk/government/news/over-80-billion-for-councils-to-deliver-vital-services
+  - title: >-
+      Commons statement, 17 Dec 2026: Provisional Local Government Finance Settlement
+    url: https://hansard.parliament.uk/Commons/2026-12-17/debates/FC3FADAA-18DB-4515-B121-880CA891F63E/ProvisionalLocalGovernmentFinanceSettlement
+  - title: >-
+      Written ministerial statement, 17 Dec 2026: Provisional Local Government Finance
+      Settlement 2027-28
+    url: https://questions-statements.parliament.uk/written-statements/detail/2026-12-17/HCWS618
+versions:
+  - version: 1
+    text: >-
+      The government will cover 95% of SEND deficits this year (2026-27) – support worth more
+      than £4 billion. More details about this grant payment, which will be paid in 2027-28,
+      will be set out at the upcoming final Settlement.
+    recorded_on: "2026-12-17"
+    source_url: https://www.gov.uk/government/news/over-80-billion-for-councils-to-deliver-vital-services
+    quote_checked_on: "2026-12-20"
+    parameters:
+      who:
+        en: Councils in England with deficits on special educational needs and disabilities (SEND) budgets
+      cost:
+        range: [3.6, 4.0, 4.4]
+        quality: sourced
+        by:
+          kind: official
+          name: Ministry of Housing, Communities and Local Government
+        note:
+          en: >-
+            The government's own figure: more than £4bn, paid in 2027-28. Low–high is an
+            editorial ±10% because the source gives a central figure only.
+        sources:
+          - title: >-
+              Press release (Ministry of Housing, Communities and Local Government),
+              17 Dec 2026: Over £80 billion for councils to deliver vital services
+            url: https://www.gov.uk/government/news/over-80-billion-for-councils-to-deliver-vital-services
+      when:
+        en: Paid in 2027-28, for 2026-27 deficits
+      deadline: "2028-03-31"
+events:
+  - date: "2026-12-17"
+    type: promised
+    text:
+      en: >-
+        The government says it will cover 95% of councils' 2026-27 SEND deficits with a
+        grant of more than £4bn paid in 2027-28
+  - date: "2028-03-31"
+    type: deadline
+    text:
+      en: Grant covering 95% of 2026-27 SEND deficits due to be paid in 2027-28
+replies: []
+reviews:
+  - by: AI Journalist
+    kind: automated
+    "on": "2026-12-20"
+    note:
+      en: >-
+        Quote checked word for word at the source; dates, figures and links checked against the
+        cited sources.

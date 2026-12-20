@@ -209,6 +209,12 @@
     "checked_on": "2026-11-29",
     "sha256": "fb16b2a575a34388d60c90b707ef468389388806176d9c1c2d71aee2c13383a5"
   },
+  "195c504a36ec4b476e27c9c6401e7d587d039396c9543d7279012b399b6df679|https://www.gov.uk/government/publications/10-year-plan-for-britain-water-background-technical-note/10-year-plan-for-britain-water-background-technical-note": {
+    "match": "exact",
+    "url": "https://www.gov.uk/government/publications/10-year-plan-for-britain-water-background-technical-note/10-year-plan-for-britain-water-background-technical-note",
+    "checked_on": "2026-12-20",
+    "sha256": "0fcce1628a4be4b928800e71eb1fe060101e5ab506c99261e0a8a7a66204c951"
+  },
   "1a4a4a6ad97601a3ecd53a903b5c33f0048ea646ef5e2cc8b752269425bbc5d9|https://questions-statements.parliament.uk/written-statements/detail/2026-10-21/HCWS397": {
     "match": "exact",
     "url": "https://questions-statements.parliament.uk/written-statements/detail/2026-10-21/HCWS397",
@@ -592,6 +598,12 @@
     "url": "https://hansard.parliament.uk/Commons/2026-12-02/debates/C49E4388-F994-4420-AD5D-1E55E0D3EBFE/Engagements",
     "checked_on": "2026-12-06",
     "sha256": "afd87fa272367e25cbf4b2d1faef88d7d0893ac3e6af52d6e97476c82186e47a"
+  },
+  "416b2e2ea99dc2dc6b1ee6838992c31781c5c725127fcf3c73953004c9c01120|https://www.gov.uk/government/publications/future-market-arrangements-for-gas-supply-and-power-generation/policy-paper-on-gas-future-market-arrangements-for-supply-and-power-generation": {
+    "match": "exact",
+    "url": "https://www.gov.uk/government/publications/future-market-arrangements-for-gas-supply-and-power-generation/policy-paper-on-gas-future-market-arrangements-for-supply-and-power-generation",
+    "checked_on": "2026-12-20",
+    "sha256": "7546050a66b3e6eb1c03f8fca6ca0922a049c0579c8c94d275137693714b02f6"
   },
   "419297ce4dbcf57e9212297e283ab9ce4e10f91cb603d877bea5270ed608606d|https://www.gov.uk/government/news/major-milestone-reached-in-ending-building-safety-crisis": {
     "match": "exact",
@@ -995,6 +1007,12 @@
     "checked_on": "2026-12-20",
     "sha256": "e828b057ffa13b0c540d0a60298b7f01c2e7c4407edb5bf1e36a4598fc240c0e"
   },
+  "657ad7af547a32789663422cc252cd529ec9c5fbe9a40b68d499bfa4f5675e88|https://questions-statements.parliament.uk/written-statements/detail/2026-12-17/HCWS618": {
+    "match": "exact",
+    "url": "https://questions-statements.parliament.uk/written-statements/detail/2026-12-17/HCWS618",
+    "checked_on": "2026-12-20",
+    "sha256": "3eff71d7bed111fb593157b9ee7480c220b4f7f225a5f8108d61e7c62be03bd6"
+  },
   "665729e922da169c951d6259cf8232586550fa2162f0d1e5a560af96d7b795b2|https://www.gov.uk/government/news/90000-young-people-furthest-from-work-to-be-given-guaranteed-job-no-matter-where-they-live": {
     "match": "exact",
     "url": "https://www.gov.uk/government/news/90000-young-people-furthest-from-work-to-be-given-guaranteed-job-no-matter-where-they-live",
@@ -1324,6 +1342,12 @@
     "url": "https://hansard.parliament.uk/Commons/2026-10-28/debates/39FAECD6-52B2-4A7F-A437-E0CA9E98C973/Engagements",
     "checked_on": "2026-11-01",
     "sha256": "d5f6f2ee483433c7c4cba760185b495d44af2eb179f0bfcec3071f15ebaf652d"
+  },
+  "8c298b9a15ad4e94963506b6690e800abd9d4fcca3f0277e384351018d93d866|https://www.gov.uk/government/news/over-80-billion-for-councils-to-deliver-vital-services": {
+    "match": "exact",
+    "url": "https://www.gov.uk/government/news/over-80-billion-for-councils-to-deliver-vital-services",
+    "checked_on": "2026-12-20",
+    "sha256": "f7cdca9b22435f81bac4727c9e4929698f8827926c5da161f280593e734aee09"
   },
   "8cf70b862d2ec0e743044eba1d823255d8d62a71b2ac5b5273f9f7bbaaed00a6|https://www.gov.uk/government/news/prime-minister-to-create-smokefree-generation-by-ending-cigarette-sales-to-those-born-on-or-after-1-january-2009": {
     "match": "exact",
@@ -2260,6 +2284,12 @@
     "url": "https://assets.publishing.service.gov.uk/media/6b23ea91151adcdc01d0ca17/Hope_for_Britain.pdf#page=84",
     "checked_on": "2026-12-20",
     "sha256": "e828b057ffa13b0c540d0a60298b7f01c2e7c4407edb5bf1e36a4598fc240c0e"
+  },
+  "f146db629b786431f1c20381883abb49a72e36a53e4b5f31531091c9409952cd|https://www.gov.uk/government/news/failing-water-companies-to-be-brought-into-public-or-not-for-profit-ownership-under-pms-water-overhaul-in-his-10-year-plan-for-britain-17-december-202": {
+    "match": "exact",
+    "url": "https://www.gov.uk/government/news/failing-water-companies-to-be-brought-into-public-or-not-for-profit-ownership-under-pms-water-overhaul-in-his-10-year-plan-for-britain-17-december-202",
+    "checked_on": "2026-12-20",
+    "sha256": "5c4309c200871b430e140901ef7f2a7829a9bde42f9b8be66387c8eb84594f93"
   },
   "f24b077bd4abe2897bf9cb8dc536e756798117a7ae620bbeb72e809d58e067a4|https://assets.publishing.service.gov.uk/media/6b23ea91151adcdc01d0ca17/Hope_for_Britain.pdf#page=35": {
     "match": "exact",
