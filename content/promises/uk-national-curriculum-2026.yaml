@@ -12,11 +12,12 @@ area: education
 status: promised
 status_note:
   en: >-
-    The Department for Education says the new National Curriculum, developed by subject experts, is
-    due to be published in full later this year, read as by 31 December 2026. It will slim down
-    content, restore Key Stage 3 as a distinct three-year phase, and say that schools should not
-    start GCSE courses early for large groups of pupils. The release gives no cost and does not say
-    when schools start teaching it. The card moves when the curriculum is published.
+    The Department for Education first said the new National Curriculum was due to be published in
+    full later this year (2026). On 30 November 2026 it opened a consultation on the proposed
+    curriculum, with programmes of study for all subjects, closing on 7 February 2027, and said it
+    intends to publish the new curriculum in summer 2027, read as by 31 August 2027, with first
+    teaching in schools in England from September 2028. The card moves when the final curriculum is
+    published.
 responsible:
   actor_id: hm-government
 origin: llm_intake
@@ -25,6 +26,10 @@ sources:
       Department for Education press release, 8 Nov 2026: Curriculum overhaul to re-engage pupils in
       vital early secondary years
     url: https://www.gov.uk/government/news/curriculum-overhaul-to-re-engage-pupils-in-vital-early-secondary-years
+  - title: >-
+      Department for Education consultation, 30 Nov 2026: Education for all: a national curriculum
+      with ambition for every child
+    url: https://www.gov.uk/government/consultations/education-for-all-a-national-curriculum-with-ambition-for-every-child
 versions:
   - version: 1
     text: >-
@@ -48,6 +53,26 @@ versions:
           Later this year (2026)
       deadline: "2026-12-31"
       funded_by: null
+  - version: 2
+    text: >-
+      The government intends to publish the new national curriculum in summer 2027, with first
+      teaching in schools in England from September 2028.
+    recorded_on: "2026-11-30"
+    source_url: https://www.gov.uk/government/consultations/education-for-all-a-national-curriculum-with-ambition-for-every-child
+    quote_checked_on: "2026-12-20"
+    parameters:
+      who:
+        en: >-
+          Pupils at every school stage
+      cost:
+        note:
+          en: >-
+            No cost is given in the source.
+      when:
+        en: >-
+          Summer 2027, with first teaching from September 2028
+      deadline: "2027-08-31"
+      funded_by: null
 events:
   - date: "2026-11-08"
     type: promised
@@ -60,6 +85,19 @@ events:
     text:
       en: >-
         New National Curriculum due to be published in full
+  - date: "2026-11-30"
+    type: reworded
+    text:
+      en: >-
+        The Department for Education opens a consultation on the proposed new National Curriculum
+        and says it intends to publish the new curriculum in summer 2027, with first teaching from
+        September 2028
+    evidence_url: https://www.gov.uk/government/consultations/education-for-all-a-national-curriculum-with-ambition-for-every-child
+  - date: "2027-08-31"
+    type: deadline
+    text:
+      en: >-
+        New National Curriculum due to be published (summer 2027, editorial date)
 replies: []
 reviews:
   - by: AI Journalist

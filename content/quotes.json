@@ -539,6 +539,12 @@
     "checked_on": "2026-11-29",
     "sha256": "d57e6383b1376219cfe6864927894856890def36e53aa5a6a20961bda60be3b2"
   },
+  "3137aeb71c2eb633ec5821b23bafb4e4bab2714ac900ea15c76cb7ec58489a8e|https://www.gov.uk/government/consultations/education-for-all-a-national-curriculum-with-ambition-for-every-child": {
+    "match": "exact",
+    "url": "https://www.gov.uk/government/consultations/education-for-all-a-national-curriculum-with-ambition-for-every-child",
+    "checked_on": "2026-12-20",
+    "sha256": "34a6203f841bbe331c25865c3848b0b57a484d8da26558c7be5363e0e7f65f3e"
+  },
   "314a4dd23b6a72bcfd599a5847fb2413f66d42a5a48749845b47f8e5065ddb7f|https://www.gov.uk/government/publications/backing-your-business-small-business-plan-one-year-on/backing-your-business-small-business-plan-one-year-on-web-version": {
     "match": "exact",
     "url": "https://www.gov.uk/government/publications/backing-your-business-small-business-plan-one-year-on/backing-your-business-small-business-plan-one-year-on-web-version",
