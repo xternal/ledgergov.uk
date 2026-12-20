@@ -1,0 +1,69 @@
+format: openpromises/1
+id: uk-integrity-data-monthly-2026
+headline:
+  en: "Publish ministers' gifts and meetings monthly"
+actor_id: hm-government
+made_on: "2026-12-16"
+venue: parliament
+venue_label:
+  en: >-
+    Written ministerial statement
+area: general_services
+status: promised
+status_note:
+  en: >-
+    Part of the government's response to the Ethics and Integrity Commission's report on
+    lobbying, business appointments and financial disclosure. The statement was made by Baroness
+    Twycross, Parliamentary Secretary in the Cabinet Office, and repeated in the Commons by Mark
+    Ferguson. It says the scheme takes effect once new guidance is published on GOV.UK, with no
+    date. The card moves when the guidance is published and the first monthly data appears.
+responsible:
+  actor_id: hm-government
+origin: llm_intake
+sources:
+  - title: >-
+      Written ministerial statement HCWS601, 16 Dec 2026: Government Response to the Report on
+      Lobbying, the Business Appointment Rules and Financial Disclosure, from the Ethics and
+      Integrity Commission
+    url: https://questions-statements.parliament.uk/written-statements/detail/2026-12-16/HCWS601
+versions:
+  - version: 1
+    text: >-
+      The new Integrity Data scheme will require the monthly publication of Ministers', Senior
+      Officials' and Special Advisers' gifts, hospitality, and meetings data, bringing forward
+      multiple existing datasets from their current quarterly schedule. Senior Officials’
+      data, which will now cover all officials at Director level and above, will now also
+      include gifts’ data for the first time.
+    recorded_on: "2026-12-16"
+    source_url: https://questions-statements.parliament.uk/written-statements/detail/2026-12-16/HCWS601
+    quote_checked_on: "2026-12-20"
+    parameters:
+      who:
+        en: >-
+          The public, who can see ministers', senior officials' and special advisers'
+          gifts, hospitality and meetings
+      cost:
+        note:
+          en: >-
+            No cost is given in the statement.
+      when:
+        en: >-
+          When new guidance is published on GOV.UK
+      funded_by: null
+events:
+  - date: "2026-12-16"
+    type: promised
+    text:
+      en: >-
+        In a written statement, the government says ministers', senior officials' and
+        special advisers' gifts, hospitality and meetings will be published every month
+        instead of every quarter
+replies: []
+reviews:
+  - by: AI Journalist
+    kind: automated
+    "on": "2026-12-20"
+    note:
+      en: >-
+        Quote checked word for word at the source; dates, figures and links checked against the
+        cited sources.
