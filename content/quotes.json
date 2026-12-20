@@ -1307,6 +1307,12 @@
     "checked_on": "2026-10-16",
     "sha256": "da1fb234192c32090d4570d357dad6a2d263fe554f196d77f2eaf6e8c5628c00"
   },
+  "810b08bcc3a19c1a94140d126b507b01e5381ea201a7c231c5e02d803a12d96f|https://www.gov.uk/government/news/energy-reforms-to-restore-public-control-to-bring-down-bills": {
+    "match": "exact",
+    "url": "https://www.gov.uk/government/news/energy-reforms-to-restore-public-control-to-bring-down-bills",
+    "checked_on": "2026-12-20",
+    "sha256": "44791dd0d3ed8176f9fe58c793e24547aae8f559043c4e778baaa6b3ca6ce75c"
+  },
   "81a207850939c21bd54bf1e65181b6cc25f378afc26b2532ded449b94eb058ff|https://hansard-api.parliament.uk/debates/debate/3C01A9B5-6F3F-4C82-95F2-21BDCBEBF7AC.json": {
     "match": "exact",
     "url": "https://hansard-api.parliament.uk/debates/debate/3C01A9B5-6F3F-4C82-95F2-21BDCBEBF7AC.json",
