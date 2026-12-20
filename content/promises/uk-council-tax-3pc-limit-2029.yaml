@@ -1,0 +1,68 @@
+format: openpromises/1
+id: uk-council-tax-3pc-limit-2029
+headline:
+  en: Keep the 3% council tax limit to 2029
+actor_id: jim-mcmahon
+made_on: "2026-12-17"
+venue: parliament
+venue_label:
+  en: Written ministerial statement
+area: taxes
+status: promised
+status_note:
+  en: >-
+    From the written statement on the provisional local government finance settlement, 17
+    December 2026, also said in the Commons the same day. Councils in England would need a local
+    referendum to raise core council tax by more than 3% a year, plus 2% for adult social care.
+    The government also proposes a higher limit of 5% plus £150 for a few councils with low
+    council tax; that is not part of this card. The card moves when each year's limits are set
+    in the final settlement and when 2028-29 bills are known.
+responsible:
+  actor_id: hm-government
+origin: llm_intake
+sources:
+  - title: >-
+      Written ministerial statement, 17 Dec 2026: Provisional Local Government Finance
+      Settlement 2027-28
+    url: https://questions-statements.parliament.uk/written-statements/detail/2026-12-17/HCWS618
+  - title: >-
+      Commons statement, 17 Dec 2026: Provisional Local Government Finance Settlement
+    url: https://hansard.parliament.uk/Commons/2026-12-17/debates/FC3FADAA-18DB-4515-B121-880CA891F63E/ProvisionalLocalGovernmentFinanceSettlement
+versions:
+  - version: 1
+    text: >-
+      Over the multi-year Settlement, we intend to maintain a core 3% council tax referendum
+      principle and a 2% adult social care precept.
+    recorded_on: "2026-12-17"
+    source_url: https://questions-statements.parliament.uk/written-statements/detail/2026-12-17/HCWS618
+    quote_checked_on: "2026-12-20"
+    parameters:
+      who:
+        en: Council tax payers in England
+      cost:
+        note:
+          en: >-
+            No cost has been published.
+      when:
+        en: 2027-28 and 2028-29, the years of the multi-year settlement
+      deadline: "2029-03-31"
+events:
+  - date: "2026-12-17"
+    type: promised
+    text:
+      en: >-
+        The minister says the government intends to keep a core 3% council tax referendum
+        limit and a 2% adult social care precept over the multi-year settlement
+  - date: "2029-03-31"
+    type: deadline
+    text:
+      en: 3% core council tax limit to hold through 2028-29
+replies: []
+reviews:
+  - by: AI Journalist
+    kind: automated
+    "on": "2026-12-20"
+    note:
+      en: >-
+        Quote checked word for word at the source; dates, figures and links checked against the
+        cited sources.

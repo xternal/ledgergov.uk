@@ -1,0 +1,62 @@
+format: openpromises/1
+id: uk-national-water-strategy-2027
+headline:
+  en: Publish a National Water Strategy in 2027
+actor_id: hm-government
+made_on: "2026-12-17"
+venue: press_release
+venue_label:
+  en: Policy paper (Department for Environment, Food & Rural Affairs)
+area: housing_env
+status: promised
+status_note:
+  en: >-
+    From the water background note published with Hope for Britain on 17 December 2026. The note
+    says the strategy will guide future investment in line with public priorities; it does not
+    say what the strategy will contain. "In 2027" is read as by 31 December 2027; the card moves
+    when the strategy is published.
+responsible:
+  actor_id: hm-government
+origin: llm_intake
+sources:
+  - title: >-
+      Policy paper (Department for Environment, Food & Rural Affairs), 17 Dec 2026: 10-year
+      Plan for Britain: water background technical note
+    url: https://www.gov.uk/government/publications/10-year-plan-for-britain-water-background-technical-note/10-year-plan-for-britain-water-background-technical-note
+versions:
+  - version: 1
+    text: >-
+      To guide future investment and ensure it aligns with public priorities, we will publish
+      a new National Water Strategy (NWS) in 2027.
+    recorded_on: "2026-12-17"
+    source_url: https://www.gov.uk/government/publications/10-year-plan-for-britain-water-background-technical-note/10-year-plan-for-britain-water-background-technical-note
+    quote_checked_on: "2026-12-20"
+    parameters:
+      who:
+        en: Water customers in England
+      cost:
+        note:
+          en: >-
+            No cost has been published.
+      when:
+        en: "2027"
+      deadline: "2027-12-31"
+events:
+  - date: "2026-12-17"
+    type: promised
+    text:
+      en: >-
+        Defra says it will publish a new National Water Strategy in 2027
+  - date: "2027-12-31"
+    type: deadline
+    text:
+      en: National Water Strategy due in 2027
+replies: []
+reviews:
+  - by: AI Journalist
+    kind: automated
+    "on": "2026-12-20"
+    note:
+      en: >-
+        Quote checked word for word at the source; dates, figures and links checked against the
+        cited sources.
