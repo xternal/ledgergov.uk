@@ -287,6 +287,12 @@
     "checked_on": "2026-11-29",
     "sha256": "e09fa9fd3c97922f1761c677f235c266ce690a07d19aa002ad46a4650b4593f1"
   },
+  "1f618124660ca1c9c5af611a09945a4ed480890a7d6311e27d998dc384ac8c2c|https://www.gov.uk/government/publications/government-response-to-the-2026-fiscal-risks-and-sustainability-report/government-response-to-the-2026-fiscal-risks-and-sustainability-report": {
+    "match": "exact",
+    "url": "https://www.gov.uk/government/publications/government-response-to-the-2026-fiscal-risks-and-sustainability-report/government-response-to-the-2026-fiscal-risks-and-sustainability-report",
+    "checked_on": "2026-12-20",
+    "sha256": "1ddd36cc84d472a0eea74e49d04eefd8db033290e92937a89b8a8c9d9714e3c4"
+  },
   "21f7db236fe1823256803d9d223d3c3f8d164a6c6233444b8d82a23276d1b396|https://hansard.parliament.uk/Commons/2026-11-02/debates/09F388D2-539E-4B0A-ABE2-D3195B14AF0E/ImmigrationEarnedSettlement": {
     "match": "exact",
     "url": "https://hansard.parliament.uk/Commons/2026-11-02/debates/09F388D2-539E-4B0A-ABE2-D3195B14AF0E/ImmigrationEarnedSettlement",
@@ -887,6 +893,12 @@
     "checked_on": "2026-12-20",
     "sha256": "e828b057ffa13b0c540d0a60298b7f01c2e7c4407edb5bf1e36a4598fc240c0e"
   },
+  "58df2660b043efe59ebe802b1dca11e3f45feb0bc2b4b7bee445734cbf823a5b|https://www.gov.uk/government/publications/government-response-to-the-2026-fiscal-risks-and-sustainability-report/government-response-to-the-2026-fiscal-risks-and-sustainability-report": {
+    "match": "exact",
+    "url": "https://www.gov.uk/government/publications/government-response-to-the-2026-fiscal-risks-and-sustainability-report/government-response-to-the-2026-fiscal-risks-and-sustainability-report",
+    "checked_on": "2026-12-20",
+    "sha256": "1ddd36cc84d472a0eea74e49d04eefd8db033290e92937a89b8a8c9d9714e3c4"
+  },
   "59339f033ae72575ab06de0141def7581ec21d0112ef6eea58e954ad1e6c99a2|https://www.gov.uk/government/news/chancellor-ends-decades-long-injustice-for-former-miners-with-12bn-pension-scheme-transfer": {
     "match": "exact",
     "url": "https://www.gov.uk/government/news/chancellor-ends-decades-long-injustice-for-former-miners-with-12bn-pension-scheme-transfer",
@@ -1426,6 +1438,12 @@
     "url": "https://www.gov.uk/government/news/major-drive-to-restore-churches-and-revitalise-heritage-buildings-in-communities-across-england-announced",
     "checked_on": "2026-10-18",
     "sha256": "0031fe57b80f0ce6c64a16342e24d535ed1ff6952e8baf2696c792dd421cb9eb"
+  },
+  "93b9b320e3c701c0fcf72fa5d4293aed56a275cc91e39b6cdcd8fdf341bcfd23|https://www.gov.uk/government/publications/further-information-on-budget-2026-policy-costings/supplementary-note-founders-relief": {
+    "match": "exact",
+    "url": "https://www.gov.uk/government/publications/further-information-on-budget-2026-policy-costings/supplementary-note-founders-relief",
+    "checked_on": "2026-12-20",
+    "sha256": "622eedd1056227347f1f9b33aeb667fdbbee4219997992baa94859363d07b4ab"
   },
   "95bea5747bb6f021c6691f1f1ae7b0a9911585d53a7a54a68fdf704162c73c97|https://www.kemibadenoch.org.uk/news/kemi-sets-out-major-plan-defend-our-country": {
     "match": "exact",
