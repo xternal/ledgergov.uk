@@ -1,0 +1,61 @@
+format: openpromises/1
+id: uk-first-submarine-steel-cut-2027
+headline:
+  en: "Cut steel on first new submarine in 2027"
+actor_id: hm-government
+made_on: "2026-12-14"
+venue: press_release
+venue_label:
+  en: "Press release (Ministry of Defence)"
+area: defence
+status: promised
+status_note:
+  en: >-
+    From a Ministry of Defence release of 14 December 2026 on £600 million for the Derby reactor
+    works. It says steel is planned to be cut on the first UK submarine of the new class in
+    2027, entering Royal Navy service in the late 2030s. "Planned" is softer than a promise. The
+    card moves when the MoD reports the first steel cut.
+responsible:
+  actor_id: hm-government
+origin: llm_intake
+sources:
+  - title: >-
+      Press release (Ministry of Defence), 14 Dec 2026: ‘Made in Derby’ nuclear reactors get
+      £600 million boost
+    url: https://www.gov.uk/government/news/made-in-derby-nuclear-reactors-get-600-million-boost--2
+versions:
+  - version: 1
+    text: >-
+      Steel is planned to be cut on the first UK submarine in 2027, with entry into Royal Navy
+      service in the late 2030s.
+    recorded_on: "2026-12-14"
+    source_url: https://www.gov.uk/government/news/made-in-derby-nuclear-reactors-get-600-million-boost--2
+    quote_checked_on: "2026-12-20"
+    parameters:
+      who:
+        en: "The Royal Navy and the submarine supply chain, including Rolls-Royce in Derby"
+      cost:
+        note:
+          en: "No cost has been published."
+      when:
+        en: "Steel cut in 2027; in service in the late 2030s"
+      deadline: "2027-12-31"
+events:
+  - date: "2026-12-14"
+    type: promised
+    text:
+      en: >-
+        The MoD says steel is planned to be cut on the first new UK submarine in 2027
+  - date: "2027-12-31"
+    type: deadline
+    text:
+      en: "Steel cut on the first new submarine due in 2027"
+replies: []
+reviews:
+  - by: AI Journalist
+    kind: automated
+    "on": "2026-12-20"
+    note:
+      en: >-
+        Quote checked word for word at the source; dates, figures and links checked against the
+        cited sources.

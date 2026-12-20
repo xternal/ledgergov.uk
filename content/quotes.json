@@ -455,6 +455,12 @@
     "checked_on": "2026-10-27",
     "sha256": "80d5d6d4ed6c271b1d8ae57b16e18fa255662c1e8fba75da8755311b6f75f91e"
   },
+  "2dede8ad6ff9ef299941d94b04622cf7b388d8aa9970f163d9225a60688685b6|https://www.gov.uk/government/publications/backing-your-business-small-business-plan-one-year-on/backing-your-business-small-business-plan-one-year-on-web-version": {
+    "match": "exact",
+    "url": "https://www.gov.uk/government/publications/backing-your-business-small-business-plan-one-year-on/backing-your-business-small-business-plan-one-year-on-web-version",
+    "checked_on": "2026-12-20",
+    "sha256": "575c8755a79b9a6defdec6d9215c3931325c815ca4d7120c4bf11e6d2645002c"
+  },
   "2e19a0313d9a1ff1a669eb412fb98e5805cd01a446f2fcfc59ecf794efd92a7e|https://questions-statements.parliament.uk/written-statements/detail/2026-10-12/HCWS359": {
     "match": "exact",
     "url": "https://questions-statements.parliament.uk/written-statements/detail/2026-10-12/HCWS359",
@@ -490,6 +496,12 @@
     "url": "https://www.gov.uk/government/publications/government-response-to-the-retirement-and-participation-committees-report/government-response-to-the-retirement-and-participation-committees-report-html",
     "checked_on": "2026-11-29",
     "sha256": "d57e6383b1376219cfe6864927894856890def36e53aa5a6a20961bda60be3b2"
+  },
+  "314a4dd23b6a72bcfd599a5847fb2413f66d42a5a48749845b47f8e5065ddb7f|https://www.gov.uk/government/publications/backing-your-business-small-business-plan-one-year-on/backing-your-business-small-business-plan-one-year-on-web-version": {
+    "match": "exact",
+    "url": "https://www.gov.uk/government/publications/backing-your-business-small-business-plan-one-year-on/backing-your-business-small-business-plan-one-year-on-web-version",
+    "checked_on": "2026-12-20",
+    "sha256": "575c8755a79b9a6defdec6d9215c3931325c815ca4d7120c4bf11e6d2645002c"
   },
   "32348ed9615fbd44c2a778af4ba2a2461e896e66c37546d0eed8ae95f8e2dec0|https://hansard.parliament.uk/Commons/2026-11-10/debates/5AB72929-9239-4CE1-AB33-3AB878B6B36E/MobilePhonesInSchools": {
     "match": "exact",
@@ -748,6 +760,12 @@
     "url": "https://www.gov.uk/government/news/prime-minister-blocks-hundreds-more-criminals-from-sentencing-changes",
     "checked_on": "2026-10-20",
     "sha256": "457492381f7ff3ed6a8ab410000421be41c5b349a249eee58e2ed8c841d9851e"
+  },
+  "4c2bc6cbc7c0ebd209e47b186be738812920411fe0a82c95fa8a2e0804d6c996|https://www.gov.uk/government/news/new-powers-to-detect-deter-and-defeat-hostile-drones": {
+    "match": "exact",
+    "url": "https://www.gov.uk/government/news/new-powers-to-detect-deter-and-defeat-hostile-drones",
+    "checked_on": "2026-12-20",
+    "sha256": "deb796d91de0d20cd95eaf8ca461bf48b43aa2e75af5c058485b07132397334f"
   },
   "4e0e060751ae15797ecce89f76aff3e3891bbaceb1843d9ff9ac2061d6426252|https://www.gov.uk/government/news/uk-cracks-down-on-online-abuse-ahead-of-international-summitseeking-to-end-violence-against-women-and-girls": {
     "match": "exact",
@@ -1607,6 +1625,12 @@
     "checked_on": "2026-10-27",
     "sha256": "80d5d6d4ed6c271b1d8ae57b16e18fa255662c1e8fba75da8755311b6f75f91e"
   },
+  "abdc927747f6f97d4a5cd167c5cf46b5c19f71095ccaee113fd7735aa08dfb8b|https://www.gov.uk/government/news/made-in-derby-nuclear-reactors-get-600-million-boost--2": {
+    "match": "exact",
+    "url": "https://www.gov.uk/government/news/made-in-derby-nuclear-reactors-get-600-million-boost--2",
+    "checked_on": "2026-12-20",
+    "sha256": "72dab95f551ff903194ec234285ea5c7d7e056a1f803a1a1ba6fd13b38d9fbf3"
+  },
   "abe133042fcc8a07cd54b80904171a5a5a04777902c8bef2ba82b741205bdbe4|https://www.gov.uk/government/news/pm-sets-out-blueprint-for-decade-of-national-renewal": {
     "match": "exact",
     "url": "https://www.gov.uk/government/news/pm-sets-out-blueprint-for-decade-of-national-renewal",
@@ -1828,6 +1852,12 @@
     "url": "https://www.gov.uk/government/news/cowardly-killers-who-dodge-sentencing-face-tough-new-prison-punishments",
     "checked_on": "2026-10-25",
     "sha256": "d49d9982f92e6b798ee16ef9e6057e8bf8bdfa101d92f48a5f7fb2fd12033da1"
+  },
+  "c0e6decc24581889c231e367ca48ff464702b9ad0a4d98980ce849e83768d204|https://www.gov.uk/government/news/new-measures-will-help-stop-vulnerable-children-being-drawn-into-crime": {
+    "match": "exact",
+    "url": "https://www.gov.uk/government/news/new-measures-will-help-stop-vulnerable-children-being-drawn-into-crime",
+    "checked_on": "2026-12-20",
+    "sha256": "f208899f9da99353b4c7d49ab16915b7d764ac37b7915216af310191719d1b3b"
   },
   "c14c3f1496290d57539453a342621989ec7f23c3c4f432c07c919334b0ea28db|https://www.gov.uk/government/news/new-ukrainian-gcse-to-help-young-people-preserve-their-heritage": {
     "match": "exact",
