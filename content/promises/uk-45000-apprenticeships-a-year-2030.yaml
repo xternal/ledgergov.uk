@@ -1,0 +1,68 @@
+format: openpromises/1
+id: uk-45000-apprenticeships-a-year-2030
+headline:
+  en: 45,000 apprenticeships a year from 2030
+actor_id: hm-government
+made_on: "2026-12-06"
+venue: press_release
+venue_label:
+  en: Press release (Department for Business, Innovation, Science and Trade)
+area: economic_affairs
+status: promised
+status_note:
+  en: >-
+    A joint commitment by government and industry in the new jobs plans for advanced manufacturing
+    and creative industries, aimed at people under 25. The release adds at least 50,000 work
+    experience opportunities in advanced manufacturing every year. The Business Secretary's written
+    statement of 7 December gives the same 45,000 figure "by 2030", read here as by the end of 2030.
+    The card moves when official figures show apprenticeship starts in these sectors.
+responsible:
+  actor_id: hm-government
+origin: llm_intake
+sources:
+  - title: >-
+      Department for Business, Innovation, Science and Trade press release, 6 Dec 2026: Thousands of
+      new jobs for young people as reindustrialisation to drive opportunity across the country
+    url: https://www.gov.uk/government/news/thousands-of-new-jobs-for-young-people-as-reindustrialisation-to-drive-opportunity-across-the-country
+  - title: "Written ministerial statement HCWS540, 7 Dec 2026: Reindustrialisation Delivery"
+    url: https://questions-statements.parliament.uk/written-statements/detail/2026-12-07/HCWS540
+versions:
+  - version: 1
+    text: >-
+      Through new Industrial Strategy jobs plans for advanced manufacturing and creative industries,
+      government and industry will commit to delivering 45,000 apprenticeships every year from 2030.
+    recorded_on: "2026-12-06"
+    source_url: https://www.gov.uk/government/news/thousands-of-new-jobs-for-young-people-as-reindustrialisation-to-drive-opportunity-across-the-country
+    quote_checked_on: "2026-12-13"
+    parameters:
+      who:
+        en: >-
+          People under 25 in sectors including engineering, manufacturing and the creative
+          industries
+      cost:
+        note:
+          en: No cost has been published.
+      when:
+        en: Every year from 2030
+      deadline: "2030-12-31"
+      funded_by: null
+events:
+  - date: "2026-12-06"
+    type: promised
+    text:
+      en: >-
+        Government and industry commit to 45,000 apprenticeships every year from 2030 through the
+        advanced manufacturing and creative industries jobs plans
+  - date: "2030-12-31"
+    type: deadline
+    text:
+      en: 45,000 apprenticeships a year due from 2030
+replies: []
+reviews:
+  - by: AI Journalist
+    kind: automated
+    "on": "2026-12-13"
+    note:
+      en: >-
+        Quote checked word for word at the source; dates, figures and links checked against the
+        cited sources.

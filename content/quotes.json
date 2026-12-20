@@ -143,6 +143,12 @@
     "checked_on": "2026-10-27",
     "sha256": "4d0e12743a620c33ce2296fd30d83ced3b301683ab34ee22b3e1ec3740902967"
   },
+  "0d51b7ba769b20de5f3a91690503f04ca0584862165ac5d8f37070d8cf389b90|https://www.gov.uk/government/news/health-secretary-sets-plan-for-nhs-to-eradicate-corridor-care": {
+    "match": "exact",
+    "url": "https://www.gov.uk/government/news/health-secretary-sets-plan-for-nhs-to-eradicate-corridor-care",
+    "checked_on": "2026-12-13",
+    "sha256": "3559e8d0810490838fd0f9535d8c6f44163887a8aa6c7bdeccbbdb2a1db7a378"
+  },
   "136efbd211b738fb8b4384273f50c0271ade9634531f43522f5aab1a2b2da1bc|https://assets.publishing.service.gov.uk/media/6b23ea91151adcdc01d0ca17/Hope_for_Britain.pdf#page=76": {
     "match": "exact",
     "url": "https://assets.publishing.service.gov.uk/media/6b23ea91151adcdc01d0ca17/Hope_for_Britain.pdf#page=76",
@@ -460,6 +466,12 @@
     "url": "https://hansard.parliament.uk/Commons/2026-11-10/debates/5AB72929-9239-4CE1-AB33-3AB878B6B36E/MobilePhonesInSchools",
     "checked_on": "2026-11-15",
     "sha256": "742b63d7d45b1aa4e15d410b231beb951fb10c9a33f3e688ee039019adc0d8ca"
+  },
+  "334613ecde5363fb53f2caa8aec8e879a7171afc744d94b855a27cd1ba1d7087|https://www.gov.uk/government/news/health-secretary-sets-plan-for-nhs-to-eradicate-corridor-care": {
+    "match": "exact",
+    "url": "https://www.gov.uk/government/news/health-secretary-sets-plan-for-nhs-to-eradicate-corridor-care",
+    "checked_on": "2026-12-13",
+    "sha256": "3559e8d0810490838fd0f9535d8c6f44163887a8aa6c7bdeccbbdb2a1db7a378"
   },
   "35fab2e864164415f724e89a693fd57074ed160e59d57785475985041c32a8d9|https://questions-statements.parliament.uk/written-statements/detail/2026-11-23/HCWS495": {
     "match": "exact",
@@ -1966,6 +1978,12 @@
     "url": "https://questions-statements.parliament.uk/written-statements/detail/2026-10-16/HCWS387",
     "checked_on": "2026-10-18",
     "sha256": "1c87a61e8ba9d89355cb72cb183698c58479d11a33d214616536ce2d011fd9cc"
+  },
+  "debd7dd22e43afeb9c033644959efb90e34c73220867045bc42877426dca0f50|https://www.gov.uk/government/news/thousands-of-new-jobs-for-young-people-as-reindustrialisation-to-drive-opportunity-across-the-country": {
+    "match": "exact",
+    "url": "https://www.gov.uk/government/news/thousands-of-new-jobs-for-young-people-as-reindustrialisation-to-drive-opportunity-across-the-country",
+    "checked_on": "2026-12-13",
+    "sha256": "69670a293146be7b416825d1e2b9fff620387d8170a0157044070c64865a1a8c"
   },
   "dfd313b9ffc8fecce28fc92ff64dfeea91cc36e91be66fbe417fb6dccee57d7d|https://questions-statements.parliament.uk/written-statements/detail/2026-10-26/HCWS412": {
     "match": "exact",
