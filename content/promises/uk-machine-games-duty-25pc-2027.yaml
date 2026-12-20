@@ -1,0 +1,71 @@
+format: openpromises/1
+id: uk-machine-games-duty-25pc-2027
+headline:
+  en: "Raise Machine Games Duty to 25%"
+actor_id: hm-government
+made_on: "2026-12-15"
+venue: press_release
+venue_label:
+  en: >-
+    Government Response to the 2026 Fiscal Risks and Sustainability Report (HM Treasury)
+area: taxes
+status: promised
+status_note:
+  en: >-
+    First announced in Budget 2026 on 28 October 2026; the Treasury's response to the OBR's
+    Fiscal Risks and Sustainability Report restates it. The rise applies to higher-stakes
+    machines and helps pay for a freeze in business rates for retail, hospitality and leisure
+    properties. "From April 2027" is read as the end of April 2027. The card moves when the
+    Finance Bill makes the new rate law.
+responsible:
+  actor_id: hm-government
+origin: llm_intake
+sources:
+  - title: >-
+      HM Treasury, 15 Dec 2026: Government Response to the 2026 Fiscal Risks and
+      Sustainability Report
+    url: https://www.gov.uk/government/publications/government-response-to-the-2026-fiscal-risks-and-sustainability-report/government-response-to-the-2026-fiscal-risks-and-sustainability-report
+versions:
+  - version: 1
+    text: >-
+      Budget 2026 also announced an increase in Machine Games Duty on higher-stakes machines
+      from 20% to 25% from April 2027, raising revenue to help fund a freeze in business rates
+      for retail, hospitality and leisure properties, so that no property in those sectors
+      faces a real-terms increase.
+    recorded_on: "2026-12-15"
+    source_url: https://www.gov.uk/government/publications/government-response-to-the-2026-fiscal-risks-and-sustainability-report/government-response-to-the-2026-fiscal-risks-and-sustainability-report
+    quote_checked_on: "2026-12-20"
+    parameters:
+      who:
+        en: >-
+          Operators of higher-stakes gaming machines
+      cost:
+        note:
+          en: >-
+            The response gives no figure for what the rise raises.
+      when:
+        en: >-
+          From April 2027
+      deadline: "2027-04-30"
+      funded_by: null
+events:
+  - date: "2026-12-15"
+    type: promised
+    text:
+      en: >-
+        The Treasury restates the Budget 2026 increase in Machine Games Duty on
+        higher-stakes machines from 20% to 25% from April 2027
+  - date: "2027-04-30"
+    type: deadline
+    text:
+      en: >-
+        New 25% rate due (from April 2027, read as the end of April)
+replies: []
+reviews:
+  - by: AI Journalist
+    kind: automated
+    "on": "2026-12-20"
+    note:
+      en: >-
+        Quote checked word for word at the source; dates, figures and links checked against the
+        cited sources.

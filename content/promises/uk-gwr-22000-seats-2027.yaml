@@ -1,0 +1,70 @@
+format: openpromises/1
+id: uk-gwr-22000-seats-2027
+headline:
+  en: "Add 22,000 seats a week on GWR trains"
+actor_id: heidi-alexander
+made_on: "2026-12-14"
+venue: parliament
+venue_label:
+  en: >-
+    Written ministerial statement
+area: economic_affairs
+status: promised
+status_note:
+  en: >-
+    Made in the statement on Great Western Railway's transfer into public ownership on 14
+    December 2026, alongside GBR Smart Wi-Fi and over 41,500 improved seats on commuter trains.
+    "Over the next six months" is read as six months from the statement, 14 June 2027. The card
+    moves when the added seats are reported.
+responsible:
+  actor_id: hm-government
+origin: llm_intake
+sources:
+  - title: >-
+      Written ministerial statement HCWS575, 14 Dec 2026: Transfer of Great Western Railway's
+      Services into Public Ownership
+    url: https://questions-statements.parliament.uk/written-statements/detail/2026-12-14/HCWS575
+versions:
+  - version: 1
+    text: >-
+      GWR’s transfer paves the way for a package of measures to improve customers’ experience,
+      including the launch of GBR Smart Wi-Fi, 22,000 additional seats a week onboard added
+      over the next six months, and over 41,500 improved seats and refreshed interiors on
+      commuter trains.
+    recorded_on: "2026-12-14"
+    source_url: https://questions-statements.parliament.uk/written-statements/detail/2026-12-14/HCWS575
+    quote_checked_on: "2026-12-20"
+    parameters:
+      who:
+        en: >-
+          Great Western Railway passengers
+      cost:
+        note:
+          en: >-
+            No cost is given in the statement.
+      when:
+        en: >-
+          Over the next six months
+      deadline: "2027-06-14"
+      funded_by: null
+events:
+  - date: "2026-12-14"
+    type: promised
+    text:
+      en: >-
+        In a written statement, the Transport Secretary says GWR's move into public
+        ownership brings 22,000 additional seats a week over the next six months
+  - date: "2027-06-14"
+    type: deadline
+    text:
+      en: >-
+        22,000 more seats a week due (six months from the statement, editorial date)
+replies: []
+reviews:
+  - by: AI Journalist
+    kind: automated
+    "on": "2026-12-20"
+    note:
+      en: >-
+        Quote checked word for word at the source; dates, figures and links checked against the
+        cited sources.
