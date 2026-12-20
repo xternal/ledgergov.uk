@@ -1,0 +1,59 @@
+format: openpromises/1
+id: uk-community-ownership-fund-65m-2026
+headline:
+  en: £65m Community Ownership Fund for local assets
+actor_id: hm-government
+made_on: "2026-12-12"
+venue: press_release
+venue_label:
+  en: Press release (Prime Minister's Office, No 10)
+area: culture
+status: promised
+status_note:
+  en: >-
+    No 10 said on 12 December 2026 that councils receiving exceptional financial support will no
+    longer be forced to sell community assets, and that the government will shortly launch a
+    £65m Community Ownership Fund. The release gives no launch date or rules for the fund. The
+    card moves when the fund opens for bids and when the rule on asset sales is written down.
+responsible:
+  actor_id: hm-government
+origin: llm_intake
+sources:
+  - title: >-
+      Press release (Prime Minister's Office, No 10), 12 Dec 2026: Left-behind towns to get
+      youth clubs, libraries and access to green space in major reversal of austerity cuts
+    url: https://www.gov.uk/government/news/left-behind-towns-to-get-youth-clubs-libraries-and-access-to-green-space-in-major-reversal-of-austerity-cuts
+versions:
+  - version: 1
+    text: >-
+      No council receiving exceptional financial support will be forced to sell these assets
+      off ever again with the Government also shortly launching the £65m Community Ownership
+      Fund to halt the further loss of crucial community assets.
+    recorded_on: "2026-12-12"
+    source_url: https://www.gov.uk/government/news/left-behind-towns-to-get-youth-clubs-libraries-and-access-to-green-space-in-major-reversal-of-austerity-cuts
+    quote_checked_on: "2026-12-20"
+    parameters:
+      who:
+        en: Communities at risk of losing youth clubs, libraries and other local assets; councils on exceptional financial support
+      cost:
+        note:
+          en: >-
+            £65m, with no period or yearly split given.
+      when:
+        en: Shortly (no date given)
+events:
+  - date: "2026-12-12"
+    type: promised
+    text:
+      en: >-
+        No 10 says councils on exceptional financial support will not be forced to sell
+        community assets and a £65m Community Ownership Fund will launch shortly
+replies: []
+reviews:
+  - by: AI Journalist
+    kind: automated
+    "on": "2026-12-20"
+    note:
+      en: >-
+        Quote checked word for word at the source; dates, figures and links checked against the
+        cited sources.
