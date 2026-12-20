@@ -1013,6 +1013,12 @@
     "checked_on": "2026-11-01",
     "sha256": "f40706c42dd5fa8eb0e1fbf7e1bc517878cf458abf760568c5a7eedce3e451ee"
   },
+  "6b2e4405bc63a6026936dceb1ea5cf8b8e32bbf98d60322ba57ea93d243f1fe2|https://www.gov.uk/government/publications/national-cyber-action-plan/national-cyber-action-plan-html": {
+    "match": "exact",
+    "url": "https://www.gov.uk/government/publications/national-cyber-action-plan/national-cyber-action-plan-html",
+    "checked_on": "2026-12-13",
+    "sha256": "a8ec3e17e07c94a2b9434d31444c92f562e1c622face7d5cb604cbd36095b8e0"
+  },
   "6b33a959b7efd6d351ab7128e0cf4fc41c8bc0e357ca336e32912d42cb64c275|https://www.gov.uk/government/news/government-commits-to-safeguard-face-to-face-banking": {
     "match": "exact",
     "url": "https://www.gov.uk/government/news/government-commits-to-safeguard-face-to-face-banking",
@@ -1547,6 +1553,12 @@
     "checked_on": "2026-10-20",
     "sha256": "16e61777c2b4818c64ba63320948e27f08111ad8bac41ce5d3ab6ea75ad23152"
   },
+  "ac52367bf97886d51d3e663e6a4f86d4af210e2bd742f90ad203b9cfb250eb8c|https://hansard.parliament.uk/Commons/2026-12-09/debates/C74E6174-DA48-47C6-9EC0-AA07ED7AE311/Engagements": {
+    "match": "exact",
+    "url": "https://hansard.parliament.uk/Commons/2026-12-09/debates/C74E6174-DA48-47C6-9EC0-AA07ED7AE311/Engagements",
+    "checked_on": "2026-12-13",
+    "sha256": "706ae1f771ac058b8e7f8b7b192144f8d66e0f6e13aefcfbf44b05dfc9d05696"
+  },
   "ac9d2252abd66e76a168e3f5524a83a3047f69385d764a2909158baa9061b006|https://www.gov.uk/government/news/technology-to-bolster-justice-for-victims-as-government-responds-to-leveson": {
     "match": "exact",
     "url": "https://www.gov.uk/government/news/technology-to-bolster-justice-for-victims-as-government-responds-to-leveson",
@@ -1775,6 +1787,12 @@
     "checked_on": "2026-11-22",
     "sha256": "18a00520e80e843896693cbb79dee2d964e79aa8ab03db7344d8705d5fc162f7"
   },
+  "c4044ddc10f853a1a6910128e1a2e6ff16eddc458cddd3d330bcb36dc4159c5d|https://www.gov.uk/government/publications/national-cyber-action-plan/national-cyber-action-plan-html": {
+    "match": "exact",
+    "url": "https://www.gov.uk/government/publications/national-cyber-action-plan/national-cyber-action-plan-html",
+    "checked_on": "2026-12-13",
+    "sha256": "a8ec3e17e07c94a2b9434d31444c92f562e1c622face7d5cb604cbd36095b8e0"
+  },
   "c431306540af1368afd884c0cd4861cdcd0e424a12b4464eab236aaed78300b9|https://www.gov.uk/government/speeches/prime-ministers-speech-on-britain-built-for-all-1-december-2025": {
     "match": "exact",
     "url": "https://www.gov.uk/government/speeches/prime-ministers-speech-on-britain-built-for-all-1-december-2025",
@@ -1967,6 +1985,12 @@
     "checked_on": "2026-11-08",
     "sha256": "379b51d3c8ad7ca50611d2b818a5bb9fe6914ddc67499544747f8fec98f16fd9"
   },
+  "d88a468b9a451abf12527ca6abbbfe4c257b77167169cee75d307fbeda58743f|https://www.gov.uk/government/publications/national-cyber-action-plan/national-cyber-action-plan-html": {
+    "match": "exact",
+    "url": "https://www.gov.uk/government/publications/national-cyber-action-plan/national-cyber-action-plan-html",
+    "checked_on": "2026-12-13",
+    "sha256": "a8ec3e17e07c94a2b9434d31444c92f562e1c622face7d5cb604cbd36095b8e0"
+  },
   "d9061a7421a0d10eb29763739bddb96328683b34a7cbade9a69b68068e9a391b|https://questions-statements.parliament.uk/written-statements/detail/2026-12-04/HCWS539": {
     "match": "exact",
     "url": "https://questions-statements.parliament.uk/written-statements/detail/2026-12-04/HCWS539",
@@ -1978,6 +2002,12 @@
     "url": "https://www.gov.uk/government/news/exeter-self-driving-boat-manufacturer-goes-overseas-with-government-backed-finance",
     "checked_on": "2026-10-18",
     "sha256": "cb2d6256bd9d4b0892889aed25414eef77a0aca206ffc1bd1c92fda6dd7cc6ff"
+  },
+  "d99714ca0f03e42113356095eaf5f6f76ffeb53779157ad6bc4d5eacf4e83569|https://questions-statements.parliament.uk/written-statements/detail/2026-12-09/HCWS558": {
+    "match": "exact",
+    "url": "https://questions-statements.parliament.uk/written-statements/detail/2026-12-09/HCWS558",
+    "checked_on": "2026-12-13",
+    "sha256": "726c7a1385f0bc07e585ba5dbc046d97a9634b22fa9fddbb3f5ea70cb1c24423"
   },
   "d9e1d0689f6b40ce4d7d69677ffb67785da3933147ee5ac66a1b5fc5fc0adc96|https://www.gov.uk/government/news/beginning-of-the-end-for-thousand-year-old-leasehold-system": {
     "match": "exact",

@@ -1,0 +1,59 @@
+format: openpromises/1
+id: uk-stroke-early-deaths-2036
+headline:
+  en: Cut early deaths from stroke by a quarter
+actor_id: andy-burnham
+made_on: "2026-12-09"
+venue: parliament
+venue_label:
+  en: Prime Minister's Questions
+area: health
+status: promised
+status_note:
+  en: >-
+    The Prime Minister answered a question on stroke at Prime Minister's Questions and said the
+    government is investing in innovative treatments. He gave no baseline and no plan. "Over the
+    next decade" is read here as by the end of 2036. The card moves when the government publishes a
+    plan or figures on early deaths from stroke.
+responsible:
+  actor_id: hm-government
+origin: llm_intake
+sources:
+  - title: "Hansard, House of Commons, 9 Dec 2026: Engagements (Prime Minister's Questions)"
+    url: https://hansard.parliament.uk/Commons/2026-12-09/debates/C74E6174-DA48-47C6-9EC0-AA07ED7AE311/Engagements
+versions:
+  - version: 1
+    text: Our ambition is to reduce early deaths from stroke by a quarter over the next decade.
+    recorded_on: "2026-12-09"
+    source_url: https://hansard.parliament.uk/Commons/2026-12-09/debates/C74E6174-DA48-47C6-9EC0-AA07ED7AE311/Engagements
+    quote_checked_on: "2026-12-13"
+    parameters:
+      who:
+        en: People at risk of stroke and their families
+      cost:
+        note:
+          en: No cost has been published.
+      when:
+        en: Over the next decade
+      deadline: "2036-12-31"
+      funded_by: null
+events:
+  - date: "2026-12-09"
+    type: promised
+    text:
+      en: >-
+        The Prime Minister says the government's ambition is to reduce early deaths from stroke by a
+        quarter over the next decade
+  - date: "2036-12-31"
+    type: deadline
+    text:
+      en: Early deaths from stroke due to fall by a quarter over the decade
+replies: []
+reviews:
+  - by: AI Journalist
+    kind: automated
+    "on": "2026-12-13"
+    note:
+      en: >-
+        Quote checked word for word at the source; dates, figures and links checked against the
+        cited sources.
