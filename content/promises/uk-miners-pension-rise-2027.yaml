@@ -1,0 +1,70 @@
+format: openpromises/1
+id: uk-miners-pension-rise-2027
+headline:
+  en: Raise miners' pensions by about £18 a week
+actor_id: hm-government
+made_on: "2026-12-04"
+venue: press_release
+venue_label:
+  en: Press release (HM Treasury)
+area: social_protection
+status: promised
+status_note:
+  en: >-
+    After the Budget, the government and the trustees agreed to transfer the remaining £1.2 billion
+    Guarantor's Fund to the Mineworkers' Pension Scheme, for over 100,000 former mineworkers and
+    their families. The release says weekly pensions will rise by around £18 from April 2027, read
+    here as by 30 April 2027, with the extra payments backdated to November 2024. The card moves
+    when the higher pensions are paid.
+responsible:
+  actor_id: hm-government
+origin: llm_intake
+sources:
+  - title: >-
+      HM Treasury press release, 4 Dec 2026: Chancellor ends ‘decades-long injustice’ for former
+      miners with £1.2bn pension scheme transfer
+    url: https://www.gov.uk/government/news/chancellor-ends-decades-long-injustice-for-former-miners-with-12bn-pension-scheme-transfer
+versions:
+  - version: 1
+    text: >-
+      The scheme will increase weekly pensions by around £18 from April 2027, with the extra
+      payments backdated to November 2024.
+    recorded_on: "2026-12-04"
+    source_url: https://www.gov.uk/government/news/chancellor-ends-decades-long-injustice-for-former-miners-with-12bn-pension-scheme-transfer
+    quote_checked_on: "2026-12-06"
+    parameters:
+      who:
+        en: >-
+          Over 100,000 former mineworkers and their families in the Mineworkers' Pension Scheme
+      cost:
+        note:
+          en: >-
+            A one-off transfer of the £1.2 billion Guarantor's Fund held by the government to the
+            scheme; not a yearly cost.
+      when:
+        en: From April 2027, backdated to November 2024
+      deadline: "2027-04-30"
+      funded_by:
+        en: >-
+          The £1.2 billion Guarantor's Fund held by the government, transferred to the scheme
+events:
+  - date: "2026-12-04"
+    type: promised
+    text:
+      en: >-
+        The government agrees to transfer £1.2 billion to the Mineworkers' Pension Scheme, raising
+        weekly pensions by around £18 from April 2027
+  - date: "2027-04-30"
+    type: deadline
+    text:
+      en: >-
+        Mineworkers' Pension Scheme pensions due to rise by around £18 a week from April 2027
+replies: []
+reviews:
+  - by: AI Journalist
+    kind: automated
+    "on": "2026-12-06"
+    note:
+      en: >-
+        Quote checked word for word at the source; dates, figures and links checked against the
+        cited sources.

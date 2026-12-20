@@ -9,7 +9,7 @@ venue_label:
   en: >-
     Press release (Cabinet Office)
 area: housing_env
-status: promised
+status: in_plan
 status_note:
   en: >-
     The release reports remarks by the First Secretary of State on energy and water. It says the
@@ -57,6 +57,14 @@ events:
     text:
       en: >-
         Water Bill due in 2027
+  - date: "2026-12-17"
+    type: in_plan
+    text:
+      en: >-
+        Named in Hope for Britain, the government's ten-year plan presented to Parliament (CP 1734,
+        page 92): “We will abolish Ofwat in favour of a stronger, integrated regulator and reform
+        the price review process to back long-term investment”
+    evidence_url: https://assets.publishing.service.gov.uk/media/6b23ea91151adcdc01d0ca17/Hope_for_Britain.pdf#page=94
 replies: []
 reviews:
   - by: AI Journalist

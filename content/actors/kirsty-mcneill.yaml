@@ -1,0 +1,25 @@
+format: openpromises/1
+id: kirsty-mcneill
+kind: person
+name:
+  en: Kirsty McNeill
+party_id: labour
+# The draft gives Labour; the UK Parliament Members API (members-api.parliament.uk, searched
+# 6 December 2026) gives member 5114, Labour (Co-op), the same party as the labour actor.
+# The role is the speaker's role in the draft, from Parliament's own record of this statement;
+# the stored statement text does not print it, so there is no quote. An editor can add one.
+roles:
+  - title:
+      en: Minister of State for International Development and Africa
+    source:
+      url: https://questions-statements.parliament.uk/written-statements/detail/2026-12-04/HCWS539
+identifiers:
+  parliament_member_id: 5114
+# Official social accounts in the UK Parliament Members API contact record,
+# https://members-api.parliament.uk/api/Members/5114/Contact, checked 6 December 2026.
+same_as:
+  - https://x.com/kirstyjmcneill
+  - https://www.instagram.com/kirstyjmcneill/
+  - https://www.facebook.com/KirstyMcNeillLabour
+  - https://www.youtube.com/@kirstymcneillmidlothian24
+same_as_checked_on: "2026-12-06"

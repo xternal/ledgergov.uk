@@ -1,0 +1,63 @@
+format: openpromises/1
+id: uk-lifelong-learning-entitlement-2027
+headline:
+  en: Four years of study funding for adults
+actor_id: hm-government
+made_on: "2026-12-07"
+venue: press_release
+venue_label:
+  en: Creative Industries Jobs Plan
+area: education
+status: promised
+status_note:
+  en: >-
+    The Lifelong Learning Entitlement is for individuals in England. The plan says that beyond full
+    courses at levels 4 to 6 it will fund modules of high-value courses, including Higher Technical
+    Qualifications. It does not give a start month or the amount of funding, so "from 2027" is read
+    here as by the end of 2027. The card moves when people can apply for and use the entitlement.
+responsible:
+  actor_id: hm-government
+origin: llm_intake
+sources:
+  - title: >-
+      Department for Digital, Culture, Media and Sport, 7 Dec 2026: Creative Industries Jobs Plan
+    url: https://www.gov.uk/government/publications/creative-industries-jobs-plan/creative-industries-job-plan
+versions:
+  - version: 1
+    text: >-
+      For individuals in England, the Lifelong Learning Entitlement (LLE) will provide 4 years of
+      study funding from 2027 supporting individuals to learn, upskill and retrain across their
+      working lives.
+    recorded_on: "2026-12-07"
+    source_url: https://www.gov.uk/government/publications/creative-industries-jobs-plan/creative-industries-job-plan
+    quote_checked_on: "2026-12-13"
+    parameters:
+      who:
+        en: Adults in England who want to learn, upskill or retrain
+      cost:
+        note:
+          en: No cost has been published.
+      when:
+        en: From 2027
+      deadline: "2027-12-31"
+      funded_by: null
+events:
+  - date: "2026-12-07"
+    type: promised
+    text:
+      en: >-
+        The Creative Industries Jobs Plan says the Lifelong Learning Entitlement will provide four
+        years of study funding from 2027
+  - date: "2027-12-31"
+    type: deadline
+    text:
+      en: Lifelong Learning Entitlement due to provide study funding from 2027
+replies: []
+reviews:
+  - by: AI Journalist
+    kind: automated
+    "on": "2026-12-13"
+    note:
+      en: >-
+        Quote checked word for word at the source; dates, figures and links checked against the
+        cited sources.

@@ -1,0 +1,77 @@
+format: openpromises/1
+id: uk-free-bus-16-17-2028
+headline:
+  en: "Free bus travel for 16- and 17-year-olds"
+actor_id: hm-government
+made_on: "2026-12-17"
+venue: parliament
+venue_label:
+  en: >-
+    Command Paper presented to Parliament by the Prime Minister: Hope for Britain (CP 1734)
+area: general_services
+status: in_plan
+status_note:
+  en: >-
+    Page 190 says this and cheaper rail fares will be “fully funded by a further reprioritisation to
+    save the £550 million required”, and page 192 says the money comes from cutting departments'
+    spending on quangos, consultants and communications from April 2028. The card moves when the
+    scheme starts.
+responsible:
+  actor_id: hm-government
+origin: llm_intake
+sources:
+  - title: >-
+      Cabinet Office, 17 Dec 2026: Hope for Britain: A ten year plan to take back control (CP 1734), page 82
+    url: https://assets.publishing.service.gov.uk/media/6b23ea91151adcdc01d0ca17/Hope_for_Britain.pdf#page=84
+versions:
+  - version: 1
+    text: >-
+      So this plan announces that from April 2028, we will provide free bus travel for 16- and
+      17-year-olds across England.
+    recorded_on: "2026-12-17"
+    source_url: https://assets.publishing.service.gov.uk/media/6b23ea91151adcdc01d0ca17/Hope_for_Britain.pdf#page=84
+    quote_checked_on: "2026-12-20"
+    parameters:
+      who:
+        en: >-
+          16- and 17-year-olds in England; the plan says families save up to £500 a year
+      cost:
+        note:
+          en: >-
+            £550 million is given for this and the rail fare cuts together (page 190); the plan does
+            not split it.
+      when:
+        en: >-
+          From April 2028
+      deadline: "2028-04-30"
+      funded_by:
+        en: >-
+          Reprioritisation saving £550 million, from cuts to spending on arm's-length bodies,
+          consultancy and communications from April 2028 (pages 190 and 192)
+events:
+  - date: "2026-12-17"
+    type: promised
+    text:
+      en: >-
+        The government sets this out in Hope for Britain, its ten-year plan presented to Parliament
+        by the Prime Minister (page 82)
+  - date: "2026-12-17"
+    type: in_plan
+    text:
+      en: >-
+        Named in an official plan: Hope for Britain, Command Paper CP 1734
+    evidence_url: https://assets.publishing.service.gov.uk/media/6b23ea91151adcdc01d0ca17/Hope_for_Britain.pdf#page=84
+  - date: "2028-04-30"
+    type: deadline
+    text:
+      en: >-
+        Free bus travel for 16- and 17-year-olds due to start
+replies: []
+reviews:
+  - by: AI Journalist
+    kind: automated
+    "on": "2026-12-20"
+    note:
+      en: >-
+        Quote checked word for word at the source; dates, figures and links checked against the
+        cited sources.

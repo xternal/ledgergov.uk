@@ -11,6 +11,7 @@ import { PREDICT_PATH } from "@/lib/predict-copy";
 import { RECEIPT_EXAMPLES } from "@ledger/engine";
 import { RECEIPT_PATH, receiptExamplePath } from "@/lib/receipt-copy";
 import { PAY_PATH } from "@/lib/pay-for-it-view";
+import { planCards, planPagePath, plansWithCards } from "@/lib/plans";
 
 /**
  * Every public page: home, the promise ledger and its policy-area pages, the Budget pages, scorecards and household pages, people and long-term spending,
@@ -77,6 +78,15 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: "weekly" as const,
       priority: 0.7,
     })),
+    ...plansWithCards().map((p) => {
+      const r = planCards(p);
+      return {
+        url: absolute(planPagePath(p)),
+        lastModified: [...r.made, ...r.adopted].map((c) => lastEvent(c.id)).sort().at(-1) ?? p.published,
+        changeFrequency: "weekly" as const,
+        priority: 0.7,
+      };
+    }),
     ...seed.cards.map((c) => ({ url: absolute(`/promise/${c.id}`), lastModified: lastEvent(c.id), changeFrequency: "weekly" as const, priority: 0.7 })),
     ...constituencies().map((c) => ({ url: absolute(`/mp/${c.slug}`), changeFrequency: "weekly" as const, priority: 0.5 })),
     ...actorIds.map((id) => ({

@@ -1,0 +1,73 @@
+format: openpromises/1
+id: uk-defence-cyber-2-5bn-2026
+headline:
+  en: £2.5 billion for defence cyber capabilities
+actor_id: hm-government
+made_on: "2026-12-09"
+venue: press_release
+venue_label:
+  en: National Cyber Action Plan
+area: defence
+status: promised
+status_note:
+  en: >-
+    The National Cyber Action Plan puts the money into sustaining and developing Defence's cyber and
+    electromagnetic capabilities, including a new Defence Cyber and Electromagnetic Force. The
+    Security Minister repeats the figure in the press release. The plan does not split the money by
+    year or say which four years. The card moves when defence spending figures show the money being
+    spent.
+responsible:
+  actor_id: hm-government
+origin: llm_intake
+sources:
+  - title: "Cabinet Office, 9 Dec 2026: National Cyber Action Plan"
+    url: https://www.gov.uk/government/publications/national-cyber-action-plan/national-cyber-action-plan-html
+  - title: >-
+      Cabinet Office press release, 9 Dec 2026: Security Minister issues Call to Action at a moment
+      of “national reckoning” on cyber security, as government launches National Cyber Action Plan
+    url: https://www.gov.uk/government/news/security-minister-issues-call-to-action-at-a-moment-of-national-reckoning-on-cyber-security-as-government-launches-national-cyber-action-plan
+versions:
+  - version: 1
+    text: >-
+      We will invest £2.5 billion over the next four years to sustain and develop Defence’s cyber
+      and electromagnetic capabilities, including through the new Defence Cyber and Electromagnetic
+      Force within the Cyber and Specialist Operations Command.
+    recorded_on: "2026-12-09"
+    source_url: https://www.gov.uk/government/publications/national-cyber-action-plan/national-cyber-action-plan-html
+    quote_checked_on: "2026-12-13"
+    parameters:
+      who:
+        en: The armed forces and the defence of the UK's systems
+      cost:
+        range: [0.5625, 0.625, 0.6875]
+        quality: sourced
+        by:
+          kind: official
+          name: Cabinet Office
+        note:
+          en: >-
+            The government's own figure: £2.5 billion over the next four years, shown as £625
+            million a year on average. The plan gives no split by year. Low–high is an editorial
+            ±10% because the source gives a central figure only.
+        sources:
+          - title: "Cabinet Office, 9 Dec 2026: National Cyber Action Plan"
+            url: https://www.gov.uk/government/publications/national-cyber-action-plan/national-cyber-action-plan-html
+      when:
+        en: Over the next four years
+      funded_by: null
+events:
+  - date: "2026-12-09"
+    type: promised
+    text:
+      en: >-
+        The National Cyber Action Plan commits £2.5 billion over four years to Defence's cyber and
+        electromagnetic capabilities
+replies: []
+reviews:
+  - by: AI Journalist
+    kind: automated
+    "on": "2026-12-13"
+    note:
+      en: >-
+        Quote checked word for word at the source; dates, figures and links checked against the
+        cited sources.

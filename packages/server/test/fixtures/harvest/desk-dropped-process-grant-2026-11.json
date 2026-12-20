@@ -1,0 +1,1251 @@
+{
+ "_note": "Every quote the weekly desk dropped as `process` or `grant` in its run files for the intake days of November 2026 (docs/desk/runs/2026-11-*.yaml on main, and on intake/2026-11-22 to intake/2026-11-28, triaged on 29 November and not yet merged on the morning of 1 December 2026), with the quote as intake stored it in the draft (`quote_key`: the draft's `quote` or its `also` entry). `commitments` are the quotes of the same days the desk kept as commitments but did not make new cards of (`cap`: a fair card over the weekly 30; `duplicate`, `existing`: already a card).",
+ "dropped": [
+  {
+   "draft": "2026-11-03-govuk-outcome-government-response-to-the-public-consultation-on-proposals--1",
+   "quote_key": "quote",
+   "code": "process",
+   "note": "amendments to the pension transfer regulations, planned for April 2027",
+   "quote": "Amendments to these regulations will be laid in due course, with a planned coming into force date in April 2027."
+  },
+  {
+   "draft": "2026-11-03-govuk-outcome-government-response-to-the-public-consultation-on-retirement-1",
+   "quote_key": "quote",
+   "code": "process",
+   "note": "the charge cap for a new kind of pension scheme",
+   "quote": "Following feedback, we have determined that to protect members and maintain consistency with UMES, our intent is to introduce a RCPS charge cap that is set at 0.75% per annum of the collective fund, shared between members (mirroring the same level as UMES and DC schemes)."
+  },
+  {
+   "draft": "2026-11-03-govuk-outcome-government-response-to-the-public-consultation-on-retirement-1",
+   "quote_key": "also0",
+   "code": "process",
+   "note": "\"minded to\" allow a year to convert to drawdown",
+   "quote": "As announced at Budget 2026, the government will introduce legislation that will enable individuals who start receiving a pension under a RCPS to convert that pension to a drawdown pension within a set period, if the RCPS chooses to provide that option under their scheme rules. The government is minded to allow a period of up to one year in which a member may convert their RCPS pension to flexi-access drawdown."
+  },
+  {
+   "draft": "2026-11-03-govuk-outcome-government-response-to-the-public-consultation-on-retirement-1",
+   "quote_key": "also1",
+   "code": "process",
+   "note": "a technical Finance Bill change on pension protections",
+   "quote": "As announced at Budget 2026, legislation under a future Finance Bill will amend the conditions in which an individual may keep their pension age or lump sum protection following a transfer of their pension rights between pension schemes."
+  },
+  {
+   "draft": "2026-11-03-govuk-paper-better-use-of-new-and-improved-third-party-data-to-make-it-e-1",
+   "quote_key": "quote",
+   "code": "process",
+   "note": "a technical HMRC data measure from 6 April 2028",
+   "quote": "The measure will have effect from 06 April 2028."
+  },
+  {
+   "draft": "2026-11-05-govuk-veteran-support-centre-network-to-more-than-double-across-th-1",
+   "quote_key": "quote",
+   "code": "grant",
+   "note": "over £13.2m shared by 21 named organisations for the second wave of veteran support centres",
+   "quote": "Citizens Advice Rushmoor is one of 21 organisations receiving a share of over £13.2m of funding to launch the second wave of centres by the beginning of 2027."
+  },
+  {
+   "draft": "2026-11-06-govuk-uk-veteran-support-centre-network-to-more-than-double-1",
+   "quote_key": "quote",
+   "code": "grant",
+   "note": "the same £13.2m second wave of veteran support centres, from the Scotland Office",
+   "quote": "Now the Defence Medical Welfare Service (DMWS) charity in Dumfries and Galloway is receiving £859,281 as a further 21 organisations share more than £13.2m of funding to launch the second wave of VALOUR-recognised centres by the beginning of 2027."
+  },
+  {
+   "draft": "2026-11-10-govuk-outcome-government-response-trust-based-pension-schemes-trustees-and-1",
+   "quote_key": "quote",
+   "code": "process",
+   "note": "existing trustee boards to approve any move to a professional corporate sole trustee model; a governance rule inside pension regulation, no date",
+   "quote": "In particular, we will introduce a new requirement for existing trustee boards to approve any transition to a PCST model proposed by the sponsoring employer, in line with these criteria, and for a resolution process if the existing trustee board reject the proposal made by the sponsoring employer."
+  },
+  {
+   "draft": "2026-11-10-govuk-outcome-government-response-trust-based-pension-schemes-trustees-and-1",
+   "quote_key": "also0",
+   "code": "process",
+   "note": "trustee chairs to assess the board's collective skills; a governance rule, no date",
+   "quote": "To align with the common view expressed in consultation responses that trustee capability should be assessed across the board as a whole rather than on an individual trustee basis, we will introduce a new principle-based requirement for trustee chairs to assess and monitor their board’s collective skills."
+  },
+  {
+   "draft": "2026-11-10-govuk-outcome-government-response-trust-based-pension-schemes-trustees-and-1",
+   "quote_key": "also1",
+   "code": "process",
+   "note": "wider master trust authorisation and TPR approval of key function holders; a regulatory change, no date",
+   "quote": "We will extend the authorisation and supervision framework to include governance and conflict management arrangements across the wider commercial model. We will also introduce requirements for TPR to approve key function holders within master trust providers."
+  },
+  {
+   "draft": "2026-11-10-wms-hcws460-1",
+   "quote_key": "quote",
+   "code": "grant",
+   "note": "£1 million this year to the eight regional water councils for expertise and coordination",
+   "quote": "Demonstrating its commitment to supporting this work from the outset, the Government will provide £1 million this year to the councils to support technical expertise, partnership coordination and engagement activity this year."
+  },
+  {
+   "draft": "2026-11-11-govuk-colleges-put-at-heart-of-drive-to-get-young-people-learning-1",
+   "quote_key": "quote",
+   "code": "process",
+   "note": "more flexibility on English and maths hours for young people who are NEET returning to college; a funding rule the Education Secretary will work on with the sector, no date",
+   "quote": "Providing significantly more flexibility on the number of hours of English and maths required of young people who are NEET and returning to education and allowing for remaining hours to be delivered through one-to-one and small group support."
+  },
+  {
+   "draft": "2026-11-12-hansard-920376f3-1",
+   "quote_key": "also0",
+   "code": "grant",
+   "note": "winter supplies for Gaza from UK support, including a further £5 million to UNICEF",
+   "quote": "Overall, UK support will make a tangible difference to the people of Gaza, aiming to provide winter clothing for 100,000 children, tarpaulins for 62,500 people, family tents for 1,250 households and blankets for 150,000 people."
+  },
+  {
+   "draft": "2026-11-12-wms-hcws467-1",
+   "quote_key": "quote",
+   "code": "process",
+   "note": "a Departmental Minute on the contingent liability from waiving third-party liability for novel space missions launched before the end of 2030, announced with the Space Strategy on 8 September",
+   "quote": "Waiving operator third-party liability for innovative and novel space missions launched before the end of 2030 (In-Orbit Servicing, Assembly & Manufacturing and lunar missions) to help support development of high potential technologies."
+  },
+  {
+   "draft": "2026-11-13-govuk-school-tours-workshops-and-10-tickets-to-open-up-the-magic-o-1",
+   "quote_key": "quote",
+   "code": "process",
+   "note": "the remaining £173 million of the Every Child Can Fund opens to organisations in 2027; a fund opening for applications",
+   "quote": "The remaining £173 million will open to organisations across England in 2027, supporting more opportunities for young people to develop new skills, discover their interests and build real-life connections."
+  },
+  {
+   "draft": "2026-11-13-govuk-school-tours-workshops-and-10-tickets-to-open-up-the-magic-o-1",
+   "quote_key": "also0",
+   "code": "grant",
+   "note": "up to £15 million to the National Theatre and 12 partners for the Nationwide programme, to reach over 100,000 young people",
+   "quote": "Through the new Nationwide programme, announced today, the National Theatre will work with 12 partners across every English region to bring world-class theatre to more than 100,000 young people."
+  },
+  {
+   "draft": "2026-11-13-govuk-school-tours-workshops-and-10-tickets-to-open-up-the-magic-o-1",
+   "quote_key": "also1",
+   "code": "process",
+   "note": "the Youth Matters Fund opens for applications in early 2027",
+   "quote": "The wider Youth Matters Fund will open for applications in early 2027 to local authorities and organisations from the same 60 areas."
+  },
+  {
+   "draft": "2026-11-13-wms-hcws472-1",
+   "quote_key": "quote",
+   "code": "grant",
+   "note": "the 60 named areas for the Youth Matters Fund, over £20 million now and over £400 million over three years",
+   "quote": "The Government is announcing the 60 local areas in England which will receive support through the new Youth Matters Fund. These areas will benefit from over £20 million immediately and over £400 million of investment over the coming three years."
+  },
+  {
+   "draft": "2026-11-13-wms-hcws472-1",
+   "quote_key": "also0",
+   "code": "process",
+   "note": "a further £106 million of dormant assets funding for the youth cause, £238 million between 2024 and 2028, allocated to Every Child Can",
+   "quote": "Alongside this, the Government is announcing an additional £106 million of dormant assets funding in England for the youth cause, taking the total to £238 million between 2024 and 2028."
+  },
+  {
+   "draft": "2026-11-16-govuk-paper-health-bill-supporting-joined-up-local-health-and-care-servi-1",
+   "quote_key": "quote",
+   "code": "process",
+   "note": "a Health Bill provision that integrated care boards have at least one board member nominated by each mayor in their area",
+   "quote": "The bill requires ICBs to ensure that their board must have at least one member nominated by the mayor of each mayoral strategic authority in their area."
+  },
+  {
+   "draft": "2026-11-16-hansard-fbaaf525-1",
+   "quote_key": "quote",
+   "code": "process",
+   "note": "the federated data platform contract ends in March 2029, when the NHS intends to complete the move to a new platform: an IT procurement step",
+   "quote": "The contract will end in March 2029, when we intend to complete the transition to the new FDP with the additional capabilities."
+  },
+  {
+   "draft": "2026-11-16-hansard-fbaaf525-1",
+   "quote_key": "also0",
+   "code": "process",
+   "note": "common standards for health and care data to flow consistently, with no date or measure",
+   "quote": "Today, I can confirm that this Government will introduce trusted common standards that enable information to flow consistently."
+  },
+  {
+   "draft": "2026-11-17-govuk-government-fires-starting-gun-on-new-settlement-for-young-pe-1",
+   "quote_key": "also0",
+   "code": "process",
+   "note": "flexibilities on hours of English and maths study for young people returning to learning, aimed for 2027/28",
+   "quote": "The funding pledge comes alongside new flexibilities on hours of English and maths study for previously disengaged young people returning to learning the government is aiming to introduce in 27/28, which will help young people focus on engaging college courses and work experience, without feeling like they’re restarting school."
+  },
+  {
+   "draft": "2026-11-18-govuk-identity-verification-is-making-the-uks-company-register-mor-1",
+   "quote_key": "quote",
+   "code": "process",
+   "note": "Companies House aims to take 225,000 enforcement actions by 31 March 2027: an agency's operational target",
+   "quote": "We aim to take 225,000 actions by the end of the financial year (31 March 2027)."
+  },
+  {
+   "draft": "2026-11-18-govuk-identity-verification-is-making-the-uks-company-register-mor-1",
+   "quote_key": "also1",
+   "code": "process",
+   "note": "notes on the public register where identity verification was not done, 'in future'",
+   "quote": "In future, we will put notes on the public register where identity verification requirements have not been completed by the legal deadline."
+  },
+  {
+   "draft": "2026-11-18-govuk-outcome-construction-products-reform-white-paper-government-response-1",
+   "quote_key": "quote",
+   "code": "process",
+   "note": "lay the general safety requirement regulations for construction products in 2027, in force no earlier than 12 months later",
+   "quote": "The government intends to lay the general safety requirement regulations in 2027, with the new requirements coming into force no earlier than 12 months later."
+  },
+  {
+   "draft": "2026-11-18-govuk-outcome-construction-products-reform-white-paper-government-response-1",
+   "quote_key": "also1",
+   "code": "process",
+   "note": "amend the Public Interest Disclosure (Prescribed Persons) Order 2014 for construction product whistleblowing",
+   "quote": "To achieve this, we will amend the Public Interest Disclosure (Prescribed Persons) Order 2014 to add matters concerning performance and safety standards for construction products to the list of matters for which the Secretary of State for Business, Innovation, Science, and Trade (BIST) is prescribed to receive protected (whistleblowing) disclosures."
+  },
+  {
+   "draft": "2026-11-18-govuk-outcome-construction-products-reform-white-paper-government-response-1",
+   "quote_key": "also2",
+   "code": "process",
+   "note": "the new GB construction products regulation expected in force in 2028 for products with a standard made under the new framework",
+   "quote": "The new GB-CPR is expected to be in force in 2028 for products that have a standard or technical assessment that has been developed under this new framework (for example, a standard which applies a new ‘Assessment and Verification System’)."
+  },
+  {
+   "draft": "2026-11-18-govuk-outcome-general-safety-requirement-for-construction-products-governm-1",
+   "quote_key": "quote",
+   "code": "process",
+   "note": "the same general safety requirement regulations, laid in 2027",
+   "quote": "The government intends to lay the general safety requirement (GSR) regulations in 2027, with the new requirements coming into force no earlier than 12 months later. This approach will provide time for preparation and support effective implementation of the new regime. The GSR will close gaps in the current regulatory system by creating a safety duty for construction products not covered by a designated standard, or subject to a technical assessment."
+  },
+  {
+   "draft": "2026-11-18-govuk-tax-adviser-registration-opens-for-payroll-professionals-1",
+   "quote_key": "quote",
+   "code": "process",
+   "note": "tax advisers with an agent services account moved to the new digital service in 2027 to 2028",
+   "quote": "Tax advisers who already have an ASA do not need to register again. They will be moved to the new digital service in the financial year 2027 to 2028."
+  },
+  {
+   "draft": "2026-11-18-wms-hcws484-1",
+   "quote_key": "quote",
+   "code": "process",
+   "note": "the legislative process to expand the West of England Combined Authority to North Somerset, to conclude by early 2027",
+   "quote": "We will now begin the formal legislative process to provide for the expansion with the intention to conclude by early 2027."
+  },
+  {
+   "draft": "2026-11-19-govuk-environment-secretary-launches-43-million-schemes-to-test-fa-1",
+   "quote_key": "quote",
+   "code": "process",
+   "note": "the Water Management Grant opens for applications from 30 November to 23 February 2027: a fund opening for applications",
+   "quote": "Applications for the Water Management Grant, announced by the Prime Minister in the summer, will open on November 30, helping farmers invest in reservoirs and storage to secure supplies during dry periods, with the latest Farming Innovation Programme competition aiming to protect soil health and improve water quality. The application window for the Water Management Grant will remain open for 12 weeks to 23 February 2027 and will not operate on a first-come, first-served basis, meaning an application submitted on the closing day has the same chance of receiving funding as if it were submitted on the opening day."
+  },
+  {
+   "draft": "2026-11-19-govuk-first-ever-lifelong-guardianship-ceremonies-for-care-leavers-1",
+   "quote_key": "quote",
+   "code": "grant",
+   "note": "£8.4 million for the national rollout of Lifelong Links, a family finding service",
+   "quote": "The government is also announcing £8.4 million of funding for the national rollout of Lifelong Links, a family finding service which helps children in care and care leavers connect with wider family they might otherwise have lost touch with."
+  },
+  {
+   "draft": "2026-11-19-govuk-government-backs-modernisation-of-gene-therapy-definitions-1",
+   "quote_key": "quote",
+   "code": "process",
+   "note": "amend the Human Medicines Regulations 2012 definitions of gene therapy: a minor amendment by regulations",
+   "quote": "Subject to international notification procedures and parliamentary approval, they will amend the Human Medicines Regulations 2012 to reflect advances in synthetic genetic material and genome-editing technologies."
+  },
+  {
+   "draft": "2026-11-19-govuk-new-mens-health-ambassador-to-help-improve-mens-health-1",
+   "quote_key": "quote",
+   "code": "process",
+   "note": "Suicide Prevention Pathfinders grants of up to £3.6 million to open shortly: a fund opening for applications",
+   "quote": "We will shortly be welcoming applications for grants as part of our Suicide Prevention Pathfinders programme, which will provide up to £3.6 million to strengthen the connections between support services in areas where middle-aged men face the highest risk."
+  },
+  {
+   "draft": "2026-11-19-govuk-outcome-government-response-to-the-strengthening-leaseholder-protect-2",
+   "quote_key": "quote",
+   "code": "process",
+   "note": "raise the section 20 consultation thresholds from £250 to £500 and £100 to £200: a technical measure of the Bill",
+   "quote": "The government will legislate to increase the consultation thresholds from £250 to £500 for qualifying works and from £100 to £200 for QLTAs. These figures will exclude any costs associated with professional fees."
+  },
+  {
+   "draft": "2026-11-19-govuk-outcome-government-response-to-the-strengthening-leaseholder-protect-2",
+   "quote_key": "also1",
+   "code": "process",
+   "note": "overturn the effect of the Daejan judgment on dispensation from consultation: a technical measure of the Bill",
+   "quote": "We will therefore legislate through the Commonhold and Leasehold Reform Bill to overturn the effect of the Daejan judgment to limit the grounds by which landlords may obtain dispensation from the requirement to consult leaseholders."
+  },
+  {
+   "draft": "2026-11-19-govuk-outcome-legislative-proposals-to-address-broadband-rollout-in-leaseh-1",
+   "quote_key": "quote",
+   "code": "process",
+   "note": "implied lease terms giving flat tenants a route to request gigabit broadband: a measure of the Bill, with no date",
+   "quote": "Following consultation and further policy development, the government intends to legislate through the Commonhold and Leasehold Reform Bill. The legislation will imply terms into certain leases, giving requesting tenants of flats a clear, enforceable and time-bound route to request the deployment of gigabit-capable broadband to their building and obtain a properly evidenced response confirming whether deployment is technically possible in the building."
+  },
+  {
+   "draft": "2026-11-19-govuk-outcome-moving-to-commonhold-banning-leasehold-for-new-flats-summary-1",
+   "quote_key": "also0",
+   "code": "process",
+   "note": "lower the consent threshold for converting to commonhold from 100% to 50%: a measure of the Bill",
+   "quote": "Through the Bill we are bringing forward reforms to make converting existing leasehold buildings to commonhold much more accessible, by reducing the leaseholder consent threshold from the current 100% requirement to 50%."
+  },
+  {
+   "draft": "2026-11-19-govuk-paper-individual-savings-account-changes-to-reporting-1",
+   "quote_key": "also0",
+   "code": "process",
+   "note": "the ISA digital reporting framework from April 2028: an administrative change for ISA managers",
+   "quote": "These regulations introduce the reporting framework required to support the digital reporting programme from April 2028."
+  },
+  {
+   "draft": "2026-11-19-govuk-sport-and-in-person-gaming-used-to-help-tackle-loneliness-am-1",
+   "quote_key": "quote",
+   "code": "grant",
+   "note": "more than £600,000 for Sport Cares' Offload programme in 10 more areas",
+   "quote": "More than £600,000 will expand Sport Cares’ Offload programme into 10 additional areas, which will be confirmed soon."
+  },
+  {
+   "draft": "2026-11-19-govuk-sport-and-in-person-gaming-used-to-help-tackle-loneliness-am-1",
+   "quote_key": "also0",
+   "code": "grant",
+   "note": "more than £740,000 for a three-year Connections Through Gaming pilot",
+   "quote": "More than £740,000 will fund a new three-year Connections Through Gaming pilot that will support boys aged 11 to 16."
+  },
+  {
+   "draft": "2026-11-19-wms-hcws485-1",
+   "quote_key": "quote",
+   "code": "process",
+   "note": "publish a men's health measurement framework in 2027",
+   "quote": "We will publish a measurement framework in 2027 to monitor progress and identify where further action is needed and continue to strengthen the evidence base for men’s health."
+  },
+  {
+   "draft": "2026-11-20-govuk-outcome-proposals-for-a-new-standard-rules-permit-for-mobile-medium--1",
+   "quote_key": "quote",
+   "code": "process",
+   "note": "the Environment Agency aims to publish a standard rules permit for mobile medium combustion plant boilers by 1 April 2027",
+   "quote": "We aim to publish the new standard rule set along with updated application forms by 1 April 2027."
+  },
+  {
+   "draft": "2026-11-20-govuk-paper-vat-drugs-and-medicines-health-and-welfare-order-2026-1",
+   "quote_key": "quote",
+   "code": "process",
+   "note": "a VAT order keeping the zero rate for medicines dispensed under new pharmacy arrangements: lay an order",
+   "quote": "The government is amending VAT legislation to make sure that medicines dispensed under these new arrangements continue to qualify for the zero rate."
+  },
+  {
+   "draft": "2026-11-23-hansard-3be43254-1",
+   "quote_key": "quote",
+   "code": "grant",
+   "note": "an additional £5 million of humanitarian assistance for Rohingya and Rakhine communities, announced as given",
+   "quote": "Today I can announce an additional £5 million of humanitarian assistance to support approximately 350,000 people from both Rohingya and Rakhine communities."
+  },
+  {
+   "draft": "2026-11-23-hansard-3be43254-1",
+   "quote_key": "also[1]",
+   "code": "grant",
+   "note": "a £3 million package for victims and survivors and more support for the UN investigative mechanism, announced as given",
+   "quote": "Today I can announce a £3 million package for victims and survivors of human rights violations across Myanmar to help that process, together with a doubling of our support for the UN’s international investigative mechanism for Myanmar, which has provided critical evidence supporting the ICJ’s judgment, as well as support for the organisation Legal Action Worldwide to ensure that survivor voices are heard."
+  },
+  {
+   "draft": "2026-11-24-govuk-landmark-study-into-uk-government-policy-during-the-troubles-1",
+   "quote_key": "quote",
+   "code": "process",
+   "note": "further biannual batches of Troubles archive records over the next four years: a publication schedule",
+   "quote": "Further biannual batches are scheduled over the next four years."
+  },
+  {
+   "draft": "2026-11-24-govuk-uk-economy-and-savers-to-benefit-from-new-flexibilities-over-1",
+   "quote_key": "also[0]",
+   "code": "process",
+   "note": "Finance Bill changes to allow authorised one-off surplus payments to members: a legislative step with no date",
+   "quote": "Changes through the Finance Bill will also make it easier for members to benefit directly, allowing authorised one-off surplus payments to members."
+  },
+  {
+   "draft": "2026-11-25-govuk-paper-vat-treatment-of-medicines-dispensed-by-registered-pharmacy--1",
+   "quote_key": "quote",
+   "code": "process",
+   "note": "zero rate of VAT for medicines dispensed by registered pharmacy technicians from 10 December 2026: a tax rule change by order; the draft’s quote stops mid-sentence",
+   "quote": "From 10 December 2026, the zero rate will also apply to medicines dispensed by"
+  },
+  {
+   "draft": "2026-11-26-govuk-disability-confident-shake-up-gives-disabled-people-a-greate-1",
+   "quote_key": "quote",
+   "code": "process",
+   "note": "changes to the Disability Confident employer scheme from 1 April 2027: membership rules of a voluntary scheme",
+   "quote": "Changes will be implemented from 1 April 2027. Existing members do not need to rejoin and keep their membership until their next renewal after that date, when they move to the reformed criteria."
+  },
+  {
+   "draft": "2026-11-26-govuk-major-8-billion-investment-to-upgrade-uk-nuclear-submarine-a-1",
+   "quote_key": "quote",
+   "code": "grant",
+   "note": "around 3,000 jobs and 2,500 apprentice and graduate roles under an £8 billion agreement already awarded to Babcock",
+   "quote": "Around 3,000 new highly skilled jobs will be created under the agreement, mainly across Plymouth, Clyde and Bristol. Additionally, around 2,500 apprentice and graduate roles will be created – delivering opportunities for young people not currently in education, employment or training."
+  },
+  {
+   "draft": "2026-11-26-govuk-paper-local-government-finance-policy-statement-2027-to-2028-1",
+   "quote_key": "also[1]",
+   "code": "process",
+   "note": "over £80 billion in Core Spending Power in the 2027-28 settlement: the yearly settlement total",
+   "quote": "Overall, the Settlement will make available over £80 billion in Core Spending Power, an increase of over £3 billion compared with 2026-27."
+  },
+  {
+   "draft": "2026-11-26-govuk-paper-local-government-finance-policy-statement-2027-to-2028-1",
+   "quote_key": "also[2]",
+   "code": "process",
+   "note": "National Minimum Allowance uplift of 2.92% for 2027-28: a yearly uprating",
+   "quote": "The National Minimum Allowance uplift for 2027-28 will be 2.92%."
+  },
+  {
+   "draft": "2026-11-26-govuk-paper-local-government-finance-policy-statement-2027-to-2028-1",
+   "quote_key": "also[3]",
+   "code": "grant",
+   "note": "High Needs Stability Grant payments in November 2026 and by February 2027 to councils with an approved plan",
+   "quote": "Local authorities with an approved plan will receive their High Needs Stability Grant payment in November 2026, with those approved following resubmission receiving payment by February 2027."
+  },
+  {
+   "draft": "2026-11-26-govuk-paper-trees-action-plan-for-england-2026-to-2030-html-version-1",
+   "quote_key": "also[3]",
+   "code": "process",
+   "note": "biosecure procurement requirement adopted into central government tree planting grants by the 2027 to 2028 planting season: a grant condition",
+   "quote": "ensure that the biosecure procurement requirement is adopted into central government tree planting and woodland creation grants by the 2027 to 2028 tree planting season."
+  },
+  {
+   "draft": "2026-11-26-govuk-paper-uk-reach-rationale-for-priorities-2026-to-2027-1",
+   "quote_key": "quote",
+   "code": "process",
+   "note": "continue policy development work on an additional restriction process for UK REACH via legislation by December 2028",
+   "quote": "In line with commitment 40 of the EIP, we intend to continue policy development work to introduce an additional restriction regulatory process via legislation by December 2028."
+  },
+  {
+   "draft": "2026-11-26-wms-hcws506-1",
+   "quote_key": "quote",
+   "code": "grant",
+   "note": "written statement on the same Babcock agreement: 3,000 jobs and around 2,500 apprenticeship and graduate opportunities",
+   "quote": "It will create 3,000 new British jobs – 1,600 in Devonport, 900 in Clyde and 500 in Bristol and other locations, and create around 2,500 apprenticeship and graduate opportunities, boosting growth and supporting government drive to get young people into work."
+  },
+  {
+   "draft": "2026-11-26-wms-hcws509-1",
+   "quote_key": "quote",
+   "code": "process",
+   "note": "Disability Confident Level 1 membership cut from three years to two: membership rules of a voluntary scheme",
+   "quote": "As previously announced, the Government will reduce Level 1 membership from three years to two years and remove the option to renew at Level 1."
+  },
+  {
+   "draft": "2026-11-26-wms-hcws510-1",
+   "quote_key": "quote",
+   "code": "process",
+   "note": "over £80 billion in Core Spending Power in the 2027-28 settlement: the yearly settlement total",
+   "quote": "The 2027-28 Settlement builds on these multi-year foundations. It will make available over £80 billion in Core Spending Power across England and will continue with our commitment to better align funding with deprivation and need."
+  },
+  {
+   "draft": "2026-11-27-govuk-uk-education-support-in-syria-reaches-one-million-children-1",
+   "quote_key": "quote",
+   "code": "grant",
+   "note": "up to £25m for the third phase of a UK education programme in Syria",
+   "quote": "Building on the success of the programme, the UK government is today [27 November] announcing up to £25m in new funding for the third phase of the programme - taking UK support for education in Syria into a new phase."
+  },
+  {
+   "draft": "2026-11-28-govuk-curriculum-overhaul-to-put-reading-at-its-heart-1",
+   "quote_key": "quote",
+   "code": "grant",
+   "note": "an additional £650,000 to turn the National Year of Reading into a permanent National Reading Movement",
+   "quote": "An additional £650,000 will help turn progress into lasting change by taking the National Year of Reading from a one-year campaign to a permanent ‘National Reading Movement’."
+  }
+ ],
+ "commitments": [
+  {
+   "draft": "2026-11-02-govuk-hundreds-of-employers-handed-penalties-for-illegally-underpa-1",
+   "quote_key": "quote",
+   "code": "existing",
+   "quote": "Today’s announcement also comes ahead of further increases to the minimum wage, which will see the lowest earners over 21 years old receive an annual pay boost of £900 for those working full time."
+  },
+  {
+   "draft": "2026-11-02-govuk-mayors-and-local-leaders-work-with-no10-north-to-drive-searc-1",
+   "quote_key": "quote",
+   "code": "cap",
+   "quote": "Starting today [Monday 2 November], the Strategic Sites Accelerator will deploy around £700 million alongside expert support to help unlock up to 10 major industrial and commercial sites across the country, helping some of the UK’s most promising investment opportunities get off the ground."
+  },
+  {
+   "draft": "2026-11-02-govuk-mayors-and-local-leaders-work-with-no10-north-to-drive-searc-1",
+   "quote_key": "also0",
+   "code": "existing",
+   "quote": "Government is also giving mayors a greater stake in the growth they generate, with a share of business rates from 2027 and an assignment of income tax from 2028."
+  },
+  {
+   "draft": "2026-11-02-govuk-new-chair-appointed-of-the-leasehold-advisory-service-1",
+   "quote_key": "quote",
+   "code": "existing",
+   "quote": "The government remains committed to improving the experience of leaseholders and the Prime Minister has confirmed the Commonhold and Leasehold Reform Bill will be introduced to Parliament before the end of this year."
+  },
+  {
+   "draft": "2026-11-02-govuk-paper-cabinet-office-and-hm-treasury-small-and-medium-sized-enterp-1",
+   "quote_key": "also0",
+   "code": "cap",
+   "quote": "HM Treasury has set the target of 22% procurement expenditure to be with SMEs by the end of the 2027/28 financial year."
+  },
+  {
+   "draft": "2026-11-02-govuk-paper-hope-on-the-high-street-1",
+   "quote_key": "quote",
+   "code": "existing",
+   "quote": "The government is providing an extra 20% relief for pubs, social clubs and all but the very largest live music venues in England from 1 April 2027."
+  },
+  {
+   "draft": "2026-11-02-govuk-paper-hope-on-the-high-street-1",
+   "quote_key": "also0",
+   "code": "cap",
+   "quote": "Subject to consultation, we will remove the ‘aim to permit’ principle that has constrained councils’ ability to refuse new gambling premises, giving greater weight to local concerns when decisions are made."
+  },
+  {
+   "draft": "2026-11-02-govuk-paper-hope-on-the-high-street-1",
+   "quote_key": "also1",
+   "code": "cap",
+   "quote": "Subject to consultation, new vape shops will require planning permission, giving councils and communities a greater say over where they are located."
+  },
+  {
+   "draft": "2026-11-02-govuk-paper-hope-on-the-high-street-1",
+   "quote_key": "also3",
+   "code": "cap",
+   "quote": "As a result of this package, half of all RHL properties in England will not pay business rates at all."
+  },
+  {
+   "draft": "2026-11-02-govuk-paper-hope-on-the-high-street-1",
+   "quote_key": "also6",
+   "code": "existing",
+   "quote": "Through the new £53 million Community Trees Fund, we will support the planting of up to 500,000 trees between 2027 and 2030, alongside wider action to improve access to nature close to where people live."
+  },
+  {
+   "draft": "2026-11-02-wms-hcws435-1",
+   "quote_key": "also0",
+   "code": "duplicate",
+   "quote": "The existing Code of Practice on fire and rehire will be revoked simultaneously to the regulations coming into force in March 2027. The new Code will come into effect in summer 2027."
+  },
+  {
+   "draft": "2026-11-02-wms-hcws435-1",
+   "quote_key": "also1",
+   "code": "existing",
+   "quote": "The detail of the enhanced dismissal protections will be delivered in secondary legislation and the Government intends for the measures to come into force in October 2027."
+  },
+  {
+   "draft": "2026-11-03-govuk-care-workers-women-returning-to-employment-and-builders-to-g-1",
+   "quote_key": "also0",
+   "code": "cap",
+   "quote": "A further 10,000 work experience placements will help young people take their first steps into the digital and tech sector over the next three years."
+  },
+  {
+   "draft": "2026-11-03-govuk-new-government-backed-cyber-security-protections-could-save--1",
+   "quote_key": "quote",
+   "code": "cap",
+   "quote": "The Cyber Essentials for suppliers grant, worth up to £7m until March 2029, will offer eligible UK-based SME suppliers of Cyber Resilience Pledge signatories, fully Government funded first-time certification and tailored Cyber Advisor support through Cyber Essentials."
+  },
+  {
+   "draft": "2026-11-03-govuk-new-government-backed-cyber-security-protections-could-save--1",
+   "quote_key": "also0",
+   "code": "cap",
+   "quote": "The Cyber Essentials First Step Fund, will provide eligible micro, small and medium-sized UK businesses a 75% discount on the cost of a new Cyber Essentials certification. This discount, covered by £2.4m of Government funding, will be on a first comes first served basis to micro, small and medium businesses who have not been certified in the last four years . It will be available until March 2027, or until the allocated funding runs out."
+  },
+  {
+   "draft": "2026-11-03-govuk-new-plans-resurrect-genuine-pensions-for-millions-of-private-1",
+   "quote_key": "quote",
+   "code": "cap",
+   "quote": "Guided Retirement will require pension schemes to provide a default pension for savers approaching retirement. After years of saving into a DC pension, savers will have the option of a stable income for the rest of their lives, without having to become investment experts overnight."
+  },
+  {
+   "draft": "2026-11-03-govuk-outcome-proposed-legislative-changes-to-support-implementation-of-th-1",
+   "quote_key": "quote",
+   "code": "existing",
+   "quote": "The first payment of Exchequer funding is intended to be made to LCCC no later than 27 November 2026, to ensure that this can be reflected in the ILR and that any reduction in the ILR can be reflected in the data available for Ofgem’s price cap setting."
+  },
+  {
+   "draft": "2026-11-03-govuk-paper-cyber-essentials-funding-package-1",
+   "quote_key": "quote",
+   "code": "duplicate",
+   "quote": "The Cyber Essentials First Step Fund offers a 75% discount on the certification for SMEs seeking a new Cyber Essentials certificate. This makes it more affordable for SMEs to take an important step towards improved cyber resilience. This scheme will run until the end of March 2027 (or until funding runs out)."
+  },
+  {
+   "draft": "2026-11-03-govuk-paper-cyber-essentials-funding-package-1",
+   "quote_key": "also0",
+   "code": "duplicate",
+   "quote": "Through this supply-chain scheme, selected suppliers can receive fully funded Cyber Essentials certification alongside tailored support from an NCSC-assured Cyber Advisor. Participating pledge signatories will identify and notify relevant suppliers and support access through IASME’s process. This scheme will until the end of March 2029."
+  },
+  {
+   "draft": "2026-11-03-govuk-paper-environment-act-2021-post-legislative-scrutiny-memorandum-1",
+   "quote_key": "also0",
+   "code": "cap",
+   "quote": "Building on the test and learn approach taken in the project, Natural England will deliver at least 20 Protected Site Strategies across England by 2030."
+  },
+  {
+   "draft": "2026-11-03-govuk-uk-to-lead-multinational-military-training-exercise-to-prepa-1",
+   "quote_key": "quote",
+   "code": "existing",
+   "quote": "The UK is stepping up defence spending in the biggest sustained increase since the Cold War, reaching 2.7% of GDP from 2027-2028and with nearly £300 billion over four years."
+  },
+  {
+   "draft": "2026-11-03-wms-hcws443-1",
+   "quote_key": "quote",
+   "code": "duplicate",
+   "quote": "That is why today, my Right Honourable Friend the Economic Secretary to the Treasury (Rt Hon Lucy Rigby KC MP) and I are announcing that we will legislate to finally end this injustice to create a new scheme to allow easier access to Child Trust Funds once the account holder turns 18, so that young people lacking mental capacity can easily benefit from the money in their accounts."
+  },
+  {
+   "draft": "2026-11-04-govuk-designers-to-get-stronger-and-simpler-protection-in-major-re-1",
+   "quote_key": "quote",
+   "code": "cap",
+   "quote": "The government will introduce a new 30-month deferment period, bringing the UK into line with the EU and the international Hague systems. Designers will be able to apply for protection early and delay making their design public for up to 30 months."
+  },
+  {
+   "draft": "2026-11-04-govuk-energy-reforms-to-cut-bills-and-put-power-back-in-peoples-ha-1",
+   "quote_key": "quote",
+   "code": "existing",
+   "quote": "Building on last week’s Budget, the government will bring forward amendments to the Bill to support plans to scrap standing charges on household gas bills, ending the daily charge paid even when no gas is used."
+  },
+  {
+   "draft": "2026-11-04-govuk-major-upgrades-at-beacon-barracks-now-underway-1",
+   "quote_key": "quote",
+   "code": "cap",
+   "quote": "The project, which is being delivered for the Army under the Defence Estate Optimisation (DEO) Portfolio, will prepare the barracks for the relocation of the Royal Engineers Works Groups from Chetwynd Barracks in Chilwell, and 174 Provost Company and 262 Military Intelligence Section from Venning and Parsons Barracks in Telford, from 2029."
+  },
+  {
+   "draft": "2026-11-04-govuk-new-visitor-levy-powers-to-put-money-back-into-local-communi-1",
+   "quote_key": "quote",
+   "code": "cap",
+   "quote": "But the government will continue to protect lower cost family breaks by requiring the levy to be charged as a percentage rate of the cost of accommodation, rather than as a flat fee, meaning those choosing cheaper accommodation will pay less."
+  },
+  {
+   "draft": "2026-11-04-govuk-outcome-government-response-to-the-consultation-on-changes-to-the-uk-1",
+   "quote_key": "quote",
+   "code": "duplicate",
+   "quote": "The government will legislate when parliamentary time allows to introduce a statutory 30 month deferment provision."
+  },
+  {
+   "draft": "2026-11-04-govuk-outcome-government-response-to-the-consultation-on-changes-to-the-uk-1",
+   "quote_key": "also0",
+   "code": "cap",
+   "quote": "The government will legislate when parliamentary time allows to give the registrar the power to conduct a search and examination of designs on the grounds of novelty and individual character. In practice, the search and examination will be carried out for a proportion of applications."
+  },
+  {
+   "draft": "2026-11-04-wms-hcws448-1",
+   "quote_key": "quote",
+   "code": "existing",
+   "quote": "We will also invest £25 million in peatland restoration in 2027/28–2028/29, prioritising areas at greater wildfire risk, alongside support for land managers to create fire ponds and firebreaks."
+  },
+  {
+   "draft": "2026-11-04-wms-hcws449-1",
+   "quote_key": "quote",
+   "code": "duplicate",
+   "quote": "That is why the Police Reform Bill will introduce a new framework to underpin use of biometric and overt surveillance systems for law enforcement and some safeguarding purposes, by the police and other public bodies. The framework will ensure policing can innovate in a repeatable and consistent manner, supporting adoption of emerging biometric and overt surveillance technologies that improve policing effectiveness and public protection. New powers will be supported by a statutory Code of Practice, and a new independent oversight body will monitor and enforce compliance."
+  },
+  {
+   "draft": "2026-11-04-wms-hcws450-1",
+   "quote_key": "quote",
+   "code": "duplicate",
+   "quote": "Introduce a statutory 30-month deferment period for designers to keep their design confidential whilst making commercial preparations. This will align the UK more closely with EU and international design systems."
+  },
+  {
+   "draft": "2026-11-04-wms-hcws455-1",
+   "quote_key": "also0",
+   "code": "duplicate",
+   "quote": "These measures will introduce a mandatory due diligence regime across the UK for services, and in Great Britain for goods, with the aim that this takes effect alongside the application of the EU rules in December 2027."
+  },
+  {
+   "draft": "2026-11-05-govuk-communities-to-get-a-stronger-say-over-billions-of-pounds-of-1",
+   "quote_key": "quote",
+   "code": "cap",
+   "quote": "Eight new regional water councils will bring local leaders, customers and businesses together to set the priorities for their region, helping shape billions of pounds of investment in water and flood infrastructure."
+  },
+  {
+   "draft": "2026-11-05-govuk-government-announces-up-to-15-million-to-bring-the-joy-of-re-1",
+   "quote_key": "quote",
+   "code": "cap",
+   "quote": "A new programme announced in the Budget will give up to 300,000 children across England greater access to books in the run up to starting school, regardless of their background or circumstances."
+  },
+  {
+   "draft": "2026-11-05-govuk-government-backs-local-journalism-with-6-million-funding-whi-1",
+   "quote_key": "quote",
+   "code": "cap",
+   "quote": "Next year, £1 million from the Fund will be dedicated to tackling local ‘news deserts’, areas that have no dedicated local print, online, TV or radio outlet, in collaboration with key community stakeholders and the Fund’s Steering Board. Up to a further £5 million will also be made available next year to continue supporting financial sustainability and innovation in the sector."
+  },
+  {
+   "draft": "2026-11-05-govuk-paper-government-response-to-the-recommended-bovine-tb-control-str-1",
+   "quote_key": "quote",
+   "code": "cap",
+   "quote": "Delivering another commitment made in 2024, later this November we will introduce a new government scheme to collect found-dead badgers for TB testing. Building on similar initiatives in Wales and Northern Ireland, the scheme will improve our understanding of the role of badgers in the epidemiology of bovine TB. It will initially focus on five counties in the High-Risk Area of England."
+  },
+  {
+   "draft": "2026-11-05-govuk-paper-government-response-to-the-recommended-bovine-tb-control-str-1",
+   "quote_key": "also0",
+   "code": "cap",
+   "quote": "This year, three new vaccination areas have been established in North Shropshire, North Worcestershire and South-East Oxfordshire, with further areas planned for 2027 and 2028."
+  },
+  {
+   "draft": "2026-11-06-govuk-better-access-to-public-services-central-to-new-class-unit-a-1",
+   "quote_key": "quote",
+   "code": "existing",
+   "quote": "The Unit will also be leading on the manifesto commitment to commence the socio-economic duty. This is a new legal requirement for public bodies to consider how to improve the lives of lower-income families when making decisions about public services."
+  },
+  {
+   "draft": "2026-11-06-govuk-major-boost-for-young-people-in-luton-as-youth-hub-opens-to--1",
+   "quote_key": "quote",
+   "code": "existing",
+   "quote": "Youth Hubs will be expanded to over 360 areas across Great Britain over the next three years, from Manchester and Salford to Dundee and Newport."
+  },
+  {
+   "draft": "2026-11-08-govuk-curriculum-overhaul-to-re-engage-pupils-in-vital-early-secon-1",
+   "quote_key": "also0",
+   "code": "duplicate",
+   "quote": "As part of its wide-ranging plans to tackle disengagement, the disadvantage gap and the rising number of young people not in education, employment or training, the government will make the first three years of secondary school count, by restoring Key Stage 3 as a distinct three-year phase."
+  },
+  {
+   "draft": "2026-11-09-govuk-40-million-for-gps-to-keep-vulnerable-patients-out-of-hospit-1",
+   "quote_key": "also0",
+   "code": "existing",
+   "quote": "A further 25 new or expanded urgent care sites will be open this winter, including a £29 million same-day emergency care (SDEC) unit which opened on 20 October at William Harvey Hospital in Ashford, Kent."
+  },
+  {
+   "draft": "2026-11-09-govuk-paper-remote-electronic-monitoring-requirement-large-pelagic-trawl-1",
+   "quote_key": "quote",
+   "code": "duplicate",
+   "quote": "Remote electronic monitoring (REM) will become mandatory for large pelagic trawlers. It is expected to be a statutory requirement from November 2028, subject to parliamentary timings."
+  },
+  {
+   "draft": "2026-11-10-govuk-outcome-government-response-trust-based-pension-schemes-trustees-and-1",
+   "quote_key": "also3",
+   "code": "duplicate",
+   "quote": "Therefore, the government intends to work with the industry to design and introduce mandatory minimum standards for pension scheme administration providers."
+  },
+  {
+   "draft": "2026-11-10-wms-hcws459-1",
+   "quote_key": "quote",
+   "code": "existing",
+   "quote": "I have announced the government’s intention to introduce a new statutory requirement for employers to publish pay information in job advertisements when parliamentary time allows. In the absence of a job advert, the employer must give the candidate this information in writing before the job interview."
+  },
+  {
+   "draft": "2026-11-10-wms-hcws463-1",
+   "quote_key": "quote",
+   "code": "duplicate",
+   "quote": "On 9 November, the Prime Minister and the Secretary of State for Health and Social Care announced that £40 million of funding will be reinvested in general practice to help GPs proactively identify and support up to 300,000 vulnerable patients this winter. This ring-fenced funding will help keep people well at home, prevent serious illness and reduce avoidable hospital admissions as we strengthen preparations for extra pressure on the NHS over winter."
+  },
+  {
+   "draft": "2026-11-11-govuk-flat-owners-handed-massive-boost-to-fight-rip-off-service-ch-1",
+   "quote_key": "quote",
+   "code": "duplicate",
+   "quote": "From 1 April 2027, leaseholders will gain strong powers to demand information about their service charges, making it easier to see what they are paying for and why."
+  },
+  {
+   "draft": "2026-11-11-govuk-flat-owners-handed-massive-boost-to-fight-rip-off-service-ch-1",
+   "quote_key": "also0",
+   "code": "duplicate",
+   "quote": "Landlords will need court or tribunal approval to pass on any legal costs to leaseholders and to balance the scales of justice, leaseholders will get the new right to claw back their own legal expenses too."
+  },
+  {
+   "draft": "2026-11-11-govuk-flat-owners-handed-massive-boost-to-fight-rip-off-service-ch-1",
+   "quote_key": "also1",
+   "code": "duplicate",
+   "quote": "From 1 November 2027, leaseholders will automatically get clearer information about the charges they are being asked to pay – whether their building is owned by a private landlord, council or housing association."
+  },
+  {
+   "draft": "2026-11-11-govuk-flat-owners-handed-massive-boost-to-fight-rip-off-service-ch-1",
+   "quote_key": "also2",
+   "code": "duplicate",
+   "quote": "From 1 November 2028, councils and housing associations will also have to provide their leaseholders with the new standardised service charge demand forms, financial accounts and annual reports."
+  },
+  {
+   "draft": "2026-11-11-govuk-flat-owners-handed-massive-boost-to-fight-rip-off-service-ch-1",
+   "quote_key": "also3",
+   "code": "existing",
+   "quote": "It will also make it easier for existing leaseholders to move to commonhold, will cap existing ground rents at £250 and replace the current forfeiture system with a fairer enforcement regime."
+  },
+  {
+   "draft": "2026-11-11-hansard-1528b846-1",
+   "quote_key": "quote",
+   "code": "existing",
+   "quote": "We will put a £2 cap on those bus fares next year."
+  },
+  {
+   "draft": "2026-11-12-wms-hcws466-1",
+   "quote_key": "quote",
+   "code": "duplicate",
+   "quote": "From April 2027, this will mean that the majority of glass drinks containers supplied directly to licensed hospitality venues will no longer be classified as household packaging, and therefore not subject to pEPR disposal cost fees."
+  },
+  {
+   "draft": "2026-11-12-wms-hcws466-1",
+   "quote_key": "also0",
+   "code": "existing",
+   "quote": "The British Industrial Competitiveness Scheme will also cut electricity bills by up to 25% for over 10,000 energy-intensive businesses from April 2027."
+  },
+  {
+   "draft": "2026-11-12-wms-hcws470-1",
+   "quote_key": "also0",
+   "code": "existing",
+   "quote": "Our forthcoming Commonhold and Leasehold Reform Bill will contain a number of provisions that provide existing leaseholders with greater rights, powers and protections over their homes, including capping ground rents at £250 a year and the abolition of leasehold forfeiture and its replacement with a modern, proportionate lease enforcement system that addresses breaches fairly, with appropriate safeguards and judicial oversight."
+  },
+  {
+   "draft": "2026-11-12-wms-hcws470-1",
+   "quote_key": "also2",
+   "code": "duplicate",
+   "quote": "From 1 November 2027, landlords will be required to provide leaseholders with a standardised Building Insurance Disclosure Document, giving them clear information about their insurance cover and costs, how it was arranged and any financial incentives, relationships or potential conflicts of interest between the parties involved."
+  },
+  {
+   "draft": "2026-11-13-govuk-new-1700-place-leicestershire-prison-moves-a-step-closer-1",
+   "quote_key": "quote",
+   "code": "existing",
+   "quote": "The new prison forms part of the largest prison building boom since the Victorian era, as the Government delivers 14,000 additional places by 2031, after just 500 net places were added in the 14 years to July 2024."
+  },
+  {
+   "draft": "2026-11-13-govuk-no-talent-goes-to-waste-as-biffa-announces-2000-new-jobs-for-1",
+   "quote_key": "quote",
+   "code": "duplicate",
+   "quote": "Under the scheme eligible young people aged 18 to 24 who have been claiming Universal Credit and looking for work for 18 months will be guaranteed a 6 month fully funded job. The Government will fund 100% of employment costs for up to 25 hours a week at the relevant minimum wage, alongside tailored employability support to help participants succeed in their role and progress into sustained employment."
+  },
+  {
+   "draft": "2026-11-16-govuk-90000-young-people-furthest-from-work-to-be-given-guaranteed-1",
+   "quote_key": "quote",
+   "code": "existing",
+   "quote": "The Jobs Guarantee scheme will now be available across all areas of England, Scotland and Wales, extending guaranteed opportunities to young people furthest from the labour market."
+  },
+  {
+   "draft": "2026-11-16-govuk-crackdown-on-child-sexual-abuse-material-as-new-laws-force-p-1",
+   "quote_key": "quote",
+   "code": "existing",
+   "quote": "They build on the Government’s plans to protect children from the harms of social media by banning platforms from providing their services to under-16s, as well as implementing restrictions on harmful features including gaming platforms."
+  },
+  {
+   "draft": "2026-11-16-hansard-52fedf8f-1",
+   "quote_key": "quote",
+   "code": "duplicate",
+   "quote": "Building Digital UK has Project Gigabit, which is trying to get to 99% of all premises by 2032."
+  },
+  {
+   "draft": "2026-11-16-wms-hcws475-1",
+   "quote_key": "quote",
+   "code": "duplicate",
+   "quote": "The Government intends to legislate to establish a new statutory framework that ensures reasonable access to essential in-person banking services for customers who need them, while recognising the important role of accessible digital and telephone banking."
+  },
+  {
+   "draft": "2026-11-17-govuk-government-commits-to-new-settlement-for-young-people-and-to-1",
+   "quote_key": "quote",
+   "code": "existing",
+   "quote": "From April, those who are eligible under the scheme will also be supported into work sooner, after 12 months rather than 18."
+  },
+  {
+   "draft": "2026-11-17-govuk-government-commits-to-new-settlement-for-young-people-and-to-1",
+   "quote_key": "also1",
+   "code": "duplicate",
+   "quote": "The government is committing to a new Opportunity and Support Guarantee to ensure every young person will have a real opportunity to gain a college place, training, an apprenticeship, high-quality work experience or a job and the health, employment and practical support to take up that offer."
+  },
+  {
+   "draft": "2026-11-17-govuk-government-fires-starting-gun-on-new-settlement-for-young-pe-1",
+   "quote_key": "also1",
+   "code": "duplicate",
+   "quote": "This follows on from the news that the government will create a new locally led youth services that will bring together employment, health, skills and wider youth support in one place starting from next year."
+  },
+  {
+   "draft": "2026-11-17-govuk-more-than-1000-air-defence-missiles-for-ukraine-as-uk-delive-1",
+   "quote_key": "quote",
+   "code": "existing",
+   "quote": "More than 1,000 new air defence systems proven against Russia’s jet-powered drones will be supplied by the UK to strengthen Ukraine’s defences this winter."
+  },
+  {
+   "draft": "2026-11-17-hansard-3a423b53-1",
+   "quote_key": "quote",
+   "code": "existing",
+   "quote": "Alan Milburn recommends making it available after 12 months on universal credit, rather than 18. I agree, and we will do that."
+  },
+  {
+   "draft": "2026-11-17-hansard-3a423b53-1",
+   "quote_key": "also0",
+   "code": "duplicate",
+   "quote": "His first key recommendation is for a new opportunity and support guarantee, backed by legislation, so that every young person who is not earning or learning has a credible route into education, training, an apprenticeship, high-quality work experience or a job. We support that recommendation."
+  },
+  {
+   "draft": "2026-11-17-wms-hcws479-1",
+   "quote_key": "quote",
+   "code": "existing",
+   "quote": "The report recommends going further on our Jobs Guarantee, and I am pleased to announce today that, from spring next year, we will make this support available sooner, from 12 months of unemployment rather than 18 months."
+  },
+  {
+   "draft": "2026-11-18-govuk-1000-long-range-strike-drones-announced-for-ukraine-as-prime-1",
+   "quote_key": "quote",
+   "code": "existing",
+   "quote": "Ukraine will receive over 1,000 more long range strike drones to boost its defence against Russia’s callous attacks on civilians."
+  },
+  {
+   "draft": "2026-11-18-govuk-beginning-of-the-end-for-thousand-year-old-leasehold-system-1",
+   "quote_key": "quote",
+   "code": "existing",
+   "quote": "New, fairer rules on recovery of landlord litigation costs, meaning that leaseholders will no longer automatically be on the hook to pay these costs. Leaseholders will also be able to recover their litigation costs from landlords."
+  },
+  {
+   "draft": "2026-11-18-govuk-beginning-of-the-end-for-thousand-year-old-leasehold-system-1",
+   "quote_key": "also0",
+   "code": "existing",
+   "quote": "Capping ground rents at £250 a year in 2028: cuts bills for up to one million leaseholders and reduces ground rents to zero after 40 years."
+  },
+  {
+   "draft": "2026-11-18-govuk-beginning-of-the-end-for-thousand-year-old-leasehold-system-1",
+   "quote_key": "also1",
+   "code": "existing",
+   "quote": "Clearer service charge bills: private landlords will have to provide standardised bills, annual reports and accounts showing what leaseholders are paying for."
+  },
+  {
+   "draft": "2026-11-18-govuk-more-familiar-carers-and-less-travel-under-new-social-care-p-1",
+   "quote_key": "quote",
+   "code": "existing",
+   "quote": "This follows the Secretary of State’s announcement that the government will provide £40 million for GPs to provide extra support to around 300,000 vulnerable patients, to reduce avoidable hospital admissions and prevent serious illness."
+  },
+  {
+   "draft": "2026-11-18-govuk-new-champion-to-give-unpaid-carers-a-stronger-voice-1",
+   "quote_key": "quote",
+   "code": "existing",
+   "quote": "In September, the Prime Minister Andy Burnham announced that a fully funded national care service will be established in the next Parliament, providing free personal care for older people, based on need rather than their ability to pay. The national care service will be founded on the same principles as the NHS and will be funded by changes to the triple lock pension."
+  },
+  {
+   "draft": "2026-11-18-wms-hcws483-1",
+   "quote_key": "quote",
+   "code": "duplicate",
+   "quote": "The service will begin next year and grow over time, reaching around half a million people initially. It will be funded through existing NHS allocations, including by prioritising investment in care outside hospital and, over time, reinvesting the benefits generated by reducing avoidable hospital use."
+  },
+  {
+   "draft": "2026-11-19-govuk-brothers-sentenced-for-illegal-waste-wood-fire-risk-site-1",
+   "quote_key": "quote",
+   "code": "existing",
+   "quote": "The Government is also giving the Environment Agency stronger powers to punish those who break the law. Those who dump waste illegally or fail to treat it correctly are set to face fines of up to £5,000, up from the current maximum of £300, while those responsible for serious offences can already face much tougher sanctions, including prosecution and imprisonment."
+  },
+  {
+   "draft": "2026-11-19-govuk-first-ever-lifelong-guardianship-ceremonies-for-care-leavers-1",
+   "quote_key": "also0",
+   "code": "existing",
+   "quote": "The government is also working to create 10,000 new foster placements this parliament, reform the children’s homes market and support kinship carers."
+  },
+  {
+   "draft": "2026-11-19-govuk-historic-move-to-dismantle-leasehold-and-transform-homeowner-1",
+   "quote_key": "quote",
+   "code": "existing",
+   "quote": "Ground rent relief will be prioritised for leaseholders, with a new plan to bring the £250 annual cap into force six months after the Bill becomes law, expected in 2028. This cap on bills could benefit up to one million leaseholders."
+  },
+  {
+   "draft": "2026-11-19-govuk-new-1700-place-leicestershire-prison-moves-a-step-closer-1",
+   "quote_key": "quote",
+   "code": "existing",
+   "quote": "The new prison forms part of the largest prison building boom since the Victorian era, as the Government delivers 14,000 additional places by 2031, after just 500 net places were added in the 14 years to July 2024."
+  },
+  {
+   "draft": "2026-11-19-govuk-outcome-government-response-to-the-strengthening-leaseholder-protect-1",
+   "quote_key": "quote",
+   "code": "existing",
+   "quote": "The government will also legislate to give the Secretary of State powers to cap permission fees and administration charges. No longer will leaseholders and homeowners on freehold estates be forced to pay exorbitant fees in order to secure their landlord’s permission for simple requests like keeping a pet or processing a change of mortgage provider."
+  },
+  {
+   "draft": "2026-11-19-govuk-outcome-government-response-to-the-strengthening-leaseholder-protect-2",
+   "quote_key": "also0",
+   "code": "duplicate",
+   "quote": "The government will legislate within the Commonhold and Leasehold Reform Bill to mandate reserve funds for leasehold properties to reduce the risk of large, unaffordable one-off bills for leaseholders, support more predictable contributions towards future major works, and help ensure necessary works can be delivered in a timely manner."
+  },
+  {
+   "draft": "2026-11-19-govuk-outcome-moving-to-commonhold-banning-leasehold-for-new-flats-summary-1",
+   "quote_key": "also1",
+   "code": "existing",
+   "quote": "The UK government remains committed to its stretching target to deliver 1.5 million new homes in England over the Parliament, and we want to see the supply of new flats playing a vital part in that effort."
+  },
+  {
+   "draft": "2026-11-19-govuk-outcome-moving-to-commonhold-banning-leasehold-for-new-flats-summary-1",
+   "quote_key": "also2",
+   "code": "duplicate",
+   "quote": "In the interests of clarity and simplicity, the UK government therefore intend to commence the ban on new leasehold houses at the same time as the ban on new leasehold flats."
+  },
+  {
+   "draft": "2026-11-19-govuk-paper-commonhold-and-leasehold-reform-bill-government-response-to--1",
+   "quote_key": "quote",
+   "code": "existing",
+   "quote": "We will aim to bring the cap into force six months after Royal Assent, while ensuring that the new system will function in a robust and workable manner."
+  },
+  {
+   "draft": "2026-11-19-govuk-paper-commonhold-and-leasehold-reform-bill-government-response-to--1",
+   "quote_key": "also0",
+   "code": "duplicate",
+   "quote": "The government’s position on this issue is a matter of public record, and we remain committed to enacting through legislation remaining Law Commission recommendations on enfranchisement and the right to manage over the course of this Parliament."
+  },
+  {
+   "draft": "2026-11-19-govuk-paper-commonhold-and-leasehold-reform-bill-government-response-to--1",
+   "quote_key": "also1",
+   "code": "duplicate",
+   "quote": "The government will legislate within this Bill to also mandate reserve funds for leasehold properties to reduce the risk of large, unaffordable one-off bills for leaseholders, support more predictable contributions towards future major works, and help ensure necessary works can be delivered in a timely manner."
+  },
+  {
+   "draft": "2026-11-19-govuk-paper-commonhold-and-leasehold-reform-bill-government-response-to--1",
+   "quote_key": "also2",
+   "code": "duplicate",
+   "quote": "To that end, we are looking to strike a careful balance and intend to commence the ban after 2.5 years following the regulations for the reformed commonhold model coming into force. In addition, live projects will be protected: developers with either a planning application lodged or consent granted before the ban is commenced will be permitted to continue to sell new leasehold flats on these sites after the ban has commenced."
+  },
+  {
+   "draft": "2026-11-19-govuk-paper-commonhold-implementation-direction-of-travel-1",
+   "quote_key": "quote",
+   "code": "duplicate",
+   "quote": "The Commonhold and Leasehold Reform Bill will provide the legal framework needed to realise the government’s ambitions to reinvigorate commonhold ahead of a future ban on the sale of new leasehold flats."
+  },
+  {
+   "draft": "2026-11-19-govuk-paper-mens-health-strategy-one-year-on-report-1",
+   "quote_key": "also0",
+   "code": "existing",
+   "quote": "These initial sites will lay the foundation for national rollout, as we work towards delivering 120 neighbourhood health centres across England by 2030."
+  },
+  {
+   "draft": "2026-11-19-govuk-paper-mens-health-strategy-one-year-on-report-1",
+   "quote_key": "also2",
+   "code": "existing",
+   "quote": "In addition to progress on online safety outlined above, the government has confirmed that we will ban social media for those aged 15 and under from spring 2027."
+  },
+  {
+   "draft": "2026-11-19-govuk-paper-mens-health-strategy-one-year-on-report-1",
+   "quote_key": "also3",
+   "code": "existing",
+   "quote": "In September 2026, the government announced that Healthy Babies funding would be rolled out to all local authorities from April 2027. This will mean that every family in England has access to trusted, practical help throughout the critical 1,001 days from conception to age 2."
+  },
+  {
+   "draft": "2026-11-19-govuk-paper-mens-health-strategy-one-year-on-report-1",
+   "quote_key": "also4",
+   "code": "existing",
+   "quote": "The government has also announced plans to extend parental pay to around 150,000 additional parents, including self-employed fathers and partners who are not currently entitled to Statutory Paternity Pay. Under the plans, eligible parents will be able to receive up to 2 weeks of support, worth up to £194 per week."
+  },
+  {
+   "draft": "2026-11-19-govuk-uk-and-norway-further-boost-ukrainian-navy-at-coalition-of-t-1",
+   "quote_key": "quote",
+   "code": "cap",
+   "quote": "Two advanced fast attack boats for Ukraine are being jointly funded by the UK and Norway to boost Ukrainian defence and apply further pressure on Russia."
+  },
+  {
+   "draft": "2026-11-19-govuk-uk-and-norway-further-boost-ukrainian-navy-at-coalition-of-t-1",
+   "quote_key": "also0",
+   "code": "existing",
+   "quote": "In addition to the UK and Norway’s boost to Ukraine’s maritime defensives, the Prime Minister also announced 1000 more long range strike drones to reinforce Ukraine against Russia’s callous attacks on civilians."
+  },
+  {
+   "draft": "2026-11-19-wms-hcws492-1",
+   "quote_key": "quote",
+   "code": "existing",
+   "quote": "In particular, I draw the House’s attention to our stated aim of bringing the £250 ground rent cap into force six months after Royal Assent."
+  },
+  {
+   "draft": "2026-11-19-wms-hcws492-1",
+   "quote_key": "also2",
+   "code": "existing",
+   "quote": "Finally, when it comes to managing agents, we have made clear that we will go beyond the proposals set out in the consultation with a commitment to legislate to regulate all property agents through an independent statutory regulator. As a minimum this will cover managing agents across leasehold and commonhold, estate agents, letting agents and estate managers on freehold estates."
+  },
+  {
+   "draft": "2026-11-20-govuk-costs-cut-prime-minister-secures-deal-with-eu-to-cut-costs-k-1",
+   "quote_key": "quote",
+   "code": "duplicate",
+   "quote": "Linking the UK and EU’s emissions trading schemes creates the world’s largest linked carbon market. It will exempt £6.5 billion of British exports, including steel and aluminium, from the EU’s Carbon Border Adjustment Mechanism (CBAM), removing a major post-Brexit barrier to trade."
+  },
+  {
+   "draft": "2026-11-20-govuk-supermarket-sweep-morrisons-tesco-and-ms-back-governments-bu-1",
+   "quote_key": "quote",
+   "code": "duplicate",
+   "quote": "It’s great news for farmers, manufacturers and retailers of all sizes, as products such as fresh sausages, fresh burgers, seed potatoes and shellfish will once again be able to be exported to customers across the EU."
+  },
+  {
+   "draft": "2026-11-21-govuk-defence-secretary-meets-president-zelensky-and-minister-khma-1",
+   "quote_key": "quote",
+   "code": "existing",
+   "quote": "Co-chairing the Coalition of the Willing Leaders meeting on Thursday, the Prime Minister set out a further £260 million package that will provide more than 1,000 long-range strike drones, alongside maritime, logistics and surveillance drones and supporting communications and electronic-warfare capabilities."
+  },
+  {
+   "draft": "2026-11-23-govuk-dont-turn-a-blind-eye-kent-communities-urged-to-trust-their--1",
+   "quote_key": "quote",
+   "code": "existing",
+   "quote": "Rogue actors who dump waste illegally or fail to treat it correctly are set to face fines of up to £5,000, up from the current maximum of £300, with harsher penalties in place for the most serious offences, including prison."
+  },
+  {
+   "draft": "2026-11-23-hansard-3be43254-1",
+   "quote_key": "also[0]",
+   "code": "duplicate",
+   "quote": "I do not believe that the British people want any UK companies to have any links to such practices, so we will introduce new legislation in the coming months to stop the export and supply of aviation fuel to Myanmar which is used in such horrendous attacks."
+  },
+  {
+   "draft": "2026-11-23-wms-hcws495-1",
+   "quote_key": "quote",
+   "code": "existing",
+   "quote": "The Government is introducing a Carbon Border Adjustment Mechanism (CBAM) from 1 January 2027. It will ensure that highly traded, carbon-intensive goods imported into the UK face a carbon price comparable to the price that would apply under the UK Emissions Trading Scheme (ETS) if those goods were produced in the UK."
+  },
+  {
+   "draft": "2026-11-24-govuk-better-regulation-chief-appointed-to-cut-unnecessary-bureauc-1",
+   "quote_key": "quote",
+   "code": "existing",
+   "quote": "This builds on the Chancellor’s drive to cut admin burdens by 25%, equivalent to £5.6 billion or 280 million hours work hours per year, by the end of Parliament."
+  },
+  {
+   "draft": "2026-11-24-govuk-outcome-analysis-of-gigabit-capable-broadband-rollout-in-multi-dwell-1",
+   "quote_key": "quote",
+   "code": "existing",
+   "quote": "The government is committed to delivering nationwide gigabit coverage by 2032, reaching a minimum of 99% of premises across all populated areas of the UK."
+  },
+  {
+   "draft": "2026-11-24-govuk-prime-minister-calls-time-on-abusers-hiding-in-plain-sight-1",
+   "quote_key": "quote",
+   "code": "duplicate",
+   "quote": "Sending a clear signal that nobody is too powerful to be held to account, the Prime Minister has brought forward changes to NDAs that will mean, from January, they cannot be used to silence victims of crime or someone who has experienced harassment in the workplace."
+  },
+  {
+   "draft": "2026-11-24-govuk-timms-review-recommends-overhaul-of-disability-benefits-syst-1",
+   "quote_key": "quote",
+   "code": "duplicate",
+   "quote": "That’s why the government is today accepting two of its key recommendations: reducing unnecessary award reviews for people whose health conditions are lifelong, progressive or unlikely to improve, and introducing a fast-track route for people with severe, well-evidenced and those nearing the end of life."
+  },
+  {
+   "draft": "2026-11-24-hansard-963abeec-1",
+   "quote_key": "also[0]",
+   "code": "existing",
+   "quote": "We are consulting on the ZEV mandate, but we are clear that the end destination of getting to zero emission vehicles by 2035 absolutely stays."
+  },
+  {
+   "draft": "2026-11-24-hansard-c95d1b7e-1",
+   "quote_key": "quote",
+   "code": "duplicate",
+   "quote": "There will need to be careful planning around who will be eligible for the fast track that we will introduce. It will be a minority of applicants—those with the most severe and enduring conditions—but we will need to specify that more fully."
+  },
+  {
+   "draft": "2026-11-25-govuk-new-chair-to-lead-landmark-care-worker-pay-talks-1",
+   "quote_key": "quote",
+   "code": "existing",
+   "quote": "The first round of negotiations will commence in April 2027, with the first settlement introduced by April 2028."
+  },
+  {
+   "draft": "2026-11-25-govuk-new-chair-to-lead-landmark-care-worker-pay-talks-1",
+   "quote_key": "also[0]",
+   "code": "existing",
+   "quote": "In September, the Prime Minister Andy Burnham announced that a fully funded national care service will be established in the next Parliament, providing free personal care for older people, based on need rather than their ability to pay. The national care service will be founded on the same principles as the NHS and will be funded by changes to the triple lock pension."
+  },
+  {
+   "draft": "2026-11-25-govuk-outcome-licensing-for-knife-sales-government-response-welsh-accessib-1",
+   "quote_key": "quote",
+   "code": "duplicate",
+   "quote": "Mae’r Llywodraeth yn bwriadu deddfu i gyflwyno cynllun trwyddedu ar gyfer gwerthu a mewnforio cyllyll."
+  },
+  {
+   "draft": "2026-11-25-hansard-53075982-1",
+   "quote_key": "also[0]",
+   "code": "existing",
+   "quote": "Next year, we will remove the standing charge from gas bills, and I will seek to do that as quickly as possible, hopefully with the support of the House."
+  },
+  {
+   "draft": "2026-11-25-wms-hcws504-1",
+   "quote_key": "quote",
+   "code": "duplicate",
+   "quote": "We will introduce a licensing scheme for the sale of knives that will apply to both businesses and private sellers"
+  },
+  {
+   "draft": "2026-11-25-wms-hcws504-1",
+   "quote_key": "also[0]",
+   "code": "duplicate",
+   "quote": "We will introduce a licensing scheme for importation whereby sellers based abroad will need to appoint an intermediary company that will ensure that the sale is compliant with domestic legislation."
+  },
+  {
+   "draft": "2026-11-26-govuk-cutting-costs-bill-to-make-doing-business-with-europe-cheape-1",
+   "quote_key": "quote",
+   "code": "existing",
+   "quote": "Legislation will save industry millions by cutting red tape, lifting bans on iconic British exports, and exempting £6.5 billion of British exports from EU carbon taxes."
+  },
+  {
+   "draft": "2026-11-26-govuk-millions-more-trees-on-the-way-for-communities-across-the-co-1",
+   "quote_key": "also[0]",
+   "code": "existing",
+   "quote": "The action plan follows the £53 million Community Trees Fund which is due to open early next year. It will help communities plant up to 500,000 trees outside woodlands close to where they live, helping nature grow in streets, parks and neighbourhoods across the country, including in deprived communities."
+  },
+  {
+   "draft": "2026-11-26-govuk-outcome-new-legal-framework-for-law-enforcement-use-of-biometrics-fa-1",
+   "quote_key": "quote",
+   "code": "existing",
+   "quote": "Bydd y Llywodraeth yn cyflwyno fframwaith sy’n rheoleiddio’r defnydd o fiometreg, technoleg adnabod wynebau a thechnolegau tebyg gan sefydliadau gorfodi’r gyfraith, gan gynnwys yr heddlu a chyrff cyhoeddus eraill, at ddibenion gorfodi’r gyfraith a dibenion diogelu cyfyngedig. Bydd y pwerau newydd yn cael eu hategu gan God Ymarfer statudol sy’n nodi’r gofynion ar gyfer sefydliadau gorfodi’r gyfraith a chyrff cyhoeddus eraill."
+  },
+  {
+   "draft": "2026-11-26-govuk-paper-local-government-finance-policy-statement-2027-to-2028-1",
+   "quote_key": "quote",
+   "code": "existing",
+   "quote": "To help households with the rising cost of energy, the government will provide a £100 Household Energy Payment for households in council tax bands A to D for this year. This will be paid directly into bank accounts where possible from January, giving up to 20 million households in England some breathing space from rising energy prices."
+  },
+  {
+   "draft": "2026-11-26-govuk-paper-trees-action-plan-for-england-2026-to-2030-html-version-1",
+   "quote_key": "quote",
+   "code": "duplicate",
+   "quote": "create 3,700 hectares of new publicly accessible woodland by March 2030 by expanding the public forest estate and dedicate this woodland in perpetuity as open access land."
+  },
+  {
+   "draft": "2026-11-26-govuk-paper-trees-action-plan-for-england-2026-to-2030-html-version-1",
+   "quote_key": "also[1]",
+   "code": "existing",
+   "quote": "We will plant up to 500,000 trees outside woodland as part of a new Community Trees Fund."
+  },
+  {
+   "draft": "2026-11-26-govuk-paper-trees-action-plan-for-england-2026-to-2030-html-version-1",
+   "quote_key": "also[2]",
+   "code": "cap",
+   "quote": "increase the proportion of conifer species planted through Forestry England’s woodland creation programme from 36% to approximately 50% by March 2030 to support future domestic timber supply."
+  },
+  {
+   "draft": "2026-11-26-govuk-paper-trees-action-plan-for-england-2026-to-2030-html-version-1",
+   "quote_key": "also[5]",
+   "code": "cap",
+   "quote": "more than 50% of PAWS are to be either restored to native woodland or be undergoing restoration to native woodland by 2030. Forestry England will support this by doubling the rate of restoration of PAWS sites on the public forest estate by 2031."
+  },
+  {
+   "draft": "2026-11-26-govuk-tariffs-cut-to-give-breathing-space-to-families-with-the-foo-1",
+   "quote_key": "quote",
+   "code": "existing",
+   "quote": "The suspensions will remain in place until December 2028, with fertiliser tariffs suspended until December 2027."
+  },
+  {
+   "draft": "2026-11-26-hansard-26d03681-1",
+   "quote_key": "quote",
+   "code": "existing",
+   "quote": "From January, our household energy payment will get help to those who need it most, with 20 million households automatically receiving an extra £100 straight into their bank accounts, where councils hold direct debit details."
+  },
+  {
+   "draft": "2026-11-26-hansard-26d03681-1",
+   "quote_key": "also[0]",
+   "code": "existing",
+   "quote": "I am pleased that we have finally agreed to regulate the heating oil market, on the recommendation of the Competition and Markets Authority, and we will work at pace to get that right."
+  },
+  {
+   "draft": "2026-11-26-wms-hcws508-1",
+   "quote_key": "quote",
+   "code": "duplicate",
+   "quote": "We have therefore committed to introducing a new standalone stalking offence, replacing the current two offences."
+  },
+  {
+   "draft": "2026-11-26-wms-hcws510-1",
+   "quote_key": "also[0]",
+   "code": "existing",
+   "quote": "As set out in the Fiscal Devolution Roadmap, a core part of this is the government’s commitment for local and mayoral strategic authorities to collectively retain all business rates that are generated locally by the end of the decade. This will be in place of central government grant, with local authorities retaining at least 70%."
+  },
+  {
+   "draft": "2026-11-26-wms-hcws510-1",
+   "quote_key": "also[1]",
+   "code": "duplicate",
+   "quote": "This Settlement takes a first crucial step in delivering measures set out in the Roadmap by confirming the incorporation of mayoral strategic authorities into the business rates retention system, whilst protecting the core funding position of constituent local authorities."
+  },
+  {
+   "draft": "2026-11-27-govuk-huge-trade-boost-for-northern-ireland-as-uk-eu-trade-deal-te-1",
+   "quote_key": "quote",
+   "code": "existing",
+   "quote": "The most expensive and time-consuming checks – such as Export Health Certificates for animal products which can cost businesses up to £200 each, and Phytosanitary certificates which are typically over £150 – will disappear completely."
+  },
+  {
+   "draft": "2026-11-27-govuk-mod-launches-new-website-to-help-small-businesses-access-def-1",
+   "quote_key": "quote",
+   "code": "existing",
+   "quote": "T&E Marketplace supports the MOD’s commitment to accelerate defence innovation – with the Defence Office for Small Business Growth delivering 50% more spend on UK SMEs by 2028, ensuring growth reaches every postcode."
+  },
+  {
+   "draft": "2026-11-27-govuk-nearly-100-million-boost-to-tackle-violence-against-women-an-1",
+   "quote_key": "quote",
+   "code": "duplicate",
+   "quote": "The scale of the challenge demands bold action. We will use the full power of the state to halve violence against women and girls in a decade."
+  },
+  {
+   "draft": "2026-11-27-govuk-new-protections-will-stop-powerful-figures-silencing-scrutin-1",
+   "quote_key": "quote",
+   "code": "duplicate",
+   "quote": "Earlier this week, the Prime Minister has brought forward changes to NDAs that will mean, from January, they cannot be used to silence victims of crime or someone who has experienced harassment in the workplace."
+  },
+  {
+   "draft": "2026-11-27-govuk-thousands-sleeping-rough-offered-a-route-off-the-streets-1",
+   "quote_key": "quote",
+   "code": "existing",
+   "quote": "The Prime Minister’s ambition is that everyone sleeping rough who needs it will be offered a route off the street by Christmas."
+  },
+  {
+   "draft": "2026-11-27-wms-hcws512-1",
+   "quote_key": "quote",
+   "code": "duplicate",
+   "quote": "We will work with water companies and the Department for Work and Pensions to use data sharing to identify households in England and Wales who may qualify for WaterSure. Companies will then contact these eligible households directly to explain the support available and help them apply, streamlining the application process to make it as easy as possible."
+  },
+  {
+   "draft": "2026-11-27-wms-hcws512-1",
+   "quote_key": "also[1]",
+   "code": "duplicate",
+   "quote": "For those already eligible, if there have been no changes in circumstances, they will just be re-enrolled rather than having to reapply."
+  }
+ ]
+}

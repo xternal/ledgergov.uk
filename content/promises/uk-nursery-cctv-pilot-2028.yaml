@@ -1,0 +1,73 @@
+format: openpromises/1
+id: uk-nursery-cctv-pilot-2028
+headline:
+  en: Test CCTV in up to 90 nurseries
+actor_id: hm-government
+made_on: "2026-12-02"
+venue: press_release
+venue_label:
+  en: Press release (Department for Education)
+area: education
+status: promised
+status_note:
+  en: >-
+    A pilot backed by over £570,000. It first looks at early years settings that already use video
+    surveillance, then tests CCTV in up to 90 settings from September 2027, with findings due by
+    2028; "by 2028" is read as the end of 2028. The Minister for Early Education's written statement
+    of 3 December 2026 says that in 2027 a sample of providers that do not use video surveillance
+    will be invited into a funded study. The card moves when the second phase starts and when the
+    findings are published.
+responsible:
+  actor_id: hm-government
+origin: llm_intake
+sources:
+  - title: >-
+      Department for Education press release, 2 Dec 2026: New CCTV pilot and guidance to keep
+      children safe in nurseries
+    url: https://www.gov.uk/government/news/new-cctv-pilot-and-guidance-to-keep-children-safe-in-nurseries
+  - title: >-
+      Written ministerial statement HCWS534, 3 Dec 2026: Digital device safeguarding and video
+      surveillance in early years settings
+    url: https://questions-statements.parliament.uk/written-statements/detail/2026-12-03/HCWS534
+versions:
+  - version: 1
+    text: >-
+      The pilot will begin by assessing early years settings already using video surveillance. The
+      second phase will then test CCTV use in up to 90 early years settings from September 2027,
+      with findings due by 2028 to inform further guidance on its use and implementation across the
+      country.
+    recorded_on: "2026-12-02"
+    source_url: https://www.gov.uk/government/news/new-cctv-pilot-and-guidance-to-keep-children-safe-in-nurseries
+    quote_checked_on: "2026-12-06"
+    parameters:
+      who:
+        en: Children, parents and staff in early years settings in England
+      cost:
+        note:
+          en: >-
+            The release says the pilot is backed by over £570,000, with no period, so no yearly
+            figure is shown.
+      when:
+        en: Second phase from September 2027; findings due by 2028
+      deadline: "2028-12-31"
+      funded_by: null
+events:
+  - date: "2026-12-02"
+    type: promised
+    text:
+      en: >-
+        The government announces a pilot testing CCTV in up to 90 early years settings from
+        September 2027, with findings due by 2028
+  - date: "2028-12-31"
+    type: deadline
+    text:
+      en: Findings of the nursery CCTV pilot due by 2028
+replies: []
+reviews:
+  - by: AI Journalist
+    kind: automated
+    "on": "2026-12-06"
+    note:
+      en: >-
+        Quote checked word for word at the source; dates, figures and links checked against the
+        cited sources.

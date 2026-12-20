@@ -1,0 +1,72 @@
+format: openpromises/1
+id: uk-youth-apprenticeships-50000-2029
+headline:
+  en: "50,000 more apprenticeships for young people"
+actor_id: hm-government
+made_on: "2026-12-17"
+venue: parliament
+venue_label:
+  en: >-
+    Command Paper presented to Parliament by the Prime Minister: Hope for Britain (CP 1734)
+area: education
+status: in_plan
+status_note:
+  en: >-
+    “By the end of this Parliament” is read as 9 July 2029, when this Parliament dissolves
+    automatically if no election is called sooner. The plan does not give the baseline the 50,000 is
+    added to.
+responsible:
+  actor_id: hm-government
+origin: llm_intake
+sources:
+  - title: >-
+      Cabinet Office, 17 Dec 2026: Hope for Britain: A ten year plan to take back control (CP 1734), page 132
+    url: https://assets.publishing.service.gov.uk/media/6b23ea91151adcdc01d0ca17/Hope_for_Britain.pdf#page=134
+versions:
+  - version: 1
+    text: >-
+      We will deliver 50,000 additional apprenticeships for young people by the end of the
+      Parliament, with ambition to tilt the system further towards young people beyond that.
+    recorded_on: "2026-12-17"
+    source_url: https://assets.publishing.service.gov.uk/media/6b23ea91151adcdc01d0ca17/Hope_for_Britain.pdf#page=134
+    quote_checked_on: "2026-12-20"
+    parameters:
+      who:
+        en: >-
+          Young people seeking apprenticeships
+      cost:
+        note:
+          en: >-
+            No cost has been published.
+      when:
+        en: >-
+          By the end of this Parliament
+      deadline: "2029-07-09"
+      funded_by: null
+events:
+  - date: "2026-12-17"
+    type: promised
+    text:
+      en: >-
+        The government sets this out in Hope for Britain, its ten-year plan presented to Parliament
+        by the Prime Minister (page 132)
+  - date: "2026-12-17"
+    type: in_plan
+    text:
+      en: >-
+        Named in an official plan: Hope for Britain, Command Paper CP 1734
+    evidence_url: https://assets.publishing.service.gov.uk/media/6b23ea91151adcdc01d0ca17/Hope_for_Britain.pdf#page=134
+  - date: "2029-07-09"
+    type: deadline
+    text:
+      en: >-
+        50,000 additional apprenticeships for young people due
+replies: []
+reviews:
+  - by: AI Journalist
+    kind: automated
+    "on": "2026-12-20"
+    note:
+      en: >-
+        Quote checked word for word at the source; dates, figures and links checked against the
+        cited sources.
