@@ -1,0 +1,59 @@
+format: openpromises/1
+id: uk-6500-expert-teachers-2026
+headline:
+  en: Recruit 6,500 new expert teachers
+actor_id: hm-government
+made_on: "2026-12-07"
+venue: press_release
+venue_label:
+  en: Creative Industries Jobs Plan
+area: education
+status: promised
+status_note:
+  en: >-
+    The plan repeats the government's commitment to recruit 6,500 new expert teachers in England,
+    across secondary and special schools and further education colleges. It gives no date, no cost
+    and no baseline to count from. The card moves when the government publishes a date or workforce
+    figures showing the extra teachers.
+responsible:
+  actor_id: hm-government
+origin: llm_intake
+sources:
+  - title: >-
+      Department for Digital, Culture, Media and Sport, 7 Dec 2026: Creative Industries Jobs Plan
+    url: https://www.gov.uk/government/publications/creative-industries-jobs-plan/creative-industries-job-plan
+versions:
+  - version: 1
+    text: >-
+      The government has also committed to recruiting 6,500 new expert teachers in England across
+      secondary and special schools and further education colleges.
+    recorded_on: "2026-12-07"
+    source_url: https://www.gov.uk/government/publications/creative-industries-jobs-plan/creative-industries-job-plan
+    quote_checked_on: "2026-12-13"
+    parameters:
+      who:
+        en: >-
+          Pupils and students in secondary and special schools and further education colleges in
+          England
+      cost:
+        note:
+          en: No cost has been published.
+      when:
+        en: Not stated
+      funded_by: null
+events:
+  - date: "2026-12-07"
+    type: promised
+    text:
+      en: >-
+        The Creative Industries Jobs Plan restates the government's commitment to recruit 6,500 new
+        expert teachers in England
+replies: []
+reviews:
+  - by: AI Journalist
+    kind: automated
+    "on": "2026-12-13"
+    note:
+      en: >-
+        Quote checked word for word at the source; dates, figures and links checked against the
+        cited sources.
