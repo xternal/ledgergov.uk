@@ -143,6 +143,12 @@
     "checked_on": "2026-10-27",
     "sha256": "4d0e12743a620c33ce2296fd30d83ced3b301683ab34ee22b3e1ec3740902967"
   },
+  "0d47b857646ab0bab6dbbca2c9d5902b7b85e292b11d26fc4481f490272b55e4|https://www.gov.uk/government/news/uk-secures-12-billion-in-fishing-quota-deals-for-2027": {
+    "match": "exact",
+    "url": "https://www.gov.uk/government/news/uk-secures-12-billion-in-fishing-quota-deals-for-2027",
+    "checked_on": "2026-12-20",
+    "sha256": "bad8fbf3eb4c50bfa261edb6bce7d6819c35d514767e305def1b5d5210537c99"
+  },
   "0d51b7ba769b20de5f3a91690503f04ca0584862165ac5d8f37070d8cf389b90|https://www.gov.uk/government/news/health-secretary-sets-plan-for-nhs-to-eradicate-corridor-care": {
     "match": "exact",
     "url": "https://www.gov.uk/government/news/health-secretary-sets-plan-for-nhs-to-eradicate-corridor-care",

@@ -1,0 +1,62 @@
+format: openpromises/1
+id: uk-pollack-bag-limit-2027
+headline:
+  en: "Daily limit of three pollack for anglers"
+actor_id: hm-government
+made_on: "2026-12-19"
+venue: press_release
+venue_label:
+  en: "Press release (Department for Environment, Food & Rural Affairs)"
+area: economic_affairs
+status: promised
+status_note:
+  en: >-
+    From a Defra release of 19 December 2026 on the 2027 fishing quota deals. The UK will bring
+    in a legal limit of three pollack per recreational angler per day in 2027, after rolling
+    over last year's commercial arrangement. "In 2027" is read as during 2027; the card moves
+    when the limit is set in law.
+responsible:
+  actor_id: hm-government
+origin: llm_intake
+sources:
+  - title: >-
+      Press release (Department for Environment, Food & Rural Affairs), 19 Dec 2026: UK
+      secures £1.2 billion in fishing quota deals for 2027
+    url: https://www.gov.uk/government/news/uk-secures-12-billion-in-fishing-quota-deals-for-2027
+versions:
+  - version: 1
+    text: >-
+      On pollack, the UK rolled over last year’s arrangement and will introduce a legal limit
+      of 3 pollack per recreational fisher per day in 2027.
+    recorded_on: "2026-12-19"
+    source_url: https://www.gov.uk/government/news/uk-secures-12-billion-in-fishing-quota-deals-for-2027
+    quote_checked_on: "2026-12-20"
+    parameters:
+      who:
+        en: "Recreational sea anglers fishing for pollack"
+      cost:
+        note:
+          en: "No cost has been published."
+      when:
+        en: "In 2027"
+      deadline: "2027-12-31"
+events:
+  - date: "2026-12-19"
+    type: promised
+    text:
+      en: >-
+        Defra says recreational anglers will be limited by law to three pollack a day in
+        2027
+  - date: "2027-12-31"
+    type: deadline
+    text:
+      en: "Three-a-day pollack limit due in 2027"
+replies: []
+reviews:
+  - by: AI Journalist
+    kind: automated
+    "on": "2026-12-20"
+    note:
+      en: >-
+        Quote checked word for word at the source; dates, figures and links checked against the
+        cited sources.
