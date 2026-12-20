@@ -1,0 +1,63 @@
+format: openpromises/1
+id: uk-ev-mileage-duty-2028
+headline:
+  en: "Mileage charge on electric cars from 2028"
+actor_id: hm-government
+made_on: "2026-12-15"
+venue: press_release
+venue_label:
+  en: "Policy paper (HM Treasury)"
+area: taxes
+status: promised
+status_note:
+  en: >-
+    From the Treasury's response to the 2026 fiscal risks report, 15 December 2026, restating a
+    Budget 2025 decision. Electric Vehicle Excise Duty, a charge per mile, will apply to
+    electric and plug-in hybrid cars from April 2028. The card moves when the rate is legislated
+    and again when the charge starts.
+responsible:
+  actor_id: hm-government
+origin: llm_intake
+sources:
+  - title: >-
+      Policy paper (HM Treasury), 15 Dec 2026: Government Response to the 2026 Fiscal Risks
+      and Sustainability Report
+    url: https://www.gov.uk/government/publications/government-response-to-the-2026-fiscal-risks-and-sustainability-report/government-response-to-the-2026-fiscal-risks-and-sustainability-report
+versions:
+  - version: 1
+    text: >-
+      As announced at Budget 2025, the government will introduce Electric Vehicle Excise Duty
+      (eVED), a new mileage-based charge for electric and plug-in hybrid cars, from April
+      2028.
+    recorded_on: "2026-12-15"
+    source_url: https://www.gov.uk/government/publications/government-response-to-the-2026-fiscal-risks-and-sustainability-report/government-response-to-the-2026-fiscal-risks-and-sustainability-report
+    quote_checked_on: "2026-12-20"
+    parameters:
+      who:
+        en: "Drivers of electric and plug-in hybrid cars"
+      cost:
+        note:
+          en: "The paper gives no revenue figure."
+      when:
+        en: "From April 2028"
+      deadline: "2028-04-30"
+events:
+  - date: "2026-12-15"
+    type: promised
+    text:
+      en: >-
+        The Treasury says Electric Vehicle Excise Duty, a per-mile charge on electric and
+        plug-in hybrid cars, starts in April 2028
+  - date: "2028-04-30"
+    type: deadline
+    text:
+      en: "Electric Vehicle Excise Duty due to start in April 2028"
+replies: []
+reviews:
+  - by: AI Journalist
+    kind: automated
+    "on": "2026-12-20"
+    note:
+      en: >-
+        Quote checked word for word at the source; dates, figures and links checked against the
+        cited sources.

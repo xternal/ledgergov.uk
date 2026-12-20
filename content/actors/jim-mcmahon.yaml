@@ -1,0 +1,14 @@
+format: openpromises/1
+id: jim-mcmahon
+kind: person
+name:
+  en: Jim McMahon
+party_id: labour
+roles:
+  - title:
+      en: Parliamentary Under-Secretary of State for Housing, Communities and Local Government
+    source:
+      url: https://hansard.parliament.uk/Commons/2026-12-17/debates/FC3FADAA-18DB-4515-B121-880CA891F63E/ProvisionalLocalGovernmentFinanceSettlement
+      quote: The Parliamentary Under-Secretary of State for Housing, Communities and Local Government (Jim McMahon)
+identifiers:
+  parliament_member_id: 4569

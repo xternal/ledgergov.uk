@@ -1,0 +1,65 @@
+format: openpromises/1
+id: uk-deprived-towns-facilities-2030
+headline:
+  en: Youth club, library, green space in deprived towns
+actor_id: hm-government
+made_on: "2026-12-12"
+venue: press_release
+venue_label:
+  en: Press release (Prime Minister's Office, No 10)
+area: culture
+status: promised
+status_note:
+  en: >-
+    No 10 announced this on 12 December 2026, ahead of Hope for Britain. The most deprived towns
+    are to have a youth club, a library and good green space by 2030; every community in England
+    is to follow by 2036, which is the separate card uk-youth-club-library-green-space-2036. The
+    release says the first areas will be named in the new year and does not define a deprived
+    town or say how access is measured. "By 2030" is read as by 31 December 2030; the card moves
+    when the first areas are named.
+responsible:
+  actor_id: hm-government
+origin: llm_intake
+sources:
+  - title: >-
+      Press release (Prime Minister's Office, No 10), 12 Dec 2026: Left-behind towns to get
+      youth clubs, libraries and access to green space in major reversal of austerity cuts
+    url: https://www.gov.uk/government/news/left-behind-towns-to-get-youth-clubs-libraries-and-access-to-green-space-in-major-reversal-of-austerity-cuts
+versions:
+  - version: 1
+    text: >-
+      This is why the Prime Minister will give the most deprived towns access to all three
+      facilities by 2030, with every community in England following by 2036.
+    recorded_on: "2026-12-12"
+    source_url: https://www.gov.uk/government/news/left-behind-towns-to-get-youth-clubs-libraries-and-access-to-green-space-in-major-reversal-of-austerity-cuts
+    quote_checked_on: "2026-12-20"
+    parameters:
+      who:
+        en: Families in the most deprived towns in England
+      cost:
+        note:
+          en: >-
+            No cost has been published.
+      when:
+        en: By 2030
+      deadline: "2030-12-31"
+events:
+  - date: "2026-12-12"
+    type: promised
+    text:
+      en: >-
+        No 10 says the most deprived towns will have a youth club, library and green space
+        by 2030
+  - date: "2030-12-31"
+    type: deadline
+    text:
+      en: Youth club, library and green space in the most deprived towns due by 2030
+replies: []
+reviews:
+  - by: AI Journalist
+    kind: automated
+    "on": "2026-12-20"
+    note:
+      en: >-
+        Quote checked word for word at the source; dates, figures and links checked against the
+        cited sources.

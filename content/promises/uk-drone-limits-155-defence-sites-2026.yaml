@@ -1,0 +1,63 @@
+format: openpromises/1
+id: uk-drone-limits-155-defence-sites-2026
+headline:
+  en: "Drone limits over 155 more defence sites"
+actor_id: hm-government
+made_on: "2026-12-14"
+venue: press_release
+venue_label:
+  en: "Press release (Ministry of Defence)"
+area: defence
+status: promised
+status_note:
+  en: >-
+    From a Ministry of Defence release of 14 December 2026 on new powers against hostile drones.
+    It says restricted drone airspace will be extended to a further 155 defence sites by the end
+    of the year, on top of 44 sites restricted in February. The card moves when the MoD or the
+    Civil Aviation Authority confirms the new restrictions are in force.
+responsible:
+  actor_id: hm-government
+origin: llm_intake
+sources:
+  - title: >-
+      Press release (Ministry of Defence), 14 Dec 2026: New powers to detect, deter and defeat
+      hostile drones
+    url: https://www.gov.uk/government/news/new-powers-to-detect-deter-and-defeat-hostile-drones
+versions:
+  - version: 1
+    text: >-
+      The legislation comes as defence strengthens protection around military establishments,
+      with restricted drone airspace being extended to a further 155 defence sites by the end
+      of the year, building on restrictions introduced at 44 sites in February.
+    recorded_on: "2026-12-14"
+    source_url: https://www.gov.uk/government/news/new-powers-to-detect-deter-and-defeat-hostile-drones
+    quote_checked_on: "2026-12-20"
+    parameters:
+      who:
+        en: "People near military sites, and drone users"
+      cost:
+        note:
+          en: "No cost has been published."
+      when:
+        en: "By the end of 2026"
+      deadline: "2026-12-31"
+events:
+  - date: "2026-12-14"
+    type: promised
+    text:
+      en: >-
+        The MoD says restricted drone airspace will cover a further 155 defence sites by the
+        end of 2026
+  - date: "2026-12-31"
+    type: deadline
+    text:
+      en: "Drone restrictions at 155 more defence sites due by the end of 2026"
+replies: []
+reviews:
+  - by: AI Journalist
+    kind: automated
+    "on": "2026-12-20"
+    note:
+      en: >-
+        Quote checked word for word at the source; dates, figures and links checked against the
+        cited sources.

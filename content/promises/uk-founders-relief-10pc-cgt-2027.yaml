@@ -1,0 +1,64 @@
+format: openpromises/1
+id: uk-founders-relief-10pc-cgt-2027
+headline:
+  en: "10% capital gains rate for company founders"
+actor_id: hm-government
+made_on: "2026-12-15"
+venue: press_release
+venue_label:
+  en: "Policy paper (HM Treasury)"
+area: taxes
+status: promised
+status_note:
+  en: >-
+    From a Treasury note on Budget 2026 costings, 15 December 2026, describing a measure
+    announced on 28 October 2026. Eligible founders and early investors in high-growth,
+    innovative companies will pay 10% capital gains tax on qualifying share disposals from 6
+    April 2027, up to £10 million of gains in a lifetime. The card moves when the Finance Act
+    containing it passes.
+responsible:
+  actor_id: hm-government
+origin: llm_intake
+sources:
+  - title: >-
+      Policy paper (HM Treasury), 15 Dec 2026: Supplementary note - Founders' Relief
+    url: https://www.gov.uk/government/publications/further-information-on-budget-2026-policy-costings/supplementary-note-founders-relief
+versions:
+  - version: 1
+    text: >-
+      The measure as announced on 28 October 2026 introduces a 10% Capital Gains Tax (CGT)
+      rate on qualifying disposals of shares or securities by eligible founders and early
+      investors of high-growth, innovative companies, from 6 April 2027, up to a £10 million
+      lifetime gains limit per individual.
+    recorded_on: "2026-12-15"
+    source_url: https://www.gov.uk/government/publications/further-information-on-budget-2026-policy-costings/supplementary-note-founders-relief
+    quote_checked_on: "2026-12-20"
+    parameters:
+      who:
+        en: "Founders and early investors in high-growth companies"
+      cost:
+        note:
+          en: "The note gives no cost."
+      when:
+        en: "From 6 April 2027"
+      deadline: "2027-04-06"
+events:
+  - date: "2026-12-15"
+    type: promised
+    text:
+      en: >-
+        The Treasury says founders and early investors will pay 10% capital gains tax on
+        qualifying gains up to £10m from 6 April 2027
+  - date: "2027-04-06"
+    type: deadline
+    text:
+      en: "10% founders' rate due from 6 April 2027"
+replies: []
+reviews:
+  - by: AI Journalist
+    kind: automated
+    "on": "2026-12-20"
+    note:
+      en: >-
+        Quote checked word for word at the source; dates, figures and links checked against the
+        cited sources.

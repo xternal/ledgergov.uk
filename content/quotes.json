@@ -221,6 +221,12 @@
     "checked_on": "2026-11-29",
     "sha256": "fb16b2a575a34388d60c90b707ef468389388806176d9c1c2d71aee2c13383a5"
   },
+  "195c504a36ec4b476e27c9c6401e7d587d039396c9543d7279012b399b6df679|https://www.gov.uk/government/publications/10-year-plan-for-britain-water-background-technical-note/10-year-plan-for-britain-water-background-technical-note": {
+    "match": "exact",
+    "url": "https://www.gov.uk/government/publications/10-year-plan-for-britain-water-background-technical-note/10-year-plan-for-britain-water-background-technical-note",
+    "checked_on": "2026-12-20",
+    "sha256": "0fcce1628a4be4b928800e71eb1fe060101e5ab506c99261e0a8a7a66204c951"
+  },
   "1a4a4a6ad97601a3ecd53a903b5c33f0048ea646ef5e2cc8b752269425bbc5d9|https://questions-statements.parliament.uk/written-statements/detail/2026-10-21/HCWS397": {
     "match": "exact",
     "url": "https://questions-statements.parliament.uk/written-statements/detail/2026-10-21/HCWS397",
@@ -292,6 +298,12 @@
     "url": "https://www.gov.uk/government/news/pupils-learn-money-skills-for-real-life-in-curriculum-shake-up",
     "checked_on": "2026-11-29",
     "sha256": "e09fa9fd3c97922f1761c677f235c266ce690a07d19aa002ad46a4650b4593f1"
+  },
+  "1f618124660ca1c9c5af611a09945a4ed480890a7d6311e27d998dc384ac8c2c|https://www.gov.uk/government/publications/government-response-to-the-2026-fiscal-risks-and-sustainability-report/government-response-to-the-2026-fiscal-risks-and-sustainability-report": {
+    "match": "exact",
+    "url": "https://www.gov.uk/government/publications/government-response-to-the-2026-fiscal-risks-and-sustainability-report/government-response-to-the-2026-fiscal-risks-and-sustainability-report",
+    "checked_on": "2026-12-20",
+    "sha256": "1ddd36cc84d472a0eea74e49d04eefd8db033290e92937a89b8a8c9d9714e3c4"
   },
   "21f7db236fe1823256803d9d223d3c3f8d164a6c6233444b8d82a23276d1b396|https://hansard.parliament.uk/Commons/2026-11-02/debates/09F388D2-539E-4B0A-ABE2-D3195B14AF0E/ImmigrationEarnedSettlement": {
     "match": "exact",
@@ -467,6 +479,12 @@
     "checked_on": "2026-10-27",
     "sha256": "80d5d6d4ed6c271b1d8ae57b16e18fa255662c1e8fba75da8755311b6f75f91e"
   },
+  "2dede8ad6ff9ef299941d94b04622cf7b388d8aa9970f163d9225a60688685b6|https://www.gov.uk/government/publications/backing-your-business-small-business-plan-one-year-on/backing-your-business-small-business-plan-one-year-on-web-version": {
+    "match": "exact",
+    "url": "https://www.gov.uk/government/publications/backing-your-business-small-business-plan-one-year-on/backing-your-business-small-business-plan-one-year-on-web-version",
+    "checked_on": "2026-12-20",
+    "sha256": "575c8755a79b9a6defdec6d9215c3931325c815ca4d7120c4bf11e6d2645002c"
+  },
   "2e19a0313d9a1ff1a669eb412fb98e5805cd01a446f2fcfc59ecf794efd92a7e|https://questions-statements.parliament.uk/written-statements/detail/2026-10-12/HCWS359": {
     "match": "exact",
     "url": "https://questions-statements.parliament.uk/written-statements/detail/2026-10-12/HCWS359",
@@ -502,6 +520,12 @@
     "url": "https://www.gov.uk/government/publications/government-response-to-the-retirement-and-participation-committees-report/government-response-to-the-retirement-and-participation-committees-report-html",
     "checked_on": "2026-11-29",
     "sha256": "d57e6383b1376219cfe6864927894856890def36e53aa5a6a20961bda60be3b2"
+  },
+  "314a4dd23b6a72bcfd599a5847fb2413f66d42a5a48749845b47f8e5065ddb7f|https://www.gov.uk/government/publications/backing-your-business-small-business-plan-one-year-on/backing-your-business-small-business-plan-one-year-on-web-version": {
+    "match": "exact",
+    "url": "https://www.gov.uk/government/publications/backing-your-business-small-business-plan-one-year-on/backing-your-business-small-business-plan-one-year-on-web-version",
+    "checked_on": "2026-12-20",
+    "sha256": "575c8755a79b9a6defdec6d9215c3931325c815ca4d7120c4bf11e6d2645002c"
   },
   "32348ed9615fbd44c2a778af4ba2a2461e896e66c37546d0eed8ae95f8e2dec0|https://hansard.parliament.uk/Commons/2026-11-10/debates/5AB72929-9239-4CE1-AB33-3AB878B6B36E/MobilePhonesInSchools": {
     "match": "exact",
@@ -616,6 +640,12 @@
     "url": "https://hansard.parliament.uk/Commons/2026-12-02/debates/C49E4388-F994-4420-AD5D-1E55E0D3EBFE/Engagements",
     "checked_on": "2026-12-06",
     "sha256": "afd87fa272367e25cbf4b2d1faef88d7d0893ac3e6af52d6e97476c82186e47a"
+  },
+  "416b2e2ea99dc2dc6b1ee6838992c31781c5c725127fcf3c73953004c9c01120|https://www.gov.uk/government/publications/future-market-arrangements-for-gas-supply-and-power-generation/policy-paper-on-gas-future-market-arrangements-for-supply-and-power-generation": {
+    "match": "exact",
+    "url": "https://www.gov.uk/government/publications/future-market-arrangements-for-gas-supply-and-power-generation/policy-paper-on-gas-future-market-arrangements-for-supply-and-power-generation",
+    "checked_on": "2026-12-20",
+    "sha256": "7546050a66b3e6eb1c03f8fca6ca0922a049c0579c8c94d275137693714b02f6"
   },
   "419297ce4dbcf57e9212297e283ab9ce4e10f91cb603d877bea5270ed608606d|https://www.gov.uk/government/news/major-milestone-reached-in-ending-building-safety-crisis": {
     "match": "exact",
@@ -761,6 +791,12 @@
     "checked_on": "2026-10-20",
     "sha256": "457492381f7ff3ed6a8ab410000421be41c5b349a249eee58e2ed8c841d9851e"
   },
+  "4c2bc6cbc7c0ebd209e47b186be738812920411fe0a82c95fa8a2e0804d6c996|https://www.gov.uk/government/news/new-powers-to-detect-deter-and-defeat-hostile-drones": {
+    "match": "exact",
+    "url": "https://www.gov.uk/government/news/new-powers-to-detect-deter-and-defeat-hostile-drones",
+    "checked_on": "2026-12-20",
+    "sha256": "deb796d91de0d20cd95eaf8ca461bf48b43aa2e75af5c058485b07132397334f"
+  },
   "4d23c3de33e9da776c49eba36ce88c85a9ccd3d9d7ecaeb150091ba6d9b3e447|https://www.gov.uk/government/publications/government-response-to-hsccs-report-on-fixing-the-food-environment/governments-response-to-the-health-and-social-care-committees-report-fixing-the-food-environment": {
     "match": "exact",
     "url": "https://www.gov.uk/government/publications/government-response-to-hsccs-report-on-fixing-the-food-environment/governments-response-to-the-health-and-social-care-committees-report-fixing-the-food-environment",
@@ -892,6 +928,12 @@
     "url": "https://assets.publishing.service.gov.uk/media/6b23ea91151adcdc01d0ca17/Hope_for_Britain.pdf#page=108",
     "checked_on": "2026-12-20",
     "sha256": "e828b057ffa13b0c540d0a60298b7f01c2e7c4407edb5bf1e36a4598fc240c0e"
+  },
+  "58df2660b043efe59ebe802b1dca11e3f45feb0bc2b4b7bee445734cbf823a5b|https://www.gov.uk/government/publications/government-response-to-the-2026-fiscal-risks-and-sustainability-report/government-response-to-the-2026-fiscal-risks-and-sustainability-report": {
+    "match": "exact",
+    "url": "https://www.gov.uk/government/publications/government-response-to-the-2026-fiscal-risks-and-sustainability-report/government-response-to-the-2026-fiscal-risks-and-sustainability-report",
+    "checked_on": "2026-12-20",
+    "sha256": "1ddd36cc84d472a0eea74e49d04eefd8db033290e92937a89b8a8c9d9714e3c4"
   },
   "59339f033ae72575ab06de0141def7581ec21d0112ef6eea58e954ad1e6c99a2|https://www.gov.uk/government/news/chancellor-ends-decades-long-injustice-for-former-miners-with-12bn-pension-scheme-transfer": {
     "match": "exact",
@@ -1036,6 +1078,12 @@
     "url": "https://assets.publishing.service.gov.uk/media/6b23ea91151adcdc01d0ca17/Hope_for_Britain.pdf#page=85",
     "checked_on": "2026-12-20",
     "sha256": "e828b057ffa13b0c540d0a60298b7f01c2e7c4407edb5bf1e36a4598fc240c0e"
+  },
+  "657ad7af547a32789663422cc252cd529ec9c5fbe9a40b68d499bfa4f5675e88|https://questions-statements.parliament.uk/written-statements/detail/2026-12-17/HCWS618": {
+    "match": "exact",
+    "url": "https://questions-statements.parliament.uk/written-statements/detail/2026-12-17/HCWS618",
+    "checked_on": "2026-12-20",
+    "sha256": "3eff71d7bed111fb593157b9ee7480c220b4f7f225a5f8108d61e7c62be03bd6"
   },
   "665729e922da169c951d6259cf8232586550fa2162f0d1e5a560af96d7b795b2|https://www.gov.uk/government/news/90000-young-people-furthest-from-work-to-be-given-guaranteed-job-no-matter-where-they-live": {
     "match": "exact",
@@ -1379,6 +1427,12 @@
     "checked_on": "2026-11-01",
     "sha256": "d5f6f2ee483433c7c4cba760185b495d44af2eb179f0bfcec3071f15ebaf652d"
   },
+  "8c298b9a15ad4e94963506b6690e800abd9d4fcca3f0277e384351018d93d866|https://www.gov.uk/government/news/over-80-billion-for-councils-to-deliver-vital-services": {
+    "match": "exact",
+    "url": "https://www.gov.uk/government/news/over-80-billion-for-councils-to-deliver-vital-services",
+    "checked_on": "2026-12-20",
+    "sha256": "f7cdca9b22435f81bac4727c9e4929698f8827926c5da161f280593e734aee09"
+  },
   "8cf70b862d2ec0e743044eba1d823255d8d62a71b2ac5b5273f9f7bbaaed00a6|https://www.gov.uk/government/news/prime-minister-to-create-smokefree-generation-by-ending-cigarette-sales-to-those-born-on-or-after-1-january-2009": {
     "match": "exact",
     "url": "https://www.gov.uk/government/news/prime-minister-to-create-smokefree-generation-by-ending-cigarette-sales-to-those-born-on-or-after-1-january-2009",
@@ -1451,6 +1505,12 @@
     "checked_on": "2026-12-20",
     "sha256": "6901dad6b802bec31c2e121ec64c1b0b047c463f8c852d17c2f557647641aac1"
   },
+  "93b9b320e3c701c0fcf72fa5d4293aed56a275cc91e39b6cdcd8fdf341bcfd23|https://www.gov.uk/government/publications/further-information-on-budget-2026-policy-costings/supplementary-note-founders-relief": {
+    "match": "exact",
+    "url": "https://www.gov.uk/government/publications/further-information-on-budget-2026-policy-costings/supplementary-note-founders-relief",
+    "checked_on": "2026-12-20",
+    "sha256": "622eedd1056227347f1f9b33aeb667fdbbee4219997992baa94859363d07b4ab"
+  },
   "95bea5747bb6f021c6691f1f1ae7b0a9911585d53a7a54a68fdf704162c73c97|https://www.kemibadenoch.org.uk/news/kemi-sets-out-major-plan-defend-our-country": {
     "match": "exact",
     "url": "https://www.kemibadenoch.org.uk/news/kemi-sets-out-major-plan-defend-our-country",
@@ -1462,6 +1522,12 @@
     "url": "https://www.gov.uk/government/news/everyday-fixes-to-make-life-easier-for-millions-of-britons",
     "checked_on": "2026-10-27",
     "sha256": "80d5d6d4ed6c271b1d8ae57b16e18fa255662c1e8fba75da8755311b6f75f91e"
+  },
+  "97132215c49b6a82799055751dd67b4f7679869527472900046225e1e8f7e4a7|https://www.gov.uk/government/news/left-behind-towns-to-get-youth-clubs-libraries-and-access-to-green-space-in-major-reversal-of-austerity-cuts": {
+    "match": "exact",
+    "url": "https://www.gov.uk/government/news/left-behind-towns-to-get-youth-clubs-libraries-and-access-to-green-space-in-major-reversal-of-austerity-cuts",
+    "checked_on": "2026-12-20",
+    "sha256": "9415966dbd21e914431ca7d36d6d56748966156962c100c51bd075f5b135a6dc"
   },
   "97251af046e9ced0a0ee371c477881400a256ef389261a69ad598d3cf76740c1|https://questions-statements.parliament.uk/written-statements/detail/2026-10-12/HCWS356": {
     "match": "exact",
@@ -1643,6 +1709,12 @@
     "checked_on": "2026-10-27",
     "sha256": "80d5d6d4ed6c271b1d8ae57b16e18fa255662c1e8fba75da8755311b6f75f91e"
   },
+  "abdc927747f6f97d4a5cd167c5cf46b5c19f71095ccaee113fd7735aa08dfb8b|https://www.gov.uk/government/news/made-in-derby-nuclear-reactors-get-600-million-boost--2": {
+    "match": "exact",
+    "url": "https://www.gov.uk/government/news/made-in-derby-nuclear-reactors-get-600-million-boost--2",
+    "checked_on": "2026-12-20",
+    "sha256": "72dab95f551ff903194ec234285ea5c7d7e056a1f803a1a1ba6fd13b38d9fbf3"
+  },
   "abe133042fcc8a07cd54b80904171a5a5a04777902c8bef2ba82b741205bdbe4|https://www.gov.uk/government/news/pm-sets-out-blueprint-for-decade-of-national-renewal": {
     "match": "exact",
     "url": "https://www.gov.uk/government/news/pm-sets-out-blueprint-for-decade-of-national-renewal",
@@ -1708,6 +1780,12 @@
     "url": "https://www.gov.uk/government/publications/organic-action-plan-for-england/organic-action-plan-for-england",
     "checked_on": "2026-10-18",
     "sha256": "32eed2cda284256ace33f9fd1ff077423bbfe31d2a40fd9cfaeab75d134c9249"
+  },
+  "b2dc65c5a0da860009b27f0bb81c87b595790595d4a4e6ac25c8c5e263d94c55|https://www.gov.uk/government/news/left-behind-towns-to-get-youth-clubs-libraries-and-access-to-green-space-in-major-reversal-of-austerity-cuts": {
+    "match": "exact",
+    "url": "https://www.gov.uk/government/news/left-behind-towns-to-get-youth-clubs-libraries-and-access-to-green-space-in-major-reversal-of-austerity-cuts",
+    "checked_on": "2026-12-20",
+    "sha256": "9415966dbd21e914431ca7d36d6d56748966156962c100c51bd075f5b135a6dc"
   },
   "b2fea3b2b96aea655e510f9b1ac1111f25cf786e05196adc1699da813dc12358|https://questions-statements.parliament.uk/written-statements/detail/2026-10-13/HCWS369": {
     "match": "exact",
@@ -1864,6 +1942,12 @@
     "url": "https://www.gov.uk/government/news/cowardly-killers-who-dodge-sentencing-face-tough-new-prison-punishments",
     "checked_on": "2026-10-25",
     "sha256": "d49d9982f92e6b798ee16ef9e6057e8bf8bdfa101d92f48a5f7fb2fd12033da1"
+  },
+  "c0e6decc24581889c231e367ca48ff464702b9ad0a4d98980ce849e83768d204|https://www.gov.uk/government/news/new-measures-will-help-stop-vulnerable-children-being-drawn-into-crime": {
+    "match": "exact",
+    "url": "https://www.gov.uk/government/news/new-measures-will-help-stop-vulnerable-children-being-drawn-into-crime",
+    "checked_on": "2026-12-20",
+    "sha256": "f208899f9da99353b4c7d49ab16915b7d764ac37b7915216af310191719d1b3b"
   },
   "c14c3f1496290d57539453a342621989ec7f23c3c4f432c07c919334b0ea28db|https://www.gov.uk/government/news/new-ukrainian-gcse-to-help-young-people-preserve-their-heritage": {
     "match": "exact",
@@ -2344,6 +2428,12 @@
     "url": "https://assets.publishing.service.gov.uk/media/6b23ea91151adcdc01d0ca17/Hope_for_Britain.pdf#page=84",
     "checked_on": "2026-12-20",
     "sha256": "e828b057ffa13b0c540d0a60298b7f01c2e7c4407edb5bf1e36a4598fc240c0e"
+  },
+  "f146db629b786431f1c20381883abb49a72e36a53e4b5f31531091c9409952cd|https://www.gov.uk/government/news/failing-water-companies-to-be-brought-into-public-or-not-for-profit-ownership-under-pms-water-overhaul-in-his-10-year-plan-for-britain-17-december-202": {
+    "match": "exact",
+    "url": "https://www.gov.uk/government/news/failing-water-companies-to-be-brought-into-public-or-not-for-profit-ownership-under-pms-water-overhaul-in-his-10-year-plan-for-britain-17-december-202",
+    "checked_on": "2026-12-20",
+    "sha256": "5c4309c200871b430e140901ef7f2a7829a9bde42f9b8be66387c8eb84594f93"
   },
   "f24b077bd4abe2897bf9cb8dc536e756798117a7ae620bbeb72e809d58e067a4|https://assets.publishing.service.gov.uk/media/6b23ea91151adcdc01d0ca17/Hope_for_Britain.pdf#page=35": {
     "match": "exact",

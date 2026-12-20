@@ -1,0 +1,63 @@
+format: openpromises/1
+id: uk-start-up-loans-85000-2031
+headline:
+  en: "85,000 Start Up Loans in five years"
+actor_id: hm-government
+made_on: "2026-12-14"
+venue: press_release
+venue_label:
+  en: "Policy paper (Department for Business and Trade)"
+area: economic_affairs
+status: promised
+status_note:
+  en: >-
+    From the Small Business Plan one-year-on paper, 14 December 2026. The Start Up Loans
+    programme will make at least 85,000 loans over the next five years and widen eligibility to
+    firms trading for up to five years. "The next five years" is read as to the end of 2031. The
+    card moves when the British Business Bank reports loans made.
+responsible:
+  actor_id: hm-government
+origin: llm_intake
+sources:
+  - title: >-
+      Policy paper (Department for Business and Trade), 14 Dec 2026: Backing your business:
+      Small Business Plan one year on (web version)
+    url: https://www.gov.uk/government/publications/backing-your-business-small-business-plan-one-year-on/backing-your-business-small-business-plan-one-year-on-web-version
+versions:
+  - version: 1
+    text: >-
+      We are expanding access to finance for new and growing businesses through the Start Up
+      Loans Programme which will deliver at least 85,000 loans over the next 5 years and
+      broaden eligibility to include businesses trading for up to 5 years.
+    recorded_on: "2026-12-14"
+    source_url: https://www.gov.uk/government/publications/backing-your-business-small-business-plan-one-year-on/backing-your-business-small-business-plan-one-year-on-web-version
+    quote_checked_on: "2026-12-20"
+    parameters:
+      who:
+        en: "New and young businesses, now including those trading for up to five years"
+      cost:
+        note:
+          en: "The paper gives no cost."
+      when:
+        en: "Over the next five years"
+      deadline: "2031-12-31"
+events:
+  - date: "2026-12-14"
+    type: promised
+    text:
+      en: >-
+        The government says the Start Up Loans programme will make at least 85,000 loans
+        over five years
+  - date: "2031-12-31"
+    type: deadline
+    text:
+      en: "85,000 Start Up Loans due over five years"
+replies: []
+reviews:
+  - by: AI Journalist
+    kind: automated
+    "on": "2026-12-20"
+    note:
+      en: >-
+        Quote checked word for word at the source; dates, figures and links checked against the
+        cited sources.

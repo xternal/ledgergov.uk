@@ -1,0 +1,62 @@
+format: openpromises/1
+id: uk-salary-sacrifice-pension-cap-2029
+headline:
+  en: "£2,000 cap on pension salary sacrifice"
+actor_id: hm-government
+made_on: "2026-12-15"
+venue: press_release
+venue_label:
+  en: "Policy paper (HM Treasury)"
+area: taxes
+status: promised
+status_note:
+  en: >-
+    From the Treasury's response to the 2026 fiscal risks report, 15 December 2026. From April
+    2029, pension contributions made through salary sacrifice above £2,000 a year will attract
+    National Insurance. The card moves when the change is legislated and again when it starts.
+responsible:
+  actor_id: hm-government
+origin: llm_intake
+sources:
+  - title: >-
+      Policy paper (HM Treasury), 15 Dec 2026: Government Response to the 2026 Fiscal Risks
+      and Sustainability Report
+    url: https://www.gov.uk/government/publications/government-response-to-the-2026-fiscal-risks-and-sustainability-report/government-response-to-the-2026-fiscal-risks-and-sustainability-report
+versions:
+  - version: 1
+    text: >-
+      The government is also tackling fast-growing tax reliefs, including by capping the
+      amount of pension contributions that can be salary sacrificed before attracting National
+      Insurance contributions at £2,000 a year from April 2029.
+    recorded_on: "2026-12-15"
+    source_url: https://www.gov.uk/government/publications/government-response-to-the-2026-fiscal-risks-and-sustainability-report/government-response-to-the-2026-fiscal-risks-and-sustainability-report
+    quote_checked_on: "2026-12-20"
+    parameters:
+      who:
+        en: "Employees who pay into pensions through salary sacrifice, and their employers"
+      cost:
+        note:
+          en: "The paper gives no revenue figure."
+      when:
+        en: "From April 2029"
+      deadline: "2029-04-30"
+events:
+  - date: "2026-12-15"
+    type: promised
+    text:
+      en: >-
+        The Treasury says salary-sacrificed pension contributions above £2,000 a year will
+        attract National Insurance from April 2029
+  - date: "2029-04-30"
+    type: deadline
+    text:
+      en: "£2,000 salary sacrifice cap due from April 2029"
+replies: []
+reviews:
+  - by: AI Journalist
+    kind: automated
+    "on": "2026-12-20"
+    note:
+      en: >-
+        Quote checked word for word at the source; dates, figures and links checked against the
+        cited sources.
