@@ -1,0 +1,64 @@
+format: openpromises/1
+id: uk-umbrella-companies-regulation-2027
+headline:
+  en: Regulate umbrella companies from December 2027
+actor_id: kate-dearden
+made_on: "2026-12-04"
+venue: parliament
+venue_label:
+  en: Written ministerial statement
+area: economic_affairs
+status: promised
+status_note:
+  en: >-
+    The Employment Rights Act 2025 brought umbrella companies, which handle agency workers' pay,
+    within the definition of an employment business. The government response to the agency work
+    consultation says regulations will require umbrella companies to pay workers for the work done
+    and require a Key Information Document on pay and deductions, with implementation in December
+    2027. The card moves when the regulations are made and again at the deadline.
+responsible:
+  actor_id: hm-government
+origin: llm_intake
+sources:
+  - title: >-
+      Written ministerial statement HCWS536, 4 Dec 2026: Implementing the Employment Rights Act
+    url: https://questions-statements.parliament.uk/written-statements/detail/2026-12-04/HCWS536
+versions:
+  - version: 1
+    text: >-
+      Following consideration of consultation responses and wider evidence, the Government will take
+      forward these reforms through secondary legislation, with implementation in December 2027.
+    recorded_on: "2026-12-04"
+    source_url: https://questions-statements.parliament.uk/written-statements/detail/2026-12-04/HCWS536
+    quote_checked_on: "2026-12-06"
+    parameters:
+      who:
+        en: Agency workers paid through umbrella companies, and employment businesses
+      cost:
+        note:
+          en: No cost has been published.
+      when:
+        en: December 2027
+      deadline: "2027-12-31"
+      funded_by: null
+events:
+  - date: "2026-12-04"
+    type: promised
+    text:
+      en: >-
+        The Minister for the Future of Work says regulations bringing umbrella companies under
+        agency work rules will be implemented in December 2027
+  - date: "2027-12-31"
+    type: deadline
+    text:
+      en: >-
+        Regulations on umbrella companies and agency work due to be implemented in December 2027
+replies: []
+reviews:
+  - by: AI Journalist
+    kind: automated
+    "on": "2026-12-06"
+    note:
+      en: >-
+        Quote checked word for word at the source; dates, figures and links checked against the
+        cited sources.

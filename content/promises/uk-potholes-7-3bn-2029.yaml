@@ -1,0 +1,72 @@
+format: openpromises/1
+id: uk-potholes-7-3bn-2029
+headline:
+  en: "£7.3bn to fix potholes and roads"
+actor_id: hm-government
+made_on: "2026-12-17"
+venue: parliament
+venue_label:
+  en: >-
+    Command Paper presented to Parliament by the Prime Minister: Hope for Britain (CP 1734)
+area: general_services
+status: in_plan
+status_note:
+  en: >-
+    “By the end of this Parliament” is read as 9 July 2029, when this Parliament dissolves
+    automatically if no election is called sooner. £7.3 billion is a total over the Parliament, not
+    a yearly figure.
+responsible:
+  actor_id: hm-government
+origin: llm_intake
+sources:
+  - title: >-
+      Cabinet Office, 17 Dec 2026: Hope for Britain: A ten year plan to take back control (CP 1734), page 76
+    url: https://assets.publishing.service.gov.uk/media/6b23ea91151adcdc01d0ca17/Hope_for_Britain.pdf#page=78
+versions:
+  - version: 1
+    text: >-
+      By the end of this Parliament we will double the funding for fixing potholes and resurfacing
+      roads compared to the previous government, investing a record £7.3 billion across England.
+    recorded_on: "2026-12-17"
+    source_url: https://assets.publishing.service.gov.uk/media/6b23ea91151adcdc01d0ca17/Hope_for_Britain.pdf#page=78
+    quote_checked_on: "2026-12-20"
+    parameters:
+      who:
+        en: >-
+          Road users in England; councils responsible for local roads
+      cost:
+        note:
+          en: >-
+            £7.3 billion over the Parliament in total; the plan gives no yearly split.
+      when:
+        en: >-
+          By the end of this Parliament
+      deadline: "2029-07-09"
+      funded_by: null
+events:
+  - date: "2026-12-17"
+    type: promised
+    text:
+      en: >-
+        The government sets this out in Hope for Britain, its ten-year plan presented to Parliament
+        by the Prime Minister (page 76)
+  - date: "2026-12-17"
+    type: in_plan
+    text:
+      en: >-
+        Named in an official plan: Hope for Britain, Command Paper CP 1734
+    evidence_url: https://assets.publishing.service.gov.uk/media/6b23ea91151adcdc01d0ca17/Hope_for_Britain.pdf#page=78
+  - date: "2029-07-09"
+    type: deadline
+    text:
+      en: >-
+        £7.3 billion for potholes and road resurfacing due
+replies: []
+reviews:
+  - by: AI Journalist
+    kind: automated
+    "on": "2026-12-20"
+    note:
+      en: >-
+        Quote checked word for word at the source; dates, figures and links checked against the
+        cited sources.

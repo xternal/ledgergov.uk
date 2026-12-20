@@ -1,0 +1,71 @@
+format: openpromises/1
+id: uk-neet-therapy-75000-2028
+headline:
+  en: "75,000 therapy courses for young people"
+actor_id: hm-government
+made_on: "2026-12-17"
+venue: parliament
+venue_label:
+  en: >-
+    Command Paper presented to Parliament by the Prime Minister: Hope for Britain (CP 1734)
+area: health
+status: in_plan
+status_note:
+  en: >-
+    “Over the next two years” is counted from the plan's publication on 17 December 2026.
+responsible:
+  actor_id: hm-government
+origin: llm_intake
+sources:
+  - title: >-
+      Cabinet Office, 17 Dec 2026: Hope for Britain: A ten year plan to take back control (CP 1734), page 133
+    url: https://assets.publishing.service.gov.uk/media/6b23ea91151adcdc01d0ca17/Hope_for_Britain.pdf#page=135
+versions:
+  - version: 1
+    text: >-
+      Over the next two years, we will deliver 75,000 additional courses of therapy supporting young
+      people who are not in education, employment or training and experiencing anxiety or
+      depression.
+    recorded_on: "2026-12-17"
+    source_url: https://assets.publishing.service.gov.uk/media/6b23ea91151adcdc01d0ca17/Hope_for_Britain.pdf#page=135
+    quote_checked_on: "2026-12-20"
+    parameters:
+      who:
+        en: >-
+          Young people not in education, employment or training who have anxiety or depression
+      cost:
+        note:
+          en: >-
+            No cost has been published.
+      when:
+        en: >-
+          Over the next two years, read as by December 2028
+      deadline: "2028-12-31"
+      funded_by: null
+events:
+  - date: "2026-12-17"
+    type: promised
+    text:
+      en: >-
+        The government sets this out in Hope for Britain, its ten-year plan presented to Parliament
+        by the Prime Minister (page 133)
+  - date: "2026-12-17"
+    type: in_plan
+    text:
+      en: >-
+        Named in an official plan: Hope for Britain, Command Paper CP 1734
+    evidence_url: https://assets.publishing.service.gov.uk/media/6b23ea91151adcdc01d0ca17/Hope_for_Britain.pdf#page=135
+  - date: "2028-12-31"
+    type: deadline
+    text:
+      en: >-
+        75,000 additional courses of therapy due
+replies: []
+reviews:
+  - by: AI Journalist
+    kind: automated
+    "on": "2026-12-20"
+    note:
+      en: >-
+        Quote checked word for word at the source; dates, figures and links checked against the
+        cited sources.

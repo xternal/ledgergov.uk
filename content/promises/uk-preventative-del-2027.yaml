@@ -8,7 +8,7 @@ venue: parliament
 venue_label:
   en: Budget statement, House of Commons
 area: general_services
-status: promised
+status: in_plan
 status_note:
   en: >-
     The Budget document says the government will introduce a new category of ringfenced spending,
@@ -58,5 +58,13 @@ events:
     type: deadline
     text:
       en: Due at the spending review in 2027 (editorial date, end of 2027)
+  - date: "2026-12-17"
+    type: in_plan
+    text:
+      en: >-
+        Named in Hope for Britain, the government's ten-year plan presented to Parliament (CP 1734,
+        page 195): “At the next Spending Review, we have already announced that we will introduce a
+        new category of ringfenced spending, preventative departmental spending (PDEL)”
+    evidence_url: https://assets.publishing.service.gov.uk/media/6b23ea91151adcdc01d0ca17/Hope_for_Britain.pdf#page=197
 replies: []
 reviews: []

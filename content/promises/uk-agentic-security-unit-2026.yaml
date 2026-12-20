@@ -1,0 +1,54 @@
+format: openpromises/1
+id: uk-agentic-security-unit-2026
+headline:
+  en: £40 million unit to tackle rogue AI agents
+actor_id: hm-government
+made_on: "2026-12-09"
+venue: press_release
+venue_label:
+  en: National Cyber Action Plan
+area: public_order
+status: promised
+status_note:
+  en: >-
+    The unit is to detect, investigate and respond to incidents involving rogue or unsafe agentic AI
+    systems, as part of a new digital and agentic AI incident response capability. The plan gives no
+    date and does not say who will run it. The card moves when the unit is set up.
+responsible:
+  actor_id: hm-government
+origin: llm_intake
+sources:
+  - title: "Cabinet Office, 9 Dec 2026: National Cyber Action Plan"
+    url: https://www.gov.uk/government/publications/national-cyber-action-plan/national-cyber-action-plan-html
+versions:
+  - version: 1
+    text: >-
+      We will invest £40 million into a new National Agentic Security Unit to develop new
+      capabilities to detect, investigate and respond to incidents involving rogue or unsafe agentic
+      systems.
+    recorded_on: "2026-12-09"
+    source_url: https://www.gov.uk/government/publications/national-cyber-action-plan/national-cyber-action-plan-html
+    quote_checked_on: "2026-12-13"
+    parameters:
+      who:
+        en: Organisations and the public affected by incidents involving AI agents
+      cost:
+        note:
+          en: "The government's own figure: £40 million, with no period stated."
+      when:
+        en: Not stated
+      funded_by: null
+events:
+  - date: "2026-12-09"
+    type: promised
+    text:
+      en: The National Cyber Action Plan commits £40 million to a new National Agentic Security Unit
+replies: []
+reviews:
+  - by: AI Journalist
+    kind: automated
+    "on": "2026-12-13"
+    note:
+      en: >-
+        Quote checked word for word at the source; dates, figures and links checked against the
+        cited sources.

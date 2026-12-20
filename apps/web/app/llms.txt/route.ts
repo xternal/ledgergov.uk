@@ -27,6 +27,7 @@ import { RECEIPT_PATH, RECEIPT_TITLE, illustrationText, receiptDescription, rece
 import { getPayData } from "@/lib/pay-for-it";
 import { FIRST_PLEDGE, PAY_PATH, planPath } from "@/lib/pay-for-it-view";
 import { PAY_TITLE } from "@/lib/pay-for-it-copy";
+import { planCards, planPagePath, plansWithCards } from "@/lib/plans";
 
 export const dynamic = "force-static";
 
@@ -87,6 +88,10 @@ export function GET() {
     `- [People, parties and public bodies](${absolute("/actor")}): everyone whose promises the ledger tracks, with how many each has made and where they stand; each links to their own page at ${absolute("/actor/<id>")}.`,
     `- [Every promise in full](${absolute("/llms-full.txt")}): all ${seed.cards.length} promise cards as Markdown in one file (quote, speaker, party, date, status and status note, cost range, who pays, timeline with evidence links, contracts, corrections, sources), with the method in short and the licences. Each card alone is at ${absolute("/promise/<id>.md")}.`,
     `- Promises by policy area: ${areas.map((a) => `[${AREA_LABEL[a]}](${absolute(areaPath(a))})`).join(", ")}. Each lists the cards in that area and how they stand.`,
+    ...plansWithCards().map((p) => {
+      const r = planCards(p);
+      return `- [${p.name}, promise by promise](${absolute(planPagePath(p))}): the government's plan ${p.name} (${p.ref}, published ${p.published}) read as promise cards: ${r.made.length} new promises it makes, by policy area, and ${r.adopted.length} earlier promises it takes up, each quoted word for word with the page of the plan.`;
+    }),
     `- [People and long-term spending](${absolute("/people")}): ONS population projections (principal and variants) and OBR long-term spending projections. In the ONS principal projection there are ${per100(oadr.last)} people over pension age for every 100 of working age in ${oadr.lastYear} (${per100(oadr.first)} in ${oadr.firstYear}; variants ${per100(oadr.range[0])} to ${per100(oadr.range[2])}), and ${ratio(workers.last)} people of working age per person over pension age. In the OBR baseline, age-related spending goes from ${pctGdp(age.first)} of GDP in ${age.firstYear} to ${pctGdp(age.last)} in ${age.lastYear} (OBR scenarios ${pctGdp(age.range[0])} to ${pctGdp(age.range[2])}). Assumption switches pick published variants only.`,
     `- [Borrowing so far this year](${absolute("/borrowing")}): ${borrowingSentence(borrowing)} Month by month from the ONS public sector finances${borrowing.profile ? `, against the OBR's monthly path for its ${borrowing.profile.edition} forecast (one line; the OBR publishes no range for it)` : ""}${borrowing.release ? `. Latest release: ${borrowing.release.title}${borrowing.release.next_on ? `; next due ${borrowing.release.next_on}` : ""}` : ""}.`,
     `- [Your MP](${absolute("/mp")}): ${MP_DESCRIPTION} Each of the ${constituencies().length} constituencies has a page at ${absolute("/mp/<constituency>")}, for example ${absolute("/mp/manchester-central")}: the sitting MP (from the UK Parliament Members API), any promises we track in their name, a summary of their party's, and their last ${RECENT_VOTES} recorded Commons votes (Commons Votes API), with votes on bills our cards cite highlighted. Data checked daily.`,

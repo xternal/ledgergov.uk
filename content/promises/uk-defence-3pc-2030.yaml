@@ -8,7 +8,7 @@ venue: parliament
 venue_label:
   en: Budget statement, House of Commons
 area: defence
-status: promised
+status: in_plan
 status_note:
   en: >-
     The Budget document repeats it: at the spending review next year the government will set out
@@ -60,5 +60,12 @@ events:
     type: deadline
     text:
       en: Due in 2030 (editorial date, end of 2030)
+  - date: "2026-12-17"
+    type: in_plan
+    text:
+      en: >-
+        Named in Hope for Britain, the government's ten-year plan presented to Parliament (CP 1734,
+        page 21): “with a target date for 3% of GDP spent on defence by 2030 and 3.5% by 2035”
+    evidence_url: https://assets.publishing.service.gov.uk/media/6b23ea91151adcdc01d0ca17/Hope_for_Britain.pdf#page=23
 replies: []
 reviews: []

@@ -1,0 +1,61 @@
+format: openpromises/1
+id: uk-residential-care-innovation-centre-2027
+headline:
+  en: A centre to train children's home managers
+actor_id: josh-macalister
+made_on: "2026-12-09"
+venue: parliament
+venue_label:
+  en: Written ministerial statement
+area: social_protection
+status: promised
+status_note:
+  en: >-
+    The minister for children and families says the Residential Care Innovation Centre's first work
+    will include curriculum content, qualifications and leadership programmes for current and
+    aspiring registered managers of children's homes. In its first year the government will consider
+    how it should be run and funded in the longer term. No amount is given. The card moves when the
+    centre is set up.
+responsible:
+  actor_id: hm-government
+origin: llm_intake
+sources:
+  - title: >-
+      Written ministerial statement HCWS558, 9 Dec 2026: Review of Professional Development for the
+      Children’s Homes Workforce in England
+    url: https://questions-statements.parliament.uk/written-statements/detail/2026-12-09/HCWS558
+versions:
+  - version: 1
+    text: >-
+      We will establish a Residential Care Innovation Centre in early 2027, with initial start-up
+      funding in 2027–28.
+    recorded_on: "2026-12-09"
+    source_url: https://questions-statements.parliament.uk/written-statements/detail/2026-12-09/HCWS558
+    quote_checked_on: "2026-12-13"
+    parameters:
+      who:
+        en: >-
+          People who work in and manage children's homes in England, and the children who live in
+          them
+      cost:
+        note:
+          en: Initial start-up funding in 2027–28; no amount has been published.
+      when:
+        en: Early 2027, with start-up funding in 2027–28
+      funded_by: null
+events:
+  - date: "2026-12-09"
+    type: promised
+    text:
+      en: >-
+        The children's minister says a Residential Care Innovation Centre will be established in
+        early 2027
+replies: []
+reviews:
+  - by: AI Journalist
+    kind: automated
+    "on": "2026-12-13"
+    note:
+      en: >-
+        Quote checked word for word at the source; dates, figures and links checked against the
+        cited sources.

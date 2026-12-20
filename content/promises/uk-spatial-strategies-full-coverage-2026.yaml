@@ -1,0 +1,63 @@
+format: openpromises/1
+id: uk-spatial-strategies-full-coverage-2026
+headline:
+  en: Strategic plans covering all of England
+actor_id: matthew-pennycook
+made_on: "2026-12-02"
+venue: parliament
+venue_label:
+  en: Written ministerial statement
+area: housing_env
+status: promised
+status_note:
+  en: >-
+    The duty to prepare a Spatial Development Strategy, a strategic plan across council boundaries,
+    came into force on 26 November 2026. The statement confirms 34 such areas in England besides
+    London and aims for full coverage by the end of this Parliament; it gives no exact date, so the
+    card has no deadline. It does not say whether full coverage means strategies started or adopted.
+    The card moves when the government reports how many strategies are in place.
+responsible:
+  actor_id: hm-government
+origin: llm_intake
+sources:
+  - title: >-
+      Written ministerial statement HCWS532, 2 Dec 2026: Spatial Development Strategies
+    url: https://questions-statements.parliament.uk/written-statements/detail/2026-12-02/HCWS532
+versions:
+  - version: 1
+    text: >-
+      The response confirms that there will be 34 SDSs in England under the new SDS duty, in
+      addition to London which has been subject to a broadly similar statutory duty since 1999 under
+      the Greater London Authority Act. As part of our response, we are publishing an SDS map for
+      England which will aid strategic planning authorities in commencing work on the preparation of
+      their SDSs with the aim of ensuring full coverage by the end of this parliament.
+    recorded_on: "2026-12-02"
+    source_url: https://questions-statements.parliament.uk/written-statements/detail/2026-12-02/HCWS532
+    quote_checked_on: "2026-12-06"
+    parameters:
+      who:
+        en: >-
+          Councils and combined authorities in England that must prepare the strategies, and the
+          people who live there
+      cost:
+        note:
+          en: No cost has been published.
+      when:
+        en: By the end of this Parliament
+      funded_by: null
+events:
+  - date: "2026-12-02"
+    type: promised
+    text:
+      en: >-
+        The housing minister confirms 34 Spatial Development Strategy areas in England, aiming for
+        full coverage by the end of this Parliament
+replies: []
+reviews:
+  - by: AI Journalist
+    kind: automated
+    "on": "2026-12-06"
+    note:
+      en: >-
+        Quote checked word for word at the source; dates, figures and links checked against the
+        cited sources.
