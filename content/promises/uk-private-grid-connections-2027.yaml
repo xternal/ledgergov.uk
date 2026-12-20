@@ -1,0 +1,66 @@
+format: openpromises/1
+id: uk-private-grid-connections-2027
+headline:
+  en: "Let firms build their own grid connections"
+actor_id: hm-government
+made_on: "2026-12-18"
+venue: press_release
+venue_label:
+  en: "Press release (Department for Energy Security and Net Zero)"
+area: economic_affairs
+status: promised
+status_note:
+  en: >-
+    From a DESNZ release of 18 December 2026 on energy reforms in the government's ten-year
+    plan. It promises three things: faster grid connections for strategically important projects
+    from next year, private companies allowed to build their own connections from 2027, and a
+    reset of the connections queue. It does not say which projects count as strategically
+    important. "From 2027" is read as during 2027; the card moves when the rules allowing
+    private connections are published.
+responsible:
+  actor_id: hm-government
+origin: llm_intake
+sources:
+  - title: >-
+      Press release (Department for Energy Security and Net Zero), 18 Dec 2026: Energy reforms
+      to restore public control to bring down bills
+    url: https://www.gov.uk/government/news/energy-reforms-to-restore-public-control-to-bring-down-bills
+versions:
+  - version: 1
+    text: >-
+      Get Britain building again - fast-tracking grid connections for strategically important
+      projects from next year, allowing private companies to build their own connections from
+      2027 and resetting the overcrowded connections queue to prioritise the projects Britain
+      needs.
+    recorded_on: "2026-12-18"
+    source_url: https://www.gov.uk/government/news/energy-reforms-to-restore-public-control-to-bring-down-bills
+    quote_checked_on: "2026-12-20"
+    parameters:
+      who:
+        en: "Developers of energy and other large projects waiting to connect to the electricity grid"
+      cost:
+        note:
+          en: "No cost has been published."
+      when:
+        en: "Fast-tracking from 2027; private connections from 2027"
+      deadline: "2027-12-31"
+events:
+  - date: "2026-12-18"
+    type: promised
+    text:
+      en: >-
+        DESNZ says private companies will be allowed to build their own grid connections
+        from 2027, with strategic projects fast-tracked
+  - date: "2027-12-31"
+    type: deadline
+    text:
+      en: "Private grid connections and fast-tracking due from 2027"
+replies: []
+reviews:
+  - by: AI Journalist
+    kind: automated
+    "on": "2026-12-20"
+    note:
+      en: >-
+        Quote checked word for word at the source; dates, figures and links checked against the
+        cited sources.
