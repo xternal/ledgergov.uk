@@ -1,0 +1,1883 @@
+{
+ "_note": "Every version's words on every card in content/promises/ on main on 1 December 2026 (c10c66d), and on the cards the desk added on intake/2026-11-22 to intake/2026-11-28 (triaged by the desk on 29 November; 22 to 25 November were merged at 09:22 GMT on 1 December, after this snapshot). The intake's fixed rules must keep all of them.",
+ "quotes": [
+  {
+   "card": "uk-4th-light-brigade-drones-2027",
+   "version": 1,
+   "text": "By April 2027, 4th Light Brigade will be equipped with the new capabilities, strengthening the lethality and protection of British forces committed to NATO’s eastern flank and ensuring troops are equipped to respond to the threats they are most likely to face."
+  },
+  {
+   "card": "uk-abolish-nhs-england-2025",
+   "version": 1,
+   "text": "So I am bringing management of the NHS back into democratic control… By abolishing the arms-length body - NHS England."
+  },
+  {
+   "card": "uk-abolish-non-dom-2024",
+   "version": 1,
+   "text": "We will abolish non-dom status once and for all, replacing it with a modern scheme for people genuinely in the country for a short period."
+  },
+  {
+   "card": "uk-abusers-made-to-leave-2026",
+   "version": 1,
+   "text": "For the first time, domestic abuse survivors will be protected in social housing law without having to flee, helping them keep their tenancy and stay safely in their home while the perpetrator is made to leave."
+  },
+  {
+   "card": "uk-active-travel-routes-2030",
+   "version": 1,
+   "text": "deliver 5,000 new walking, wheeling and cycling routes and 10,000 safer crossings by 2030 - a commitment backed by £4.5 billion in investment to make active travel a practical choice for millions more journeys"
+  },
+  {
+   "card": "uk-adhd-autism-cqc-2026",
+   "version": 1,
+   "text": "Based on the review findings, we will also take action to strengthen the oversight of mental health and neurodevelopmental services, and make all diagnostic assessments for ADHD and autism CQC-regulated, so people can be confident that assessments are high quality and that the NHS is not being overcharged by independent or private providers."
+  },
+  {
+   "card": "uk-adhd-autism-cqc-2026",
+   "version": 2,
+   "text": "We will work to bring all diagnostic assessments under CQC regulation, helping to ensure people receive high-quality, clinically robust assessments regardless of how they access care, and we are also acting on concerns about the advertising of ADHD and autism assessment services."
+  },
+  {
+   "card": "uk-ai-biosecurity-initiative-2026",
+   "version": 1,
+   "text": "The Government will invest £165 million in a new National AI Biosecurity Initiative, including £100 million for an AI Biosecurity Lab and £65 million to strengthen biosurveillance and develop medical countermeasures."
+  },
+  {
+   "card": "uk-ai-challenge-prize-2026",
+   "version": 1,
+   "text": "We will provide £15 million for an AI Challenge Prize to incentivise innovators to develop AI solutions to frontline public service challenges, with a first year's focus on health, and £10m per year for the AI Economics Institute to lead the UK's work in understanding the evidence on AI’s impact on productivity, growth, jobs and living standards."
+  },
+  {
+   "card": "uk-ai-cyber-centre-manchester-2026",
+   "version": 1,
+   "text": "The Government will also establish a new AI Cyber Security Centre of Excellence in Manchester to train the next generation of cyber and AI experts."
+  },
+  {
+   "card": "uk-ai-safety-institute-2023",
+   "version": 1,
+   "text": "I can announce that we will establish the world’s first AI Safety Institute – right here in the UK."
+  },
+  {
+   "card": "uk-ai-security-institute-funding-2026",
+   "version": 1,
+   "text": "We will provide an additional £120 million for the AI Security Institute to strengthen its testing and research and develop technical standards to help mitigate AI risks."
+  },
+  {
+   "card": "uk-ai-skills-10m-workers-2030",
+   "version": 1,
+   "text": "The government’s AI Skills Boost initiative aims to equip 10 million UK workers with key AI skills by 2030."
+  },
+  {
+   "card": "uk-antidepressant-safety-leaflet-2027",
+   "version": 1,
+   "text": "Finally, a supporting safety (ancillary) leaflet is being developed by the MHRA with the wider healthcare system, which will be given to patients at their first appointment discussing antidepressants. It will describe the key risks and benefits to support informed decision making about their treatment. This safety leaflet will also be given to patients who are already receiving antidepressants. This will be available in 2027."
+  },
+  {
+   "card": "uk-antisemitism-school-resources-2026",
+   "version": 1,
+   "text": "All the resources, materials and training to implement the report will be available for our schools and colleges within the year."
+  },
+  {
+   "card": "uk-asylum-backlog-2023",
+   "version": 1,
+   "text": "we expect to abolish the backlog of initial asylum decisions by the end of next year."
+  },
+  {
+   "card": "uk-atlantic-net-first-phase-2026",
+   "version": 1,
+   "text": "The Royal Navy will also bring the first phase of Atlantic Net, part of Atlantic Bastion, into operation within months. Working with Ocean Infinity, it will help detect hostile underwater activity earlier and protect critical infrastructure."
+  },
+  {
+   "card": "uk-awaabs-law-all-hazards-2027",
+   "version": 1,
+   "text": "The third and final phase will be introduced in 2027, covering all remaining hazards in the Housing Health and Safety Rating System where they present a significant risk of harm, except overcrowding which is addressed differently."
+  },
+  {
+   "card": "uk-awaabs-law-hazards-2026",
+   "version": 1,
+   "text": "Subject to parliamentary approval, phase 2 comes into force on 30 November 2026, extending the protections to further serious hazards like electrical hazards, excess cold and falls."
+  },
+  {
+   "card": "uk-awaabs-law-private-renters-2026",
+   "version": 1,
+   "text": "Awaab’s Law is already helping to drive up standards in the social housing sector. We’re now moving to extend it to private landlords so that England’s 11 million private renters can enjoy the same protections."
+  },
+  {
+   "card": "uk-badr-limit-500k-2027",
+   "version": 1,
+   "text": "This measure reduces the lifetime limit for Business Asset Disposal Relief from £1 million to £500,000 for qualifying disposals made on or after 6 April 2027."
+  },
+  {
+   "card": "uk-ban-car-clocking-2026",
+   "version": 1,
+   "text": "Car clocking will be added to the banned practices list (Schedule 20) under the Digital Markets, Competition and Consumers Act 2024."
+  },
+  {
+   "card": "uk-bank-surcharge-6pc-2028",
+   "version": 1,
+   "text": "This measure temporarily increases the surcharge rate, setting it at 6% from 1 January 2027 for a period of 15 months, returning to 3% from 1 April 2028."
+  },
+  {
+   "card": "uk-banking-hubs-350-2026",
+   "version": 1,
+   "text": "We are also supporting the rollout of 350 banking hubs by the end of the Parliament, while taking powers to protect access to banking services where this is needed."
+  },
+  {
+   "card": "uk-bereavement-leave-2027",
+   "version": 1,
+   "text": "It sets out the final details of the bereavement leave entitlement, and the next steps for its implementation. These details will be laid out in secondary legislation and are planned to come into force in April 2027."
+  },
+  {
+   "card": "uk-bics-electricity-2026",
+   "version": 1,
+   "text": "When it comes to energy costs, our British industrial competitiveness scheme will save more than 10,000 manufacturers up to 25% of their electricity bills."
+  },
+  {
+   "card": "uk-bovine-tb-free-2038",
+   "version": 1,
+   "text": "Progress in the fight back against the devastating disease comes as the Government (Thursday 5th November) formally adopts a long-term strategy, aimed at eradicating TB from England altogether by 2038."
+  },
+  {
+   "card": "uk-bradford-new-station-2039",
+   "version": 1,
+   "text": "The new GBR station will be delivered in the 2030s and replace the outdated 1970s station, providing the modern transport hub that Bradford deserves."
+  },
+  {
+   "card": "uk-brca2-prostate-screening-2027",
+   "version": 1,
+   "text": "The targeted screening programme will be implemented in 2027."
+  },
+  {
+   "card": "uk-building-insurance-commissions-2027",
+   "version": 1,
+   "text": "From 1 November 2027, commission-sharing with landlords and managing agents will be banned and replaced with transparent permitted insurance payments. This will ensure leaseholders are only charged for specific insurance-related services provided to them by their landlord or managing agent, thereby preventing the cost of excessive commissions being passed on."
+  },
+  {
+   "card": "uk-bus-cap-2-2026",
+   "version": 1,
+   "text": "I’ve done it before and I will do it again now: a £2 cap on bus fares for millions across the country."
+  },
+  {
+   "card": "uk-bus-fare-2-to-2024",
+   "version": 1,
+   "text": "We’ll also invest £6.5 billion across the rest of the country, on schemes like keeping the £2 bus fare until the end of December 2024."
+  },
+  {
+   "card": "uk-business-admin-burdens-25pc-2026",
+   "version": 1,
+   "text": "These reforms form part of our commitment to reduce administrative burdens on business by 25% by the end of this Parliament."
+  },
+  {
+   "card": "uk-business-rates-100pc-local-2029",
+   "version": 1,
+   "text": "For the first time, I am making the commitment that 100% of business rates will be retained locally by the end of the decade, so if local leaders help businesses to start and grow, more of the rates they pay will stay in that area."
+  },
+  {
+   "card": "uk-cancer-waiting-standards-2026",
+   "version": 1,
+   "text": "we will meet the cancer waiting time standards by the end of this Parliament"
+  },
+  {
+   "card": "uk-cap-leasehold-permission-fees-2026",
+   "version": 1,
+   "text": "We will legislate to give the Secretary of State powers to cap exorbitant permission fees and administration charges, with a public consultation to follow to help determine the scope and level of those caps."
+  },
+  {
+   "card": "uk-capital-allowances-50pc-2027",
+   "version": 1,
+   "text": "This measure increases the rate of FYA available for qualifying main rate expenditure from 40% to 50% and reduces main rate WDA from 14% to 12% per year."
+  },
+  {
+   "card": "uk-carbon-border-levy-2027",
+   "version": 1,
+   "text": "The government is introducing a Carbon Border Adjustment Mechanism (CBAM) from 1 January 2027. It will ensure that highly traded, carbon-intensive goods imported into the UK face a carbon price comparable to the price that would be paid were the goods produced in the UK."
+  },
+  {
+   "card": "uk-care-fair-pay-agreement-2026",
+   "version": 1,
+   "text": "We will introduce the first fair pay agreement in adult social care, backed by half a billion pounds."
+  },
+  {
+   "card": "uk-care-providers-digitised-2026",
+   "version": 1,
+   "text": "The government aims for all care providers to be fully digitised by the end of this Parliament."
+  },
+  {
+   "card": "uk-carers-allowance-cliff-edge-2026",
+   "version": 1,
+   "text": "Ending the Carer’s Allowance cliff edge, so unpaid carers no longer lose their entire allowance simply for earning a penny over the Weekly Earnings Limit, equivalent to 16 hours of the National Living Wage. Instead, only £1 of support will taper away for every additional £1 earned."
+  },
+  {
+   "card": "uk-carers-allowance-taper-2031",
+   "version": 1,
+   "text": "End the cliff edge within Carer’s Allowance, which sees carers lose £86.45 per week for a 1p increase in earnings above the weekly limit. Instead, earnings above the Weekly Earnings Limit will be subject to a 100% taper, where support is only reduced by £1 for each £1 increase in earnings. This means carers are no longer left financially worse off for working additional hours or receiving a pay rise. The taper will begin within 2030-31 once the Department for Work and Pensions have developed a new IT system to implement the taper."
+  },
+  {
+   "card": "uk-carried-interest-2024",
+   "version": 1,
+   "text": "Private equity is the only industry where performance-related pay is treated as capital gains. Labour will close this loophole."
+  },
+  {
+   "card": "uk-cash-isa-20000-kept-2027",
+   "version": 1,
+   "text": "This measure also maintains the annual cash ISA subscription limit at £20,000 for individuals under 65 from 6 April 2027."
+  },
+  {
+   "card": "uk-cbam-eu-goods-exempt-2027",
+   "version": 1,
+   "text": "The UK government intends to exempt goods originating in the EU, EEA and Switzerland from the UK CBAM from 1 January 2027."
+  },
+  {
+   "card": "uk-child-house-every-region-2029",
+   "version": 1,
+   "text": "DHSC is also investing up to £50 million over 3 years to establish a Child House in every NHS region by 2029, with the first services expected in 2027 to 2028."
+  },
+  {
+   "card": "uk-child-nude-images-law-2026",
+   "version": 1,
+   "text": "New legislation will be prepared by the government to force tech companies to make it impossible for children to take, share or view naked pictures."
+  },
+  {
+   "card": "uk-child-poverty-550k-2026",
+   "version": 1,
+   "text": "Child maintenance plays a vital role in tackling child poverty, with the Government set to lift 550,000 children out of poverty in the final year of this Parliament, thanks to action including the lifting of the two-child benefit limit."
+  },
+  {
+   "card": "uk-child-trust-fund-access-2026",
+   "version": 1,
+   "text": "Following years of campaigning and legal difficulties faced by families, new legislation will be introduced by the Government to allow simpler access to Child Trust Funds, replacing the complex and often costly Court of Protection process."
+  },
+  {
+   "card": "uk-cladding-legal-duty-2026",
+   "version": 1,
+   "text": "The Bill brings forward a new legal duty on those responsible for the safety of their buildings, such as freeholders, to identify, assess, and fix issues without delay – anyone who obstructs this work could face criminal penalties."
+  },
+  {
+   "card": "uk-cladding-remediation-2029",
+   "version": 1,
+   "text": "The expectation remains that by the end of 2029, every building over 11 metres with unsafe cladding should either have been remediated or have a clear date for completion – the key change being that tougher powers will become available before this."
+  },
+  {
+   "card": "uk-clean-power-95pc-2030",
+   "version": 1,
+   "text": "Securing home-grown energy, protecting billpayers, and putting us on track to at least 95% Clean Power by 2030, while accelerating the UK to net zero."
+  },
+  {
+   "card": "uk-climate-finance-6bn-2026",
+   "version": 1,
+   "text": "The UK has now announced around £6 billion of ICF ODA over the next three years, the majority of which is to be provided as grants, alongside £6.7 billion in public finance through UK-backed climate and nature-positive non-ODA investments."
+  },
+  {
+   "card": "uk-close-asylum-hotels-2026",
+   "version": 1,
+   "text": "We have made £1 billion-worth of savings in asylum accommodation, and we will fulfil our manifesto commitment to close all hotels in this Parliament."
+  },
+  {
+   "card": "uk-commonhold-in-force-2029",
+   "version": 1,
+   "text": "We cannot pre-empt the Parliamentary process, but it is the intention that the reformed commonhold model will come into force before the end of this Parliament in 2029."
+  },
+  {
+   "card": "uk-community-trees-500k-2030",
+   "version": 1,
+   "text": "Through this fund, up to 500,000 new trees outside woodlands will be planted between April 2027 and March 2030."
+  },
+  {
+   "card": "uk-con-10000-police-2026",
+   "version": 1,
+   "text": "Local MP for North West Essex and Leader of the Conservative Party, Kemi Badenoch, has pledged that the next Conservative Government will deploy 10,000 more police officers."
+  },
+  {
+   "card": "uk-con-100000-apprenticeships-2026",
+   "version": 1,
+   "text": "North West Essex MP and Leader of the Conservative Party, Kemi Badenoch, has pledged that the next Conservative Government will create 100,000 more apprenticeships as A-Level, T-Level and vocational students across North West Essex receive their results."
+  },
+  {
+   "card": "uk-con-cheap-power-plan-2026",
+   "version": 1,
+   "text": "The Conservatives have a cheap power plan to slash energy costs for the entire economy. It involves hard-nosed choices: repealing the Climate Change Act 2008, axing the emissions trading scheme, scrapping wind and solar subsidies, investing in nuclear and getting the North sea drilling again."
+  },
+  {
+   "card": "uk-con-defence-3pc-2030",
+   "version": 1,
+   "text": "We need to increase our defence spending every year so we can get to 3% of GDP by 2030."
+  },
+  {
+   "card": "uk-con-iht-family-home-2026",
+   "version": 1,
+   "text": "Today, the Conservative Party has announced that we will abolish Inheritance Tax on the family home and raise the individual threshold to £500,000."
+  },
+  {
+   "card": "uk-con-landlord-cgt-relief-2024",
+   "version": 1,
+   "text": "To further support homeowners, we will introduce a two-year temporary Capital Gains Tax relief for landlords who sell to their existing tenants."
+  },
+  {
+   "card": "uk-con-leave-echr-2026",
+   "version": 1,
+   "text": "The Conservatives will leave the ECHR and other international rules preventing Britain from controlling our borders."
+  },
+  {
+   "card": "uk-con-net-zero-target-scrap-2026",
+   "version": 1,
+   "text": "All of this is why my Conservative Party has pledged to scrap the carbon tax — the biggest green levy — and scrap the legally binding target for Net Zero by 2050."
+  },
+  {
+   "card": "uk-con-no-cgt-rise-2024",
+   "version": 1,
+   "text": "We will not increase Capital Gains Tax."
+  },
+  {
+   "card": "uk-con-stamp-duty-abolition-2025",
+   "version": 1,
+   "text": "Conference, the next Conservative Government will abolish stamp duty on your home. It will be gone."
+  },
+  {
+   "card": "uk-con-two-child-cap-return-2026",
+   "version": 1,
+   "text": "And I have already announced that we would reinstate the two-child benefit cap."
+  },
+  {
+   "card": "uk-con-zev-mandate-abolition-2026",
+   "version": 1,
+   "text": "The Conservatives would abolish the ZEV mandate."
+  },
+  {
+   "card": "uk-corp-tax-cap-25-2024",
+   "version": 1,
+   "text": "Labour will cap corporation tax at the current level of 25 per cent, the lowest in the G7, for the entire parliament, and we will act if tax changes in other countries pose a risk to UK competitiveness."
+  },
+  {
+   "card": "uk-corporate-parents-2027",
+   "version": 1,
+   "text": "From autumn 2027, government departments and public bodies will also become corporate parents, with a duty to work together with councils to support care leavers."
+  },
+  {
+   "card": "uk-cosmetic-high-risk-rules-2026",
+   "version": 1,
+   "text": "Under the new rules, anyone carrying out the highest-risk cosmetic procedures will need to be a qualified, trained and regulated professional, giving people confidence they’re in safe hands."
+  },
+  {
+   "card": "uk-cosmetic-licensing-scheme-2026",
+   "version": 1,
+   "text": "We are also committed to introducing a local authority licensing scheme for lower-risk cosmetic procedures in the current Parliament, ensuring that practitioners are appropriately trained, insured, and working to safe standards."
+  },
+  {
+   "card": "uk-council-tax-two-notices-2026",
+   "version": 1,
+   "text": "The government will require councils to issue at least one reminder notice and one final notice before a taxpayer loses the right to pay by instalments."
+  },
+  {
+   "card": "uk-cps-funding-10pc-2029",
+   "version": 1,
+   "text": "We are investing an additional £96 million in the Crown Prosecution Service, increasing its funding by more than 10 percent between 2026 and 2029."
+  },
+  {
+   "card": "uk-crown-court-case-coordinators-2026",
+   "version": 1,
+   "text": "To help maximise court resources further, the Government is also investing up to £5 million to roll out specialist Case Coordinators in every Crown Court in England and Wales, helping ensure cases progress more efficiently and effectively, reducing delays."
+  },
+  {
+   "card": "uk-curriculum-proposals-2026",
+   "version": 1,
+   "text": "Our curriculum and assessment reform will go hand in hand with that ambition, and we will soon publish proposals building on the Becky Francis review."
+  },
+  {
+   "card": "uk-defence-25-2027",
+   "version": 1,
+   "text": "We will deliver our commitment to spend 2.5% of GDP on defence, but we will bring it forward so that we reach that level in 2027 and we will maintain that for the rest of this Parliament."
+  },
+  {
+   "card": "uk-defence-25-2030",
+   "version": 1,
+   "text": "We will increase defence spending to a new baseline of 2.5% of GDP, by 2030."
+  },
+  {
+   "card": "uk-defence-3pc-2030",
+   "version": 1,
+   "text": "At the spending review next year, I confirm that I will set out the details of how we will meet our NATO commitment to spend 3.5% of GDP on defence by 2035, with a target date for 3% in 2030."
+  },
+  {
+   "card": "uk-defence-apprentices-14000-2035",
+   "version": 1,
+   "text": "The Defence Jobs Plan will help deliver thousands of opportunities for young people, including an increase in the number of people supported through apprenticeship programmes in the defence sector to at least 14,000 annually by 2035."
+  },
+  {
+   "card": "uk-defence-colleges-scotland-2026",
+   "version": 1,
+   "text": "In March we announced a £10 million commitment to develop two Defence Technical Excellence Colleges in Scotland. I’m pleased that the Scottish Government has now agreed to match fund these colleges to give our young people the skills they need to secure high-skilled, well-paid careers in Scotland’s defence sector in the years to come."
+  },
+  {
+   "card": "uk-defence-offset-policy-2027",
+   "version": 1,
+   "text": "The Offset Policy is published today (30 October) and will apply to a select number of procurements from April 2027, with suppliers notified early and clearly where offset requirements will apply."
+  },
+  {
+   "card": "uk-deposit-return-scheme-2027",
+   "version": 1,
+   "text": "The DRS will go live on 1 October 2027."
+  },
+  {
+   "card": "uk-digital-id-right-to-work-2029",
+   "version": 1,
+   "text": "Digital ID will be mandatory for Right to Work checks by the end of the Parliament."
+  },
+  {
+   "card": "uk-digital-v-level-2027",
+   "version": 1,
+   "text": "Digital Systems and Data is among the first V Level subjects, with teaching due to begin from September 2027, giving the technology sector an early opportunity to shape practical, employer-relevant content."
+  },
+  {
+   "card": "uk-disabled-bus-pass-2026",
+   "version": 1,
+   "text": "Disabled people will now have unlimited free bus travel 24/7."
+  },
+  {
+   "card": "uk-disposable-vapes-ban-2024",
+   "version": 1,
+   "text": "That is why I am taking bold action to ban disposable vapes - which have driven the rise in youth vaping - and bring forward new powers to restrict vape flavours, introduce plain packaging and change how vapes are displayed in shops."
+  },
+  {
+   "card": "uk-earned-settlement-10-years-2026",
+   "version": 1,
+   "text": "Everyone else will be placed on a 10-year path, including all those earning less than £50,000. Settlement will still be available to them; they will simply have to show a sustained contribution to this country, and they will be able to renew their existing temporary visas until that point."
+  },
+  {
+   "card": "uk-electricity-vat-2026",
+   "version": 1,
+   "text": "We’re taking immediate action to cut taxes on energy bills, put more money in people’s pockets and bring back hope."
+  },
+  {
+   "card": "uk-electricity-vat-zero-2027",
+   "version": 1,
+   "text": "The UK government will extend 0% VAT on household electricity bills for three months, to 30 June 2027., while a Debt Relief Scheme will write off crisis-era debt for eligible households."
+  },
+  {
+   "card": "uk-empty-homes-orders-2026",
+   "version": 1,
+   "text": "We will reduce the qualifying period from two years to six months and remove evidential requirements relating to matters such as anti-social behaviour or community support."
+  },
+  {
+   "card": "uk-end-ipp-sentences-2029",
+   "version": 1,
+   "text": "The Prime Minister has also announced that he will end the injustice of Imprisonment for Public Protection sentences this Parliament, meaning people will no longer be trapped indefinitely under a sentence abolished more than a decade ago."
+  },
+  {
+   "card": "uk-energy-cost-control-framework-2027",
+   "version": 1,
+   "text": "We will introduce a new cost control framework to drive down all aspects of energy bills, and I will scrap the upcoming gas shipper obligation—a levy to fund hydrogen projects—and instead back those projects directly from Government."
+  },
+  {
+   "card": "uk-energy-costs-neighbours-2036",
+   "version": 1,
+   "text": "Within 10 years, I want those costs to be in line with our neighbours."
+  },
+  {
+   "card": "uk-energy-debt-relief-scheme-2027",
+   "version": 1,
+   "text": "We will build on the work already undertaken to launch the Debt Relief Scheme, with a focus on promoting sustainable debt reductions by facilitating consumers to take action on their energy debt, as soon as possible in 2027."
+  },
+  {
+   "card": "uk-energy-wealth-fund-2026",
+   "version": 1,
+   "text": "The Chancellor is also announcing today the establishment of a new Energy Wealth Fund, which will use tax revenues from North Sea oil and gas to invest in renewable and low carbon energy projects and support the green transition. Reflecting our commitment to the North Sea, this will start with an initial £2 billion injection of funding, with future revenues from the North Sea flowing into the fund over time."
+  },
+  {
+   "card": "uk-ets-greenhouse-removals-2029",
+   "version": 1,
+   "text": "The UK retains its stated intention to integrate GGRs in the UK ETS by the end of 2029."
+  },
+  {
+   "card": "uk-eu-carbon-market-link-2028",
+   "version": 1,
+   "text": "The UK and EU are now working to implement this agreement and are aiming to operationalise the link by 1 January 2028."
+  },
+  {
+   "card": "uk-eu-export-health-certificates-2026",
+   "version": 1,
+   "text": "Under the deal, Export Health Certificates – which can cost up to £200 each – will be scrapped. Fresh produce will reach supermarket shelves faster, with less waste and lower costs."
+  },
+  {
+   "card": "uk-eu-youth-experience-scheme-2026",
+   "version": 1,
+   "text": "Restoring opportunities lost to a generation of young people, a new Youth Experience Scheme will allow those aged 18 to 31 to live, work, study, and travel in Europe for up to three years. There will be no need for a job offer, and no language or salary requirements."
+  },
+  {
+   "card": "uk-experts-at-hand-2029",
+   "version": 1,
+   "text": "We will fortify mainstream provision with our new national Experts at Hand initiative, backed by £1.8 billion of new investment."
+  },
+  {
+   "card": "uk-f35a-nato-nuclear-2026",
+   "version": 1,
+   "text": "The UK will also buy 12 F-35A aircraft and join NATO’s nuclear mission, delivering a more European NATO and reinforcing the UK’s contribution to collective defence."
+  },
+  {
+   "card": "uk-facial-recognition-law-2026",
+   "version": 1,
+   "text": "The Government intends to introduce a new statutory framework for use of biometrics, facial recognition, and similar technologies by law enforcement and other public bodies. This framework will include specific powers and obligations for those authorised to use these technologies and it will ensure policing can innovate in a repeatable and consistent manner, supporting adoption of emerging biometric and overt surveillance technologies that improve policing effectiveness and public protection, while maintaining appropriate safeguards and oversight. The framework will also establish a new independent oversight body, which will consolidate and expand the functions of existing oversight roles and have powers to monitor compliance and enforce standards."
+  },
+  {
+   "card": "uk-falklands-business-protection-2026",
+   "version": 1,
+   "text": "The government will bring forward secondary legislation as quickly as possible, with the aim to bring it into force before the end of the year."
+  },
+  {
+   "card": "uk-fire-and-rehire-rules-2027",
+   "version": 1,
+   "text": "The Government response was published on 22 October 2026 and, subject to debates in Parliament, regulations will come into force in March 2027."
+  },
+  {
+   "card": "uk-first-time-buyer-isa-2029",
+   "version": 1,
+   "text": "I am announcing that a first-time buyer ISA will replace the lifetime ISA."
+  },
+  {
+   "card": "uk-fiscal-rules-2026",
+   "version": 1,
+   "text": "We will meet the fiscal rules. And Andy Burnham and I have talked about how we will do that in lockstep, ensuring there’s a buffer also for uncertainty."
+  },
+  {
+   "card": "uk-flexible-working-rules-2027",
+   "version": 1,
+   "text": "It is our intention that these changes will take effect in autumn 2027."
+  },
+  {
+   "card": "uk-flood-200k-properties-2029",
+   "version": 1,
+   "text": "To ensure the nation is more resilient to flooding, the government is investing £4.2 billion between last April and March 2029 to repair and replace existing defences and construct new ones, with hundreds of projects set to be completed. The new target for 200,000 properties to benefit from this investment will deliver a total economic benefit of £27.9 billion in avoided damage as communities gain better protection and growth is delivered in every postcode."
+  },
+  {
+   "card": "uk-flood-defences-condition-2029",
+   "version": 1,
+   "text": "Today, as Environment Agency teams across the country continue their work to ensure vital protections remain strong, the government has set a target for asset condition to rise further to 93.5% by March 2029."
+  },
+  {
+   "card": "uk-flood-performance-certificates-2026",
+   "version": 1,
+   "text": "Flood Re will work with insurers and lenders to introduce FPCs, piloting by the end of 2026, with a wider rollout to follow."
+  },
+  {
+   "card": "uk-flood-re-contents-premiums-2027",
+   "version": 1,
+   "text": "This includes more than halving premiums for contents cover policies in Council Tax Bands A and B, to £25, from April 2027."
+  },
+  {
+   "card": "uk-flu-pharmacy-catch-up-2026",
+   "version": 1,
+   "text": "In a further effort to see more kids vaccinated against the flu, later this year the government will launch the first ever ‘catch-up’ programme from community pharmacies for school children who missed their vaccinations earlier in the year."
+  },
+  {
+   "card": "uk-food-tariffs-suspended-2026",
+   "version": 1,
+   "text": "Suspend import tariffs on over 100 food products, fertilisers and kerosene heating oil to help reduce costs for households and businesses. Lower tariffs on food products are expected to deliver consumer savings worth around £120-185m per year."
+  },
+  {
+   "card": "uk-foster-places-10k-2026",
+   "version": 1,
+   "text": "This is why the government aims to create 10,000 new foster places by the end of this parliament."
+  },
+  {
+   "card": "uk-free-child-bus-travel-2026",
+   "version": 1,
+   "text": "By giving every child free bus travel throughout August and cutting tariffs on everyday food items, we’re putting money back into people’s pockets and making life that bit easier."
+  },
+  {
+   "card": "uk-freedom-of-movement-red-line-2026",
+   "version": 1,
+   "text": "The red lines in our manifesto, including those on freedom of movement, will stay firmly in place for the whole of this Parliament, but what I will not do is defend the deal negotiated by the right hon. Lady and the Government she was in, which, in my view, gave us a harder Brexit than was promised at the referendum, and has been bad for growth and bad for control of immigration."
+  },
+  {
+   "card": "uk-fuel-duty-5p-cut-2027",
+   "version": 1,
+   "text": "The extension of the 5p cut to fuel duty for a further six months until 30 June 2027."
+  },
+  {
+   "card": "uk-funded-college-place-2026",
+   "version": 1,
+   "text": "Every young person will be guaranteed a funded college place, as the Education Secretary lays the foundations of a new settlement for young people following Alan Milburn’s landmark report."
+  },
+  {
+   "card": "uk-future-homes-standard-2027",
+   "version": 1,
+   "text": "From 2027, the Future Homes and Buildings Standards, a new building standard that will ensure new buildings are designed for a clean energy future, with low-carbon heating, high levels of energy efficiency and on-site renewable electricity generation."
+  },
+  {
+   "card": "uk-g20-ai-centre-stage-2027",
+   "version": 1,
+   "text": "When Britain takes the Presidency of the G20 next year, I will show our new-found confidence as a country, and I will show it to the world by putting AI centre stage and Britain will then work to develop a new global code to capture its benefits whilst being clear-eyed about its risks."
+  },
+  {
+   "card": "uk-gas-standing-charges-2027",
+   "version": 1,
+   "text": "Gas standing charges cost people over £100 a year, regardless of how much gas they use, so from next year, through Ofgem, we will remove standing charges from household gas bills. We will set out similar reforms to follow for electricity bills."
+  },
+  {
+   "card": "uk-gbr-hq-derby-2029",
+   "version": 1,
+   "text": "Construction of the brand-new development in at Becketwell, a brownfield site in the heart of Derby city centre, is expected to begin in early 2027 and be completed by spring 2029."
+  },
+  {
+   "card": "uk-gigabit-99pc-premises-2032",
+   "version": 1,
+   "text": "The government remains committed to delivering nationwide gigabit-capable broadband coverage by 2032, reaching a minimum of 99% of premises across all populated areas of the UK."
+  },
+  {
+   "card": "uk-glass-packaging-fees-pubs-2027",
+   "version": 1,
+   "text": "Glass drinks containers being sold directly from producers to pubs, restaurants, and other licensed hospitality venues will no longer be liable for Extended Producer Responsibility fees from April 2027."
+  },
+  {
+   "card": "uk-gp-winter-proactive-care-2027",
+   "version": 1,
+   "text": "The ring-fenced funding will support GP practices to proactively identify and provide additional care for the patients they consider most at risk of becoming seriously unwell this winter. Primary care networks (PCNs) will be able to receive £126 for each eligible patient supported."
+  },
+  {
+   "card": "uk-great-british-energy-2024",
+   "version": 1,
+   "text": "To drive forward investment in clean, home-grown energy production, Labour will create a new publicly-owned company, Great British Energy. It will be owned by the British people and deliver power back to the British people."
+  },
+  {
+   "card": "uk-great-british-grid-2026",
+   "version": 1,
+   "text": "Today I can announce our plan for Great British Grid. A new branch of Great British Energy. A publicly-owned company that will challenge the private sector operators. It will increase competition, drive down costs and speed up connections so businesses can expand and grow more quickly."
+  },
+  {
+   "card": "uk-great-british-railways-2026",
+   "version": 1,
+   "text": "The Railways Bill, currently making its way through Parliament, will lead to the establishment of Great British Railways (GBR), a new publicly-owned body and a new passenger watchdog."
+  },
+  {
+   "card": "uk-green-bank-windfall-tax-2026",
+   "version": 1,
+   "text": "We will apply a windfall tax to obscene bank profits, and we will make sure the support of the welfare state is always there for those who need it."
+  },
+  {
+   "card": "uk-green-cgt-align-2024",
+   "version": 1,
+   "text": "Elected Greens will push too for the reform Capital Gains Tax (CGT) by aligning the rates paid by taxpayers on income and taxable gains. This would affect less than 2% of all income-tax payers."
+  },
+  {
+   "card": "uk-green-end-right-to-buy-2026",
+   "version": 1,
+   "text": "So we need to end right to buy completely."
+  },
+  {
+   "card": "uk-green-fair-rents-guarantee-2026",
+   "version": 1,
+   "text": "And in the long term, we’ll put in place a national Fair Rents Guarantee – to keep rents affordable for everyone, for ever."
+  },
+  {
+   "card": "uk-green-shop-rent-controls-2026",
+   "version": 1,
+   "text": "We will also extend rent controls to small shop premises, giving councils the power to prevent landlords from hiking up the price and driving out independent retailers."
+  },
+  {
+   "card": "uk-green-water-public-ownership-2026",
+   "version": 1,
+   "text": "So we’d fix this – ending the scandal of shareholder profit and bringing water back into public hands, so every penny we pay goes into making the service better."
+  },
+  {
+   "card": "uk-green-wealth-tax-2024",
+   "version": 1,
+   "text": "Elected Greens will push for a wealth tax. This will tax the wealth of individual taxpayers with assets above £10 million at 1% and assets above £1bn at 2% annually."
+  },
+  {
+   "card": "uk-grenfell-recommendations-2029",
+   "version": 1,
+   "text": "As the September Grenfell Tower Inquiry Government progress report set out, we continue to expect to implement all Inquiry recommendations by 2029, and to update the legislative framework when Parliamentary time allows."
+  },
+  {
+   "card": "uk-ground-rent-cap-250-2026",
+   "version": 1,
+   "text": "Good news for homeowners, we’re capping ground rent at £250. That means if you are a leaseholder, and your ground rent is more than £250, you’ll be paying less."
+  },
+  {
+   "card": "uk-grow-economy-2023",
+   "version": 1,
+   "text": "Second, we will grow the economy, creating better-paid jobs and opportunity right across the country."
+  },
+  {
+   "card": "uk-halve-consultancy-spend-2029",
+   "version": 1,
+   "text": "It will work with departments to halve consultancy spending and save over £700m annually by 2028/29."
+  },
+  {
+   "card": "uk-halve-inflation-2023",
+   "version": 1,
+   "text": "First, we will halve inflation this year to ease the cost of living and give people financial security."
+  },
+  {
+   "card": "uk-healthy-babies-every-hub-2026",
+   "version": 1,
+   "text": "The Healthy Babies programme will be rolled out nationally to every Best Start family hub, extending support based on Sure Start principles during pregnancy and the first two years of life to families in every part of England."
+  },
+  {
+   "card": "uk-heat-pumps-450k-a-year-2030",
+   "version": 1,
+   "text": "For households, the Warm Homes Plan outlines the UK’s ambition to deliver 450,000 heat pump installations per year by 2030 and to triple the number of homes with solar today by deploying panels on the rooftops of up to 3 million more homes."
+  },
+  {
+   "card": "uk-heaton-park-inquiry-2026",
+   "version": 1,
+   "text": "What happened that day must be fully understood so, as requested by the coroner, I can today announce a public inquiry into the deaths of Mr Cravitz and Mr Daulby."
+  },
+  {
+   "card": "uk-heritage-repair-funds-2026",
+   "version": 1,
+   "text": "The Places of Worship Renewal Fund is worth £92 million across this parliament, and the Heritage at Risk Capital Fund is worth £75 million across the parliament."
+  },
+  {
+   "card": "uk-high-value-council-tax-2028",
+   "version": 1,
+   "text": "The High Value Council Tax Surcharge (HVCTS) is a new annual charge on owners of residential property in England worth £2 million or above. The measure will come into force from April 2028."
+  },
+  {
+   "card": "uk-hillsborough-law-2025",
+   "version": 1,
+   "text": "I am fully committed to introducing a Hillsborough law, including a legal duty of candour for public servants and criminal sanctions for those who refuse to comply."
+  },
+  {
+   "card": "uk-hiv-new-cases-2030",
+   "version": 1,
+   "text": "I’m determined that this generation will be the one that ends new cases of HIV within England by 2030."
+  },
+  {
+   "card": "uk-homelessness-duty-to-collaborate-2026",
+   "version": 1,
+   "text": "A new Duty to Collaborate will be incorporated into the Bill that will require public services to work together to identify people at risk of homelessness and jointly consider what action they could take, within their existing responsibilities, to help prevent it. Councils will also be given a new power to refer homeless households to private registered providers of social housing."
+  },
+  {
+   "card": "uk-homes-1-5m-2024",
+   "version": 1,
+   "text": "Labour will get Britain building again, creating jobs across England, with 1.5 million new homes over the next parliament."
+  },
+  {
+   "card": "uk-horizon-fixed-sum-appeals-2026",
+   "version": 1,
+   "text": "In May, the department announced that it would establish an independent process through which eligible postmasters who accepted the £75,000 Horizon Shortfall Scheme Fixed Sum Offer could seek permission to have their claim fully assessed through the Horizon Shortfall Scheme Appeals process. I can now confirm that we expect to launch that process in November."
+  },
+  {
+   "card": "uk-horizon-shortfall-review-2026",
+   "version": 1,
+   "text": "In response, the Shortfall Independent Review will commence in late October. Eligible cases will be referred to an assessor independent of both Post Office and Government. This means no claimant will be refused HSS redress based on Post Office’s decision alone."
+  },
+  {
+   "card": "uk-hospital-offenders-benefits-2027",
+   "version": 1,
+   "text": "As part of ongoing action to put fairness back at the heart of the welfare system, this intervention will stop hundreds of offenders receiving benefits from early next year – those already in hospital and future cases."
+  },
+  {
+   "card": "uk-household-energy-payment-2027",
+   "version": 1,
+   "text": "This winter, for 20 million households in council tax bands A to D, I am announcing a £100 energy payment for households. It will be paid directly into people’s bank accounts to deal with rising energy bills."
+  },
+  {
+   "card": "uk-in-person-banking-law-2026",
+   "version": 1,
+   "text": "The Review recommends new legal protections to ensure people can continue to access the essential face to face banking services they need. The government has accepted this recommendation and will legislate to protect access."
+  },
+  {
+   "card": "uk-infected-blood-compensation-2024",
+   "version": 1,
+   "text": "First, we will pay comprehensive compensation to those infected and those affected by this scandal"
+  },
+  {
+   "card": "uk-information-defence-centre-2026",
+   "version": 1,
+   "text": "It is why, in my speech to the UN General Assembly, I confirmed our commitment to establish a new centre for information defence, as recommended by the Foreign Affairs Select Committee."
+  },
+  {
+   "card": "uk-infrastructure-decisions-150-2029",
+   "version": 1,
+   "text": "Rebuilding Britain with 1.5 million homes in England and fast-tracking planning decisions on at least 150 major economic infrastructure projects."
+  },
+  {
+   "card": "uk-intimate-images-48-hours-2026",
+   "version": 1,
+   "text": "Today we are going further, putting companies on notice so that any non-consensual image is taken down in under 48 hours."
+  },
+  {
+   "card": "uk-investment-summit-2027",
+   "version": 1,
+   "text": "I can announce that we will hold the next international investment summit in Gateshead in the spring."
+  },
+  {
+   "card": "uk-jobcentre-fraud-specialists-2026",
+   "version": 1,
+   "text": "A wider package of reforms, set to be unveiled at the Budget, is expected to save the taxpayer a further £1.4 billion between 2027 and 2032. Measures include the deployment of 2000 additional anti-fraud specialists into Jobcentres nationwide, as well as tougher checks on Universal Credit claims abroad to tackle fraudsters who fail to report they have left the country to keep payments flowing."
+  },
+  {
+   "card": "uk-jobs-guarantee-12-months-2027",
+   "version": 1,
+   "text": "From April 2027 eligibility for the scheme will be widened to enable young people who are claiming Universal Credit and looking for work to access the Jobs Guarantee scheme after 12 months."
+  },
+  {
+   "card": "uk-jobs-guarantee-90000-2029",
+   "version": 1,
+   "text": "The scheme will help more than 90,000 young people into work by March 2029."
+  },
+  {
+   "card": "uk-jodrell-bank-funding-2026",
+   "version": 1,
+   "text": "I am with the hon. Lady on this one. We need to find a solution, and I will ensure one is found."
+  },
+  {
+   "card": "uk-jury-trials-kept-2026",
+   "version": 1,
+   "text": "These announcements come as the Courts and Tribunals Bill returns to Parliament tomorrow, where the Government will amend the Bill to remove proposals to limit jury trials, ensuring almost all Crown Court cases continue to be heard by a jury."
+  },
+  {
+   "card": "uk-kings-series-nnr-2026",
+   "version": 1,
+   "text": "That’s why Natural England is delivering the King’s Series of National Nature Reserves, which will create or extend 25 NNRs by 2027, leaving a legacy for people and nature."
+  },
+  {
+   "card": "uk-landlord-register-2026",
+   "version": 1,
+   "text": "All landlords actively letting property will need to have registered by 14 November 2027."
+  },
+  {
+   "card": "uk-law-commission-enfranchisement-2026",
+   "version": 1,
+   "text": "We have also taken the opportunity to reiterate our previously stated commitment to enact through legislation over the course of this Parliament remaining Law Commission recommendations on enfranchisement and the right to manage."
+  },
+  {
+   "card": "uk-ld-cgt-reform-2024",
+   "version": 1,
+   "text": "Fairly reforming capital gains tax to close loopholes exploited by the super wealthy."
+  },
+  {
+   "card": "uk-ld-free-personal-care-2024",
+   "version": 1,
+   "text": "Introduce free personal care based on the model introduced by the Liberal Democrats in government in Scotland in 2002, so that provision is based on need, not ability to pay."
+  },
+  {
+   "card": "uk-ld-personal-allowance-15k-2026",
+   "version": 1,
+   "text": "The Liberal Democrats will take 2.5 million people out of paying income tax altogether by raising the tax-free personal allowance to £15,000."
+  },
+  {
+   "card": "uk-leasehold-information-rights-2027",
+   "version": 1,
+   "text": "From 1 April 2027, leaseholders will gain stronger rights to request information about their service charges, building insurance, and the management, maintenance and repair of their buildings."
+  },
+  {
+   "card": "uk-leasehold-legal-costs-2027",
+   "version": 1,
+   "text": "From 1 April 2027, the litigation costs regime will be reformed to address the current imbalance between leaseholders and landlords, thereby removing a significant barrier to challenging poor practice."
+  },
+  {
+   "card": "uk-leasehold-reform-bill-2026",
+   "version": 1,
+   "text": "We will introduce a Bill before Christmas for long overdue Leasehold Reform."
+  },
+  {
+   "card": "uk-leasehold-reform-bill-2026",
+   "version": 2,
+   "text": "I can give him an assurance that she and many thousands of others up and down the country need wait no longer for leasehold reform. We will bring forward the leasehold reform Bill as soon as possible—hopefully this year."
+  },
+  {
+   "card": "uk-leasehold-reserve-funds-2026",
+   "version": 1,
+   "text": "We will legislate to make reserve funds mandatory with a view to reducing the risk of large, unaffordable one-off bills for leaseholders and to support the timely delivery of important works."
+  },
+  {
+   "card": "uk-leeds-station-upgrade-2030",
+   "version": 1,
+   "text": "With additional funding announced at the budget today (28 October 2026), the upgrades are set to be delivered by 2030 and will include the construction of a new central overbridge, 3 new entrances, more space on the concourses and a longer platform 14 to transform the UK’s third busiest station outside of London."
+  },
+  {
+   "card": "uk-lipf-mayors-2028",
+   "version": 1,
+   "text": "The existing Local Innovation Partnerships Fund (LIPF) will be devolved to established Mayors from 2028."
+  },
+  {
+   "card": "uk-living-standards-2029",
+   "version": 1,
+   "text": "Raising living standards in every part of the United Kingdom, so working people have more money in their pocket as we aim to deliver the highest sustained growth in the G7, with higher Real Household Disposable Income per person and GDP per capita by the end of the Parliament."
+  },
+  {
+   "card": "uk-local-youth-services-2027",
+   "version": 1,
+   "text": "New locally led youth services will bring together employment, health, skills and wider youth support in one place starting from next year. This will give young people one route to get the help they need, one plan to get back on track and guaranteed opportunities in education, training or work."
+  },
+  {
+   "card": "uk-locum-doctor-vat-2027",
+   "version": 1,
+   "text": "At Budget 2026, it was announced that Item 5 will be repealed from Group 7, Schedule 9 of the VAT Act 1994, with effect from 1 May 2027. This change restores HMRC’s interpretation of the exemption before the Isle of Wight decision."
+  },
+  {
+   "card": "uk-lung-cancer-screening-2030",
+   "version": 1,
+   "text": "Rolling out screening to high-risk 55 to 74 year olds will save lives by detecting up to 9,000 lung cancers a year at an early stage."
+  },
+  {
+   "card": "uk-magistrates-21000-2029",
+   "version": 1,
+   "text": "We are rebuilding the magistracy by increasing the total number of magistrates to 21,000 in 2028/29, with more regular regional recruitment and a new national taskforce to support local Advisory Committees."
+  },
+  {
+   "card": "uk-mayors-16-19-budget-2026",
+   "version": 1,
+   "text": "For the first time, mayors will have control of the 16-19 education budget, and I know that, in respect of early years and early intervention, we can transform outcomes through the power of place."
+  },
+  {
+   "card": "uk-mayors-income-tax-2026",
+   "version": 1,
+   "text": "We have therefore agreed to overhaul the way regional government is funded, starting by replacing grants from central government with a share of local income tax for every mayor beginning in 2028, such that where a region grows its tax base, it benefits from the increased receipts."
+  },
+  {
+   "card": "uk-medical-training-places-2031",
+   "version": 1,
+   "text": "We’ll double the number of medical training places by 2031"
+  },
+  {
+   "card": "uk-mental-health-centres-2026",
+   "version": 1,
+   "text": "This might sound disappointing, as we will not be taking forward her specific suggestion, but we will be bringing forward four new community mental health centres across Hertfordshire, as part of 159 across the country."
+  },
+  {
+   "card": "uk-mental-health-centres-2026",
+   "version": 2,
+   "text": "The mental health strategy will do precisely that. It will confirm the plan to open 100 new community mental health centres across the country to get mental health support right into communities, and the Health Secretary is ensuring that we also bring forward 59 mental health emergency departments to give same-day support to people experiencing a crisis."
+  },
+  {
+   "card": "uk-mental-health-strategy-2026",
+   "version": 1,
+   "text": "This will all be considered as part of a mental health strategy that will come before this House before Christmas."
+  },
+  {
+   "card": "uk-mhra-advice-45-days-2026",
+   "version": 1,
+   "text": "Introduce a new higher value service option for medicine and medical product developers to fast-track the scientific advice service from 90 days to 45 days."
+  },
+  {
+   "card": "uk-mhst-every-school-2029",
+   "version": 1,
+   "text": "The Government has committed to expanding Mental Health Support Teams (MHSTs) in schools and colleges to reach 100% coverage by 2029/30."
+  },
+  {
+   "card": "uk-mhst-every-school-2029",
+   "version": 2,
+   "text": "rolling out mental health support teams to every school and college by 2029, reaching nearly 800,000 additional children and young people this year, alongside a £7 million investment in early support hubs in 2026 to 2027"
+  },
+  {
+   "card": "uk-mileage-rate-35p-2026",
+   "version": 1,
+   "text": "The Chancellor is locking in the 55p per mile rate for the first 10,000 business miles and increasing the rate above 10,000 miles from 25p to 35p per mile, supporting around three million employees and self-employed people who use their own vehicle for work."
+  },
+  {
+   "card": "uk-mod-sme-spend-2028",
+   "version": 1,
+   "text": "We also committed to spend an additional £2.5bn with SMEs by summer 2028, a significant and ambitious increase of 50% in spend."
+  },
+  {
+   "card": "uk-mri-scanner-upgrades-2029",
+   "version": 1,
+   "text": "Every NHS trust in the country will be given the opportunity to upgrade compatible MRI scanners by 2029. A full rollout would enable existing equipment to deliver up to 162,000 more checks per year."
+  },
+  {
+   "card": "uk-mtd-income-tax-30k-2027",
+   "version": 1,
+   "text": "MTD for Income Tax will extend to sole traders and landlords earning more than £30,000 from 6 April 2027, and to those earning more than £20,000 from 6 April 2028."
+  },
+  {
+   "card": "uk-munitions-factories-six-2026",
+   "version": 1,
+   "text": "The grants will form part of the Government’s £1.5 billion pledge to establish an ‘always on’ munitions production pipeline and support the creation of at least six new energetics and munitions factories across the UK"
+  },
+  {
+   "card": "uk-national-care-service-2026",
+   "version": 1,
+   "text": "We will fix it. We will create a national care service."
+  },
+  {
+   "card": "uk-national-curriculum-2026",
+   "version": 1,
+   "text": "The new National Curriculum, due to be published in full later this year, which has been developed by subject experts, will see over-crowded content slimmed down and better sequenced across all school stages to create more space for deeper understanding and richer experiences that ignite a love of learning, ensure more children are stretched and make progress."
+  },
+  {
+   "card": "uk-national-cyber-shield-2026",
+   "version": 1,
+   "text": "We will also invest £60 million in a National Cyber Shield, including a £25 million challenge fund for UK AI and cyber-security innovators, and establish a £70 million National Exposure and Real-Time Vulnerability Centre to identify cyber vulnerabilities across our critical infrastructure and economy."
+  },
+  {
+   "card": "uk-national-debt-falling-2023",
+   "version": 1,
+   "text": "Third, we will make sure our national debt is falling so that we can secure the future of public services."
+  },
+  {
+   "card": "uk-national-living-wage-13-21-2027",
+   "version": 1,
+   "text": "The National Living Wage (NLW), the minimum wage rate for all workers aged 21 and over, will rise by 3.9 per cent to £13.21. The minimum wage for 18-20 year olds will increase to £11.27 and the rates for 16-17 year olds and apprentices will increase to £8.31, all of which are 3.9 per cent increases in line with that for the NLW."
+  },
+  {
+   "card": "uk-national-museums-free-2026",
+   "version": 1,
+   "text": "We will not be pursuing a change in policy to universal free entry, but our findings more broadly will help inform the upcoming Museums Plan."
+  },
+  {
+   "card": "uk-national-police-service-2026",
+   "version": 1,
+   "text": "That is one of the reasons why I am setting up the national police service, which will bring together the National Crime Agency and Counter Terrorism Policing into one service."
+  },
+  {
+   "card": "uk-national-security-bill-cyber-2026",
+   "version": 1,
+   "text": "We will go further with our upcoming national security Bill and give intelligence agencies and the police stronger powers to bear down on cyber-criminals."
+  },
+  {
+   "card": "uk-nato-5pc-2035-2025",
+   "version": 1,
+   "text": "That is why, as part of this strategy, we make a historic commitment to spend 5% of our GDP on national security by 2035."
+  },
+  {
+   "card": "uk-natural-flood-management-2036",
+   "version": 1,
+   "text": "Under the government’s new flood programme we have committed to investing £300 million in standalone Natural Flood Management (NFM) schemes between now and 2036."
+  },
+  {
+   "card": "uk-nature-net-gain-infrastructure-2026",
+   "version": 1,
+   "text": "BNG will be extended to nationally significant infrastructure projects from November 2026."
+  },
+  {
+   "card": "uk-neighbourhood-care-half-million-2027",
+   "version": 1,
+   "text": "At least 1% of the population in England - more than half a million people - will receive dedicated support under these plans by April 2027, expanding over subsequent years to reach more of those at greatest risk."
+  },
+  {
+   "card": "uk-neighbourhood-health-centres-2030",
+   "version": 1,
+   "text": "At Autumn Budget 2025, the government announced its commitment to deliver 250 neighbourhood health centres, with 120 delivered by 2030."
+  },
+  {
+   "card": "uk-neighbourhood-police-2024",
+   "version": 1,
+   "text": "Labour will introduce a new Neighbourhood Policing Guarantee, restoring patrols to our town centres by recruiting thousands of new police officers, police and community support officers, and special constables."
+  },
+  {
+   "card": "uk-neighbourhood-police-3000-2026",
+   "version": 1,
+   "text": "You will see 3000 neighbourhood police officers on your streets - by March…"
+  },
+  {
+   "card": "uk-new-leasehold-ban-2031",
+   "version": 1,
+   "text": "As we have set out in this UK government response, it is intended that the ban on the use of leasehold for new flats, subject to defined exemptions, will commence two and a half years after the commonhold regulations come into force, and we will work with consumers and industry to ensure a smooth transition. The ban will therefore commence in approximately 2031."
+  },
+  {
+   "card": "uk-nhs-18-weeks-2024",
+   "version": 1,
+   "text": "ending hospital backlogs to meet the NHS standard of 92% of patients in England waiting no longer than 18 weeks for elective treatment"
+  },
+  {
+   "card": "uk-nhs-40000-appointments-2024",
+   "version": 1,
+   "text": "As a first step, in England we will deliver an extra two million NHS operations, scans, and appointments every year; that is 40,000 more appointments every week."
+  },
+  {
+   "card": "uk-nhs-capital-1-5bn-2026",
+   "version": 1,
+   "text": "Over £200 million will fund 10 major hospital projects, while over £1.3 billion will go towards maintenance, safety and resilience improvements."
+  },
+  {
+   "card": "uk-nhs-waiting-lists-fall-2023",
+   "version": 1,
+   "text": "Fourth, NHS waiting lists will fall and people will get the care they need more quickly."
+  },
+  {
+   "card": "uk-nine-reservoirs-2050",
+   "version": 1,
+   "text": "This immediate step delivers on this government’s commitment to fast-track the delivery of nine new reservoirs, supporting its plans to get Britain building and deliver 1.5 million new homes by the end of this parliament."
+  },
+  {
+   "card": "uk-nine-reservoirs-2050",
+   "version": 2,
+   "text": "And we have kickstarted the building of nine new reservoirs by 2050."
+  },
+  {
+   "card": "uk-no-new-oil-gas-licences-2026",
+   "version": 1,
+   "text": "The Bill will also deliver on the government’s pragmatic approach to the North Sea, by ending new licences to explore new oil and gas fields while supporting continued production from existing licensed areas."
+  },
+  {
+   "card": "uk-no-tax-rise-working-people-2024",
+   "version": 1,
+   "text": "Labour will not increase taxes on working people, which is why we will not increase National Insurance, the basic, higher, or additional rates of Income Tax, or VAT."
+  },
+  {
+   "card": "uk-non-compete-clauses-law-2026",
+   "version": 1,
+   "text": "So, I can confirm today we will legislate to make sure that non-compete clauses will no longer be a barrier to hiring for our most promising startups and scaling firms."
+  },
+  {
+   "card": "uk-opportunity-support-guarantee-2026",
+   "version": 1,
+   "text": "That is why, today, we are committing to provide an Opportunity and Support Guarantee, as Milburn has recommended, so that every young person who is at risk of becoming NEET has a credible route into education, training, an apprenticeship, high-quality work experience, or a job."
+  },
+  {
+   "card": "uk-organic-farmland-10pc-2026",
+   "version": 1,
+   "text": "Ambition to grow the organically managed land area in England to 10% to support growth across the range of organic sectors (horticulture, arable crops, poultry, red meat and dairy)."
+  },
+  {
+   "card": "uk-palestine-recognition-2025",
+   "version": 1,
+   "text": "So today – as part of this process towards peace I can confirm the UK will recognise the state of Palestine by the United Nations General Assembly in September unless the Israeli government takes substantive steps to end the appalling situation in Gaza, agree to a ceasefire and commit to a long-term, sustainable peace, reviving the prospect of a Two State Solution."
+  },
+  {
+   "card": "uk-parental-pay-150k-parents-2026",
+   "version": 1,
+   "text": "Extending parental pay to more than 150,000 additional parents per year, including self-employed dads and partners who have previously missed out, giving eligible parents two weeks of support currently worth up to £194 a week so they can spend more time with their child."
+  },
+  {
+   "card": "uk-pe-school-sport-1bn-2029",
+   "version": 1,
+   "text": "invest more than £1 billion in PE, school sport and physical activity by 2029, including £530 million for the new PE and School Sport Partnerships Network, to ensure all children can access equal opportunities for physical activity"
+  },
+  {
+   "card": "uk-peatland-restoration-2029",
+   "version": 1,
+   "text": "This includes £25 million to restore dried-out peatlands in England so they hold more water and act as natural firebreaks, as well as financial support for farmers to fireproof their land, through digging ponds and removing burnable materials in high-risk areas."
+  },
+  {
+   "card": "uk-pelagic-trawler-cameras-2028",
+   "version": 1,
+   "text": "Fish stocks and marine wildlife in English waters will benefit from greater protection, as new monitoring technology becomes a legal requirement for large pelagic fishing vessels from November 2028, subject to parliamentary timings."
+  },
+  {
+   "card": "uk-pension-administrators-register-2026",
+   "version": 1,
+   "text": "We also intend to require pension scheme administrators who administer schemes regulated by TPR (public and private sector) to register with TPR."
+  },
+  {
+   "card": "uk-phase-1-trials-14-days-2026",
+   "version": 1,
+   "text": "Cut by half the initial assessment target for qualifying Phase 1 clinical trials to 14 days."
+  },
+  {
+   "card": "uk-plaid-cgt-equalise-2024",
+   "version": 1,
+   "text": "Plaid Cymru would equalise capital gains tax with income tax, raising between £12bn - £15bn."
+  },
+  {
+   "card": "uk-plaid-childcare-20-hours-2026",
+   "version": 1,
+   "text": "By the time our new offer is fully rolled out, every child aged 9 months to 4 years will be entitled to 20 hours of free childcare every week, for 48 weeks a year."
+  },
+  {
+   "card": "uk-plaid-cost-of-living-2024",
+   "version": 1,
+   "text": "By supporting families and by devolving powers to ensure that more of the decisions that affect Wales are made in Wales, we will address the cost of living crisis and provide Welsh solutions to Welsh problems."
+  },
+  {
+   "card": "uk-planassist-every-council-2027",
+   "version": 1,
+   "text": "Following a successful trial in Camden, Barnet and Dorset Councils, the tool will now expand to 15 councils for 12 months, with the government intending to make it available to every council in England by the end of 2027."
+  },
+  {
+   "card": "uk-police-20000-2023",
+   "version": 1,
+   "text": "By this Spring, we will have an extra 20,000 police officers, patrolling the streets, answering the call for help, and catching criminals."
+  },
+  {
+   "card": "uk-post-office-drop-boxes-2027",
+   "version": 1,
+   "text": "The rollout of self-service parcel Drop Boxes is already under way, with 500 set to be in place by the end of this year and 1,000 by the end of the financial year. In addition, 600 Post Office branches will benefit from upgrades by the end of the financial year."
+  },
+  {
+   "card": "uk-pregnancy-dismissal-protections-2027",
+   "version": 1,
+   "text": "The government will take forward the measures set out in this response, strengthening dismissal protections for pregnant women, new mothers and other parents. These changes will be implemented through regulations, with the government intending for measures to come into force in October 2027."
+  },
+  {
+   "card": "uk-preventative-del-2027",
+   "version": 1,
+   "text": "Just as we ringfence capital spending to invest in future success, so at the next spending review I will ringfence prevention spending that brings down costs in the future, with new preventative departmental expenditure limits."
+  },
+  {
+   "card": "uk-primary-school-libraries-2026",
+   "version": 1,
+   "text": "The Department for Digital, Culture, Media and Sport has committed £12.5 million of dormant assets funding from the Every Child Can Programme to ensure every primary school in England has a library by the end of this Parliament."
+  },
+  {
+   "card": "uk-prison-places-14000-2031",
+   "version": 1,
+   "text": "We aim to construct 14,000 places by 2031."
+  },
+  {
+   "card": "uk-private-parking-code-2026",
+   "version": 1,
+   "text": "The Code will be issued on 30 November 2026 providing there are no objections from parliamentarians. The Code will come into force 21 calendar days from the point of issue, replacing the Single Sector Code."
+  },
+  {
+   "card": "uk-probation-officers-1300-2027",
+   "version": 1,
+   "text": "The Government is increasing investment into probation and community services by up to £700 million by 2028/29. To further manage the increased pressure, we will recruit at least 1,300 trainee probation officers by March 2027, on top of the 1,389 onboarded in 2025/26, alongside introducing new digital technology."
+  },
+  {
+   "card": "uk-property-savings-tax-rates-2027",
+   "version": 1,
+   "text": "The changes to the property basic, higher and additional rates and the savings basic, higher and additional rates will take effect for the 2027 to 2028 tax year and subsequent tax years."
+  },
+  {
+   "card": "uk-pubs-business-rates-cut-2026",
+   "version": 1,
+   "text": "Pubs, clubs and live music venues set to receive a 20% cut to their business rates bills saving the typical pub an estimated £1,100 next year"
+  },
+  {
+   "card": "uk-quantum-apprentices-150-2030",
+   "version": 1,
+   "text": "Meanwhile an £8 million expansion of UKRI’s QuEST Apprentices Programme will create new routes into skilled quantum jobs, helping employers train the engineering technicians and specialist quantum technicians needed to build, maintain and commercialise these technologies. By 2030 the scheme aims to equip 150 apprentices studying engineering subjects with the ability to support the growing UK quantum workforce, helping to maintain Britain as a global leader in the technology."
+  },
+  {
+   "card": "uk-rail-apprentices-600-2030",
+   "version": 1,
+   "text": "Up to 600 apprentices between 16 and 21 years old will enrol over the next 4 years on the rail foundation apprenticeship, with the first starters based in Derby helping to cement the city’s role as Europe’s largest rail hub and fostering the next generation of Britian’s railway workforce."
+  },
+  {
+   "card": "uk-rail-public-ownership-2027",
+   "version": 1,
+   "text": "Great Western Railway’s services will be the next to transfer into public ownership on 13 December 2026, followed by Avanti West Coast’s services on 7 March 2027, and the rail public ownership programme remains on track to be completed by the end of 2027."
+  },
+  {
+   "card": "uk-rape-courtroom-every-crown-court-2028",
+   "version": 1,
+   "text": "Backed by a multi-million cash injection, every Crown Court in England and Wales will get at least one courtroom especially set up to hear rape and serious sexual offence cases over the next two years, helping to hold more perpetrators to account."
+  },
+  {
+   "card": "uk-reform-energy-bills-250-2026",
+   "version": 1,
+   "text": "In total, our plan will remove over £250 per year from energy bills, through removing government policy costs from electricity and gas bills, scrapping carbon taxes on generators and permanently taking VAT off of consumer energy bills."
+  },
+  {
+   "card": "uk-reform-personal-allowance-15k-2026",
+   "version": 1,
+   "text": "The first Budget of a Reform government will increase the tax-free personal allowance for income tax to £15,000, beginning at the next tax year."
+  },
+  {
+   "card": "uk-refugee-settlement-20-years-2026",
+   "version": 1,
+   "text": "At the same time, we will discourage the use of unsafe and illegal routes; the standard qualifying period for all refugees who have not come by a safe and legal route will become 20 years. A further 10 years will be added for those who entered the country by an illegal method, such as by small boat."
+  },
+  {
+   "card": "uk-regulate-heating-oil-2026",
+   "version": 1,
+   "text": "Today I can confirm that this government is taking forward proposals to regulate the heating oil sector for the first time. We will strengthen consumer rights and ensure a fairer deal for off-grid households."
+  },
+  {
+   "card": "uk-regulate-property-agents-2026",
+   "version": 1,
+   "text": "We also announced our intention to legislate for the independent regulation of property agents."
+  },
+  {
+   "card": "uk-renters-rights-social-housing-2027",
+   "version": 1,
+   "text": "The Act commenced for the private rented sector on 1 May 2026, and government is working towards commencing the Act for the social rented sector in October 2027."
+  },
+  {
+   "card": "uk-rolls-royce-jet-engines-2026",
+   "version": 1,
+   "text": "Tens of thousands of new jobs are expected to be created from a new government agreement with Rolls-Royce to help turbocharge Britain’s reindustrialisation, including a £2.5 billion programme for cutting-edge cleaner and more efficient jet engines, jointly funded over 10 years."
+  },
+  {
+   "card": "uk-rough-sleepers-route-off-street-2026",
+   "version": 1,
+   "text": "The Prime Minister today set out his confidence that everyone sleeping rough will be offered a route off the street or wider support before Christmas, as he announces a further £432 million to help deliver the ambition and sustain support for years to come. The additional funding, to be set out at the Budget later this week, reflects the Prime Minister’s determination to make tackling rough sleeping a national priority. It will extend support beyond March 2027 and through to the end of this Parliament, taking total investment behind his commitment to £874 million."
+  },
+  {
+   "card": "uk-russian-lng-shipping-ban-2026",
+   "version": 1,
+   "text": "It comes as the UK doubles down on support for Ukraine, including delivering £45 million of surface-to-air missiles deliveries and standing by plans to fully implement a maritime services ban on Russian liquefied natural gas (LNG) exports – restricting Russia’s access to the UK’s world leading shipping and insurance services."
+  },
+  {
+   "card": "uk-rwanda-first-flight-2024",
+   "version": 1,
+   "text": "The first flight will leave in 10 to 12 weeks."
+  },
+  {
+   "card": "uk-say-what-you-pay-law-2026",
+   "version": 1,
+   "text": "That’s why we will make it a legal requirement for all employers to say what you pay."
+  },
+  {
+   "card": "uk-school-phones-out-of-reach-2027",
+   "version": 1,
+   "text": "That is why I am today announcing that we will update statutory guidance to make it clear that schools should have policies that ensure children cannot have unsecured mobile phones in their blazer or bag throughout the school day."
+  },
+  {
+   "card": "uk-school-profiles-ofsted-2027",
+   "version": 1,
+   "text": "The service will continue to develop after launch, with a side-by-side comparison feature currently offered for secondary schools rolled out to primary, and Ofsted reports added to show where different schools excel launching next year."
+  },
+  {
+   "card": "uk-school-ready-75pc-2028",
+   "version": 1,
+   "text": "Giving children the best start in life, with a record 75% of five-year-olds in England ready to learn when they start school."
+  },
+  {
+   "card": "uk-self-employed-parental-pay-2029",
+   "version": 1,
+   "text": "As a mark of respect for their role, I will make self-employed fathers and partners eligible for paid parental leave for the first time."
+  },
+  {
+   "card": "uk-send-inclusion-standards-2026",
+   "version": 1,
+   "text": "We are developing national inclusion standards, which we will publish alongside any legislation or further steps we take on SEND."
+  },
+  {
+   "card": "uk-sentencing-exclusions-2026",
+   "version": 1,
+   "text": "That’s why we’re making significant changes: offenders who have been sentenced for rape, serious child sex offences and other grooming offences will be excluded from the changes."
+  },
+  {
+   "card": "uk-sentencing-refusal-sanctions-2027",
+   "version": 1,
+   "text": "The new powers will allow Crown Court judges to impose prison sanctions on offenders who refuse to attend sentencing, including restricting social visits for almost a month - ensuring even those facing decades behind bars have something more to lose."
+  },
+  {
+   "card": "uk-service-charge-standard-bills-2027",
+   "version": 1,
+   "text": "From 1 November 2027, all landlords other than social landlords must proactively give leaseholders clearer information through standardised service charge demands, annual reports and accounts."
+  },
+  {
+   "card": "uk-settlement-trade-ban-2026",
+   "version": 1,
+   "text": "We are working at pace to bring in the wider settlement trade ban. The Foreign Secretary said it will take six to nine months, but I hope we can be at the earlier end of that spectrum."
+  },
+  {
+   "card": "uk-sfi-reopen-2027",
+   "version": 1,
+   "text": "We plan to offer the scheme again in 2027 and will look to open it as early as possible."
+  },
+  {
+   "card": "uk-shared-ownership-income-caps-2026",
+   "version": 1,
+   "text": "In recognition of the impact of inflation and earnings growth in the period since, I am today announcing that the government is raising them from £80,000 outside London and £90,000 in London to £90,000 outside London and £110,000 in London. The new caps will take effect in the new year."
+  },
+  {
+   "card": "uk-small-boats-laws-2023",
+   "version": 1,
+   "text": "Fifth, we will pass new laws to stop small boats, making sure that if you come to this country illegally, you are detained and swiftly removed."
+  },
+  {
+   "card": "uk-small-business-rates-relief-18000-2027",
+   "version": 1,
+   "text": "I am increasing the threshold for small business rate relief for retail, hospitality and leisure businesses from £12,000 to £18,000. That means for 70,000 more businesses, I am not just cutting their rates; I am taking them out of paying business rates altogether."
+  },
+  {
+   "card": "uk-sme-procurement-30pc-2028",
+   "version": 1,
+   "text": "Cabinet Office has set the target of 30% procurement expenditure to be with SMEs by the end of the 2027/28 financial year."
+  },
+  {
+   "card": "uk-smokefree-generation-2023",
+   "version": 1,
+   "text": "These changes will mean our kids will never be able to buy a cigarette, preventing them getting hooked and protecting their health both now and in the future."
+  },
+  {
+   "card": "uk-snp-income-tax-bands-rates-2026",
+   "version": 1,
+   "text": "We will not increase the number of bands or their rates over the lifetime of the next parliament."
+  },
+  {
+   "card": "uk-snp-two-child-cap-2024",
+   "version": 1,
+   "text": "Scrap the two child benefit cap, ending the unnecessary suffering caused by both the benefit cap on children and associated rape clause."
+  },
+  {
+   "card": "uk-social-leaseholder-bills-2028",
+   "version": 1,
+   "text": "Clearer service charge bills for social housing leaseholders: standardised bills, annual reports and accounts will also apply to social landlords."
+  },
+  {
+   "card": "uk-social-media-ban-under-16s-2027",
+   "version": 1,
+   "text": "That’s why we’re going further than any country in the world by banning social media for under-16s and putting wider protections in place to give kids their childhood back."
+  },
+  {
+   "card": "uk-socio-economic-duty-2026",
+   "version": 1,
+   "text": "Crucially, the unit will lead the enactment of the Socio-Economic Duty, a new power in the Equality Act that will legally require public bodies to consider how to improve the lives of lower-income families as part of decisions around issues like transport, services and budgets."
+  },
+  {
+   "card": "uk-sovereign-ai-fund-2026",
+   "version": 1,
+   "text": "We will provide an additional £60 million for the Sovereign AI Fund to invest in promising UK AI companies, including a new focus on physical and industrial AI; a further £60 million for the Sovereign AI R&D Procurement Scheme; and £18 million for a new UK Advanced Chip Design Academy to strengthen advanced chip-design capability."
+  },
+  {
+   "card": "uk-space-debris-removal-2032",
+   "version": 1,
+   "text": "Government backs new spacecraft with more than £60m to remove two defunct satellites from orbit by 2032."
+  },
+  {
+   "card": "uk-starter-isa-2026",
+   "version": 1,
+   "text": "To make investment more accessible, I will work with the sector to create a new “starter ISA” to reward first-time investors."
+  },
+  {
+   "card": "uk-state-of-extremism-report-2026",
+   "version": 1,
+   "text": "In “Protecting What Matters”, our social cohesion plan, we set out a range of measures to tackle this threat, including banning those who seek to come to this country to spread hatred, and committing to publishing an annual “State of Extremism” report, which will identify the threats we face and, crucially, equip frontline professionals to counter them."
+  },
+  {
+   "card": "uk-state-pension-3-9pc-2027",
+   "version": 1,
+   "text": "I am pleased to announce that the basic and full rate of the new State Pensions will be increased by 3.9%, in line with the increase in average weekly earnings in the year to May-July 2026. This delivers on our Triple Lock commitment throughout this Parliament to increase these rates in line with the highest of growth in prices, growth in earnings or 2.5%. From April, the full annual rate of the new State Pension will increase by around £490."
+  },
+  {
+   "card": "uk-state-pension-no-income-tax-2026",
+   "version": 1,
+   "text": "For those who are purely reliant on the basic state pension for their income, the Prime Minister and Chancellor have made clear that they will not have to pay income tax for the duration of this Parliament. The Chancellor will announce further details at the Budget."
+  },
+  {
+   "card": "uk-staying-close-duty-2029",
+   "version": 1,
+   "text": "Staying Close, which helps care leavers find and keep a safe home and access health, education and work up to the age of 25, is already running in 50 areas and will become a national duty on councils for care leavers up to 25 from 2029."
+  },
+  {
+   "card": "uk-steel-melt-and-pour-2027",
+   "version": 1,
+   "text": "Today, I am announcing that the Government will introduce a melt and pour reporting requirement for steel products within the scope of the UK’s steel trade measure. The requirement will begin on a voluntary basis from 1 April 2027 and become mandatory from 1 July 2027."
+  },
+  {
+   "card": "uk-steps-to-safety-gp-2026",
+   "version": 1,
+   "text": "This will start with an investment of up to £34.4 million over three years to support 12 Integrated Care Boards across England to deliver the first phase of a primary care referral pathway, called Steps to Safety, making sure women and girls experiencing violence and abuse can access specialist support through their GP."
+  },
+  {
+   "card": "uk-stillbirth-burials-contact-2026",
+   "version": 1,
+   "text": "Within 4 weeks, all Trusts must ensure a dedicated point of contact within their PALS service, or an equivalent named service, to support families seeking answers."
+  },
+  {
+   "card": "uk-talking-therapies-915k-2029",
+   "version": 1,
+   "text": "the government has committed to continuing to expand access to NHS Talking Therapies for adults with common mental health conditions in England. This is expected to increase the number of people completing courses of treatment by 384,000 and increase the number of sessions."
+  },
+  {
+   "card": "uk-talking-therapies-915k-2029",
+   "version": 2,
+   "text": "expanding NHS Talking Therapies so that 915,000 people complete a course of treatment by March 2029 - up from 670,000 last year."
+  },
+  {
+   "card": "uk-tariffs-100-products-2026",
+   "version": 1,
+   "text": "Removing import tariffs on more than 100 products, helping lower import costs on family favourites including baked beans, chocolate and gherkins, while also supporting farmers facing higher fertiliser bills and households that rely on kerosene heating oil."
+  },
+  {
+   "card": "uk-taxi-licensing-local-2026",
+   "version": 1,
+   "text": "Yes, I will. This is a matter of public safety—and, actually, of the safety of women and girls. I do not believe it is acceptable that we can have people with licence plates from 100 or 200 miles away operating in an area where the driver cannot be held to account, so the simple answer is yes."
+  },
+  {
+   "card": "uk-techfirst-one-million-2028",
+   "version": 1,
+   "text": "Through TechFirst we aim to reach one million young people across the UK with meaningful AI and technology learning by 2028, a year earlier than planned, weighted towards the schools furthest from opportunity."
+  },
+  {
+   "card": "uk-techfirst-women-300-2027",
+   "version": 1,
+   "text": "Through the TechFirst Women’s Programme, 300 women across the UK will receive mentoring, skills development and matching with live vacancies, with the aim of securing paid roles lasting at least six months by March 2027."
+  },
+  {
+   "card": "uk-technical-pathways-from-14-2028",
+   "version": 1,
+   "text": "In a fundamental change to the education system, we will introduce new technical education pathways from 14 – prestigious routes that will give students the chance to combine the core academic subjects with the skills, technical knowledge and experience they need to get quality, well-paid jobs where they live."
+  },
+  {
+   "card": "uk-ten-year-plan-2026",
+   "version": 1,
+   "text": "Later this year, I will bring forward a new plan for Britain, a 10-year plan, laying out a path from where we are now to where I believe we all want Britain to be, wherever we’re coming from, whatever party we support."
+  },
+  {
+   "card": "uk-tmo-freedom-of-information-2027",
+   "version": 1,
+   "text": "Also confirmed today, from April 2027 Tenant Management Organisations that manage council housing will be brought under Freedom of Information rules."
+  },
+  {
+   "card": "uk-triple-lock-2030-2026",
+   "version": 1,
+   "text": "The current State Pension Triple Lock will be maintained until April 2030. From then, it will be adjusted so the State Pension rises by at least inflation or 2.5% each year with a new link built in to keep pace with earnings over time."
+  },
+  {
+   "card": "uk-tropical-forests-loan-2026",
+   "version": 1,
+   "text": "The UK intends to invest £400 million in the form of a loan to the facility, helping signal confidence in the model and attract wider public and private investment."
+  },
+  {
+   "card": "uk-troubles-ag-consent-2026",
+   "version": 1,
+   "text": "Under the updated bill, the Attorney General must provide consent for any serious Troubles-related prosecution."
+  },
+  {
+   "card": "uk-two-child-limit-2025",
+   "version": 1,
+   "text": "I can announce today, fully costed and fully funded, the removal of the two-child limit in full from April."
+  },
+  {
+   "card": "uk-ukef-clean-growth-10bn-2029",
+   "version": 1,
+   "text": "UKEF has set a target to provide £10 billion of clean growth finance by 2029, supporting the government’s mission to make Britain a clean energy superpower and achieve at least 95% clean power by 2030."
+  },
+  {
+   "card": "uk-ukef-export-contracts-2029",
+   "version": 1,
+   "text": "By 2029, UKEF aims to support UK firms to win over £12.5 billion of new export contracts through its export finance offer."
+  },
+  {
+   "card": "uk-ukraine-support-10bn-2026",
+   "version": 1,
+   "text": "Outlining the UK’s unflinching support, the Prime Minister said he was delighted to be able to update the President this morning, on behalf of the Ukrainian people, how the UK would increase its financial support to Ukraine by £10 billion in today’s Budget. That included £500 million additional military support from the Ministry of Defence to plug urgent gaps in Ukraine’s air defences this winter, £7 billion of economic support being made available over three years, and a further £3 billion in UK Export Finance (UKEF) capacity for Ukraine, prioritised for military support, the Prime Minister said."
+  },
+  {
+   "card": "uk-ukrainian-gcse-2028",
+   "version": 1,
+   "text": "The Ukrainian GCSE is expected to be available for first teaching in England, Wales and Northern Ireland from September 2028, with first assessments taking place in 2029."
+  },
+  {
+   "card": "uk-ukri-innovation-clusters-2026",
+   "version": 1,
+   "text": "The Government will also commit £1 billion through UK Research and Innovation (UKRI) over the next four years to support high-growth innovation clusters in the Industrial Strategy’s priority sectors across the UK, backing the places with the research excellence, businesses and skilled workers needed to turn new ideas into successful companies."
+  },
+  {
+   "card": "uk-undersea-cable-penalties-2026",
+   "version": 1,
+   "text": "The UK’s undersea cables and pipelines will be better protected from hostile threats under plans unveiled today to introduce tougher prison sentences and unlimited fines on ship owners that damage critical national infrastructure."
+  },
+  {
+   "card": "uk-union-learning-fund-2026",
+   "version": 1,
+   "text": "The Chancellor also confirmed £15 million a year of additional funding to restore the Union Learning Fund in England, helping working people gain new skills, progress at work and adapt as technology, including AI, changes the workplace."
+  },
+  {
+   "card": "uk-union-rights-statement-2027",
+   "version": 1,
+   "text": "The duty is planned to come into force on 1 January 2027 with employers required to give the statement to new workers from its introduction and to existing workers by 6 April 2027."
+  },
+  {
+   "card": "uk-urgent-care-14-schemes-2026",
+   "version": 1,
+   "text": "Today (18 October), the government is announcing that almost £140 million will be invested in 14 new urgent care schemes across England, including new urgent treatment centres (UTCs) and same day emergency care services (SDECs), new ambulance fleets, and emergency department upgrades, providing a significant increase in frontline and urgent care capacity."
+  },
+  {
+   "card": "uk-urgent-care-25-sites-winter-2027",
+   "version": 1,
+   "text": "A further 25 new or expanded urgent care sites announced in April will be open for winter, providing additional frontline capacity as the NHS prepares for the heavy demands of the colder months."
+  },
+  {
+   "card": "uk-us-ai-defence-partnership-2026",
+   "version": 1,
+   "text": "I am announcing today that we are developing a new AI defence partnership with the US to protect our critical national infrastructure."
+  },
+  {
+   "card": "uk-vape-advertising-ban-2027",
+   "version": 1,
+   "text": "We also intend to ban the advertising and sponsorship of vapes and nicotine products from 1 June 2027."
+  },
+  {
+   "card": "uk-vape-shops-rates-relief-2027",
+   "version": 1,
+   "text": "We will also remove business rates reliefs for businesses that do not make a positive contribution to communities, so that these businesses do not receive preferential treatment through the business rates system: from April 2027, vape shops and adult gaming centres in England will no longer be eligible for the RHL multipliers, and vape shops will also lose eligibility for Small Business Rates Relief."
+  },
+  {
+   "card": "uk-vat-donated-medicines-2026",
+   "version": 1,
+   "text": "We have been working on a solution that will remove VAT as a barrier to free-of-charge donations of innovative medicines. It will be permanent, backdated to 23 June, so that it supports companies to continue to make donations. We will set out the details shortly"
+  },
+  {
+   "card": "uk-vat-e-invoicing-2029",
+   "version": 1,
+   "text": "At Budget 2025, the government announced that VAT invoices will have to be issued as e-invoices from April 2029."
+  },
+  {
+   "card": "uk-vat-private-hire-operators-2028",
+   "version": 1,
+   "text": "This measure announces a change in VAT law coming into effect in January 2028 for supplies of passenger transport services by taxi or PHV supplied through an agent, so that the services will be deemed to be made by the agent and not the driver. This means that the operator will account for VAT on the full value of the fare where they are registered for VAT."
+  },
+  {
+   "card": "uk-vat-private-schools-2024",
+   "version": 1,
+   "text": "Labour will end the VAT exemption and business rates relief for private schools to invest in our state schools."
+  },
+  {
+   "card": "uk-veterans-homelessness-help-2026",
+   "version": 1,
+   "text": "We will use this power to ensure that where those who have served our country seek homelessness assistance from a local authority, they will not be referred elsewhere simply because they lack a local connection, thereby allowing them to seek support wherever they present."
+  },
+  {
+   "card": "uk-virtual-remand-hearings-pilot-2026",
+   "version": 1,
+   "text": "Recommended in Lord Leveson’s Review and backed by £17.4 million, the Government’s latest technology drive will be piloted in at least four police force areas across the country."
+  },
+  {
+   "card": "uk-vocational-gcses-2026",
+   "version": 1,
+   "text": "Every young person across the country will also be able to pursue prestigious new Vocational GCSEs and access work experience, as part of the Prime Minister’s commitment in his first week in the role to put technical education on an equal footing with the traditional academic path. The new national qualifications will be created to sit alongside traditional GCSEs and will replace the current Technical Awards."
+  },
+  {
+   "card": "uk-warm-home-discount-2031",
+   "version": 1,
+   "text": "Earlier this year the government confirmed that millions of eligible households will receive the Warm Home Discount for the rest of the decade, with the scheme set to continue through to 2030/31."
+  },
+  {
+   "card": "uk-waste-dumping-fines-5000-2026",
+   "version": 1,
+   "text": "Rogue actors who dump waste illegally or fail to treat it correctly are set to face fines of up to £5,000, up from the current maximum of £300, while those responsible for serious offences can already face much tougher sanctions, including prosecution and imprisonment."
+  },
+  {
+   "card": "uk-water-company-share-limits-2026",
+   "version": 1,
+   "text": "The Prime Minister announced on 29 September that the strengthened Water Bill will remove the current limits on Government ownership of shares in the major water and sewerage companies in England."
+  },
+  {
+   "card": "uk-welfare-reviews-response-2026",
+   "version": 1,
+   "text": "Alan Milburn and the Timms panel will publish their final reports next month. This Government will then set out our response before the end of the year, with a White Paper and legislation to follow next year."
+  },
+  {
+   "card": "uk-welland-oaks-prison-2029",
+   "version": 1,
+   "text": "It is being built by Wates Construction and will hold around 1,700 men and is due to receive its first prisoners at the start of 2029."
+  },
+  {
+   "card": "uk-wheelchair-compensation-cap-2026",
+   "version": 1,
+   "text": "The bill will also remove the compensation cap for lost or damaged wheelchairs and mobility aids on domestic UK flights, to ensure compensation is appropriate for any damage."
+  },
+  {
+   "card": "uk-wildfire-teams-kit-2026",
+   "version": 1,
+   "text": "Firefighters on the front line in England will be boosted by additional specialist wildfire teams and state of the art, wildfire-specific, light weight personal protective equipment, backed by up to £45million, meaning those who work tirelessly to protect others can stay also safe."
+  },
+  {
+   "card": "uk-work-experience-200k-2026",
+   "version": 1,
+   "text": "A new National Mission on Work Experience will work with employers, mayors and local leaders to create 200,000 additional work experience placements, while expanding technical and vocational pathways."
+  },
+  {
+   "card": "uk-your-first-home-2026",
+   "version": 1,
+   "text": "The government has today (Saturday 26 September 2026) announced a new equity loan scheme - Your First Home - in England will be confirmed at next month’s Budget, to support more people into homeownership."
+  },
+  {
+   "card": "uk-youth-hub-every-area-2029",
+   "version": 1,
+   "text": "Open on Monday, Wednesday and Friday, the Hub is part of the Government’s commitment to deliver a Youth Hub in every local area of Great Britain over the next three years, building a national network of support for the nearly one million young people not in education, employment or training."
+  },
+  {
+   "card": "uk-youth-hub-every-area-2029",
+   "version": 2,
+   "text": "The Government is introducing a Jobs Guarantee expected to support more than 90,000 young people, alongside 300,000 additional work experience and training placements, the ambition to see 50,000 additional young apprentices and an expansion of Youth Hubs to more than 360 communities across Great Britain."
+  },
+  {
+   "card": "uk-youth-hub-every-area-2029",
+   "version": 3,
+   "text": "Over the next three years, the Government is expanding its network of Youth Hubs to over 360 local areas across Great Britain, with the aim that a young person is no more than one hour away from a Youth Hub by public transport."
+  },
+  {
+   "card": "uk-youth-work-placements-25000-2026",
+   "version": 1,
+   "text": "Specifically, I have asked the Cabinet to reprioritise spending plans for ’27-28 to put the beginnings of a fund together to support the youth opportunity service, initially delivering 25,000 quality work placements for 16 and 17-year-olds."
+  },
+  {
+   "card": "uk-youth-workers-1000-2027",
+   "version": 1,
+   "text": "This comes as the Government’s new £450 million Youth Matters programme will help prevent young people disengaging from work and education, by creating and improving youth spaces, increasing access to youth workers and delivering more face-to-face activities for young people from sport and music to volunteering and the arts, backed by a commitment to recruit 1,000 new youth workers from spring 2027."
+  },
+  {
+   "card": "uk-zev-petrol-diesel-end-2030",
+   "version": 1,
+   "text": "The Zero Emission Vehicle (ZEV) mandate is driving the uptake of EVs and will phase out new cars running solely on petrol or diesel from 2030, and phase out new non-zero emission cars and vans from 2035"
+  }
+ ],
+ "november_branches": [
+  {
+   "card": "uk-financial-literacy-curriculum-2026",
+   "version": 1,
+   "text": "As part of wholesale rewiring of the curriculum to be set out in the coming weeks, following research from the Initiative for Financial Decision-Making, pupils will learn the “big three” concepts of inflation, compound interest and diversification of risk, deliberately connecting maths to real-life topics such as interest, mortgages and savings in citizenship.",
+   "branch": "intake/2026-11-22"
+  },
+  {
+   "card": "uk-cbam-eu-goods-exempt-2027",
+   "version": 2,
+   "text": "Today, the Government is confirming that it will introduce an amendment to the Finance Bill to exempt goods originating in the EU, EEA, and Switzerland from the UK CBAM. The amendment will be introduced early next year but will apply retrospectively to CBAM goods imported from 1 January 2027, subject to parliamentary approval.",
+   "branch": "intake/2026-11-23"
+  },
+  {
+   "card": "uk-education-exports-40bn-2030",
+   "version": 1,
+   "text": "By creating practical opportunities for UK providers, the government is working towards its ambition to grow education exports to £40 billion a year by 2030, supporting jobs and growth across the country.",
+   "branch": "intake/2026-11-23"
+  },
+  {
+   "card": "uk-myanmar-aviation-fuel-ban-2026",
+   "version": 1,
+   "text": "The UK Government also intends to introduce legislation targeting the export and supply of aviation fuel to Myanmar as part of efforts to address the military’s continued airstrikes against civilians.",
+   "branch": "intake/2026-11-23"
+  },
+  {
+   "card": "uk-hmrc-post-savings-50m-2029",
+   "version": 1,
+   "text": "HMRC has committed to saving £50 million a year in print and post costs from the 2028 to 2029 tax year.",
+   "branch": "intake/2026-11-24"
+  },
+  {
+   "card": "uk-pension-surplus-release-2027",
+   "version": 1,
+   "text": "Subject to Parliamentary approval, the regulations will come into force on 6 April 2027.",
+   "branch": "intake/2026-11-24"
+  },
+  {
+   "card": "uk-pip-fast-track-route-2026",
+   "version": 1,
+   "text": "Second, the Government agrees that people with the most serious, well-evidenced needs should have access to a fast-track route without an unnecessary full assessment. That should include a rapid route for people receiving end-of-life care.",
+   "branch": "intake/2026-11-24"
+  },
+  {
+   "card": "uk-pip-no-repeat-reviews-2026",
+   "version": 1,
+   "text": "However, as a first step, in wider reform the Government will accept two specific recommendations. First, people whose health conditions are lifelong, progressive or unlikely to improve, where there is clear evidence that their functional needs are unlikely to change or are likely to worsen, they should not face repeated award reviews.",
+   "branch": "intake/2026-11-24"
+  },
+  {
+   "card": "uk-tax-code-notices-online-2027",
+   "version": 1,
+   "text": "From February 2027, around 3.5 million people, will receive their annual tax code notices online rather than through the post as HM Revenue and Customs (HMRC) encourages customers to go paperless.",
+   "branch": "intake/2026-11-24"
+  },
+  {
+   "card": "uk-ukraine-military-aid-3bn-2030",
+   "version": 1,
+   "text": "The Government has committed £3.5 billion in military assistance to Ukraine this year, including a £500 million uplift, and at least £3 billion a year until 2030 and for as long as it takes.",
+   "branch": "intake/2026-11-24"
+  },
+  {
+   "card": "uk-womens-sport-equal-facilities-2026",
+   "version": 1,
+   "text": "The vision will see women and girls guaranteed the same access to all funded grassroots facilities as men and boys by the time the UK hosts the biggest event in women’s sport.",
+   "branch": "intake/2026-11-24"
+  },
+  {
+   "card": "uk-halve-vawg-2035",
+   "version": 1,
+   "text": "This follows the UK’s domestic mission to halve violence against women and girls in a decade, announced in December 2025.",
+   "branch": "intake/2026-11-25"
+  },
+  {
+   "card": "uk-knife-sales-licensing-2026",
+   "version": 1,
+   "text": "The Government intends to legislate to introduce a licensing scheme for sales and imports of knives.",
+   "branch": "intake/2026-11-25"
+  },
+  {
+   "card": "uk-nda-harassment-ban-2027",
+   "version": 1,
+   "text": "Recognising the growing concern in the country and the need to strengthen all possible measures to protect victims, we are today confirming that we will bring forward the date to January by which non-disclosure agreements can no longer be used to silence a victim of sexual harassment.",
+   "branch": "intake/2026-11-25"
+  },
+  {
+   "card": "uk-nuclear-test-veterans-report-2027",
+   "version": 1,
+   "text": "I can tell the House that Bishop James has agreed to deliver an interim report in time for the 75th anniversary of the first test on 3 October 2027.",
+   "branch": "intake/2026-11-25"
+  },
+  {
+   "card": "uk-water-bill-2027",
+   "version": 1,
+   "text": "She affirmed the Government’s commitment to ensuring the whole of the water industry works in the public interest, with the Water Bill coming next year.",
+   "branch": "intake/2026-11-25"
+  },
+  {
+   "card": "uk-lords-retirement-age-80-2034",
+   "version": 1,
+   "text": "The Government agrees, and will bring forward a resolution inviting the House to agree that by 2034, members should retire no later than the age of 80 and commencing from 8 July 2029 from the age of 85, with further transitional arrangements for five years as set out in the report.",
+   "branch": "intake/2026-11-26"
+  },
+  {
+   "card": "uk-mayoral-business-rates-share-2027",
+   "version": 1,
+   "text": "From 2027-28, we are taking the first step towards this ambition by introducing a 20% mayoral share of business rates, with further detail on the path towards 100% retention, including increasing the share retained by local authorities, to be set out in due course.",
+   "branch": "intake/2026-11-26"
+  },
+  {
+   "card": "uk-naval-bases-royal-oak-2026",
+   "version": 1,
+   "text": "Under Project Royal Oak, HMNB Devonport, HMNB Clyde and HMNB Portsmouth will benefit from £26 billion of government investment over 10 years to modernise infrastructure and accommodation, transforming the bases into warfighting-ready facilities.",
+   "branch": "intake/2026-11-26"
+  },
+  {
+   "card": "uk-public-woodland-3700ha-2030",
+   "version": 1,
+   "text": "Expand the public forest estate with 3,700 hectares, the equivalent of 5,000 football pitches, of new publicly accessible woodland to be created by March 2030 and managed by Forestry England.",
+   "branch": "intake/2026-11-26"
+  },
+  {
+   "card": "uk-send-costs-central-budget-2028",
+   "version": 1,
+   "text": "From 2028-29, SEND spending will be covered within the government’s DEL budget, so local authorities are not expected to fund future SEND costs from general funds.",
+   "branch": "intake/2026-11-26"
+  },
+  {
+   "card": "uk-stalking-standalone-offence-2026",
+   "version": 1,
+   "text": "The Government accepts this recommendation and commits to legislating as soon as parliamentary time allows to introduce a single standalone offence of stalking which is triable either-way.",
+   "branch": "intake/2026-11-26"
+  },
+  {
+   "card": "uk-tree-canopy-cover-2030",
+   "version": 1,
+   "text": "This action plan will support delivery of the interim target set in the Environmental Improvement Plan (EIP) 2025 to achieve a 0.33% increase in tree canopy and woodland cover by 2030 (equivalent to a net increase of 43,000 hectares)",
+   "branch": "intake/2026-11-26"
+  },
+  {
+   "card": "uk-tree-pest-research-facility-2029",
+   "version": 1,
+   "text": "by March 2029, build and certify a new high-containment research facility at Forest Research’s Alice Holt Research Station to strengthen the UK’s capability to study high-risk tree pests and diseases, improving early detection, preparedness and protection of trees and woodlands.",
+   "branch": "intake/2026-11-26"
+  },
+  {
+   "card": "uk-woodland-management-65pc-2040",
+   "version": 1,
+   "text": "increase the percentage of woodlands in sustainable management from the current level of 56% to between 65% and 70% by 2040.",
+   "branch": "intake/2026-11-26"
+  },
+  {
+   "card": "uk-art-works-everywhere-2027",
+   "version": 1,
+   "text": "The new Art Works Everywhere initiative will bring 2,000 artworks into up to 500 schools and 400 NHS hospitals and healthcare settings across England by spring 2027, giving more people the chance to experience great art without having to visit a gallery or museum.",
+   "branch": "intake/2026-11-27"
+  },
+  {
+   "card": "uk-rough-sleeping-settled-homes-2026",
+   "version": 1,
+   "text": "This will fund the delivery of over 1,000 longer-term settled accommodation units and the intensive support that will help people with the most complex and long-term experiences of rough sleeping.",
+   "branch": "intake/2026-11-27"
+  },
+  {
+   "card": "uk-watersure-data-matching-2026",
+   "version": 1,
+   "text": "Now, water companies will use data from the Department for Work and Pensions to identify and contact the 250,000 additional households who are missing out on support.",
+   "branch": "intake/2026-11-27"
+  },
+  {
+   "card": "uk-pharmacist-medicine-flexibility-2026",
+   "version": 1,
+   "text": "That’s why we’re changing the rules so that people can get the treatment they need with less hassle, and no delay. In future, we will enable pharmacists to use their professional expertise to supply the same medicine in a different strength or form, where it’s appropriate and safe to do so.",
+   "branch": "intake/2026-11-28"
+  },
+  {
+   "card": "uk-reading-disadvantage-gap-2035",
+   "version": 1,
+   "text": "As part of the reforms to the curriculum, thousands more children will be given the strong foundations in reading they need to thrive, both in education and in life, as the government announces new target to halve the reading disadvantage gap by 2035, while raising the overall proportion of pupils meeting their expected standard in reading to at least 80%.",
+   "branch": "intake/2026-11-28"
+  },
+  {
+   "card": "uk-year-8-reading-check-2026",
+   "version": 1,
+   "text": "The government will introduce a new statutory Year 8 reading check, ensuring pupils who need additional support are identified and don’t continue to slip through the cracks.",
+   "branch": "intake/2026-11-28"
+  }
+ ]
+}

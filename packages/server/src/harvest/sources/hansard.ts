@@ -1,6 +1,6 @@
 import { htmlToText } from "../../intake/text";
 import type { SourceDoc, SpeakerSegment } from "../types";
-import { cleanPersonName, errorMessage, getJson, squash, type FetchLike } from "./util";
+import { cleanPersonName, errorMessage, DEFAULT_RETRY, getJson, squash, type FetchLike, type RetryOptions } from "./util";
 
 /**
  * Commons Chamber from the Hansard API: oral ministerial statements and Prime
@@ -334,13 +334,13 @@ function debateUrl(extId: string): string {
 }
 
 /** One sitting day of the Commons Chamber. Errors for single debates are reported, not thrown. */
-export async function fetchHansardDay(date: string, doFetch: FetchLike): Promise<{ docs: SourceDoc[]; errors: Errors }> {
+export async function fetchHansardDay(date: string, doFetch: FetchLike, retry: RetryOptions = DEFAULT_RETRY): Promise<{ docs: SourceDoc[]; errors: Errors }> {
   const errors: Errors = [];
   const q = `date=${date}&house=Commons`;
-  const sitting = await getJson<unknown>(doFetch, `${HANSARD_API}/overview/sectionsforday.json?${q}`);
+  const sitting = await getJson<unknown>(doFetch, `${HANSARD_API}/overview/sectionsforday.json?${q}`, retry);
   if (!Array.isArray(sitting)) throw new Error("sectionsforday: unexpected answer");
   if (!sitting.length || !sitting.includes("Debate")) return { docs: [], errors }; // no sitting in the Chamber
-  const tree = await getJson<TreeSection[]>(doFetch, `${HANSARD_API}/overview/sectiontrees.json?${q}&section=Debate`);
+  const tree = await getJson<TreeSection[]>(doFetch, `${HANSARD_API}/overview/sectiontrees.json?${q}&section=Debate`, retry);
   if (!Array.isArray(tree)) throw new Error("sectiontrees: unexpected answer");
   const plan = planDay(tree);
 
@@ -351,7 +351,7 @@ export async function fetchHansardDay(date: string, doFetch: FetchLike): Promise
   ] as const) {
     for (const item of list) {
       try {
-        const debate = await getJson<HansardDebate>(doFetch, debateUrl(item.ExternalId));
+        const debate = await getJson<HansardDebate>(doFetch, debateUrl(item.ExternalId), retry);
         if (!debate?.Overview) throw new Error("debate: unexpected answer");
         fetched.push({ kind, item, debate });
       } catch (e) {
