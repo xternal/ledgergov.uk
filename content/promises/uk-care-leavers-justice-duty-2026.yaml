@@ -1,0 +1,58 @@
+format: openpromises/1
+id: uk-care-leavers-justice-duty-2026
+headline:
+  en: "Keep children in care out of court"
+actor_id: hm-government
+made_on: "2026-12-14"
+venue: press_release
+venue_label:
+  en: "Press release (Ministry of Justice)"
+area: public_order
+status: promised
+status_note:
+  en: >-
+    From a Ministry of Justice release of 14 December 2026. Alongside a strengthened protocol,
+    the government will legislate for a new legal duty on frontline services to work together so
+    that children in care and care leavers are not disproportionately drawn into the criminal
+    justice system. It gives no date or Bill. The card moves when the duty appears in a Bill.
+responsible:
+  actor_id: hm-government
+origin: llm_intake
+sources:
+  - title: >-
+      Press release (Ministry of Justice), 14 Dec 2026: New measures will help stop vulnerable
+      children being drawn into crime
+    url: https://www.gov.uk/government/news/new-measures-will-help-stop-vulnerable-children-being-drawn-into-crime
+versions:
+  - version: 1
+    text: >-
+      Alongside the strengthened Protocol, the Government will legislate to introduce a new
+      legal duty for frontline services to work together to prevent children in care and care
+      leavers being disproportionately drawn into the criminal justice system.
+    recorded_on: "2026-12-14"
+    source_url: https://www.gov.uk/government/news/new-measures-will-help-stop-vulnerable-children-being-drawn-into-crime
+    quote_checked_on: "2026-12-20"
+    parameters:
+      who:
+        en: "Children in care and care leavers in England and Wales, and the services that work with them"
+      cost:
+        note:
+          en: "No cost has been published."
+      when:
+        en: "Not stated"
+events:
+  - date: "2026-12-14"
+    type: promised
+    text:
+      en: >-
+        The MoJ says it will legislate for a duty on frontline services to keep children in
+        care and care leavers out of the justice system
+replies: []
+reviews:
+  - by: AI Journalist
+    kind: automated
+    "on": "2026-12-20"
+    note:
+      en: >-
+        Quote checked word for word at the source; dates, figures and links checked against the
+        cited sources.

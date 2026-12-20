@@ -1,0 +1,94 @@
+# One editor's desk run over one intake pull request (docs/desk/ROUTINE.md, step 7).
+# `candidates` counts quotes (each draft's `quote` and each of its `also`); the outcomes add up to it.
+intake_date: '2026-12-14'
+triaged_on: '2026-12-20'
+by: Claude as AI Journalist (asked by Pavel, 20 December 2026)
+pull_request: 285
+drafts: 11
+candidates: 21
+outcomes:
+  card: 5
+  reworded: 0
+  duplicate: 0
+  existing: 9
+  grant: 0
+  done: 0
+  process: 5
+  broad: 1
+  event: 0
+  cap: 1
+  other: 0
+quotes_exact: 5
+new_actors: []
+cards:
+- uk-first-submarine-steel-cut-2027
+- uk-care-leavers-justice-duty-2026
+- uk-drone-limits-155-defence-sites-2026
+- uk-growth-guarantee-2bn-2029
+- uk-start-up-loans-85000-2031
+reworded: []
+dropped:
+- draft: 2026-12-14-govuk-memorial-to-be-built-to-honour-victims-and-survivors-of-terr-1
+  quote: quote
+  code: broad
+  note: 'national memorial to victims of terrorism: no date or place'
+- draft: 2026-12-14-govuk-outcome-local-government-pension-scheme-in-england-and-wales-scheme--1
+  quote: quote
+  code: process
+  note: LGPS minimum pension age change
+- draft: 2026-12-14-govuk-outcome-local-government-pension-scheme-in-england-and-wales-scheme--1
+  quote: also[0]
+  code: process
+  note: LGPS consent rule removed
+- draft: 2026-12-14-govuk-outcome-local-government-pension-scheme-in-england-and-wales-scheme--1
+  quote: also[1]
+  code: process
+  note: LGPS outsourcing rule
+- draft: 2026-12-14-govuk-paper-backing-your-business-small-business-plan-one-year-on-web-ve-1
+  quote: quote
+  code: existing
+  note: uk-mod-sme-spend-2028
+- draft: 2026-12-14-govuk-paper-backing-your-business-small-business-plan-one-year-on-web-ve-1
+  quote: also[0]
+  code: existing
+  note: uk-business-admin-burdens-25pc-2026
+- draft: 2026-12-14-govuk-paper-backing-your-business-small-business-plan-one-year-on-web-ve-1
+  quote: also[1]
+  code: existing
+  note: uk-mtd-income-tax-30k-2027
+- draft: 2026-12-14-govuk-paper-backing-your-business-small-business-plan-one-year-on-web-ve-1
+  quote: also[2]
+  code: existing
+  note: uk-vat-e-invoicing-2029
+- draft: 2026-12-14-govuk-paper-celtic-sea-and-western-channel-pelagic-fisheries-management--1
+  quote: quote
+  code: existing
+  note: uk-pelagic-trawler-cameras-2028
+- draft: 2026-12-14-govuk-paper-increase-in-schedule-26-penalty-percentages-1
+  quote: quote
+  code: process
+  note: late-payment penalty percentage, a technical tax change
+- draft: 2026-12-14-govuk-paper-increase-in-schedule-26-penalty-percentages-1
+  quote: also[0]
+  code: process
+  note: penalty reform extended to income tax self assessment
+- draft: 2026-12-14-govuk-thousands-to-receive-confirmation-of-150-warm-home-discount-1
+  quote: quote
+  code: existing
+  note: uk-household-energy-payment-2027
+- draft: 2026-12-14-govuk-working-over-christmas-check-your-pay--2-1
+  quote: quote
+  code: existing
+  note: uk-national-living-wage-13-21-2027
+- draft: 2026-12-14-wms-hcws575-1
+  quote: quote
+  code: existing
+  note: uk-rail-public-ownership-2027
+- draft: 2026-12-14-wms-hcws575-1
+  quote: also[0]
+  code: cap
+  note: '22,000 more seats a week on GWR within six months: one operator, for an editor to revive'
+- draft: 2026-12-14-wms-hcws575-1
+  quote: also[1]
+  code: existing
+  note: uk-great-british-railways-2026

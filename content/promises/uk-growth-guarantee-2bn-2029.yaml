@@ -1,0 +1,63 @@
+format: openpromises/1
+id: uk-growth-guarantee-2bn-2029
+headline:
+  en: "Growth Guarantee to back £2bn more lending"
+actor_id: hm-government
+made_on: "2026-12-14"
+venue: press_release
+venue_label:
+  en: "Policy paper (Department for Business and Trade)"
+area: economic_affairs
+status: promised
+status_note:
+  en: >-
+    From the Small Business Plan one-year-on paper, 14 December 2026. The Growth Guarantee
+    Scheme will support an additional £2 billion of lending to small firms a year by 2028-29,
+    £3.35 billion a year in total. The card moves when the British Business Bank reports lending
+    under the scheme for 2028-29.
+responsible:
+  actor_id: hm-government
+origin: llm_intake
+sources:
+  - title: >-
+      Policy paper (Department for Business and Trade), 14 Dec 2026: Backing your business:
+      Small Business Plan one year on (web version)
+    url: https://www.gov.uk/government/publications/backing-your-business-small-business-plan-one-year-on/backing-your-business-small-business-plan-one-year-on-web-version
+versions:
+  - version: 1
+    text: >-
+      We are expanding the Growth Guarantee Scheme so it supports an additional £2 billion of
+      SME lending per year by 2028 to 2029, bringing total SME lending supported through the
+      scheme to £3.35 billion per year.
+    recorded_on: "2026-12-14"
+    source_url: https://www.gov.uk/government/publications/backing-your-business-small-business-plan-one-year-on/backing-your-business-small-business-plan-one-year-on-web-version
+    quote_checked_on: "2026-12-20"
+    parameters:
+      who:
+        en: "Small and medium-sized businesses seeking loans"
+      cost:
+        note:
+          en: "The scheme guarantees bank lending; the paper gives no cost to the government."
+      when:
+        en: "By 2028-29"
+      deadline: "2029-03-31"
+events:
+  - date: "2026-12-14"
+    type: promised
+    text:
+      en: >-
+        The government says the Growth Guarantee Scheme will support £2bn more
+        small-business lending a year by 2028-29
+  - date: "2029-03-31"
+    type: deadline
+    text:
+      en: "£3.35bn a year of guaranteed SME lending due by 2028-29"
+replies: []
+reviews:
+  - by: AI Journalist
+    kind: automated
+    "on": "2026-12-20"
+    note:
+      en: >-
+        Quote checked word for word at the source; dates, figures and links checked against the
+        cited sources.
