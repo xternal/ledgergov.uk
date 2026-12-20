@@ -1,0 +1,63 @@
+format: openpromises/1
+id: uk-halve-baby-maternal-deaths-2036
+headline:
+  en: Halve maternal and baby deaths in 10 years
+actor_id: hm-government
+made_on: "2026-12-10"
+venue: press_release
+venue_label:
+  en: "Maternity and neonatal action plan: phase 1"
+area: health
+status: promised
+status_note:
+  en: >-
+    The plan promises specific national targets for maternal mortality, neonatal mortality,
+    stillbirths, preterm birth and brain injury. It does not give the baseline year. "Over the next
+    10 years" is read here as by the end of 2036. The card moves when the targets are published with
+    a baseline.
+responsible:
+  actor_id: hm-government
+origin: llm_intake
+sources:
+  - title: >-
+      Department of Health and Social Care, 10 Dec 2026: Maternity and neonatal action plan: phase 1
+    url: https://www.gov.uk/government/publications/maternity-and-neonatal-action-plan-phase-1/maternity-and-neonatal-action-plan-phase-1
+versions:
+  - version: 1
+    text: >-
+      We will set specific national targets to achieve a 50% reduction in maternal mortality,
+      neonatal mortality, stillbirths, preterm birth and brain injury for all women and babies over
+      the next 10 years.
+    recorded_on: "2026-12-10"
+    source_url: https://www.gov.uk/government/publications/maternity-and-neonatal-action-plan-phase-1/maternity-and-neonatal-action-plan-phase-1
+    quote_checked_on: "2026-12-13"
+    parameters:
+      who:
+        en: Pregnant women and babies in England
+      cost:
+        note:
+          en: No cost has been published.
+      when:
+        en: Over the next 10 years
+      deadline: "2036-12-31"
+      funded_by: null
+events:
+  - date: "2026-12-10"
+    type: promised
+    text:
+      en: >-
+        The maternity and neonatal action plan sets national targets to halve maternal mortality,
+        neonatal mortality, stillbirths, preterm birth and brain injury over 10 years
+  - date: "2036-12-31"
+    type: deadline
+    text:
+      en: Maternal and neonatal deaths and harm due to halve over 10 years
+replies: []
+reviews:
+  - by: AI Journalist
+    kind: automated
+    "on": "2026-12-13"
+    note:
+      en: >-
+        Quote checked word for word at the source; dates, figures and links checked against the
+        cited sources.

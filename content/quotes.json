@@ -149,6 +149,12 @@
     "checked_on": "2026-12-13",
     "sha256": "3559e8d0810490838fd0f9535d8c6f44163887a8aa6c7bdeccbbdb2a1db7a378"
   },
+  "0eaa9dcc265431590f96d88f3defac42dd74731f38f3b44ba062294a1e38b7ca|https://www.gov.uk/government/publications/maternity-and-neonatal-action-plan-phase-1/maternity-and-neonatal-action-plan-phase-1": {
+    "match": "exact",
+    "url": "https://www.gov.uk/government/publications/maternity-and-neonatal-action-plan-phase-1/maternity-and-neonatal-action-plan-phase-1",
+    "checked_on": "2026-12-13",
+    "sha256": "8072253f2f61d6b0a18156e7abc692dc8b5f8cb678758106b992c72382200c2f"
+  },
   "136efbd211b738fb8b4384273f50c0271ade9634531f43522f5aab1a2b2da1bc|https://assets.publishing.service.gov.uk/media/6b23ea91151adcdc01d0ca17/Hope_for_Britain.pdf#page=76": {
     "match": "exact",
     "url": "https://assets.publishing.service.gov.uk/media/6b23ea91151adcdc01d0ca17/Hope_for_Britain.pdf#page=76",
@@ -815,6 +821,12 @@
     "checked_on": "2026-11-22",
     "sha256": "7cc241010718ddc0f5785ef594c962f53f1bed47f6877e74554e3dca8ed9c81a"
   },
+  "54b7bdc8aacf4e5151c3d33225c74d4fe25f15ac3f0f7e236d41b02ef3294592|https://www.gov.uk/government/news/government-to-cut-councils-bills-for-clearing-illegal-waste-sites": {
+    "match": "exact",
+    "url": "https://www.gov.uk/government/news/government-to-cut-councils-bills-for-clearing-illegal-waste-sites",
+    "checked_on": "2026-12-13",
+    "sha256": "b8a6d9b32e7cd04a3b655f5c4077de6355fad48d3e284dfa68e3d664054a2068"
+  },
   "55082fbe46b196b85f13f0c7619bdbf6475bc219da6b521a04c216081cc4fb87|https://hansard.parliament.uk/Commons/2026-10-14/debates/0BFDA327-FA8B-44F9-85C3-02A2F2712280/Engagements": {
     "match": "exact",
     "url": "https://hansard.parliament.uk/Commons/2026-10-14/debates/0BFDA327-FA8B-44F9-85C3-02A2F2712280/Engagements",
@@ -904,6 +916,12 @@
     "url": "https://www.gov.uk/government/news/child-trust-fund-injustice-to-end-under-government-plans",
     "checked_on": "2026-11-08",
     "sha256": "1378b065e092ede638f009073448952b9b228cf6cf050b000a711dbad3d5624e"
+  },
+  "5d2d9991b69958a4e0b2f70a4adc8f7b1a28163763731bb3b12abec0a91259db|https://www.gov.uk/government/publications/maternity-and-neonatal-action-plan-phase-1/maternity-and-neonatal-action-plan-phase-1": {
+    "match": "exact",
+    "url": "https://www.gov.uk/government/publications/maternity-and-neonatal-action-plan-phase-1/maternity-and-neonatal-action-plan-phase-1",
+    "checked_on": "2026-12-13",
+    "sha256": "8072253f2f61d6b0a18156e7abc692dc8b5f8cb678758106b992c72382200c2f"
   },
   "5d9554334d388fc760d6d134a275a246387a94b32fb55b47ed7a1b7fa6ea444d|https://www.gov.uk/government/news/cosmetic-cowboys-crackdown-continues-with-new-restrictions": {
     "match": "exact",
@@ -1283,6 +1301,12 @@
     "checked_on": "2026-10-25",
     "sha256": "10a5c8d720829b8a3086ca68c3390350f74a5cd6b54f67a449a4e43ecf36a88f"
   },
+  "8a8135284cb084c9d73910a7f10b249df76595365fc95498bcf6627753ae156c|https://www.gov.uk/government/news/apache-drone-loyal-wingmen-to-be-delivered-by-anduril-uk-as-defence-signs-latest-uncrewed-contract": {
+    "match": "exact",
+    "url": "https://www.gov.uk/government/news/apache-drone-loyal-wingmen-to-be-delivered-by-anduril-uk-as-defence-signs-latest-uncrewed-contract",
+    "checked_on": "2026-12-13",
+    "sha256": "e3de720ba9ab05268f45f4e67114e799455b80c5e33d5eb25b26afe9d26de7c1"
+  },
   "8b1e8da6c32acdcad4b07f3985cebcc692f9ed395aec73054fc3d40356884d1c|https://www.gov.uk/government/publications/revenue-and-customs-brief-14-2026-vat-treatment-of-a-deputy-for-a-medical-practitioner-repeal-of-item-5-of-group-7-of-schedule-9-of-the-vat-act-1994/vat-treatment-for-supplies-of-a-deputy-for-a-medical-practitioner-repeal-of-item-5-of-group-7-of-schedule-9-of-the-vat-act-1994": {
     "match": "exact",
     "url": "https://www.gov.uk/government/publications/revenue-and-customs-brief-14-2026-vat-treatment-of-a-deputy-for-a-medical-practitioner-repeal-of-item-5-of-group-7-of-schedule-9-of-the-vat-act-1994/vat-treatment-for-supplies-of-a-deputy-for-a-medical-practitioner-repeal-of-item-5-of-group-7-of-schedule-9-of-the-vat-act-1994",
@@ -1486,6 +1510,12 @@
     "url": "https://hansard.parliament.uk/Commons/2026-11-25/debates/614A2324-BFE2-40D7-A4A9-6A3E1AED8ED5/NuclearTestVeterans",
     "checked_on": "2026-11-29",
     "sha256": "db556b903a6bfdbfb1c49bdd1cfe76dbf5a605a7b00b005a1daf798bea7772ac"
+  },
+  "a35cb5777d84630cd7b78b61bed98199c80ccee4cda88dd05112016c88239d39|https://www.gov.uk/government/publications/maternity-and-neonatal-action-plan-phase-1/maternity-and-neonatal-action-plan-phase-1": {
+    "match": "exact",
+    "url": "https://www.gov.uk/government/publications/maternity-and-neonatal-action-plan-phase-1/maternity-and-neonatal-action-plan-phase-1",
+    "checked_on": "2026-12-13",
+    "sha256": "8072253f2f61d6b0a18156e7abc692dc8b5f8cb678758106b992c72382200c2f"
   },
   "a3de48cd6d24ab97fd0c1ef98afcb58f065b64754b38da1a49dd3bae71bf6a3e|https://www.gov.uk/government/publications/vat-electronic-invoicing/e-invoicing-requirements": {
     "match": "exact",
@@ -2231,6 +2261,12 @@
     "checked_on": "2026-12-20",
     "sha256": "e828b057ffa13b0c540d0a60298b7f01c2e7c4407edb5bf1e36a4598fc240c0e"
   },
+  "f28328cf60b190ea10785802c95b1735e537fe31ac3bece974d48de015c9e333|https://www.gov.uk/government/publications/maternity-and-neonatal-action-plan-phase-1/maternity-and-neonatal-action-plan-phase-1": {
+    "match": "exact",
+    "url": "https://www.gov.uk/government/publications/maternity-and-neonatal-action-plan-phase-1/maternity-and-neonatal-action-plan-phase-1",
+    "checked_on": "2026-12-13",
+    "sha256": "8072253f2f61d6b0a18156e7abc692dc8b5f8cb678758106b992c72382200c2f"
+  },
   "f2a251a2ad0be1f498532ef14ee32bb62d0708f8d0cc270a0869dc30e67ab7ec|https://www.gov.uk/government/consultations/large-load-controllers-tier-1-cyber-assessment-framework-and-associated-guidance/outcome/large-load-controllers-tier-1-cyber-assessment-framework-and-associated-guidance-government-response": {
     "match": "exact",
     "url": "https://www.gov.uk/government/consultations/large-load-controllers-tier-1-cyber-assessment-framework-and-associated-guidance/outcome/large-load-controllers-tier-1-cyber-assessment-framework-and-associated-guidance-government-response",
@@ -2320,6 +2356,12 @@
     "url": "https://www.gov.uk/government/news/major-8-billion-investment-to-upgrade-uk-nuclear-submarine-availability-and-warfighting-readiness",
     "checked_on": "2026-11-29",
     "sha256": "57d3b583f0049c8d27e0e6d35d8e4903a47f13cc4a8e47de228e2b30d6524a9c"
+  },
+  "fe84f29e593d3c2e46968583ee005b20173c2e8e238eddd4323b2e046d847e28|https://www.gov.uk/government/publications/maternity-and-neonatal-action-plan-phase-1/maternity-and-neonatal-action-plan-phase-1": {
+    "match": "exact",
+    "url": "https://www.gov.uk/government/publications/maternity-and-neonatal-action-plan-phase-1/maternity-and-neonatal-action-plan-phase-1",
+    "checked_on": "2026-12-13",
+    "sha256": "8072253f2f61d6b0a18156e7abc692dc8b5f8cb678758106b992c72382200c2f"
   },
   "fe9a3cf723433b71fb215834ee674027db112532f1e5b3e654d517e8bba3855f|https://assets.publishing.service.gov.uk/media/6b23ea91151adcdc01d0ca17/Hope_for_Britain.pdf#page=73": {
     "match": "exact",
