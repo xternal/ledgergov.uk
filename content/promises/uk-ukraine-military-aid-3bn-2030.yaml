@@ -1,0 +1,82 @@
+format: openpromises/1
+id: uk-ukraine-military-aid-3bn-2030
+headline:
+  en: "£3bn a year of military aid to Ukraine"
+actor_id: hm-government
+made_on: "2026-11-24"
+venue: press_release
+venue_label:
+  en: >-
+    Press release (Ministry of Defence)
+area: defence
+status: promised
+status_note:
+  en: >-
+    A restatement, in a release on the Defence Secretary’s visit to Kharkiv: £3.5 billion of
+    military assistance this year, including a £500 million uplift, and at least £3 billion a year
+    until 2030 “and for as long as it takes”. The release does not say which financial years the £3
+    billion covers. “Until 2030” is read as 31 December 2030. The card moves with each year’s
+    published military assistance to Ukraine.
+responsible:
+  actor_id: hm-government
+origin: llm_intake
+sources:
+  - title: >-
+      Ministry of Defence press release, 24 Nov 2026: First UK Defence Secretary to visit Kharkiv as
+      UK ramps up support for Ukraine
+    url: https://www.gov.uk/government/news/first-uk-defence-secretary-to-visit-kharkiv-as-uk-ramps-up-support-for-ukraine
+versions:
+  - version: 1
+    text: >-
+      The Government has committed £3.5 billion in military assistance to Ukraine this year,
+      including a £500 million uplift, and at least £3 billion a year until 2030 and for as long as
+      it takes.
+    recorded_on: "2026-11-24"
+    source_url: https://www.gov.uk/government/news/first-uk-defence-secretary-to-visit-kharkiv-as-uk-ramps-up-support-for-ukraine
+    quote_checked_on: "2026-11-29"
+    parameters:
+      who:
+        en: >-
+          Ukraine’s armed forces
+      cost:
+        range: [2.7, 3, 3.3]
+        quality: sourced
+        by:
+          kind: official
+          name: Ministry of Defence
+        note:
+          en: >-
+            The government’s own figure: at least £3bn a year until 2030, a floor rather than a
+            total; the release says £3.5bn is committed this year. Low–high is an editorial ±10%
+            because the source gives a central figure only.
+        sources:
+          - title: >-
+              Ministry of Defence press release, 24 Nov 2026: First UK Defence Secretary to visit
+              Kharkiv as UK ramps up support for Ukraine
+            url: https://www.gov.uk/government/news/first-uk-defence-secretary-to-visit-kharkiv-as-uk-ramps-up-support-for-ukraine
+      when:
+        en: >-
+          Each year until 2030
+      deadline: "2030-12-31"
+      funded_by: null
+events:
+  - date: "2026-11-24"
+    type: promised
+    text:
+      en: >-
+        The Ministry of Defence restates that the government has committed at least £3 billion a
+        year of military assistance to Ukraine until 2030
+  - date: "2030-12-31"
+    type: deadline
+    text:
+      en: >-
+        Military assistance to Ukraine of at least £3 billion a year due to run until 2030
+replies: []
+reviews:
+  - by: AI Journalist
+    kind: automated
+    "on": "2026-11-29"
+    note:
+      en: >-
+        Quote checked word for word at the source; dates, figures and links checked against the
+        cited sources.

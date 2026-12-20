@@ -1,0 +1,41 @@
+# One weekly editor's desk run over one intake pull request (docs/desk/ROUTINE.md, step 7).
+# Since 19 October 2026 `candidates` counts quotes (each draft's `quote` and each of its `also`) and
+# `drafts` counts draft files; every quote has exactly one outcome, so the outcomes add up to `candidates`.
+intake_date: "2026-11-25"
+triaged_on: "2026-11-29"
+by: Claude as AI Journalist (weekly ledger desk, Pavel's Mac)
+pull_request: 262
+sources_read: 10
+drafts: 10
+candidates: 14
+outcomes:
+  card: 5
+  reworded: 0
+  duplicate: 3
+  existing: 3
+  grant: 0
+  done: 1
+  process: 1
+  broad: 1
+  event: 0
+  cap: 0
+  other: 0
+quotes_exact: 5
+new_actors: []
+cards:
+  - uk-water-bill-2027
+  - uk-knife-sales-licensing-2026
+  - uk-halve-vawg-2035
+  - uk-nda-harassment-ban-2027
+  - uk-nuclear-test-veterans-report-2027
+reworded: []
+dropped:
+  - { draft: 2026-11-25-govuk-government-action-so-children-do-not-pay-for-a-parents-crime-1, quote: quote, code: done, note: "a data-sharing pilot for children with a parent in prison; the release’s own note says it started over the summer with an official launch in autumn 2026" }
+  - { draft: 2026-11-25-govuk-new-chair-to-lead-landmark-care-worker-pay-talks-1, quote: quote, code: existing, into: uk-care-fair-pay-agreement-2026, note: "for an editor: a DHSC release gives new dates for the fair pay agreement (negotiations from April 2027, first settlement by April 2028); the card is Alison McGovern’s and the release is the department’s, so the desk did not reword it" }
+  - { draft: 2026-11-25-govuk-new-chair-to-lead-landmark-care-worker-pay-talks-1, quote: "also[0]", code: existing, into: uk-national-care-service-2026, note: "a national care service in the next Parliament: nothing new" }
+  - { draft: 2026-11-25-govuk-outcome-licensing-for-knife-sales-government-response-welsh-accessib-1, quote: quote, code: duplicate, into: uk-knife-sales-licensing-2026, note: "the Welsh version of the same government response" }
+  - { draft: 2026-11-25-govuk-paper-vat-treatment-of-medicines-dispensed-by-registered-pharmacy--1, quote: quote, code: process, note: "zero rate of VAT for medicines dispensed by registered pharmacy technicians from 10 December 2026: a tax rule change by order; the draft’s quote stops mid-sentence" }
+  - { draft: 2026-11-25-hansard-53075982-1, quote: "also[0]", code: existing, into: uk-gas-standing-charges-2027, note: "the Prime Minister: the standing charge comes off gas bills next year; nothing new on John Healey’s card" }
+  - { draft: 2026-11-25-hansard-614a2324-1, quote: "also[0]", code: broad, note: "the Prime Minister expects to make a full apology on or around 3 October 2027, after talking to families: conditional; noted in the status note of uk-nuclear-test-veterans-report-2027" }
+  - { draft: 2026-11-25-wms-hcws504-1, quote: quote, code: duplicate, into: uk-knife-sales-licensing-2026, note: "written statement HCWS504: a licensing scheme for knife sales for businesses and private sellers; added to the card’s sources" }
+  - { draft: 2026-11-25-wms-hcws504-1, quote: "also[0]", code: duplicate, into: uk-knife-sales-licensing-2026, note: "written statement HCWS504: a licensing scheme for importation through an intermediary company" }

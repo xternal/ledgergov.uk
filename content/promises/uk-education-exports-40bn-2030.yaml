@@ -1,0 +1,71 @@
+format: openpromises/1
+id: uk-education-exports-40bn-2030
+headline:
+  en: "Education exports of £40bn a year by 2030"
+actor_id: hm-government
+made_on: "2026-11-23"
+venue: press_release
+venue_label:
+  en: >-
+    Press release (Department for Education)
+area: economic_affairs
+status: promised
+status_note:
+  en: >-
+    The release, on the Education Secretary’s visit to China for the UK-China Education Summit, says
+    the government is working towards its ambition to grow education exports to £40 billion a year
+    by 2030. It does not say when the ambition was first set or what education exports are worth
+    now. “By 2030” is read as 31 December 2030. The card moves when official figures for education
+    exports are published.
+responsible:
+  actor_id: hm-government
+origin: llm_intake
+sources:
+  - title: >-
+      Department for Education press release, 23 Nov 2026: Education Secretary champions UK
+      education in China
+    url: https://www.gov.uk/government/news/education-secretary-champions-uk-education-in-china
+versions:
+  - version: 1
+    text: >-
+      By creating practical opportunities for UK providers, the government is working towards its
+      ambition to grow education exports to £40 billion a year by 2030, supporting jobs and growth
+      across the country.
+    recorded_on: "2026-11-23"
+    source_url: https://www.gov.uk/government/news/education-secretary-champions-uk-education-in-china
+    quote_checked_on: "2026-11-29"
+    parameters:
+      who:
+        en: >-
+          UK schools, colleges, universities and other education providers that sell abroad
+      cost:
+        note:
+          en: >-
+            No cost has been published. The £40 billion is a target for export earnings, not
+            government spending.
+      when:
+        en: >-
+          By 2030
+      deadline: "2030-12-31"
+      funded_by: null
+events:
+  - date: "2026-11-23"
+    type: promised
+    text:
+      en: >-
+        The Department for Education says the government is working towards its ambition to grow
+        education exports to £40 billion a year by 2030
+  - date: "2030-12-31"
+    type: deadline
+    text:
+      en: >-
+        Education exports of £40 billion a year due by 2030
+replies: []
+reviews:
+  - by: AI Journalist
+    kind: automated
+    "on": "2026-11-29"
+    note:
+      en: >-
+        Quote checked word for word at the source; dates, figures and links checked against the
+        cited sources.

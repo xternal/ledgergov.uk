@@ -1,0 +1,75 @@
+format: openpromises/1
+id: uk-naval-bases-royal-oak-2026
+headline:
+  en: "£26bn to modernise three naval bases"
+actor_id: hm-government
+made_on: "2026-11-26"
+venue: press_release
+venue_label:
+  en: >-
+    Press release (Ministry of Defence)
+area: defence
+status: promised
+status_note:
+  en: >-
+    A restatement, in a release on an £8 billion submarine maintenance agreement with Babcock that
+    the release says supports this wider programme. It names the three bases, Devonport, Clyde and
+    Portsmouth, but not which ten years the £26 billion covers, so the card has no deadline. The
+    card moves when the Ministry of Defence reports spending or contracts under Project Royal Oak.
+responsible:
+  actor_id: hm-government
+origin: llm_intake
+sources:
+  - title: >-
+      Ministry of Defence press release, 26 Nov 2026: Major £8 billion investment to upgrade UK
+      nuclear submarine availability and warfighting readiness
+    url: https://www.gov.uk/government/news/major-8-billion-investment-to-upgrade-uk-nuclear-submarine-availability-and-warfighting-readiness
+versions:
+  - version: 1
+    text: >-
+      Under Project Royal Oak, HMNB Devonport, HMNB Clyde and HMNB Portsmouth will benefit from £26
+      billion of government investment over 10 years to modernise infrastructure and accommodation,
+      transforming the bases into warfighting-ready facilities.
+    recorded_on: "2026-11-26"
+    source_url: https://www.gov.uk/government/news/major-8-billion-investment-to-upgrade-uk-nuclear-submarine-availability-and-warfighting-readiness
+    quote_checked_on: "2026-11-29"
+    parameters:
+      who:
+        en: >-
+          The Royal Navy and the people who work at HMNB Devonport, Clyde and Portsmouth
+      cost:
+        range: [2.34, 2.6, 2.86]
+        quality: sourced
+        by:
+          kind: official
+          name: Ministry of Defence
+        note:
+          en: >-
+            The government’s own figure: £26bn over 10 years, shown as £2.6bn a year on average. The
+            release gives no split by year and does not say which ten years. Low–high is an
+            editorial ±10% because the source gives a central figure only.
+        sources:
+          - title: >-
+              Ministry of Defence press release, 26 Nov 2026: Major £8 billion investment to upgrade
+              UK nuclear submarine availability and warfighting readiness
+            url: https://www.gov.uk/government/news/major-8-billion-investment-to-upgrade-uk-nuclear-submarine-availability-and-warfighting-readiness
+      when:
+        en: >-
+          Over 10 years; the years are not stated
+      funded_by: null
+events:
+  - date: "2026-11-26"
+    type: promised
+    text:
+      en: >-
+        The Ministry of Defence restates that three naval bases will get £26 billion of government
+        investment over 10 years under Project Royal Oak
+replies: []
+reviews:
+  - by: AI Journalist
+    kind: automated
+    "on": "2026-11-29"
+    note:
+      en: >-
+        Quote checked word for word at the source; dates, figures and links checked against the
+        cited sources.

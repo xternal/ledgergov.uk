@@ -1,0 +1,66 @@
+format: openpromises/1
+id: uk-myanmar-aviation-fuel-ban-2026
+headline:
+  en: "Ban aviation fuel supply to Myanmar"
+actor_id: hm-government
+made_on: "2026-11-23"
+venue: press_release
+venue_label:
+  en: >-
+    Press release (Foreign, Commonwealth & Development Office)
+area: defence
+status: promised
+status_note:
+  en: >-
+    Announced with sanctions on five senior Myanmar military officers. In the Commons the same day
+    the Foreign Secretary said the government “will introduce new legislation in the coming months
+    to stop the export and supply of aviation fuel to Myanmar”. Neither source gives a date or says
+    what form the legislation will take. The card moves when the legislation is introduced.
+responsible:
+  actor_id: hm-government
+origin: llm_intake
+sources:
+  - title: >-
+      Foreign, Commonwealth & Development Office press release, 23 Nov 2026: UK leads global action
+      with major new measures against Myanmar military following landmark genocide judgment
+    url: https://www.gov.uk/government/news/uk-leads-global-action-with-major-new-measures-against-myanmar-military-following-landmark-genocide-judgment
+  - title: >-
+      Hansard, House of Commons, 23 Nov 2026: Myanmar (Foreign Secretary’s statement)
+    url: https://hansard.parliament.uk/Commons/2026-11-23/debates/3BE43254-7805-44E6-9E6A-456252FCC4CD/Myanmar
+versions:
+  - version: 1
+    text: >-
+      The UK Government also intends to introduce legislation targeting the export and supply of
+      aviation fuel to Myanmar as part of efforts to address the military’s continued airstrikes
+      against civilians.
+    recorded_on: "2026-11-23"
+    source_url: https://www.gov.uk/government/news/uk-leads-global-action-with-major-new-measures-against-myanmar-military-following-landmark-genocide-judgment
+    quote_checked_on: "2026-11-29"
+    parameters:
+      who:
+        en: >-
+          UK companies that export or supply aviation fuel; civilians in Myanmar facing airstrikes
+      cost:
+        note:
+          en: >-
+            No cost has been published.
+      when:
+        en: >-
+          Legislation “in the coming months” (Foreign Secretary in the Commons, 23 November 2026)
+      funded_by: null
+events:
+  - date: "2026-11-23"
+    type: promised
+    text:
+      en: >-
+        The Foreign Office says the government intends to introduce legislation targeting the export
+        and supply of aviation fuel to Myanmar
+replies: []
+reviews:
+  - by: AI Journalist
+    kind: automated
+    "on": "2026-11-29"
+    note:
+      en: >-
+        Quote checked word for word at the source; dates, figures and links checked against the
+        cited sources.

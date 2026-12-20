@@ -1,0 +1,68 @@
+format: openpromises/1
+id: uk-pension-surplus-release-2027
+headline:
+  en: "Pension surplus rules in force April 2027"
+actor_id: hm-government
+made_on: "2026-11-24"
+venue: press_release
+venue_label:
+  en: >-
+    Press release (Department for Work and Pensions)
+area: economic_affairs
+status: promised
+status_note:
+  en: >-
+    The regulations give trustees of defined benefit pension schemes more flexibility to release
+    surplus to employers and members. The release says around four in five schemes are in surplus,
+    by around £160 billion in total, and estimates over £11 billion will be released over the next
+    decade. Coming into force depends on Parliament approving the regulations. The card moves when
+    the regulations are made.
+responsible:
+  actor_id: hm-government
+origin: llm_intake
+sources:
+  - title: >-
+      Department for Work and Pensions press release, 24 Nov 2026: UK economy and savers to benefit
+      from new flexibilities over £160 billion pension surpluses
+    url: https://www.gov.uk/government/news/uk-economy-and-savers-to-benefit-from-new-flexibilities-over-160-billion-pension-surpluses
+versions:
+  - version: 1
+    text: >-
+      Subject to Parliamentary approval, the regulations will come into force on 6 April 2027.
+    recorded_on: "2026-11-24"
+    source_url: https://www.gov.uk/government/news/uk-economy-and-savers-to-benefit-from-new-flexibilities-over-160-billion-pension-surpluses
+    quote_checked_on: "2026-11-29"
+    parameters:
+      who:
+        en: >-
+          Trustees, employers and members of defined benefit pension schemes
+      cost:
+        note:
+          en: >-
+            No cost has been published.
+      when:
+        en: >-
+          6 April 2027, subject to Parliamentary approval
+      deadline: "2027-04-06"
+      funded_by: null
+events:
+  - date: "2026-11-24"
+    type: promised
+    text:
+      en: >-
+        The Department for Work and Pensions says regulations on releasing defined benefit pension
+        surpluses will come into force on 6 April 2027, subject to Parliamentary approval
+  - date: "2027-04-06"
+    type: deadline
+    text:
+      en: >-
+        Regulations on releasing defined benefit pension surpluses due to come into force
+replies: []
+reviews:
+  - by: AI Journalist
+    kind: automated
+    "on": "2026-11-29"
+    note:
+      en: >-
+        Quote checked word for word at the source; dates, figures and links checked against the
+        cited sources.

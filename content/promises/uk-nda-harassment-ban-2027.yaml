@@ -1,0 +1,79 @@
+format: openpromises/1
+id: uk-nda-harassment-ban-2027
+headline:
+  en: "Stop NDAs silencing harassment victims"
+actor_id: andy-burnham
+made_on: "2026-11-25"
+venue: parliament
+venue_label:
+  en: >-
+    Prime Minister’s Questions
+area: economic_affairs
+status: promised
+status_note:
+  en: >-
+    The Prime Minister said the date is being brought forward to January; he did not give the
+    earlier date. A No 10 release the day before says that from January non-disclosure agreements
+    (NDAs) cannot be used to silence victims of crime or someone who has experienced harassment in
+    the workplace. “January” is read as 31 January 2027. The card moves when the changes come into
+    force.
+responsible:
+  actor_id: hm-government
+origin: llm_intake
+sources:
+  - title: >-
+      Hansard, House of Commons, 25 Nov 2026: Engagements (Prime Minister’s Questions)
+    url: https://hansard.parliament.uk/Commons/2026-11-25/debates/53075982-F523-4408-A7C7-2BBDA7734AB0/Engagements
+  - title: >-
+      Prime Minister’s Office press release, 24 Nov 2026: Prime Minister calls time on abusers
+      hiding in plain sight
+    url: https://www.gov.uk/government/news/prime-minister-calls-time-on-abusers-hiding-in-plain-sight
+  - title: >-
+      Ministry of Justice press release, 27 Nov 2026: New protections will stop powerful figures
+      silencing scrutiny
+    url: https://www.gov.uk/government/news/new-protections-will-stop-powerful-figures-silencing-scrutiny
+versions:
+  - version: 1
+    text: >-
+      Recognising the growing concern in the country and the need to strengthen all possible
+      measures to protect victims, we are today confirming that we will bring forward the date to
+      January by which non-disclosure agreements can no longer be used to silence a victim of sexual
+      harassment.
+    recorded_on: "2026-11-25"
+    source_url: https://hansard.parliament.uk/Commons/2026-11-25/debates/53075982-F523-4408-A7C7-2BBDA7734AB0/Engagements
+    quote_checked_on: "2026-11-29"
+    parameters:
+      who:
+        en: >-
+          People who have experienced sexual harassment and signed, or are asked to sign, a
+          non-disclosure agreement
+      cost:
+        note:
+          en: >-
+            No cost has been published.
+      when:
+        en: >-
+          By January 2027
+      deadline: "2027-01-31"
+      funded_by: null
+events:
+  - date: "2026-11-25"
+    type: promised
+    text:
+      en: >-
+        At Prime Minister’s Questions Andy Burnham says the date by which non-disclosure agreements
+        can no longer silence a victim of sexual harassment is brought forward to January
+  - date: "2027-01-31"
+    type: deadline
+    text:
+      en: >-
+        Limits on non-disclosure agreements due to be in force by the end of January 2027
+replies: []
+reviews:
+  - by: AI Journalist
+    kind: automated
+    "on": "2026-11-29"
+    note:
+      en: >-
+        Quote checked word for word at the source; dates, figures and links checked against the
+        cited sources.

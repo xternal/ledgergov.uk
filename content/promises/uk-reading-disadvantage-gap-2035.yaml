@@ -1,0 +1,70 @@
+format: openpromises/1
+id: uk-reading-disadvantage-gap-2035
+headline:
+  en: "Halve the reading gap by 2035"
+actor_id: hm-government
+made_on: "2026-11-28"
+venue: press_release
+venue_label:
+  en: >-
+    Press release (Department for Education)
+area: education
+status: promised
+status_note:
+  en: >-
+    A new target announced with reforms to the curriculum. The release pairs it with raising the
+    share of pupils meeting the expected standard in reading to at least 80%; it does not say at
+    what age the gap is measured or what it is now. “By 2035” is read as 31 December 2035. The card
+    moves when the department publishes the measure and yearly results against it.
+responsible:
+  actor_id: hm-government
+origin: llm_intake
+sources:
+  - title: >-
+      Department for Education press release, 28 Nov 2026: Curriculum overhaul to put reading at its
+      heart
+    url: https://www.gov.uk/government/news/curriculum-overhaul-to-put-reading-at-its-heart
+versions:
+  - version: 1
+    text: >-
+      As part of the reforms to the curriculum, thousands more children will be given the strong
+      foundations in reading they need to thrive, both in education and in life, as the government
+      announces new target to halve the reading disadvantage gap by 2035, while raising the overall
+      proportion of pupils meeting their expected standard in reading to at least 80%.
+    recorded_on: "2026-11-28"
+    source_url: https://www.gov.uk/government/news/curriculum-overhaul-to-put-reading-at-its-heart
+    quote_checked_on: "2026-11-29"
+    parameters:
+      who:
+        en: >-
+          Disadvantaged pupils
+      cost:
+        note:
+          en: >-
+            No cost has been published.
+      when:
+        en: >-
+          By 2035
+      deadline: "2035-12-31"
+      funded_by: null
+events:
+  - date: "2026-11-28"
+    type: promised
+    text:
+      en: >-
+        The government announces a target to halve the reading disadvantage gap by 2035 and raise
+        the share of pupils meeting the expected standard in reading to at least 80%
+  - date: "2035-12-31"
+    type: deadline
+    text:
+      en: >-
+        Reading disadvantage gap due to be halved by 2035
+replies: []
+reviews:
+  - by: AI Journalist
+    kind: automated
+    "on": "2026-11-29"
+    note:
+      en: >-
+        Quote checked word for word at the source; dates, figures and links checked against the
+        cited sources.

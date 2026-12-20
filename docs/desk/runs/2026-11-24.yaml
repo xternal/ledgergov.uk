@@ -1,0 +1,47 @@
+# One weekly editor's desk run over one intake pull request (docs/desk/ROUTINE.md, step 7).
+# Since 19 October 2026 `candidates` counts quotes (each draft's `quote` and each of its `also`) and
+# `drafts` counts draft files; every quote has exactly one outcome, so the outcomes add up to `candidates`.
+intake_date: "2026-11-24"
+triaged_on: "2026-11-29"
+by: Claude as AI Journalist (weekly ledger desk, Pavel's Mac)
+pull_request: 260
+sources_read: 13
+drafts: 13
+candidates: 20
+outcomes:
+  card: 7
+  reworded: 0
+  duplicate: 3
+  existing: 3
+  grant: 0
+  done: 1
+  process: 2
+  broad: 4
+  event: 0
+  cap: 0
+  other: 0
+quotes_exact: 7
+new_actors: []
+cards:
+  - uk-ukraine-military-aid-3bn-2030
+  - uk-womens-sport-equal-facilities-2026
+  - uk-tax-code-notices-online-2027
+  - uk-hmrc-post-savings-50m-2029
+  - uk-pip-no-repeat-reviews-2026
+  - uk-pip-fast-track-route-2026
+  - uk-pension-surplus-release-2027
+reworded: []
+dropped:
+  - { draft: 2026-11-24-govuk-better-regulation-chief-appointed-to-cut-unnecessary-bureauc-1, quote: quote, code: existing, into: uk-business-admin-burdens-25pc-2026, note: "cut admin burdens by 25% by the end of the Parliament: nothing new" }
+  - { draft: 2026-11-24-govuk-first-uk-defence-secretary-to-visit-kharkiv-as-uk-ramps-up-s-1, quote: "also[0]", code: broad, note: "additional RapidRanger launchers for Ukraine: no number and no date" }
+  - { draft: 2026-11-24-govuk-government-sets-out-ambition-of-one-million-more-girls-to-be-1, quote: "also[0]", code: broad, note: "new rules tying public funding for sports bodies to equal consideration of women and girls: no date and no test of when it is met" }
+  - { draft: 2026-11-24-govuk-landmark-study-into-uk-government-policy-during-the-troubles-1, quote: quote, code: process, note: "further biannual batches of Troubles archive records over the next four years: a publication schedule" }
+  - { draft: 2026-11-24-govuk-outcome-analysis-of-gigabit-capable-broadband-rollout-in-multi-dwell-1, quote: quote, code: existing, into: uk-gigabit-99pc-premises-2032, note: "nationwide gigabit coverage for at least 99% of premises by 2032: nothing new" }
+  - { draft: 2026-11-24-govuk-prime-minister-calls-time-on-abusers-hiding-in-plain-sight-1, quote: quote, code: duplicate, into: uk-nda-harassment-ban-2027, note: "No 10 release: from January NDAs cannot silence victims of crime or of workplace harassment; the card is on intake 2026-11-25 (the Prime Minister at PMQs), with this release in its sources" }
+  - { draft: 2026-11-24-govuk-timms-review-recommends-overhaul-of-disability-benefits-syst-1, quote: quote, code: duplicate, into: uk-pip-no-repeat-reviews-2026, note: "DWP release quoting Sir Stephen Timms on both accepted recommendations; added to the sources of both PIP cards (also uk-pip-fast-track-route-2026)" }
+  - { draft: 2026-11-24-govuk-uk-economy-and-savers-to-benefit-from-new-flexibilities-over-1, quote: "also[0]", code: process, note: "Finance Bill changes to allow authorised one-off surplus payments to members: a legislative step with no date" }
+  - { draft: 2026-11-24-hansard-963abeec-1, quote: quote, code: broad, note: "a development finance institution Bill to \"work towards mobilising\" $10 billion of climate finance by 2030 with Norway and Canada: no UK share to check" }
+  - { draft: 2026-11-24-hansard-963abeec-1, quote: "also[0]", code: existing, into: uk-zev-petrol-diesel-end-2030, note: "zero emission vehicles by 2035 stays: already on the card" }
+  - { draft: 2026-11-24-hansard-c95d1b7e-1, quote: quote, code: duplicate, into: uk-pip-fast-track-route-2026, note: "Sir Stephen Timms in the Commons: the fast track will be for a minority of applicants; added to the card’s sources and status note" }
+  - { draft: 2026-11-24-hansard-c95d1b7e-1, quote: "also[0]", code: broad, note: "\"make sure that the policy is applied in the future\": no outcome to check" }
+  - { draft: 2026-11-24-wms-hcws497-1, quote: quote, code: done, note: "Domestic Abuse Protection Notices and Orders rolled out across England and Wales from 25 November, the day after the statement" }

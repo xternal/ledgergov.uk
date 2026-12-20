@@ -1,0 +1,36 @@
+# One weekly editor's desk run over one intake pull request (docs/desk/ROUTINE.md, step 7).
+# Since 19 October 2026 `candidates` counts quotes (each draft's `quote` and each of its `also`) and
+# `drafts` counts draft files; every quote has exactly one outcome, so the outcomes add up to `candidates`.
+intake_date: "2026-11-23"
+triaged_on: "2026-11-29"
+by: Claude as AI Journalist (weekly ledger desk, Pavel's Mac)
+pull_request: 259
+sources_read: 6
+drafts: 6
+candidates: 9
+outcomes:
+  card: 2
+  reworded: 1
+  duplicate: 1
+  existing: 2
+  grant: 2
+  done: 0
+  process: 0
+  broad: 1
+  event: 0
+  cap: 0
+  other: 0
+quotes_exact: 3
+new_actors: []
+cards:
+  - uk-education-exports-40bn-2030
+  - uk-myanmar-aviation-fuel-ban-2026
+reworded:
+  - { card: uk-cbam-eu-goods-exempt-2027, draft: 2026-11-23-wms-hcws495-1, quote: "also[0]", note: "version 2: the exemption comes by a Finance Bill amendment introduced early in 2027, applying retrospectively from 1 January 2027; the card's actor is hm-government and the Financial Secretary to the Treasury speaks for it" }
+dropped:
+  - { draft: 2026-11-23-govuk-dont-turn-a-blind-eye-kent-communities-urged-to-trust-their--1, quote: quote, code: existing, into: uk-waste-dumping-fines-5000-2026, note: "fines of up to £5,000 for illegal waste dumping, up from £300: nothing new" }
+  - { draft: 2026-11-23-govuk-uk-steps-up-security-support-for-british-overseas-territorie-1, quote: quote, code: broad, note: "£18m of new security funding for the Overseas Territories, with no period and no outcome to check" }
+  - { draft: 2026-11-23-hansard-3be43254-1, quote: quote, code: grant, note: "an additional £5 million of humanitarian assistance for Rohingya and Rakhine communities, announced as given" }
+  - { draft: 2026-11-23-hansard-3be43254-1, quote: "also[0]", code: duplicate, into: uk-myanmar-aviation-fuel-ban-2026, note: "the Foreign Secretary in the Commons: legislation in the coming months on aviation fuel to Myanmar; added to the card's sources and status note" }
+  - { draft: 2026-11-23-hansard-3be43254-1, quote: "also[1]", code: grant, note: "a £3 million package for victims and survivors and more support for the UN investigative mechanism, announced as given" }
+  - { draft: 2026-11-23-wms-hcws495-1, quote: quote, code: existing, into: uk-carbon-border-levy-2027, note: "the carbon border adjustment mechanism from 1 January 2027: nothing new" }

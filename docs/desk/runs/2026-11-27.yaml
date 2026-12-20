@@ -1,0 +1,39 @@
+# One weekly editor's desk run over one intake pull request (docs/desk/ROUTINE.md, step 7).
+# Since 19 October 2026 `candidates` counts quotes (each draft's `quote` and each of its `also`) and
+# `drafts` counts draft files; every quote has exactly one outcome, so the outcomes add up to `candidates`.
+intake_date: "2026-11-27"
+triaged_on: "2026-11-29"
+by: Claude as AI Journalist (weekly ledger desk, Pavel's Mac)
+pull_request: 264
+sources_read: 9
+drafts: 9
+candidates: 12
+outcomes:
+  card: 3
+  reworded: 0
+  duplicate: 4
+  existing: 3
+  grant: 1
+  done: 1
+  process: 0
+  broad: 0
+  event: 0
+  cap: 0
+  other: 0
+quotes_exact: 3
+new_actors: []
+cards:
+  - uk-art-works-everywhere-2027
+  - uk-watersure-data-matching-2026
+  - uk-rough-sleeping-settled-homes-2026
+reworded: []
+dropped:
+  - { draft: 2026-11-27-govuk-huge-trade-boost-for-northern-ireland-as-uk-eu-trade-deal-te-1, quote: quote, code: existing, into: uk-eu-export-health-certificates-2026, note: "export health certificates for goods moving to Northern Ireland to disappear: already on the card" }
+  - { draft: 2026-11-27-govuk-mod-launches-new-website-to-help-small-businesses-access-def-1, quote: quote, code: existing, into: uk-mod-sme-spend-2028, note: "50% more defence spending with small firms by 2028: nothing new" }
+  - { draft: 2026-11-27-govuk-nearly-100-million-boost-to-tackle-violence-against-women-an-1, quote: quote, code: duplicate, into: uk-halve-vawg-2035, note: "Home Office release repeating the aim to halve violence against women and girls in a decade; the card is on intake 2026-11-25, with this release in its sources" }
+  - { draft: 2026-11-27-govuk-new-protections-will-stop-powerful-figures-silencing-scrutin-1, quote: quote, code: duplicate, into: uk-nda-harassment-ban-2027, note: "Ministry of Justice release repeating the January limits on NDAs; the card is on intake 2026-11-25, with this release in its sources" }
+  - { draft: 2026-11-27-govuk-thousands-sleeping-rough-offered-a-route-off-the-streets-1, quote: quote, code: existing, into: uk-rough-sleepers-route-off-street-2026, note: "a route off the street for everyone sleeping rough by Christmas: nothing new; the release reports 3,276 people had an offer by the end of October" }
+  - { draft: 2026-11-27-govuk-uk-education-support-in-syria-reaches-one-million-children-1, quote: quote, code: grant, note: "up to £25m for the third phase of a UK education programme in Syria" }
+  - { draft: 2026-11-27-wms-hcws512-1, quote: quote, code: duplicate, into: uk-watersure-data-matching-2026, note: "written statement HCWS512: data sharing with the Department for Work and Pensions to find households that qualify for WaterSure; added to the card’s sources" }
+  - { draft: 2026-11-27-wms-hcws512-1, quote: "also[0]", code: done, note: "the Consumer Council for Water becomes a Water Watchdog; the Defra release of the same day says the watchdog launched that day" }
+  - { draft: 2026-11-27-wms-hcws512-1, quote: "also[1]", code: duplicate, into: uk-watersure-data-matching-2026, note: "people already on WaterSure re-enrolled without reapplying; in the card’s status note" }

@@ -1,0 +1,71 @@
+format: openpromises/1
+id: uk-tree-canopy-cover-2030
+headline:
+  en: "Raise tree cover by 43,000 hectares"
+actor_id: hm-government
+made_on: "2026-11-26"
+venue: press_release
+venue_label:
+  en: >-
+    Trees Action Plan for England 2026 to 2030 (Department for Environment, Food & Rural Affairs)
+area: housing_env
+status: promised
+status_note:
+  en: >-
+    A restatement: the target was set as an interim target in the Environmental Improvement Plan
+    2025, and the Trees Action Plan says it will support its delivery. The plan says it is backed by
+    over £1 billion this Parliament for tree planting and forestry sector support. “By 2030” is read
+    as 31 December 2030. The card moves when official statistics on tree canopy and woodland cover
+    are published.
+responsible:
+  actor_id: hm-government
+origin: llm_intake
+sources:
+  - title: >-
+      Department for Environment, Food & Rural Affairs policy paper, 26 Nov 2026: Trees Action Plan
+      for England 2026 to 2030
+    url: https://www.gov.uk/government/publications/trees-action-plan-for-england-2026-to-2030/trees-action-plan-for-england-2026-to-2030-html-version
+versions:
+  - version: 1
+    text: >-
+      This action plan will support delivery of the interim target set in the Environmental
+      Improvement Plan (EIP) 2025 to achieve a 0.33% increase in tree canopy and woodland cover by
+      2030 (equivalent to a net increase of 43,000 hectares)
+    recorded_on: "2026-11-26"
+    source_url: https://www.gov.uk/government/publications/trees-action-plan-for-england-2026-to-2030/trees-action-plan-for-england-2026-to-2030-html-version
+    quote_checked_on: "2026-11-29"
+    parameters:
+      who:
+        en: >-
+          People and wildlife in England
+      cost:
+        note:
+          en: >-
+            No cost for this target has been published. The plan says over £1 billion is being
+            invested this Parliament in tree planting and forestry sector support.
+      when:
+        en: >-
+          By 2030
+      deadline: "2030-12-31"
+      funded_by: null
+events:
+  - date: "2026-11-26"
+    type: promised
+    text:
+      en: >-
+        The Trees Action Plan restates the interim target of a 0.33% increase in tree canopy and
+        woodland cover by 2030, a net increase of 43,000 hectares
+  - date: "2030-12-31"
+    type: deadline
+    text:
+      en: >-
+        A 0.33% increase in tree canopy and woodland cover due by 2030
+replies: []
+reviews:
+  - by: AI Journalist
+    kind: automated
+    "on": "2026-11-29"
+    note:
+      en: >-
+        Quote checked word for word at the source; dates, figures and links checked against the
+        cited sources.

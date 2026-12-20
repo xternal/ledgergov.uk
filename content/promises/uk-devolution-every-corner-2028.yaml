@@ -1,0 +1,71 @@
+format: openpromises/1
+id: uk-devolution-every-corner-2028
+headline:
+  en: "Devolution deal for every corner of England"
+actor_id: hm-government
+made_on: "2026-12-17"
+venue: parliament
+venue_label:
+  en: >-
+    Command Paper presented to Parliament by the Prime Minister: Hope for Britain (CP 1734)
+area: general_services
+status: in_plan
+status_note:
+  en: >-
+    The plan adds an interim step: “We will have delivered at least 91% coverage by the end of
+    2027.” “By 2028” is read as 31 December 2028. The card moves as each new deal is signed.
+responsible:
+  actor_id: hm-government
+origin: llm_intake
+sources:
+  - title: >-
+      Cabinet Office, 17 Dec 2026: Hope for Britain: A ten year plan to take back control (CP 1734), page 29
+    url: https://assets.publishing.service.gov.uk/media/6b23ea91151adcdc01d0ca17/Hope_for_Britain.pdf#page=31
+versions:
+  - version: 1
+    text: >-
+      By 2028, we will ensure every corner of England is covered by a devolution deal transferring
+      authority over billions of public expenditure directly to local elected leaders.
+    recorded_on: "2026-12-17"
+    source_url: https://assets.publishing.service.gov.uk/media/6b23ea91151adcdc01d0ca17/Hope_for_Britain.pdf#page=31
+    quote_checked_on: "2026-12-20"
+    parameters:
+      who:
+        en: >-
+          Places in England without a devolution deal; mayors and local leaders
+      cost:
+        note:
+          en: >-
+            No cost has been published.
+      when:
+        en: >-
+          By 2028 (at least 91% coverage by the end of 2027)
+      deadline: "2028-12-31"
+      funded_by: null
+events:
+  - date: "2026-12-17"
+    type: promised
+    text:
+      en: >-
+        The government sets this out in Hope for Britain, its ten-year plan presented to Parliament
+        by the Prime Minister (page 29)
+  - date: "2026-12-17"
+    type: in_plan
+    text:
+      en: >-
+        Named in an official plan: Hope for Britain, Command Paper CP 1734
+    evidence_url: https://assets.publishing.service.gov.uk/media/6b23ea91151adcdc01d0ca17/Hope_for_Britain.pdf#page=31
+  - date: "2028-12-31"
+    type: deadline
+    text:
+      en: >-
+        Every part of England due to be covered by a devolution deal
+replies: []
+reviews:
+  - by: AI Journalist
+    kind: automated
+    "on": "2026-12-20"
+    note:
+      en: >-
+        Quote checked word for word at the source; dates, figures and links checked against the
+        cited sources.

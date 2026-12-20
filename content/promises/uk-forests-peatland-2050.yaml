@@ -1,0 +1,71 @@
+format: openpromises/1
+id: uk-forests-peatland-2050
+headline:
+  en: "Three new forests and 280,000 ha of peatland"
+actor_id: hm-government
+made_on: "2026-12-17"
+venue: parliament
+venue_label:
+  en: >-
+    Command Paper presented to Parliament by the Prime Minister: Hope for Britain (CP 1734)
+area: housing_env
+status: in_plan
+status_note:
+  en: >-
+    The plan adds: “Planting is underway in two forests and we will begin planting the third in
+    2027.” A separate card tracks peatland work against wildfires by 2029.
+responsible:
+  actor_id: hm-government
+origin: llm_intake
+sources:
+  - title: >-
+      Cabinet Office, 17 Dec 2026: Hope for Britain: A ten year plan to take back control (CP 1734), page 106
+    url: https://assets.publishing.service.gov.uk/media/6b23ea91151adcdc01d0ca17/Hope_for_Britain.pdf#page=108
+versions:
+  - version: 1
+    text: >-
+      And to help reach that goal, we will deliver our manifesto commitment to plant three new
+      national forests and restore 280,000 hectares of peatland by 2050.
+    recorded_on: "2026-12-17"
+    source_url: https://assets.publishing.service.gov.uk/media/6b23ea91151adcdc01d0ca17/Hope_for_Britain.pdf#page=108
+    quote_checked_on: "2026-12-20"
+    parameters:
+      who:
+        en: >-
+          Nature and rural communities in England
+      cost:
+        note:
+          en: >-
+            No cost has been published.
+      when:
+        en: >-
+          By 2050; planting of the third forest starts in 2027
+      deadline: "2050-12-31"
+      funded_by: null
+events:
+  - date: "2026-12-17"
+    type: promised
+    text:
+      en: >-
+        The government sets this out in Hope for Britain, its ten-year plan presented to Parliament
+        by the Prime Minister (page 106)
+  - date: "2026-12-17"
+    type: in_plan
+    text:
+      en: >-
+        Named in an official plan: Hope for Britain, Command Paper CP 1734
+    evidence_url: https://assets.publishing.service.gov.uk/media/6b23ea91151adcdc01d0ca17/Hope_for_Britain.pdf#page=108
+  - date: "2050-12-31"
+    type: deadline
+    text:
+      en: >-
+        Three national forests and 280,000 hectares of peatland due
+replies: []
+reviews:
+  - by: AI Journalist
+    kind: automated
+    "on": "2026-12-20"
+    note:
+      en: >-
+        Quote checked word for word at the source; dates, figures and links checked against the
+        cited sources.

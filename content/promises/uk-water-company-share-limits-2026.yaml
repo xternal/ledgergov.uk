@@ -8,7 +8,7 @@ venue: parliament
 venue_label:
   en: Written ministerial statement
 area: housing_env
-status: promised
+status: in_plan
 status_note:
   en: >-
     The Prime Minister announced the change on 29 September 2026; the Environment Secretary repeated
@@ -51,6 +51,14 @@ events:
       en: >-
         The Environment Secretary says the Water Bill will remove the limits on government ownership
         of shares in the major water and sewerage companies in England
+  - date: "2026-12-17"
+    type: in_plan
+    text:
+      en: >-
+        Named in Hope for Britain, the government's ten-year plan presented to Parliament (CP 1734,
+        page 93): “By the end of this Parliament, we will have repealed the ideological ban on
+        public ownership”
+    evidence_url: https://assets.publishing.service.gov.uk/media/6b23ea91151adcdc01d0ca17/Hope_for_Britain.pdf#page=95
 replies: []
 reviews:
   - by: AI Journalist

@@ -1,0 +1,79 @@
+format: openpromises/1
+id: uk-mayoral-business-rates-share-2027
+headline:
+  en: "20% of business rates to mayors"
+actor_id: hm-government
+made_on: "2026-11-26"
+venue: press_release
+venue_label:
+  en: >-
+    Local government finance policy statement 2027 to 2028 (Ministry of Housing, Communities and
+    Local Government)
+area: general_services
+status: promised
+status_note:
+  en: >-
+    The statement calls this the first step towards local and mayoral strategic authorities keeping
+    all locally generated business rates by the end of the decade, which is a separate card. It says
+    several existing mayoral grants are swapped for a share of retained business rates of the same
+    value, and mayoral strategic authorities keep 20% of future growth in business rates until the
+    system is next reset. 2027-28 is read as the financial year starting 1 April 2027. The card
+    moves when the 2027-28 settlement puts the share in place.
+responsible:
+  actor_id: hm-government
+origin: llm_intake
+sources:
+  - title: >-
+      Ministry of Housing, Communities and Local Government policy paper, 26 Nov 2026: Local
+      government finance policy statement 2027 to 2028
+    url: https://www.gov.uk/government/publications/local-government-finance-policy-statement-2027-to-2028/local-government-finance-policy-statement-2027-to-2028
+  - title: >-
+      Written ministerial statement HCWS510, 26 Nov 2026 (Minister for Local Government, Devolution
+      and Regional Growth)
+    url: https://questions-statements.parliament.uk/written-statements/detail/2026-11-26/HCWS510
+versions:
+  - version: 1
+    text: >-
+      From 2027-28, we are taking the first step towards this ambition by introducing a 20% mayoral
+      share of business rates, with further detail on the path towards 100% retention, including
+      increasing the share retained by local authorities, to be set out in due course.
+    recorded_on: "2026-11-26"
+    source_url: https://www.gov.uk/government/publications/local-government-finance-policy-statement-2027-to-2028/local-government-finance-policy-statement-2027-to-2028
+    quote_checked_on: "2026-11-29"
+    parameters:
+      who:
+        en: >-
+          Mayoral strategic authorities in England
+      cost:
+        note:
+          en: >-
+            No cost has been published. The statement says existing mayoral grants are swapped for a
+            share of business rates of the same value.
+      when:
+        en: >-
+          From 2027-28
+      deadline: "2027-04-01"
+      funded_by:
+        en: >-
+          Swapped for several existing mayoral grants of the same value
+events:
+  - date: "2026-11-26"
+    type: promised
+    text:
+      en: >-
+        The local government finance policy statement says a 20% mayoral share of business rates
+        will be introduced from 2027-28
+  - date: "2027-04-01"
+    type: deadline
+    text:
+      en: >-
+        Start of 2027-28, when the 20% mayoral share of business rates is due
+replies: []
+reviews:
+  - by: AI Journalist
+    kind: automated
+    "on": "2026-11-29"
+    note:
+      en: >-
+        Quote checked word for word at the source; dates, figures and links checked against the
+        cited sources.

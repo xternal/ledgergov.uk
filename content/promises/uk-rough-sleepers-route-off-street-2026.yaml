@@ -8,7 +8,7 @@ venue: press_release
 venue_label:
   en: Press release (Prime Minister's Office, 10 Downing Street)
 area: housing_env
-status: promised
+status: delivering
 status_note:
   en: >-
     Announced on the day of the first Rough Sleeping Summit at Downing Street. The release says the
@@ -73,6 +73,14 @@ events:
     text:
       en: >-
         Offer of a route off the street to everyone sleeping rough due before Christmas 2026
+  - date: "2026-11-27"
+    type: delivering
+    text:
+      en: >-
+        A Ministry of Housing, Communities and Local Government release says 3,276 people sleeping
+        rough had at least one offer of a route off the street by the end of October, a month after
+        funding reached local areas on 30 September
+    evidence_url: https://www.gov.uk/government/news/thousands-sleeping-rough-offered-a-route-off-the-streets
 replies: []
 reviews:
   - by: AI Journalist

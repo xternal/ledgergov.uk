@@ -8,7 +8,7 @@ venue: press_release
 venue_label:
   en: Press release (No 10)
 area: economic_affairs
-status: promised
+status: in_plan
 status_note:
   en: >-
     Announced with the Prime Minister's speech on regional innovation on 9 October 2026. The release
@@ -55,6 +55,14 @@ events:
     text:
       en: >-
         The government commits £1bn through UKRI over four years to high-growth innovation clusters
+  - date: "2026-12-17"
+    type: in_plan
+    text:
+      en: >-
+        Named in Hope for Britain, the government's ten-year plan presented to Parliament (CP 1734,
+        page 48): “we will invest £1 billion through UK Research and Innovation (UKRI) over the next
+        four years backing clusters in the industries of the future”
+    evidence_url: https://assets.publishing.service.gov.uk/media/6b23ea91151adcdc01d0ca17/Hope_for_Britain.pdf#page=50
 replies: []
 reviews:
   - by: AI Journalist

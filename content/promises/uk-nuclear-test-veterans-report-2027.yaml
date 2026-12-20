@@ -1,0 +1,70 @@
+format: openpromises/1
+id: uk-nuclear-test-veterans-report-2027
+headline:
+  en: "Nuclear test veterans interim report"
+actor_id: andy-burnham
+made_on: "2026-11-25"
+venue: parliament
+venue_label:
+  en: >-
+    Commons statement
+area: defence
+status: promised
+status_note:
+  en: >-
+    The Prime Minister announced a non-statutory nuclear test veterans independent panel, chaired by
+    Bishop James Jones, who chaired the Hillsborough panel, to oversee disclosure of documents. He
+    said the bishop has agreed to deliver an interim report in time for the 75th anniversary of the
+    first test on 3 October 2027, with final findings to follow as quickly as possible. He also said
+    he expects to make a full apology on or around that date. The card moves when the interim report
+    is published.
+responsible:
+  actor_id: hm-government
+origin: llm_intake
+sources:
+  - title: >-
+      Hansard, House of Commons, 25 Nov 2026: Nuclear Test Veterans (Prime Minister’s statement)
+    url: https://hansard.parliament.uk/Commons/2026-11-25/debates/614A2324-BFE2-40D7-A4A9-6A3E1AED8ED5/NuclearTestVeterans
+versions:
+  - version: 1
+    text: >-
+      I can tell the House that Bishop James has agreed to deliver an interim report in time for the
+      75th anniversary of the first test on 3 October 2027.
+    recorded_on: "2026-11-25"
+    source_url: https://hansard.parliament.uk/Commons/2026-11-25/debates/614A2324-BFE2-40D7-A4A9-6A3E1AED8ED5/NuclearTestVeterans
+    quote_checked_on: "2026-11-29"
+    parameters:
+      who:
+        en: >-
+          Nuclear test veterans and their families
+      cost:
+        note:
+          en: >-
+            No cost has been published.
+      when:
+        en: >-
+          By 3 October 2027
+      deadline: "2027-10-03"
+      funded_by: null
+events:
+  - date: "2026-11-25"
+    type: promised
+    text:
+      en: >-
+        The Prime Minister tells the Commons the chair of the new nuclear test veterans independent
+        panel has agreed to deliver an interim report by 3 October 2027
+  - date: "2027-10-03"
+    type: deadline
+    text:
+      en: >-
+        Interim report of the nuclear test veterans independent panel due by the 75th anniversary of
+        the first test
+replies: []
+reviews:
+  - by: AI Journalist
+    kind: automated
+    "on": "2026-11-29"
+    note:
+      en: >-
+        Quote checked word for word at the source; dates, figures and links checked against the
+        cited sources.

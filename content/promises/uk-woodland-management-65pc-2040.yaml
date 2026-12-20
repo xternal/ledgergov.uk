@@ -1,0 +1,69 @@
+format: openpromises/1
+id: uk-woodland-management-65pc-2040
+headline:
+  en: "65% of woodlands sustainably managed"
+actor_id: hm-government
+made_on: "2026-11-26"
+venue: press_release
+venue_label:
+  en: >-
+    Trees Action Plan for England 2026 to 2030 (Department for Environment, Food & Rural Affairs)
+area: housing_env
+status: promised
+status_note:
+  en: >-
+    An action in the Trees Action Plan for England 2026 to 2030. The target is a range, 65% to 70%,
+    up from 56% now; the plan says reaching the higher end will need action by the whole sector and
+    promises a joint delivery group of government and non-governmental bodies. “By 2040” is read as
+    31 December 2040. The card moves when statistics on woodland in sustainable management are
+    published.
+responsible:
+  actor_id: hm-government
+origin: llm_intake
+sources:
+  - title: >-
+      Department for Environment, Food & Rural Affairs policy paper, 26 Nov 2026: Trees Action Plan
+      for England 2026 to 2030
+    url: https://www.gov.uk/government/publications/trees-action-plan-for-england-2026-to-2030/trees-action-plan-for-england-2026-to-2030-html-version
+versions:
+  - version: 1
+    text: >-
+      increase the percentage of woodlands in sustainable management from the current level of 56%
+      to between 65% and 70% by 2040.
+    recorded_on: "2026-11-26"
+    source_url: https://www.gov.uk/government/publications/trees-action-plan-for-england-2026-to-2030/trees-action-plan-for-england-2026-to-2030-html-version
+    quote_checked_on: "2026-11-29"
+    parameters:
+      who:
+        en: >-
+          Woodland owners and managers in England
+      cost:
+        note:
+          en: >-
+            No cost has been published.
+      when:
+        en: >-
+          By 2040
+      deadline: "2040-12-31"
+      funded_by: null
+events:
+  - date: "2026-11-26"
+    type: promised
+    text:
+      en: >-
+        The Trees Action Plan sets a target to raise the share of woodlands in sustainable
+        management from 56% to between 65% and 70% by 2040
+  - date: "2040-12-31"
+    type: deadline
+    text:
+      en: >-
+        Between 65% and 70% of woodlands due to be in sustainable management by 2040
+replies: []
+reviews:
+  - by: AI Journalist
+    kind: automated
+    "on": "2026-11-29"
+    note:
+      en: >-
+        Quote checked word for word at the source; dates, figures and links checked against the
+        cited sources.

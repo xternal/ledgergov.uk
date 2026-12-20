@@ -1,0 +1,70 @@
+format: openpromises/1
+id: uk-art-works-everywhere-2027
+headline:
+  en: "2,000 artworks for schools and hospitals"
+actor_id: hm-government
+made_on: "2026-11-27"
+venue: press_release
+venue_label:
+  en: >-
+    Press release (Department for Digital, Culture, Media and Sport)
+area: culture
+status: promised
+status_note:
+  en: >-
+    The release says up to 500 state schools and 400 NHS hospitals and healthcare settings in
+    England will get the works, and that the Government Art Collection will work with Art UK to
+    bring 1,000 artworks into the schools. Spring is read as ending on 31 May 2027. The release
+    gives no cost. The card moves when the department reports how many works have been placed.
+responsible:
+  actor_id: hm-government
+origin: llm_intake
+sources:
+  - title: >-
+      Department for Digital, Culture, Media and Sport press release, 27 Nov 2026: Artworks from
+      government buildings to transform classrooms and hospital spaces
+    url: https://www.gov.uk/government/news/artworks-from-government-buildings-to-transform-classrooms-and-hospital-spaces
+versions:
+  - version: 1
+    text: >-
+      The new Art Works Everywhere initiative will bring 2,000 artworks into up to 500 schools and
+      400 NHS hospitals and healthcare settings across England by spring 2027, giving more people
+      the chance to experience great art without having to visit a gallery or museum.
+    recorded_on: "2026-11-27"
+    source_url: https://www.gov.uk/government/news/artworks-from-government-buildings-to-transform-classrooms-and-hospital-spaces
+    quote_checked_on: "2026-11-29"
+    parameters:
+      who:
+        en: >-
+          Pupils in up to 500 schools and patients and staff in 400 NHS hospitals and healthcare
+          settings in England
+      cost:
+        note:
+          en: >-
+            No cost has been published.
+      when:
+        en: >-
+          By spring 2027
+      deadline: "2027-05-31"
+      funded_by: null
+events:
+  - date: "2026-11-27"
+    type: promised
+    text:
+      en: >-
+        The government says the Art Works Everywhere initiative will bring 2,000 artworks into up to
+        500 schools and 400 NHS settings in England by spring 2027
+  - date: "2027-05-31"
+    type: deadline
+    text:
+      en: >-
+        2,000 artworks due in schools and NHS settings by spring 2027
+replies: []
+reviews:
+  - by: AI Journalist
+    kind: automated
+    "on": "2026-11-29"
+    note:
+      en: >-
+        Quote checked word for word at the source; dates, figures and links checked against the
+        cited sources.

@@ -1,0 +1,69 @@
+format: openpromises/1
+id: uk-tree-pest-research-facility-2029
+headline:
+  en: "New tree pest research facility by 2029"
+actor_id: hm-government
+made_on: "2026-11-26"
+venue: press_release
+venue_label:
+  en: >-
+    Trees Action Plan for England 2026 to 2030 (Department for Environment, Food & Rural Affairs)
+area: housing_env
+status: promised
+status_note:
+  en: >-
+    An action in the Trees Action Plan for England 2026 to 2030, with Forest Research named as
+    responsible. The facility, at the Alice Holt Research Station, is for studying high-risk tree
+    pests and diseases. The plan gives no cost for it. The card moves when the facility is built and
+    certified.
+responsible:
+  actor_id: hm-government
+origin: llm_intake
+sources:
+  - title: >-
+      Department for Environment, Food & Rural Affairs policy paper, 26 Nov 2026: Trees Action Plan
+      for England 2026 to 2030
+    url: https://www.gov.uk/government/publications/trees-action-plan-for-england-2026-to-2030/trees-action-plan-for-england-2026-to-2030-html-version
+versions:
+  - version: 1
+    text: >-
+      by March 2029, build and certify a new high-containment research facility at Forest Research’s
+      Alice Holt Research Station to strengthen the UK’s capability to study high-risk tree pests
+      and diseases, improving early detection, preparedness and protection of trees and woodlands.
+    recorded_on: "2026-11-26"
+    source_url: https://www.gov.uk/government/publications/trees-action-plan-for-england-2026-to-2030/trees-action-plan-for-england-2026-to-2030-html-version
+    quote_checked_on: "2026-11-29"
+    parameters:
+      who:
+        en: >-
+          Forest Research; owners of trees and woodlands at risk from pests and diseases
+      cost:
+        note:
+          en: >-
+            No cost has been published.
+      when:
+        en: >-
+          By March 2029
+      deadline: "2029-03-31"
+      funded_by: null
+events:
+  - date: "2026-11-26"
+    type: promised
+    text:
+      en: >-
+        The Trees Action Plan says a new high-containment research facility will be built and
+        certified at Forest Research’s Alice Holt station by March 2029
+  - date: "2029-03-31"
+    type: deadline
+    text:
+      en: >-
+        High-containment tree pest research facility at Alice Holt due to be built and certified
+replies: []
+reviews:
+  - by: AI Journalist
+    kind: automated
+    "on": "2026-11-29"
+    note:
+      en: >-
+        Quote checked word for word at the source; dates, figures and links checked against the
+        cited sources.

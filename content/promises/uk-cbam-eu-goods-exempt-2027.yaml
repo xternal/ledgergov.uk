@@ -25,6 +25,10 @@ sources:
       Department for Energy Security and Net Zero, 20 Nov 2026: UK-EU ETS linking agreement:
       explainer
     url: https://www.gov.uk/government/publications/uk-eu-linking-agreement-explainer/uk-eu-linking-agreement-explainer
+  - title: >-
+      Written ministerial statement HCWS495, 23 Nov 2026: UK Carbon Border Adjustment Mechanism -
+      UK-EU ETS Linking Agreement
+    url: https://questions-statements.parliament.uk/written-statements/detail/2026-11-23/HCWS495
 versions:
   - version: 1
     text: >-
@@ -46,6 +50,29 @@ versions:
           From 1 January 2027
       deadline: "2027-01-01"
       funded_by: null
+  - version: 2
+    text: >-
+      Today, the Government is confirming that it will introduce an amendment to the Finance Bill to
+      exempt goods originating in the EU, EEA, and Switzerland from the UK CBAM. The amendment will
+      be introduced early next year but will apply retrospectively to CBAM goods imported from 1
+      January 2027, subject to parliamentary approval.
+    recorded_on: "2026-11-23"
+    source_url: https://questions-statements.parliament.uk/written-statements/detail/2026-11-23/HCWS495
+    quote_checked_on: "2026-11-29"
+    parameters:
+      who:
+        en: >-
+          Importers of goods made in the EU, EEA and Switzerland
+      cost:
+        note:
+          en: >-
+            No cost has been published.
+      when:
+        en: >-
+          Finance Bill amendment early in 2027, applying retrospectively to goods imported from 1
+          January 2027
+      deadline: "2027-01-01"
+      funded_by: null
 events:
   - date: "2026-11-20"
     type: promised
@@ -58,6 +85,14 @@ events:
     text:
       en: >-
         Exemption of EU, EEA and Swiss goods from the UK carbon border levy due to start
+  - date: "2026-11-23"
+    type: reworded
+    text:
+      en: >-
+        In a written statement the Financial Secretary to the Treasury, James Murray, says the
+        exemption will be made by an amendment to the Finance Bill introduced early in 2027, applying
+        retrospectively to goods imported from 1 January 2027, subject to parliamentary approval
+    evidence_url: https://questions-statements.parliament.uk/written-statements/detail/2026-11-23/HCWS495
 replies: []
 reviews:
   - by: AI Journalist
@@ -67,3 +102,10 @@ reviews:
       en: >-
         Quote checked word for word at the source; dates, figures and links checked against the
         cited sources.
+  - by: AI Journalist
+    kind: automated
+    "on": "2026-11-29"
+    note:
+      en: >-
+        Version 2: quote checked word for word at the source (written ministerial statement
+        HCWS495).
