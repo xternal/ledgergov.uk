@@ -1,0 +1,56 @@
+# One weekly editor's desk run over one intake pull request (docs/desk/ROUTINE.md, step 7).
+# Since 19 October 2026 `candidates` counts quotes (each draft's `quote` and each of its `also`) and
+# `drafts` counts draft files; every quote has exactly one outcome, so the outcomes add up to `candidates`.
+intake_date: "2026-12-07"
+triaged_on: "2026-12-13"
+by: Claude as AI Journalist (weekly ledger desk, Pavel's Mac)
+pull_request: 277
+sources_read: 13
+drafts: 13
+candidates: 29
+outcomes:
+  card: 6
+  reworded: 0
+  duplicate: 3
+  existing: 5
+  grant: 1
+  done: 0
+  process: 9
+  broad: 0
+  event: 0
+  cap: 5
+  other: 0
+quotes_exact: 6
+new_actors: []
+cards:
+  - uk-paper-share-certificates-end-2027
+  - uk-digit-digital-gilt-2027
+  - uk-6500-expert-teachers-2026
+  - uk-lifelong-learning-entitlement-2027
+  - uk-ghana-extradition-treaty-2027
+  - uk-defence-youth-opportunities-2030
+reworded: []
+dropped:
+  - { draft: 2026-12-07-govuk-britain-steps-up-push-to-lead-next-generation-of-global-fina-1, quote: "also[0]", code: process, note: "extending the Digital Securities Sandbox to 2032: a change to a regulatory scheme" }
+  - { draft: 2026-12-07-govuk-britain-steps-up-push-to-lead-next-generation-of-global-fina-1, quote: "also[1]", code: process, note: "stablecoins usable for settlement inside the Sandbox from 2027: a change to a regulatory scheme" }
+  - { draft: 2026-12-07-govuk-childhood-first-government-raises-social-media-age-to-16-fro-1, quote: "quote", code: existing, note: "social media age of 16 from 26 May 2027 is uk-social-media-ban-under-16s-2027; the regulations laid on 8 December are evidence for that card" }
+  - { draft: 2026-12-07-govuk-childhood-first-government-raises-social-media-age-to-16-fro-1, quote: "also[0]", code: process, note: "a £20 million uplift for Ofcom funded through industry fees: regulator funding" }
+  - { draft: 2026-12-07-govuk-children-better-protected-under-tough-new-sex-offence-laws-t-1, quote: "quote", code: process, note: "commencement of offences already in the Crime and Policing Act 2026 (regulations to be signed on 14 December 2026)" }
+  - { draft: 2026-12-07-govuk-children-better-protected-under-tough-new-sex-offence-laws-t-1, quote: "also[0]", code: process, note: "police data standards in the Police Reform Bill and commissioning research" }
+  - { draft: 2026-12-07-govuk-major-defence-investment-summit-brings-total-private-investm-1, quote: "quote", code: cap, note: "National Wealth Fund and British Business Bank to deploy up to £5 billion over four years into defence and dual-use sectors (https://www.gov.uk/government/news/major-defence-investment-summit-brings-total-private-investment-into-uk-defence-this-year-to-16-billion)" }
+  - { draft: 2026-12-07-govuk-new-domestic-abuse-courts-to-protect-victims-and-hold-abuser-1, quote: "quote", code: process, note: "a pilot at Stratford and Sheffield magistrates’ courts with no date" }
+  - { draft: 2026-12-07-govuk-paper-creative-industries-job-plan-1, quote: "quote", code: existing, note: "Jobs Guarantee eligibility from 12 months from April 2027 is uk-jobs-guarantee-12-months-2027" }
+  - { draft: 2026-12-07-govuk-paper-creative-industries-job-plan-1, quote: "also[1]", code: process, note: "new performing arts and creative qualifications available from September 2030" }
+  - { draft: 2026-12-07-govuk-paper-creative-industries-job-plan-1, quote: "also[2]", code: cap, note: "an extra £1 billion towards the Growth and Skills Levy to support 50,000 more young apprentices, no date (Creative Industries Jobs Plan)" }
+  - { draft: 2026-12-07-govuk-paper-creative-industries-job-plan-1, quote: "also[3]", code: process, note: "legislation to extend portable apprenticeships into screen production, no date" }
+  - { draft: 2026-12-07-govuk-paper-creative-industries-job-plan-1, quote: "also[4]", code: existing, note: "Union Learning Fund at £15 million a year is uk-union-learning-fund-2026" }
+  - { draft: 2026-12-07-govuk-paper-creative-industries-job-plan-1, quote: "also[6]", code: existing, note: "NDA ban for harassment and victims of crime is uk-nda-harassment-ban-2027" }
+  - { draft: 2026-12-07-govuk-uk-signs-best-ever-services-trade-deal-with-switzerland-1, quote: "quote", code: cap, note: "UK nationals to use e-gates at Zurich, Geneva and Basel airports by 2030; delivery rests with the Swiss authorities (https://www.gov.uk/government/news/uk-signs-best-ever-services-trade-deal-with-switzerland)" }
+  - { draft: 2026-12-07-govuk-uk-steps-up-support-for-ukraine-as-leaders-meet-inspiring-br-1, quote: "quote", code: cap, note: "a new tranche of Storm Shadow missiles to be delivered to Ukraine from next month; deliveries are hard to check from public sources (https://www.gov.uk/government/news/uk-steps-up-support-for-ukraine-as-leaders-meet-inspiring-brits-benefitting-from-joint-partnership)" }
+  - { draft: 2026-12-07-hansard-7ad51b11-1, quote: "quote", code: cap, note: "Mark Garnier (Conservative): cut business electricity bills by 20%, scrap business rates on high street shops and pubs, scrap the packaging tax and repeal the Employment Rights Act 2025; needs a new actor (Hansard, Poundland Administration, 7 Dec 2026)" }
+  - { draft: 2026-12-07-wms-hcws540-1, quote: "also[0]", code: duplicate, note: "45,000 apprenticeships a year by 2030 is uk-45000-apprenticeships-a-year-2030 (intake 2026-12-06)" }
+  - { draft: 2026-12-07-wms-hcws540-1, quote: "also[1]", code: grant, note: "£15 million over three years for a Carbon Fibre Development Facility in Cheshire" }
+  - { draft: 2026-12-07-wms-hcws541-1, quote: "quote", code: existing, note: "the £1.2bn Guarantor’s Fund transfer and higher pensions from April 2027 are uk-miners-pension-rise-2027 (intake 2026-12-04, pull request #272)" }
+  - { draft: 2026-12-07-wms-hcws541-1, quote: "also[0]", code: process, note: "trustees allowed to pay bonuses more often than every three years" }
+  - { draft: 2026-12-07-wms-hcws545-1, quote: "quote", code: duplicate, note: "corridor care ended by December 2028 is uk-end-corridor-care-2028 (intake 2026-12-06)" }
+  - { draft: 2026-12-07-wms-hcws545-1, quote: "also[0]", code: duplicate, note: "95% four-hour standard for children by March 2028 is uk-children-a-and-e-four-hours-2028 (intake 2026-12-06)" }

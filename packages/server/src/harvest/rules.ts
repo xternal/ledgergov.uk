@@ -15,6 +15,14 @@
  * real dropped quotes and keeps every quote on a card published by
  * 19 October 2026. Rules read the quote only, never who said it, so they treat
  * every speaker and party the same (invariant 6).
+ *
+ * 1 December 2026: the November backtest found 62 quotes the desk dropped as
+ * process (46) or grant (16) and none caught by these rules. The rules added
+ * then (regulations laid or amended, a fund opening for applications, the
+ * yearly finance settlement, "minded to", recipients sharing a sum,
+ * humanitarian aid, a sum under £1 million funding one project) catch 25 of
+ * them and drop no quote on any card on main that day, nor any November quote
+ * the desk kept as a commitment. The other 37 are left to the model's label.
  */
 
 export type RuleCode = "process" | "grant";
@@ -45,8 +53,48 @@ export const RULES: Rule[] = [
     code: "process",
     label: "lays an order, regulations or a code before Parliament",
     test: (q) =>
-      /\blay (?:an?|the) (?:draft |new |statutory |final )?(?:order|regulations|statutory instrument|code of practice|code)\b/i.test(q) ||
-      /\b(?:bring(?:ing)?|lay(?:ing)?|put(?:ting)?)\b[^.]{0,80}\bbefore Parliament\b/i.test(q),
+      /\blay (?:an?|the) (?:(?!(?:foundations?|groundwork|basis|for)\b)[\w()-]+ ){0,6}?(?:order|regulations|statutory instrument|code of practice|code)\b/i.test(q) ||
+      /\b(?:bring(?:ing)?|lay(?:ing)?|put(?:ting)?)\b[^.]{0,80}\bbefore Parliament\b/i.test(q) ||
+      // Passive: "Amendments to these regulations will be laid in due course" (Nov 2026), never "laid out".
+      /\b(?:regulations|amendments?|orders?|instruments?|code)\b[^.]{0,60}\b(?:will|to) be laid\b(?! out)/i.test(q),
+  },
+  {
+    code: "process",
+    label: "amends named regulations, an order or legislation",
+    test: (q) =>
+      /\bamend(?:s|ing)? the (?:[A-Z(][\w()’'-]*,? ){1,8}(?:Regulations|Order|Rules) (?:19|20)\d{2}\b/.test(q) ||
+      /\b(?:is|are) amending (?:the )?(?:[A-Z]{2,} )?(?:legislation|regulations)\b/i.test(q) ||
+      /^These (?:draft )?regulations\b/i.test(q) ||
+      /\bThe measure will have effect (?:from|on)\b/i.test(q),
+  },
+  {
+    code: "process",
+    label: "starts or continues a legislative or policy process",
+    test: (q) =>
+      /\b(?:begin|start|commence) the (?:formal )?(?:legislative|parliamentary) process\b/i.test(q) ||
+      /\b(?:continue|begin|start|undertake) (?:\w+ )?policy development\b/i.test(q),
+  },
+  {
+    code: "process",
+    label: "a fund opens for applications",
+    test: (q) =>
+      /\bopens? for applications\b|\bwelcoming applications\b|\bwill open to (?:organisations|applicants|applications|bids)\b/i.test(q) ||
+      /\bapplications? (?:for [^.]{0,120}?)?(?:will (?:open|be open)|opens?|is open|are open)\b/i.test(q),
+  },
+  {
+    code: "process",
+    label: "sets who sits on a board",
+    test: (q) => /\bboards? (?:must|will|shall) (?:have|include) at least one (?:member|trustee|director|representative)\b/i.test(q),
+  },
+  {
+    code: "process",
+    label: "the yearly local government finance settlement",
+    test: (q) => /\bCore Spending Power\b/.test(q),
+  },
+  {
+    code: "process",
+    label: "only minded to act",
+    test: (q) => /\b(?:is|are|remains?) minded to\b/i.test(q),
   },
   {
     code: "process",
@@ -108,6 +156,26 @@ export const RULES: Rule[] = [
     code: "grant",
     label: "named places receive repairs",
     test: (q) => /\b(?:will|to) (?:benefit from|receive) (?:restoration|repairs?|refurbishment|renovation)\b/i.test(q),
+  },
+  {
+    code: "grant",
+    label: "recipients share out a sum",
+    test: (q) =>
+      /\breceiv(?:e|es|ing) a share of\b[^.]{0,20}£/i.test(q) ||
+      new RegExp(String.raw`\b${RECIPIENTS} (?:will )?share (?:more than |over |up to )?£`, "i").test(q) ||
+      /\breceiv(?:e|es|ing) (?:their|its|a|the) (?:[\w-]+ ){0,4}?grant payments?\b/i.test(q),
+  },
+  {
+    code: "grant",
+    label: "humanitarian aid",
+    test: (q) => /£[^.]{0,40}\bhumanitarian (?:assistance|aid|support|funding)\b/i.test(q),
+  },
+  {
+    code: "grant",
+    label: "a sum under £1 million funds one project",
+    // "An additional £650,000 will help…", "More than £740,000 will fund…" (Nov 2026). Not fines, thresholds or limits: the sum must be what does the funding.
+    test: (q) =>
+      /(?:^|[.;:]\s)(?:An? (?:additional|further|extra|new) |More than |Over |Up to )?£\d{1,3},\d{3}(?![\d,]| ?(?:k|m|bn|million|billion)\b) will (?:fund|help|expand|support|go to|pay for|be (?:used|spent|invested))\b/i.test(q),
   },
 ];
 

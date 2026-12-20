@@ -8,7 +8,7 @@ venue: parliament
 venue_label:
   en: Prime Minister's Questions
 area: social_protection
-status: promised
+status: in_plan
 status_note:
   en: >-
     Answering a question on social care, the Prime Minister said co-operative principles will be at
@@ -56,6 +56,13 @@ events:
     type: promised
     text:
       en: The Prime Minister tells the Commons the government will create a national care service
+  - date: "2026-12-17"
+    type: in_plan
+    text:
+      en: >-
+        Named in Hope for Britain, the government's ten-year plan presented to Parliament (CP 1734,
+        page 21): “a new National Care Service built around care at home”
+    evidence_url: https://assets.publishing.service.gov.uk/media/6b23ea91151adcdc01d0ca17/Hope_for_Britain.pdf#page=23
 replies: []
 reviews:
   - by: AI Journalist

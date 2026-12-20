@@ -1,0 +1,64 @@
+format: openpromises/1
+id: uk-cockermouth-flood-defence-works-2027
+headline:
+  en: Flood defence works in Cockermouth from 2027
+actor_id: hm-government
+made_on: "2026-12-03"
+venue: press_release
+venue_label:
+  en: Press release (Environment Agency)
+area: housing_env
+status: promised
+status_note:
+  en: >-
+    The Old Courthouse in Cockermouth partially collapsed in October 2023 and raises the flood risk
+    in the town centre. The Environment Agency says it will take the building down and build a
+    substantial temporary flood defence, starting in late spring 2027 and taking about six months,
+    with Cocker Bridge closed during the works. Late spring is read as by 31 May 2027 for the start.
+    The card moves when the works start and when the defence is complete.
+responsible:
+  actor_id: hm-government
+origin: llm_intake
+sources:
+  - title: >-
+      Environment Agency press release, 3 Dec 2026: Essential flood defence works in Cockermouth to
+      be carried out
+    url: https://www.gov.uk/government/news/essential-flood-defence-works-in-cockermouth-to-be-carried-out
+versions:
+  - version: 1
+    text: >-
+      The work, planned to begin in late spring 2027, is expected to take approximately six months
+      involving the use of cranes and requires Cocker Bridge to be closed during the works.
+    recorded_on: "2026-12-03"
+    source_url: https://www.gov.uk/government/news/essential-flood-defence-works-in-cockermouth-to-be-carried-out
+    quote_checked_on: "2026-12-06"
+    parameters:
+      who:
+        en: Homes and businesses in central Cockermouth
+      cost:
+        note:
+          en: No cost has been published.
+      when:
+        en: Starting late spring 2027 and taking about six months
+      deadline: "2027-05-31"
+      funded_by: null
+events:
+  - date: "2026-12-03"
+    type: promised
+    text:
+      en: >-
+        The Environment Agency says works to demolish the Old Courthouse and build a temporary flood
+        defence in Cockermouth will start in late spring 2027
+  - date: "2027-05-31"
+    type: deadline
+    text:
+      en: Flood defence works in Cockermouth due to start in late spring 2027
+replies: []
+reviews:
+  - by: AI Journalist
+    kind: automated
+    "on": "2026-12-06"
+    note:
+      en: >-
+        Quote checked word for word at the source; dates, figures and links checked against the
+        cited sources.

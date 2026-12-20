@@ -1,0 +1,78 @@
+format: openpromises/1
+id: uk-named-midwife-every-woman-2029
+headline:
+  en: Named midwife for every pregnant woman by 2029
+actor_id: hm-government
+made_on: "2026-12-10"
+venue: press_release
+venue_label:
+  en: "Maternity and neonatal action plan: phase 1"
+area: health
+status: promised
+status_note:
+  en: >-
+    Continuity of care: the same small team looks after a woman during pregnancy and after birth.
+    The press release the same day says around £5 million will fund a midwifery leader in every
+    maternity unit in England to support it, within a £70 million package. The minister told the
+    Commons it will reach the most deprived communities first. The card moves when the NHS reports
+    how many women have a named midwife.
+responsible:
+  actor_id: hm-government
+origin: llm_intake
+sources:
+  - title: >-
+      Department of Health and Social Care, 10 Dec 2026: Maternity and neonatal action plan: phase 1
+    url: https://www.gov.uk/government/publications/maternity-and-neonatal-action-plan-phase-1/maternity-and-neonatal-action-plan-phase-1
+  - title: >-
+      Department of Health and Social Care press release, 10 Dec 2026: £70 million to boost safety
+      and care for women and babies
+    url: https://www.gov.uk/government/news/70-million-to-boost-safety-and-care-for-women-and-babies
+  - title: >-
+      Hansard, House of Commons, 10 Dec 2026: Patient Safety: Maternity Services and Urgent Care
+      (Minister for Secondary Care's statement)
+    url: https://hansard.parliament.uk/Commons/2026-12-10/debates/1DAEA783-1AAA-4992-B862-AEC31B294A4B/PatientSafetyMaternityServicesAndUrgentCare
+  - title: >-
+      Department of Health and Social Care, 10 Dec 2026: Progress against Baroness Amos’s
+      recommendations
+    url: https://www.gov.uk/government/publications/maternity-and-neonatal-action-plan-phase-1/progress-against-baroness-amoss-recommendations
+versions:
+  - version: 1
+    text: >-
+      By March 2029, every woman will have a named midwife who works in a small team and provides
+      care during pregnancy and after birth. For those women with medical and social needs, this
+      will be alongside a named obstetrician and the wider team.
+    recorded_on: "2026-12-10"
+    source_url: https://www.gov.uk/government/publications/maternity-and-neonatal-action-plan-phase-1/maternity-and-neonatal-action-plan-phase-1
+    quote_checked_on: "2026-12-13"
+    parameters:
+      who:
+        en: Pregnant women and new mothers in England
+      cost:
+        note:
+          en: >-
+            Around £5 million for a midwifery leader in every maternity unit, part of a £70 million
+            maternity package; no period stated.
+      when:
+        en: By March 2029
+      deadline: "2029-03-31"
+      funded_by: null
+events:
+  - date: "2026-12-10"
+    type: promised
+    text:
+      en: >-
+        The maternity and neonatal action plan says every woman will have a named midwife working in
+        a small team by March 2029
+  - date: "2029-03-31"
+    type: deadline
+    text:
+      en: A named midwife for every woman due by March 2029
+replies: []
+reviews:
+  - by: AI Journalist
+    kind: automated
+    "on": "2026-12-13"
+    note:
+      en: >-
+        Quote checked word for word at the source; dates, figures and links checked against the
+        cited sources.

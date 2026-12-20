@@ -1,0 +1,66 @@
+format: openpromises/1
+id: uk-cap-overseas-donations
+headline:
+  en: "Cap overseas donations to political parties"
+actor_id: hm-government
+made_on: "2026-12-17"
+venue: parliament
+venue_label:
+  en: >-
+    Command Paper presented to Parliament by the Prime Minister: Hope for Britain (CP 1734)
+area: general_services
+status: in_plan
+status_note:
+  en: >-
+    “It” is the Representation of the People Bill, which the plan says is “currently in its final
+    stages in Parliament”; the same Bill extends the vote to 16- and 17-year-olds. No date is given.
+    The card moves when the Bill receives Royal Assent and when the cap takes effect.
+responsible:
+  actor_id: hm-government
+origin: llm_intake
+sources:
+  - title: >-
+      Cabinet Office, 17 Dec 2026: Hope for Britain: A ten year plan to take back control (CP 1734), page 38
+    url: https://assets.publishing.service.gov.uk/media/6b23ea91151adcdc01d0ca17/Hope_for_Britain.pdf#page=40
+versions:
+  - version: 1
+    text: >-
+      And it will ensure financial donations to political parties are transparent and that we cap
+      overseas donations to tackle the risk of foreign interference in our democracy.
+    recorded_on: "2026-12-17"
+    source_url: https://assets.publishing.service.gov.uk/media/6b23ea91151adcdc01d0ca17/Hope_for_Britain.pdf#page=40
+    quote_checked_on: "2026-12-20"
+    parameters:
+      who:
+        en: >-
+          Political parties and their donors
+      cost:
+        note:
+          en: >-
+            No cost has been published.
+      when:
+        en: >-
+          When the Representation of the People Bill becomes law
+      funded_by: null
+events:
+  - date: "2026-12-17"
+    type: promised
+    text:
+      en: >-
+        The government sets this out in Hope for Britain, its ten-year plan presented to Parliament
+        by the Prime Minister (page 38)
+  - date: "2026-12-17"
+    type: in_plan
+    text:
+      en: >-
+        Named in an official plan: Hope for Britain, Command Paper CP 1734
+    evidence_url: https://assets.publishing.service.gov.uk/media/6b23ea91151adcdc01d0ca17/Hope_for_Britain.pdf#page=40
+replies: []
+reviews:
+  - by: AI Journalist
+    kind: automated
+    "on": "2026-12-20"
+    note:
+      en: >-
+        Quote checked word for word at the source; dates, figures and links checked against the
+        cited sources.

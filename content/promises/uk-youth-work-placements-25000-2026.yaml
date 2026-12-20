@@ -9,7 +9,7 @@ venue_label:
   en: >-
     Prime Minister's Questions
 area: social_protection
-status: promised
+status: in_plan
 status_note:
   en: >-
     Answering at Prime Minister’s Questions the day after the Milburn review, Andy Burnham said he
@@ -53,6 +53,14 @@ events:
       en: >-
         The Prime Minister says a youth opportunity service will initially deliver 25,000 quality
         work placements for 16 and 17 year olds
+  - date: "2026-12-17"
+    type: in_plan
+    text:
+      en: >-
+        Named in Hope for Britain, the government's ten-year plan presented to Parliament (CP 1734,
+        page 135): “starting with a £500 million downpayment to support 25,000 young people next
+        year, by providing 45 day work placements”
+    evidence_url: https://assets.publishing.service.gov.uk/media/6b23ea91151adcdc01d0ca17/Hope_for_Britain.pdf#page=137
 replies: []
 reviews:
   - by: AI Journalist

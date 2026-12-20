@@ -1,4 +1,10 @@
 {
+  "00b34dc99291a71a5a94a7814f1827f8006b57f763c27f8d7e54a3e0a77ef17f|https://hansard.parliament.uk/Commons/2026-12-01/debates/82BE72D9-32C0-45E1-BECD-93B5CDF01F0E/ArmouredCavalryProgramme": {
+    "match": "exact",
+    "url": "https://hansard.parliament.uk/Commons/2026-12-01/debates/82BE72D9-32C0-45E1-BECD-93B5CDF01F0E/ArmouredCavalryProgramme",
+    "checked_on": "2026-12-06",
+    "sha256": "7d8882edf47f90f4b186acfad5f35dc762fc062bde71ce05abd3ad561187bad7"
+  },
   "019db6d88a58d0066d232be0660c2ae9d3b6e343fab5ada4fd2e86e8219606cf|https://www.gov.uk/government/news/new-one-stop-shop-for-flood-preparedness-launched-as-we-approach-more-weather-whiplash": {
     "match": "exact",
     "url": "https://www.gov.uk/government/news/new-one-stop-shop-for-flood-preparedness-launched-as-we-approach-more-weather-whiplash",
@@ -83,11 +89,23 @@
     "checked_on": "2026-11-15",
     "sha256": "a6a8e9701173bc056ba866011e5d3443cd42362935a27546d2d388b4ab63988d"
   },
+  "07e0ff9a223ef0fbc024a2f32ff21713fe32c4988dee5cee085790996ba0d330|https://www.gov.uk/government/news/new-cctv-pilot-and-guidance-to-keep-children-safe-in-nurseries": {
+    "match": "exact",
+    "url": "https://www.gov.uk/government/news/new-cctv-pilot-and-guidance-to-keep-children-safe-in-nurseries",
+    "checked_on": "2026-12-06",
+    "sha256": "4eb00113092a612171a9dabc430a009e2b7b6dd0ce81a68a7b89d3784aa091db"
+  },
   "08716a1b877f172551f1c2db2d40b6f30d28eee44014db390b9b1041e047ee38|https://www.kemibadenoch.org.uk/news/kemi-badenoch-mp-net-zero-has-failed-and-made-your-electricity-more-expensive-heres-my-plan": {
     "match": "exact",
     "url": "https://www.kemibadenoch.org.uk/news/kemi-badenoch-mp-net-zero-has-failed-and-made-your-electricity-more-expensive-heres-my-plan",
     "checked_on": "2026-10-20",
     "sha256": "72e8f4468a5218999e207b9193115e1fb02a92b96cd6ae5379df9b4f8b4a86b5"
+  },
+  "09c5e584556a0b67bea9b91f704e64068bc56d35f350bbe87d89f98974b03885|https://assets.publishing.service.gov.uk/media/6b23ea91151adcdc01d0ca17/Hope_for_Britain.pdf#page=39": {
+    "match": "exact",
+    "url": "https://assets.publishing.service.gov.uk/media/6b23ea91151adcdc01d0ca17/Hope_for_Britain.pdf#page=39",
+    "checked_on": "2026-12-20",
+    "sha256": "e828b057ffa13b0c540d0a60298b7f01c2e7c4407edb5bf1e36a4598fc240c0e"
   },
   "0a91305927a05728045134ac99bc546ae1b6976ca700286424333b2bd2a66079|https://greenparty.org.uk/2026/04/23/greens-announce-three-step-plan-to-boost-high-streets-across-the-country/": {
     "match": "exact",
@@ -100,6 +118,12 @@
     "url": "https://www.gov.uk/government/news/budget-2026-breathing-space-for-welsh-families-and-businesses",
     "checked_on": "2026-11-01",
     "sha256": "d5e8d80873136535109fd5f5936c91285a44e808c915792fb0bdbd3958f3b0bf"
+  },
+  "0c7a283842916e9674f665ae95c5225447045c86043ccbc782dbc86f09118af5|https://assets.publishing.service.gov.uk/media/6b23ea91151adcdc01d0ca17/Hope_for_Britain.pdf#page=85": {
+    "match": "exact",
+    "url": "https://assets.publishing.service.gov.uk/media/6b23ea91151adcdc01d0ca17/Hope_for_Britain.pdf#page=85",
+    "checked_on": "2026-12-20",
+    "sha256": "e828b057ffa13b0c540d0a60298b7f01c2e7c4407edb5bf1e36a4598fc240c0e"
   },
   "0ca6e314a38ac97d8ff5b84e59eb6c0dd27473e022c538d4ea4ed4b1ed763338|https://www.gov.uk/government/news/defence-contracts-to-prioritise-british-jobs-and-skills": {
     "match": "exact",
@@ -119,11 +143,35 @@
     "checked_on": "2026-10-27",
     "sha256": "4d0e12743a620c33ce2296fd30d83ced3b301683ab34ee22b3e1ec3740902967"
   },
+  "0d51b7ba769b20de5f3a91690503f04ca0584862165ac5d8f37070d8cf389b90|https://www.gov.uk/government/news/health-secretary-sets-plan-for-nhs-to-eradicate-corridor-care": {
+    "match": "exact",
+    "url": "https://www.gov.uk/government/news/health-secretary-sets-plan-for-nhs-to-eradicate-corridor-care",
+    "checked_on": "2026-12-13",
+    "sha256": "3559e8d0810490838fd0f9535d8c6f44163887a8aa6c7bdeccbbdb2a1db7a378"
+  },
+  "0eaa9dcc265431590f96d88f3defac42dd74731f38f3b44ba062294a1e38b7ca|https://www.gov.uk/government/publications/maternity-and-neonatal-action-plan-phase-1/maternity-and-neonatal-action-plan-phase-1": {
+    "match": "exact",
+    "url": "https://www.gov.uk/government/publications/maternity-and-neonatal-action-plan-phase-1/maternity-and-neonatal-action-plan-phase-1",
+    "checked_on": "2026-12-13",
+    "sha256": "8072253f2f61d6b0a18156e7abc692dc8b5f8cb678758106b992c72382200c2f"
+  },
+  "136efbd211b738fb8b4384273f50c0271ade9634531f43522f5aab1a2b2da1bc|https://assets.publishing.service.gov.uk/media/6b23ea91151adcdc01d0ca17/Hope_for_Britain.pdf#page=76": {
+    "match": "exact",
+    "url": "https://assets.publishing.service.gov.uk/media/6b23ea91151adcdc01d0ca17/Hope_for_Britain.pdf#page=76",
+    "checked_on": "2026-12-20",
+    "sha256": "e828b057ffa13b0c540d0a60298b7f01c2e7c4407edb5bf1e36a4598fc240c0e"
+  },
   "13a001ae01ebcbad5ee4de03d6716e5dcf4f577502df9764a3c0e99ddfa7abe9|https://hansard.parliament.uk/Commons/2026-10-12/debates/54FB2EDB-83AF-40FE-8A98-A914AD221CD7/InternationalUpdate": {
     "match": "exact",
     "url": "https://hansard.parliament.uk/Commons/2026-10-12/debates/54FB2EDB-83AF-40FE-8A98-A914AD221CD7/InternationalUpdate",
     "checked_on": "2026-10-13",
     "sha256": "8f7e57b95431ba6fb4e8c63ee5ba7d21818edf72fe628943c5cc3e5203cc76d9"
+  },
+  "13ca161a6b79fe4945eda8a2f21e1da5cb599b13472d53a0b4677da52842d0f9|https://assets.publishing.service.gov.uk/media/6b23ea91151adcdc01d0ca17/Hope_for_Britain.pdf#page=169": {
+    "match": "exact",
+    "url": "https://assets.publishing.service.gov.uk/media/6b23ea91151adcdc01d0ca17/Hope_for_Britain.pdf#page=169",
+    "checked_on": "2026-12-20",
+    "sha256": "e828b057ffa13b0c540d0a60298b7f01c2e7c4407edb5bf1e36a4598fc240c0e"
   },
   "13d5f8371bffef0845613b0328c75c9ed11040b20328af88ab1a019f79f076b8|https://www.gov.uk/government/news/40-million-for-gps-to-keep-vulnerable-patients-out-of-hospital-this-winter": {
     "match": "exact",
@@ -142,6 +190,12 @@
     "url": "https://www.gov.uk/government/news/new-cameras-and-sensors-to-help-protect-fish-stocks-marine-life-in-english-waters",
     "checked_on": "2026-11-15",
     "sha256": "ac4412103e57e133184cc509ed7625e3ac22c67b2947c2dd0b513263d36c5ebb"
+  },
+  "17c6aeb8db3891b28ebd8c5bf4bba71d787d71e8af8a8a552bfc2f9bda3dd461|https://assets.publishing.service.gov.uk/media/6b23ea91151adcdc01d0ca17/Hope_for_Britain.pdf#page=31": {
+    "match": "exact",
+    "url": "https://assets.publishing.service.gov.uk/media/6b23ea91151adcdc01d0ca17/Hope_for_Britain.pdf#page=31",
+    "checked_on": "2026-12-20",
+    "sha256": "e828b057ffa13b0c540d0a60298b7f01c2e7c4407edb5bf1e36a4598fc240c0e"
   },
   "17f1531c6b34284af5cabcfe241eb208046d834bb7246be0c4b07d52a1a97456|https://hansard.parliament.uk/Commons/2026-11-25/debates/53075982-F523-4408-A7C7-2BBDA7734AB0/Engagements": {
     "match": "exact",
@@ -185,11 +239,29 @@
     "checked_on": "2026-11-01",
     "sha256": "b5cfad47789028d89f8334db78b6756409db2999b58711a6b26c8f7042661797"
   },
+  "1bbcae5033fcff0843a0328b9c9887d12c0d9fb7c44f7eb8e6a7fca21b7ea8e7|https://www.gov.uk/government/news/new-legal-package-to-make-justice-more-affordable": {
+    "match": "exact",
+    "url": "https://www.gov.uk/government/news/new-legal-package-to-make-justice-more-affordable",
+    "checked_on": "2026-12-13",
+    "sha256": "110f71055f119a0559426ef9c1b7dcca0e890ba57d408e25e3d1bc3436458897"
+  },
+  "1c4df3c381bda807314aaaaa215257cef623400697b8e77f9193afecea1d0849|https://assets.publishing.service.gov.uk/media/6b23ea91151adcdc01d0ca17/Hope_for_Britain.pdf#page=128": {
+    "match": "exact",
+    "url": "https://assets.publishing.service.gov.uk/media/6b23ea91151adcdc01d0ca17/Hope_for_Britain.pdf#page=128",
+    "checked_on": "2026-12-20",
+    "sha256": "e828b057ffa13b0c540d0a60298b7f01c2e7c4407edb5bf1e36a4598fc240c0e"
+  },
   "1cf5fe849c032f02f92caa45d284871a08e41b10f8516b3f373f756b23683fd8|https://questions-statements.parliament.uk/written-statements/detail/2026-10-12/HCWS364": {
     "match": "exact",
     "url": "https://questions-statements.parliament.uk/written-statements/detail/2026-10-12/HCWS364",
     "checked_on": "2026-10-13",
     "sha256": "87f1b462d759dab2c7aeac0aeab23c2af51589e9784c62f51a7bdc4b7989e8bb"
+  },
+  "1d2816cfdc2883dd4829bfd4cabe6c884f4955b55f4766652476e6830ed3d47e|https://assets.publishing.service.gov.uk/media/6b23ea91151adcdc01d0ca17/Hope_for_Britain.pdf#page=192": {
+    "match": "exact",
+    "url": "https://assets.publishing.service.gov.uk/media/6b23ea91151adcdc01d0ca17/Hope_for_Britain.pdf#page=192",
+    "checked_on": "2026-12-20",
+    "sha256": "e828b057ffa13b0c540d0a60298b7f01c2e7c4407edb5bf1e36a4598fc240c0e"
   },
   "1e28618f101b47b074191d918abd0402d79ceb93cb7b6ac3f6f636d7afa5b511|https://questions-statements.parliament.uk/written-statements/detail/2026-10-27/HCWS421": {
     "match": "exact",
@@ -221,6 +293,12 @@
     "checked_on": "2026-10-13",
     "sha256": "12f66a4458e80cb6ce35efcb12e2c5848c6f87481294083558663b53e21e54c6"
   },
+  "22517ed05be37a9b1a913a42d54679f0ce24a647e717cfc0392a126ff0cb11cf|https://www.gov.uk/government/news/ticket-touting-to-be-banned-as-prime-minister-accelerates-law": {
+    "match": "exact",
+    "url": "https://www.gov.uk/government/news/ticket-touting-to-be-banned-as-prime-minister-accelerates-law",
+    "checked_on": "2026-12-06",
+    "sha256": "c75c7f14cd3e13755ba595268df206a0491db7db4bf85f4dd53ad2b44ac54fb6"
+  },
   "22b8af330fc1634e0ac43d51b317d1a21ab73bc3d8a4ba7a4f8d1ffe2f24475e|https://www.kemibadenoch.org.uk/news/kemi-badenoch-mp-we-will-deport-every-illegal-immigrant-our-country-our-home-not-hotel": {
     "match": "exact",
     "url": "https://www.kemibadenoch.org.uk/news/kemi-badenoch-mp-we-will-deport-every-illegal-immigrant-our-country-our-home-not-hotel",
@@ -251,6 +329,18 @@
     "checked_on": "2026-10-25",
     "sha256": "05c34603995fc9f555c471df2e1f6e678d40c1c32f38f09a010c1c35116d4758"
   },
+  "24002da35403bad3e8d15c634f25b90d29856e9d69f80e3928c40d1f26185681|https://questions-statements.parliament.uk/written-statements/detail/2026-12-02/HCWS531": {
+    "match": "exact",
+    "url": "https://questions-statements.parliament.uk/written-statements/detail/2026-12-02/HCWS531",
+    "checked_on": "2026-12-06",
+    "sha256": "cb6c00c7d87bf6fd01a90f043400c9d01ee7d4c6eaac14263f6188604e91a5a4"
+  },
+  "24ae4fe3a3f6615a082cb3e36dc9d93d43c4240fc004b329fd5d6aa4c2cc503a|https://assets.publishing.service.gov.uk/media/6b23ea91151adcdc01d0ca17/Hope_for_Britain.pdf#page=194": {
+    "match": "exact",
+    "url": "https://assets.publishing.service.gov.uk/media/6b23ea91151adcdc01d0ca17/Hope_for_Britain.pdf#page=194",
+    "checked_on": "2026-12-20",
+    "sha256": "e828b057ffa13b0c540d0a60298b7f01c2e7c4407edb5bf1e36a4598fc240c0e"
+  },
   "2521be28333968466fbb33cd51a363d8046a60bbe5b006b66983a8d906adad65|https://questions-statements.parliament.uk/written-statements/detail/2026-10-13/HCWS366": {
     "match": "exact",
     "url": "https://questions-statements.parliament.uk/written-statements/detail/2026-10-13/HCWS366",
@@ -262,6 +352,12 @@
     "url": "https://www.gov.uk/government/news/over-half-a-million-households-to-get-help-with-water-bills",
     "checked_on": "2026-11-29",
     "sha256": "319e595db9b52197e20f2a19d8606c5f300f54c6b4ab4ccdf77e954ce00f51b9"
+  },
+  "26daaf88ccc9d67ce668d15577ad207a5a9abc4aef517ebd82aeaa4ba40dc34a|https://hansard.parliament.uk/Commons/2026-12-08/debates/03AA62D2-258B-4292-B687-162BEE7E6257/SocialMediaAgeOfAccess": {
+    "match": "exact",
+    "url": "https://hansard.parliament.uk/Commons/2026-12-08/debates/03AA62D2-258B-4292-B687-162BEE7E6257/SocialMediaAgeOfAccess",
+    "checked_on": "2026-12-13",
+    "sha256": "041dc9239585b85f0a67eaf72ec2baae92354f9bf974a7a323520161dba7d6df"
   },
   "273225b85024306a77deb3ce15d8f22efa5142b02b9523d4623a7c1ae2042c5d|https://www.gov.uk/government/publications/digital-and-technologies-jobs-plan/digital-and-technologies-jobs-plan": {
     "match": "exact",
@@ -280,6 +376,12 @@
     "url": "https://www.gov.uk/government/news/first-uk-defence-secretary-to-visit-kharkiv-as-uk-ramps-up-support-for-ukraine",
     "checked_on": "2026-11-29",
     "sha256": "56b02494487f23de2ecb44342c50400cef33526fbaa0d4ea165e15b1303afb21"
+  },
+  "27e06e2aa84cb0d96e2e18cb8073b47bace9036635a731a1d6562a2ae0f8379f|https://www.gov.uk/government/news/rape-victims-protected-from-victim-blaming-in-the-courtroom": {
+    "match": "exact",
+    "url": "https://www.gov.uk/government/news/rape-victims-protected-from-victim-blaming-in-the-courtroom",
+    "checked_on": "2026-12-06",
+    "sha256": "ce02f379092d262a5c57923df9b6be05b3815bc94f4a7e84afb66180a5750ea3"
   },
   "27f2c6524886a4bb32b8f2c5c2ca6b3ab3e5e3dae6ed04faa616a526b19b1e5c|https://www.gov.uk/government/publications/local-government-finance-policy-statement-2027-to-2028/local-government-finance-policy-statement-2027-to-2028": {
     "match": "exact",
@@ -305,6 +407,12 @@
     "checked_on": "2026-11-29",
     "sha256": "0604d3d122ad29d4948e54ce68ad7013145ffd92befbb7978f5727b695ddabc0"
   },
+  "2a3aba82ebbd2611f1b84638c53b638765f71fbfde6c0a3d316ea2b0a5f4c096|https://www.gov.uk/government/news/britain-steps-up-push-to-lead-next-generation-of-global-financial-marke": {
+    "match": "exact",
+    "url": "https://www.gov.uk/government/news/britain-steps-up-push-to-lead-next-generation-of-global-financial-marke",
+    "checked_on": "2026-12-13",
+    "sha256": "6e4663a613e11e76b5133c9934a9bccb50f8513100b02c1247b68701192704bc"
+  },
   "2acfb65f51c9ebc9fe6ab26aca0ff2dae58adf78fe936e77b1d8cd4b4b0620dd|https://www.gov.uk/government/publications/mobilising-private-finance-for-local-nature-recovery/growing-places-mobilising-private-finance-for-local-nature-recovery": {
     "match": "exact",
     "url": "https://www.gov.uk/government/publications/mobilising-private-finance-for-local-nature-recovery/growing-places-mobilising-private-finance-for-local-nature-recovery",
@@ -323,6 +431,18 @@
     "checked_on": "2026-11-29",
     "sha256": "9c67ed395211fc953f6fb202b480f60dfbca5cff4a8d75c58c250f6b1ed65f76"
   },
+  "2d7064a85507851e515e5fae333d87c965359ada70a3d10b333beb3b55008584|https://assets.publishing.service.gov.uk/media/6b23ea91151adcdc01d0ca17/Hope_for_Britain.pdf#page=128": {
+    "match": "exact",
+    "url": "https://assets.publishing.service.gov.uk/media/6b23ea91151adcdc01d0ca17/Hope_for_Britain.pdf#page=128",
+    "checked_on": "2026-12-20",
+    "sha256": "e828b057ffa13b0c540d0a60298b7f01c2e7c4407edb5bf1e36a4598fc240c0e"
+  },
+  "2d9766fb6b81a71d328d27f04a4ac609b4a0aeb250d555a64d6e80d81072afef|https://assets.publishing.service.gov.uk/media/6b23ea91151adcdc01d0ca17/Hope_for_Britain.pdf#page=76": {
+    "match": "exact",
+    "url": "https://assets.publishing.service.gov.uk/media/6b23ea91151adcdc01d0ca17/Hope_for_Britain.pdf#page=76",
+    "checked_on": "2026-12-20",
+    "sha256": "e828b057ffa13b0c540d0a60298b7f01c2e7c4407edb5bf1e36a4598fc240c0e"
+  },
   "2dd8c35e3da8101d15db60bde848c1a2d8ff93570d3070511ef16c75752e2598|https://www.gov.uk/government/news/everyday-fixes-to-make-life-easier-for-millions-of-britons": {
     "match": "exact",
     "url": "https://www.gov.uk/government/news/everyday-fixes-to-make-life-easier-for-millions-of-britons",
@@ -335,11 +455,23 @@
     "checked_on": "2026-10-13",
     "sha256": "81dc7bcac6911add8e0a8d49b84bc87b14fe4fd70c012e20f1d39911d44bb1d0"
   },
+  "2e48c4cae237eda5f36ea91df5c02e47dab99207c667b2b69fa8c188dda425b4|https://assets.publishing.service.gov.uk/media/6b23ea91151adcdc01d0ca17/Hope_for_Britain.pdf#page=192": {
+    "match": "exact",
+    "url": "https://assets.publishing.service.gov.uk/media/6b23ea91151adcdc01d0ca17/Hope_for_Britain.pdf#page=192",
+    "checked_on": "2026-12-20",
+    "sha256": "e828b057ffa13b0c540d0a60298b7f01c2e7c4407edb5bf1e36a4598fc240c0e"
+  },
   "2ed2d29b3ec1074d2a5cb2c9eda6b2b1f83144762255c6ce5fe686711a44e149|https://www.gov.uk/government/consultations/legislative-proposals-to-address-broadband-rollout-in-leasehold-flats/outcome/legislative-proposals-to-address-broadband-rollout-in-leasehold-flats-government-response": {
     "match": "exact",
     "url": "https://www.gov.uk/government/consultations/legislative-proposals-to-address-broadband-rollout-in-leasehold-flats/outcome/legislative-proposals-to-address-broadband-rollout-in-leasehold-flats-government-response",
     "checked_on": "2026-11-22",
     "sha256": "ac9cdaeff8c63e3a954defd639b27392f9704a6749c374996e8ad57cff2f18a5"
+  },
+  "2ee11a12c895ed01c10d7e4602d6cc8b6b14b2260a01752cace9b8b35bdb1a09|https://www.gov.uk/government/news/biggest-ever-order-of-new-great-british-railways-trains-for-better-journeys-on-countrys-busiest-commuter-lines": {
+    "match": "exact",
+    "url": "https://www.gov.uk/government/news/biggest-ever-order-of-new-great-british-railways-trains-for-better-journeys-on-countrys-busiest-commuter-lines",
+    "checked_on": "2026-12-06",
+    "sha256": "5d91369318975f3eeb7dffeae08c709043717d932d009c9f611b147a7aa6f5a2"
   },
   "2f545534a102b8f3357402c266539acb2ee173cf2ff19902179eee4c3abe5bd0|https://www.gov.uk/government/publications/hope-on-the-high-street/hope-on-the-high-street": {
     "match": "exact",
@@ -359,6 +491,12 @@
     "checked_on": "2026-11-15",
     "sha256": "742b63d7d45b1aa4e15d410b231beb951fb10c9a33f3e688ee039019adc0d8ca"
   },
+  "334613ecde5363fb53f2caa8aec8e879a7171afc744d94b855a27cd1ba1d7087|https://www.gov.uk/government/news/health-secretary-sets-plan-for-nhs-to-eradicate-corridor-care": {
+    "match": "exact",
+    "url": "https://www.gov.uk/government/news/health-secretary-sets-plan-for-nhs-to-eradicate-corridor-care",
+    "checked_on": "2026-12-13",
+    "sha256": "3559e8d0810490838fd0f9535d8c6f44163887a8aa6c7bdeccbbdb2a1db7a378"
+  },
   "35fab2e864164415f724e89a693fd57074ed160e59d57785475985041c32a8d9|https://questions-statements.parliament.uk/written-statements/detail/2026-11-23/HCWS495": {
     "match": "exact",
     "url": "https://questions-statements.parliament.uk/written-statements/detail/2026-11-23/HCWS495",
@@ -370,6 +508,12 @@
     "url": "https://www.gov.uk/government/news/curriculum-overhaul-to-re-engage-pupils-in-vital-early-secondary-years",
     "checked_on": "2026-11-15",
     "sha256": "c3f27836d29725fed0af4328cfa5032d6a186d276ee41e000852ec157d70b17b"
+  },
+  "3731911329b3f60784bb6f41a5b440e0e00392367bc451bff5f3acd7fe0f92f3|https://assets.publishing.service.gov.uk/media/6b23ea91151adcdc01d0ca17/Hope_for_Britain.pdf#page=194": {
+    "match": "exact",
+    "url": "https://assets.publishing.service.gov.uk/media/6b23ea91151adcdc01d0ca17/Hope_for_Britain.pdf#page=194",
+    "checked_on": "2026-12-20",
+    "sha256": "e828b057ffa13b0c540d0a60298b7f01c2e7c4407edb5bf1e36a4598fc240c0e"
   },
   "37d5b59d9bed4054709c89c0e19eacf3ad72b48f6cbf68acb954d0dfa173b7b3|https://www.gov.uk/government/news/army-buys-hundreds-more-drones-and-electronic-warfare-kit-in-25-million-boost-to-strengthen-britains-defences-on-natos-eastern-flank": {
     "match": "exact",
@@ -383,6 +527,12 @@
     "checked_on": "2026-11-15",
     "sha256": "556add3cb68696221b94e83deaa1b49b47c82a34c424676baa2fd4ba4e152697"
   },
+  "387b53e342fd82ec3cdc0783134774024837e7320fc89571a8439c4023b4ce79|https://questions-statements.parliament.uk/written-statements/detail/2026-12-02/HCWS532": {
+    "match": "exact",
+    "url": "https://questions-statements.parliament.uk/written-statements/detail/2026-12-02/HCWS532",
+    "checked_on": "2026-12-06",
+    "sha256": "9308c06b3bac48a4b9096fa4117ff0a13f275c940d9d25cb282090308da45064"
+  },
   "3972470cae0400c655bbddfd6f054ebb681819ddf0e913d427e93815cca820bc|https://www.gov.uk/government/news/britains-biggest-hospitality-brands-partner-with-government-to-deliver-100000-jobs-for-neet-young-people": {
     "match": "exact",
     "url": "https://www.gov.uk/government/news/britains-biggest-hospitality-brands-partner-with-government-to-deliver-100000-jobs-for-neet-young-people",
@@ -394,6 +544,12 @@
     "url": "https://www.gov.uk/government/publications/uk-eu-linking-agreement-explainer/uk-eu-linking-agreement-explainer",
     "checked_on": "2026-11-22",
     "sha256": "2fb906b251519f7185174535a2fe2735ee9c273025669c714f2d20a0d3c30d0f"
+  },
+  "3b15e297df206a292bd505fe80dfbc6baa54e4de7ddc982ce73aa19036e632d2|https://www.gov.uk/government/news/christmas-crackdown-on-drug-drivers-as-government-supports-thousands-of-extra-roadside-tests": {
+    "match": "exact",
+    "url": "https://www.gov.uk/government/news/christmas-crackdown-on-drug-drivers-as-government-supports-thousands-of-extra-roadside-tests",
+    "checked_on": "2026-12-06",
+    "sha256": "82db9e0c7f685b476d7a5c4c29150269696617e3769a99891aa12669d9e26974"
   },
   "3b765ee816538508e948a7720ae4db9f88273c43c6dd2b213d5ee25a30ca8009|https://www.gov.uk/government/news/victims-of-abuse-to-be-better-supported-by-their-community": {
     "match": "exact",
@@ -430,6 +586,12 @@
     "url": "https://www.gov.uk/government/news/technology-to-bolster-justice-for-victims-as-government-responds-to-leveson",
     "checked_on": "2026-10-13",
     "sha256": "524c3b9ea355c8047e01f63575643c78199a3cbb108737371f4143af61278d46"
+  },
+  "40b97159656700259b1487b273ec82f347187e7e808a9abb5738a0bd8832e950|https://hansard.parliament.uk/Commons/2026-12-02/debates/C49E4388-F994-4420-AD5D-1E55E0D3EBFE/Engagements": {
+    "match": "exact",
+    "url": "https://hansard.parliament.uk/Commons/2026-12-02/debates/C49E4388-F994-4420-AD5D-1E55E0D3EBFE/Engagements",
+    "checked_on": "2026-12-06",
+    "sha256": "afd87fa272367e25cbf4b2d1faef88d7d0893ac3e6af52d6e97476c82186e47a"
   },
   "419297ce4dbcf57e9212297e283ab9ce4e10f91cb603d877bea5270ed608606d|https://www.gov.uk/government/news/major-milestone-reached-in-ending-building-safety-crisis": {
     "match": "exact",
@@ -515,6 +677,12 @@
     "checked_on": "2026-10-27",
     "sha256": "3cdf8bdcbce0297b1d525909f127959c89e0bac931697320ec1abc5517dea14b"
   },
+  "470f671645ea00d2adbf549ac275bdc7e5e1539e4473db7d6afb8e65c910c33b|https://www.gov.uk/government/news/free-training-to-help-small-businesses-support-employee-health-and-tackle-workplace-sickness": {
+    "match": "exact",
+    "url": "https://www.gov.uk/government/news/free-training-to-help-small-businesses-support-employee-health-and-tackle-workplace-sickness",
+    "checked_on": "2026-12-06",
+    "sha256": "fc7f048265fea9b6f5507b5914465446ce65c4bde6c4e4fb370caaa5a78b79a5"
+  },
   "4814f5200fa17e28d61b8dc572e8d16675ba558d383bf4f8263eb6d61b819f40|https://www.gov.uk/government/publications/reduce-the-main-rate-writing-down-allowance-and-increase-the-main-rate-first-year-allowance/capital-allowances-reduce-the-main-rate-writing-down-allowance-and-increase-the-main-rate-first-year-allowance": {
     "match": "exact",
     "url": "https://www.gov.uk/government/publications/reduce-the-main-rate-writing-down-allowance-and-increase-the-main-rate-first-year-allowance/capital-allowances-reduce-the-main-rate-writing-down-allowance-and-increase-the-main-rate-first-year-allowance",
@@ -539,11 +707,23 @@
     "checked_on": "2026-10-30",
     "sha256": "80fd9d265ccd097e0329e35a53cd6c3cc6f93a408ac9c5afd8ffe6a6505c8e32"
   },
+  "4a3a848f6232191a1382239c28b25c548aecf50ea98942e17d6454460d6e3189|https://www.gov.uk/government/publications/uk-5-year-action-plan-for-amr-year-2-progress-report/uk-2024-to-2029-antimicrobial-resistance-national-action-plan-year-2-progress-report": {
+    "match": "exact",
+    "url": "https://www.gov.uk/government/publications/uk-5-year-action-plan-for-amr-year-2-progress-report/uk-2024-to-2029-antimicrobial-resistance-national-action-plan-year-2-progress-report",
+    "checked_on": "2026-12-06",
+    "sha256": "17a5765f5d32b8edf63bb7839d84e837818072f2a2db4d2f7b7474ff270433e5"
+  },
   "4a69736fbd6948bf42ac71ed6c283bdc820b3a637cef600a524141992b1a8de3|https://www.gov.uk/government/news/budget-2026-breathing-space-for-welsh-families-and-businesses": {
     "match": "exact",
     "url": "https://www.gov.uk/government/news/budget-2026-breathing-space-for-welsh-families-and-businesses",
     "checked_on": "2026-11-01",
     "sha256": "d5e8d80873136535109fd5f5936c91285a44e808c915792fb0bdbd3958f3b0bf"
+  },
+  "4a9f861c7ea32e0778b9a515d222f2983aab1a9a6eaf00637ceb86310b964027|https://assets.publishing.service.gov.uk/media/6b23ea91151adcdc01d0ca17/Hope_for_Britain.pdf#page=100": {
+    "match": "exact",
+    "url": "https://assets.publishing.service.gov.uk/media/6b23ea91151adcdc01d0ca17/Hope_for_Britain.pdf#page=100",
+    "checked_on": "2026-12-20",
+    "sha256": "e828b057ffa13b0c540d0a60298b7f01c2e7c4407edb5bf1e36a4598fc240c0e"
   },
   "4ad52ad9dad42a6a51fe9ef8e900fff83ef0ed870d26d4e60d6d13dac3727926|https://www.gov.uk/government/news/government-steps-in-to-reduce-packaging-costs-for-british-businessesand-pubs": {
     "match": "exact",
@@ -581,6 +761,12 @@
     "checked_on": "2026-10-20",
     "sha256": "7a58c90c634e2ec796419f2bb9762dcec7fccd3e148895533491fe6ab900af71"
   },
+  "50d95caa10a2e68463de70f2c122f7b87dc009f1cda245ce23e7d2e3fae1a835|https://assets.publishing.service.gov.uk/media/6b23ea91151adcdc01d0ca17/Hope_for_Britain.pdf#page=137": {
+    "match": "exact",
+    "url": "https://assets.publishing.service.gov.uk/media/6b23ea91151adcdc01d0ca17/Hope_for_Britain.pdf#page=137",
+    "checked_on": "2026-12-20",
+    "sha256": "e828b057ffa13b0c540d0a60298b7f01c2e7c4407edb5bf1e36a4598fc240c0e"
+  },
   "511fac15060520be11d76d55da04c3172926e4958211ad44d486fe7d3a75f5d5|https://hansard-api.parliament.uk/debates/debate/3C01A9B5-6F3F-4C82-95F2-21BDCBEBF7AC.json": {
     "match": "exact",
     "url": "https://hansard-api.parliament.uk/debates/debate/3C01A9B5-6F3F-4C82-95F2-21BDCBEBF7AC.json",
@@ -598,6 +784,12 @@
     "url": "https://questions-statements.parliament.uk/written-statements/detail/2026-10-12/HCWS364",
     "checked_on": "2026-10-13",
     "sha256": "87f1b462d759dab2c7aeac0aeab23c2af51589e9784c62f51a7bdc4b7989e8bb"
+  },
+  "51d27939cce7786307dfb70115e4db90c5a27185bc85b66326fad2b6d8860708|https://www.gov.uk/government/news/major-national-curriculum-overhaul-to-equip-young-people-for-their-fast-changing-future-not-some-bygone-past-with-the-knowledge-skills-know-how-and-ap": {
+    "match": "exact",
+    "url": "https://www.gov.uk/government/news/major-national-curriculum-overhaul-to-equip-young-people-for-their-fast-changing-future-not-some-bygone-past-with-the-knowledge-skills-know-how-and-ap",
+    "checked_on": "2026-12-06",
+    "sha256": "2ef8c97d37d4fdca83a1b90b5cde43376a99816ff62911c23b884a7c78acc6ae"
   },
   "51e2357dbb9dbbd3706faf939f19edc04010bfdadfcaf7ec1aa578771c49cb0b|https://hansard-api.parliament.uk/debates/debate/3C01A9B5-6F3F-4C82-95F2-21BDCBEBF7AC.json": {
     "match": "exact",
@@ -629,6 +821,12 @@
     "checked_on": "2026-11-22",
     "sha256": "7cc241010718ddc0f5785ef594c962f53f1bed47f6877e74554e3dca8ed9c81a"
   },
+  "54b7bdc8aacf4e5151c3d33225c74d4fe25f15ac3f0f7e236d41b02ef3294592|https://www.gov.uk/government/news/government-to-cut-councils-bills-for-clearing-illegal-waste-sites": {
+    "match": "exact",
+    "url": "https://www.gov.uk/government/news/government-to-cut-councils-bills-for-clearing-illegal-waste-sites",
+    "checked_on": "2026-12-13",
+    "sha256": "b8a6d9b32e7cd04a3b655f5c4077de6355fad48d3e284dfa68e3d664054a2068"
+  },
   "55082fbe46b196b85f13f0c7619bdbf6475bc219da6b521a04c216081cc4fb87|https://hansard.parliament.uk/Commons/2026-10-14/debates/0BFDA327-FA8B-44F9-85C3-02A2F2712280/Engagements": {
     "match": "exact",
     "url": "https://hansard.parliament.uk/Commons/2026-10-14/debates/0BFDA327-FA8B-44F9-85C3-02A2F2712280/Engagements",
@@ -653,6 +851,18 @@
     "checked_on": "2026-10-20",
     "sha256": "7237a376149621388e14655f2db73f6d775221c478578c50f2f2e54a7381d200"
   },
+  "58a58bc46d289a81dd708547fc2b7efd2482b4331409eaed569d0b7d614ab608|https://assets.publishing.service.gov.uk/media/6b23ea91151adcdc01d0ca17/Hope_for_Britain.pdf#page=108": {
+    "match": "exact",
+    "url": "https://assets.publishing.service.gov.uk/media/6b23ea91151adcdc01d0ca17/Hope_for_Britain.pdf#page=108",
+    "checked_on": "2026-12-20",
+    "sha256": "e828b057ffa13b0c540d0a60298b7f01c2e7c4407edb5bf1e36a4598fc240c0e"
+  },
+  "59339f033ae72575ab06de0141def7581ec21d0112ef6eea58e954ad1e6c99a2|https://www.gov.uk/government/news/chancellor-ends-decades-long-injustice-for-former-miners-with-12bn-pension-scheme-transfer": {
+    "match": "exact",
+    "url": "https://www.gov.uk/government/news/chancellor-ends-decades-long-injustice-for-former-miners-with-12bn-pension-scheme-transfer",
+    "checked_on": "2026-12-06",
+    "sha256": "6cbe7af42c197551ab0e54235f74ebbbd57121d12341d526f0e38b1a10d559c1"
+  },
   "597f0762a1b4f43aed24a51c2f3e15d7c8b876ab8095172cf00298156363a8b7|https://www.gov.uk/government/news/care-workers-women-returning-to-employment-and-builders-to-gain-practical-ai-skills": {
     "match": "exact",
     "url": "https://www.gov.uk/government/news/care-workers-women-returning-to-employment-and-builders-to-gain-practical-ai-skills",
@@ -664,6 +874,12 @@
     "url": "https://hansard.parliament.uk/Commons/2026-10-12/debates/BAD9E091-76DE-478A-AD67-00B68C6E7FEE/NationalSecurity",
     "checked_on": "2026-10-13",
     "sha256": "1a6105f8d1f3f504689cf82b0ba404154f9632e3b15dc4c19a7440ed38941786"
+  },
+  "59e58334e6dea0741d3a742ed8932121f67f72d96d88fef1abf50875455432d6|https://www.gov.uk/government/news/britain-steps-up-push-to-lead-next-generation-of-global-financial-marke": {
+    "match": "exact",
+    "url": "https://www.gov.uk/government/news/britain-steps-up-push-to-lead-next-generation-of-global-financial-marke",
+    "checked_on": "2026-12-13",
+    "sha256": "6e4663a613e11e76b5133c9934a9bccb50f8513100b02c1247b68701192704bc"
   },
   "59fd874709d4aeb443b7332d93e23171460fc830d757b8502f8ac2aefbc3e529|https://www.gov.uk/government/consultations/moving-to-commonhold-banning-leasehold-for-new-flats/outcome/moving-to-commonhold-banning-leasehold-for-new-flats-summary-of-consultation-responses-and-uk-government-response": {
     "match": "exact",
@@ -683,6 +899,12 @@
     "checked_on": "2026-10-13",
     "sha256": "718ac477ce36a4b7bb4b05331b77725ce2dd0a4126559323ebada137f720c572"
   },
+  "5b07fba0dbe1fb2d55b512a7eb14548d1067cb244f765cf8603f9e6f11eaa229|https://assets.publishing.service.gov.uk/media/6b23ea91151adcdc01d0ca17/Hope_for_Britain.pdf#page=35": {
+    "match": "exact",
+    "url": "https://assets.publishing.service.gov.uk/media/6b23ea91151adcdc01d0ca17/Hope_for_Britain.pdf#page=35",
+    "checked_on": "2026-12-20",
+    "sha256": "e828b057ffa13b0c540d0a60298b7f01c2e7c4407edb5bf1e36a4598fc240c0e"
+  },
   "5b104c35b2c539d507971036970b5c035b99722c6784018e1054094fe07dc661|https://www.gov.uk/government/news/tech-firms-will-have-to-take-down-abusive-images-within-48-hours-under-new-law-to-protect-women-and-girls": {
     "match": "exact",
     "url": "https://www.gov.uk/government/news/tech-firms-will-have-to-take-down-abusive-images-within-48-hours-under-new-law-to-protect-women-and-girls",
@@ -694,6 +916,12 @@
     "url": "https://www.gov.uk/government/news/child-trust-fund-injustice-to-end-under-government-plans",
     "checked_on": "2026-11-08",
     "sha256": "1378b065e092ede638f009073448952b9b228cf6cf050b000a711dbad3d5624e"
+  },
+  "5d2d9991b69958a4e0b2f70a4adc8f7b1a28163763731bb3b12abec0a91259db|https://www.gov.uk/government/publications/maternity-and-neonatal-action-plan-phase-1/maternity-and-neonatal-action-plan-phase-1": {
+    "match": "exact",
+    "url": "https://www.gov.uk/government/publications/maternity-and-neonatal-action-plan-phase-1/maternity-and-neonatal-action-plan-phase-1",
+    "checked_on": "2026-12-13",
+    "sha256": "8072253f2f61d6b0a18156e7abc692dc8b5f8cb678758106b992c72382200c2f"
   },
   "5d9554334d388fc760d6d134a275a246387a94b32fb55b47ed7a1b7fa6ea444d|https://www.gov.uk/government/news/cosmetic-cowboys-crackdown-continues-with-new-restrictions": {
     "match": "exact",
@@ -737,6 +965,18 @@
     "checked_on": "2026-10-20",
     "sha256": "cc784d923f8c0aaa8e00551fb025117753ee5d466689a826f182f0b8d208e8a9"
   },
+  "633fe61a735d2cb613d68aa9e3a71385b0c1df84de91d820177e4e442a74c988|https://assets.publishing.service.gov.uk/media/6b23ea91151adcdc01d0ca17/Hope_for_Britain.pdf#page=76": {
+    "match": "exact",
+    "url": "https://assets.publishing.service.gov.uk/media/6b23ea91151adcdc01d0ca17/Hope_for_Britain.pdf#page=76",
+    "checked_on": "2026-12-20",
+    "sha256": "e828b057ffa13b0c540d0a60298b7f01c2e7c4407edb5bf1e36a4598fc240c0e"
+  },
+  "636ec58c99d46cb2a7494678232199d96f238c05219486bed4ab49d17a459272|https://assets.publishing.service.gov.uk/media/6b23ea91151adcdc01d0ca17/Hope_for_Britain.pdf#page=71": {
+    "match": "exact",
+    "url": "https://assets.publishing.service.gov.uk/media/6b23ea91151adcdc01d0ca17/Hope_for_Britain.pdf#page=71",
+    "checked_on": "2026-12-20",
+    "sha256": "e828b057ffa13b0c540d0a60298b7f01c2e7c4407edb5bf1e36a4598fc240c0e"
+  },
   "639b50dd8b1c75c313c34c4e651470475e53b7a5441721ea92275ffa69a464d4|https://www.gov.uk/government/publications/mens-health-strategy-one-year-on-report/mens-health-strategy-one-year-on-report": {
     "match": "exact",
     "url": "https://www.gov.uk/government/publications/mens-health-strategy-one-year-on-report/mens-health-strategy-one-year-on-report",
@@ -748,6 +988,12 @@
     "url": "https://www.gov.uk/government/news/government-announces-up-to-15-million-to-bring-the-joy-of-reading-to-300000-more-young-children",
     "checked_on": "2026-11-08",
     "sha256": "bdf4a15157ae272e6328bea8899ff4aca9c9471e6a97060abd8c99fe4965e875"
+  },
+  "64f9647e9eaf312340a6c61a88de51cc93d4b43d72df9a82313e3b37c52181e9|https://assets.publishing.service.gov.uk/media/6b23ea91151adcdc01d0ca17/Hope_for_Britain.pdf#page=85": {
+    "match": "exact",
+    "url": "https://assets.publishing.service.gov.uk/media/6b23ea91151adcdc01d0ca17/Hope_for_Britain.pdf#page=85",
+    "checked_on": "2026-12-20",
+    "sha256": "e828b057ffa13b0c540d0a60298b7f01c2e7c4407edb5bf1e36a4598fc240c0e"
   },
   "665729e922da169c951d6259cf8232586550fa2162f0d1e5a560af96d7b795b2|https://www.gov.uk/government/news/90000-young-people-furthest-from-work-to-be-given-guaranteed-job-no-matter-where-they-live": {
     "match": "exact",
@@ -773,11 +1019,23 @@
     "checked_on": "2026-10-30",
     "sha256": "80fd9d265ccd097e0329e35a53cd6c3cc6f93a408ac9c5afd8ffe6a6505c8e32"
   },
+  "68d679813e3202ff07075702a873d8ade6e251542a27bd4d57c5b49aa03ba560|https://www.gov.uk/government/news/essential-flood-defence-works-in-cockermouth-to-be-carried-out": {
+    "match": "exact",
+    "url": "https://www.gov.uk/government/news/essential-flood-defence-works-in-cockermouth-to-be-carried-out",
+    "checked_on": "2026-12-06",
+    "sha256": "6f50be17fe8aa35026cf4790f29b7da72d1af5cad613e07e69be4baf8e8777fd"
+  },
   "696b16e8ce5677f3848d3aa1ebc41843c9e88a83de7107d510bbe5b72e501ad0|https://www.gov.uk/government/news/lpc-recommendations-take-the-national-living-wage-to-1321": {
     "match": "exact",
     "url": "https://www.gov.uk/government/news/lpc-recommendations-take-the-national-living-wage-to-1321",
     "checked_on": "2026-11-01",
     "sha256": "f40706c42dd5fa8eb0e1fbf7e1bc517878cf458abf760568c5a7eedce3e451ee"
+  },
+  "6b2e4405bc63a6026936dceb1ea5cf8b8e32bbf98d60322ba57ea93d243f1fe2|https://www.gov.uk/government/publications/national-cyber-action-plan/national-cyber-action-plan-html": {
+    "match": "exact",
+    "url": "https://www.gov.uk/government/publications/national-cyber-action-plan/national-cyber-action-plan-html",
+    "checked_on": "2026-12-13",
+    "sha256": "a8ec3e17e07c94a2b9434d31444c92f562e1c622face7d5cb604cbd36095b8e0"
   },
   "6b33a959b7efd6d351ab7128e0cf4fc41c8bc0e357ca336e32912d42cb64c275|https://www.gov.uk/government/news/government-commits-to-safeguard-face-to-face-banking": {
     "match": "exact",
@@ -790,6 +1048,12 @@
     "url": "https://www.gov.uk/government/news/one-million-more-scans-to-help-catch-cancer-sooner",
     "checked_on": "2026-11-08",
     "sha256": "bb2e96afda77c40d448bd425194f427a8fc49be10ec118f9f2b37650a446950d"
+  },
+  "6b99a653ec3f2cd06b5eab8af8ece3931944a50222f1b7871b602d1dab2759f7|https://assets.publishing.service.gov.uk/media/6b23ea91151adcdc01d0ca17/Hope_for_Britain.pdf#page=137": {
+    "match": "exact",
+    "url": "https://assets.publishing.service.gov.uk/media/6b23ea91151adcdc01d0ca17/Hope_for_Britain.pdf#page=137",
+    "checked_on": "2026-12-20",
+    "sha256": "e828b057ffa13b0c540d0a60298b7f01c2e7c4407edb5bf1e36a4598fc240c0e"
   },
   "6c9851932d2665132e21bf0c1caeb9325fcb6f6218608926d2c84102fe2578cc|https://www.gov.uk/government/news/government-commits-to-new-settlement-for-young-people-and-to-invest-in-success-rather-than-pay-for-failure": {
     "match": "exact",
@@ -814,6 +1078,12 @@
     "url": "https://www.gov.uk/government/news/military-planes-and-helicopters-to-fight-wildfires-from-the-sky",
     "checked_on": "2026-10-25",
     "sha256": "c3d85025bc53c437665d09ca029db9a9ae6b61286d260c8237a20c2a08ac950d"
+  },
+  "711f875c3f48f4c19715040398a2c9dfb33e8c631428b663c3baee2ea0417e7d|https://assets.publishing.service.gov.uk/media/6b23ea91151adcdc01d0ca17/Hope_for_Britain.pdf#page=80": {
+    "match": "exact",
+    "url": "https://assets.publishing.service.gov.uk/media/6b23ea91151adcdc01d0ca17/Hope_for_Britain.pdf#page=80",
+    "checked_on": "2026-12-20",
+    "sha256": "e828b057ffa13b0c540d0a60298b7f01c2e7c4407edb5bf1e36a4598fc240c0e"
   },
   "7137810300669714079528f12d8efe98eeddcb31d037e2b2978c0e2e363f2b2d|https://www.gov.uk/government/consultations/legal-framework-for-using-facial-recognition-in-law-enforcement/outcome/new-legal-framework-for-law-enforcement-use-of-biometrics-facial-recognition-and-similar-technologies-government-response-to-the-consultation-acces": {
     "match": "exact",
@@ -857,6 +1127,12 @@
     "checked_on": "2026-10-20",
     "sha256": "bfd72905eb5de7945125ec6ab889eb1ae2502aa5b2bdb4cfe08771d62391338c"
   },
+  "773e4cfb27998fd083f462dbbb5f8d2a895bb09ba7ed60dc917995e83139ca5a|https://assets.publishing.service.gov.uk/media/6b23ea91151adcdc01d0ca17/Hope_for_Britain.pdf#page=87": {
+    "match": "exact",
+    "url": "https://assets.publishing.service.gov.uk/media/6b23ea91151adcdc01d0ca17/Hope_for_Britain.pdf#page=87",
+    "checked_on": "2026-12-20",
+    "sha256": "e828b057ffa13b0c540d0a60298b7f01c2e7c4407edb5bf1e36a4598fc240c0e"
+  },
   "77fe412253460543d525f3597806fc1753dc9a9da9ef077629de1e05f075eded|https://www.gov.uk/government/news/world-first-mission-puts-uk-expertise-to-work-to-help-clean-up-space": {
     "match": "exact",
     "url": "https://www.gov.uk/government/news/world-first-mission-puts-uk-expertise-to-work-to-help-clean-up-space",
@@ -899,6 +1175,24 @@
     "checked_on": "2026-11-01",
     "sha256": "0ef6213d2915adebb81d1882b3d2f1f411732953884aecf342e43cf8597eea8b"
   },
+  "7d4511a4cf9af738671c00c63cdf5736f243327389c6b86aa3c9c9eaf3fc58a6|https://hansard.parliament.uk/Commons/2026-12-03/debates/E8FEB721-C567-43BF-892A-710F64C4615F/NationalEnergySystemOperator": {
+    "match": "exact",
+    "url": "https://hansard.parliament.uk/Commons/2026-12-03/debates/E8FEB721-C567-43BF-892A-710F64C4615F/NationalEnergySystemOperator",
+    "checked_on": "2026-12-06",
+    "sha256": "42a7e471534b4f8da029a5107c201bbfddb0ee5c694e1517280c065f7276d28b"
+  },
+  "7e45ea800bc601ddb1b38f08ccf11d6f4004d3920520a887f7033f2a8530be29|https://assets.publishing.service.gov.uk/media/6b23ea91151adcdc01d0ca17/Hope_for_Britain.pdf#page=85": {
+    "match": "exact",
+    "url": "https://assets.publishing.service.gov.uk/media/6b23ea91151adcdc01d0ca17/Hope_for_Britain.pdf#page=85",
+    "checked_on": "2026-12-20",
+    "sha256": "e828b057ffa13b0c540d0a60298b7f01c2e7c4407edb5bf1e36a4598fc240c0e"
+  },
+  "7e876ab6afb00b1cacca8dfaa0482a89ae312ab3ec1065188b853b61ff109f4b|https://www.gov.uk/government/news/new-legal-package-to-make-justice-more-affordable": {
+    "match": "exact",
+    "url": "https://www.gov.uk/government/news/new-legal-package-to-make-justice-more-affordable",
+    "checked_on": "2026-12-13",
+    "sha256": "110f71055f119a0559426ef9c1b7dcca0e890ba57d408e25e3d1bc3436458897"
+  },
   "7fd84c04efcff103fea7b89b0a79880038e59dedaaa4cf0b50917ee74441c577|https://hansard.parliament.uk/Commons/2026-11-02/debates/09F388D2-539E-4B0A-ABE2-D3195B14AF0E/ImmigrationEarnedSettlement": {
     "match": "exact",
     "url": "https://hansard.parliament.uk/Commons/2026-11-02/debates/09F388D2-539E-4B0A-ABE2-D3195B14AF0E/ImmigrationEarnedSettlement",
@@ -911,6 +1205,12 @@
     "checked_on": "2026-10-16",
     "sha256": "243a24edb444bc4574e0eb7675121d61788653b8ed1a38e069430213799795af"
   },
+  "806d8626e564e92f2d8fe75a15b8ac5ed86f0846764e00f86ba795eb966c34ac|https://assets.publishing.service.gov.uk/media/6b23ea91151adcdc01d0ca17/Hope_for_Britain.pdf#page=125": {
+    "match": "exact",
+    "url": "https://assets.publishing.service.gov.uk/media/6b23ea91151adcdc01d0ca17/Hope_for_Britain.pdf#page=125",
+    "checked_on": "2026-12-20",
+    "sha256": "e828b057ffa13b0c540d0a60298b7f01c2e7c4407edb5bf1e36a4598fc240c0e"
+  },
   "80b36e31e703e099c36ba2886736475060d540609b27e7e6bc88ae2bc1a36430|https://questions-statements.parliament.uk/written-statements/detail/2026-10-13/HCWS369": {
     "match": "exact",
     "url": "https://questions-statements.parliament.uk/written-statements/detail/2026-10-13/HCWS369",
@@ -922,6 +1222,12 @@
     "url": "https://hansard-api.parliament.uk/debates/debate/3C01A9B5-6F3F-4C82-95F2-21BDCBEBF7AC.json",
     "checked_on": "2026-10-30",
     "sha256": "80fd9d265ccd097e0329e35a53cd6c3cc6f93a408ac9c5afd8ffe6a6505c8e32"
+  },
+  "821287d7a791564fbe0016cf0e85616424bc5c756e0448d3368bafbdbfd1db9f|https://hansard.parliament.uk/Commons/2026-12-08/debates/03AA62D2-258B-4292-B687-162BEE7E6257/SocialMediaAgeOfAccess": {
+    "match": "exact",
+    "url": "https://hansard.parliament.uk/Commons/2026-12-08/debates/03AA62D2-258B-4292-B687-162BEE7E6257/SocialMediaAgeOfAccess",
+    "checked_on": "2026-12-13",
+    "sha256": "041dc9239585b85f0a67eaf72ec2baae92354f9bf974a7a323520161dba7d6df"
   },
   "82588c4dbaebe67e2d4b67bb13b1e90141b9a5ad13b791f19d38170edc34a9a6|https://www.kemibadenoch.org.uk/news/conservatives-pledge-10000-more-police-officers": {
     "match": "exact",
@@ -953,11 +1259,35 @@
     "checked_on": "2026-10-13",
     "sha256": "1a6105f8d1f3f504689cf82b0ba404154f9632e3b15dc4c19a7440ed38941786"
   },
+  "8796af7cbf880d367d117847402472d8fe54f517f7fd54a5ecc9b1886c06c6e8|https://assets.publishing.service.gov.uk/media/6b23ea91151adcdc01d0ca17/Hope_for_Britain.pdf#page=170": {
+    "match": "exact",
+    "url": "https://assets.publishing.service.gov.uk/media/6b23ea91151adcdc01d0ca17/Hope_for_Britain.pdf#page=170",
+    "checked_on": "2026-12-20",
+    "sha256": "e828b057ffa13b0c540d0a60298b7f01c2e7c4407edb5bf1e36a4598fc240c0e"
+  },
+  "88c00637285472da1815e0ec96913b6022e4f78f7124f133d3b46f9b74a9ddcd|https://assets.publishing.service.gov.uk/media/6b23ea91151adcdc01d0ca17/Hope_for_Britain.pdf#page=136": {
+    "match": "exact",
+    "url": "https://assets.publishing.service.gov.uk/media/6b23ea91151adcdc01d0ca17/Hope_for_Britain.pdf#page=136",
+    "checked_on": "2026-12-20",
+    "sha256": "e828b057ffa13b0c540d0a60298b7f01c2e7c4407edb5bf1e36a4598fc240c0e"
+  },
   "88c2e67ab5c0d3dda4ef4fdd3c4b141f80dd9e0b81f2c62d85c999e68801ce80|https://www.gov.uk/government/consultations/improving-enforcement-of-council-tax/outcome/improving-enforcement-of-council-tax-government-response": {
     "match": "exact",
     "url": "https://www.gov.uk/government/consultations/improving-enforcement-of-council-tax/outcome/improving-enforcement-of-council-tax-government-response",
     "checked_on": "2026-10-18",
     "sha256": "5b769a71cbc5f0942b9cfb1963aa31631caa602bcb12f898a8947600c0045c45"
+  },
+  "8960d1c05237ca680ef3bb9f2b8ecb20346fdb466144678e5bb24bd3f41bc59c|https://www.gov.uk/government/news/rape-victims-protected-from-victim-blaming-in-the-courtroom": {
+    "match": "exact",
+    "url": "https://www.gov.uk/government/news/rape-victims-protected-from-victim-blaming-in-the-courtroom",
+    "checked_on": "2026-12-06",
+    "sha256": "ce02f379092d262a5c57923df9b6be05b3815bc94f4a7e84afb66180a5750ea3"
+  },
+  "89cf3801a27f1224ec495221983d2dd98ad97096b762ea554be78015b4003326|https://hansard.parliament.uk/Commons/2026-12-02/debates/C49E4388-F994-4420-AD5D-1E55E0D3EBFE/Engagements": {
+    "match": "exact",
+    "url": "https://hansard.parliament.uk/Commons/2026-12-02/debates/C49E4388-F994-4420-AD5D-1E55E0D3EBFE/Engagements",
+    "checked_on": "2026-12-06",
+    "sha256": "afd87fa272367e25cbf4b2d1faef88d7d0893ac3e6af52d6e97476c82186e47a"
   },
   "89ec528f7d6d263303d4cb490bc154d3aa4bbbf653548034480f1a1ddfcc83a7|https://questions-statements.parliament.uk/written-statements/detail/2026-11-19/HCWS492": {
     "match": "exact",
@@ -970,6 +1300,12 @@
     "url": "https://hansard.parliament.uk/Commons/2026-10-21/debates/75C8A826-17E0-47BD-A4C3-A2DCD01144FB/Engagements",
     "checked_on": "2026-10-25",
     "sha256": "10a5c8d720829b8a3086ca68c3390350f74a5cd6b54f67a449a4e43ecf36a88f"
+  },
+  "8a8135284cb084c9d73910a7f10b249df76595365fc95498bcf6627753ae156c|https://www.gov.uk/government/news/apache-drone-loyal-wingmen-to-be-delivered-by-anduril-uk-as-defence-signs-latest-uncrewed-contract": {
+    "match": "exact",
+    "url": "https://www.gov.uk/government/news/apache-drone-loyal-wingmen-to-be-delivered-by-anduril-uk-as-defence-signs-latest-uncrewed-contract",
+    "checked_on": "2026-12-13",
+    "sha256": "e3de720ba9ab05268f45f4e67114e799455b80c5e33d5eb25b26afe9d26de7c1"
   },
   "8b1e8da6c32acdcad4b07f3985cebcc692f9ed395aec73054fc3d40356884d1c|https://www.gov.uk/government/publications/revenue-and-customs-brief-14-2026-vat-treatment-of-a-deputy-for-a-medical-practitioner-repeal-of-item-5-of-group-7-of-schedule-9-of-the-vat-act-1994/vat-treatment-for-supplies-of-a-deputy-for-a-medical-practitioner-repeal-of-item-5-of-group-7-of-schedule-9-of-the-vat-act-1994": {
     "match": "exact",
@@ -1019,11 +1355,23 @@
     "checked_on": "2026-10-25",
     "sha256": "69c607a764da8bf7ead51467df49260babd52986800adac08a64c44c15a3782c"
   },
+  "8efa2f156c3b935f6414f769601cb0f75532d6702b9cd64f929aa11dbde9a33c|https://www.gov.uk/government/publications/fourth-uk-ghana-security-dialogue-2026-joint-communique/fourth-uk-ghana-security-dialogue-2026-joint-communique": {
+    "match": "exact",
+    "url": "https://www.gov.uk/government/publications/fourth-uk-ghana-security-dialogue-2026-joint-communique/fourth-uk-ghana-security-dialogue-2026-joint-communique",
+    "checked_on": "2026-12-13",
+    "sha256": "0f9cfcd4483fb14e1884e01e16170a2932cc80c500b7113a7abdf26bfc12eac4"
+  },
   "90ccfe4d6da2888797125eff23e7cbb19bfa856d9d0fab3462e2afaa1b5c0458|https://www.gov.uk/government/publications/the-older-peoples-housing-taskforce-report-government-response/the-older-peoples-housing-taskforce-report-government-response": {
     "match": "exact",
     "url": "https://www.gov.uk/government/publications/the-older-peoples-housing-taskforce-report-government-response/the-older-peoples-housing-taskforce-report-government-response",
     "checked_on": "2026-11-15",
     "sha256": "ef5efac763432cff6cecd13f7ee66235d41258228a38997c31651c899c4def0f"
+  },
+  "90e3f067e8a95c263d60f12f29b80db57801b2a5be0a60a4a266b61e0991a0ff|https://assets.publishing.service.gov.uk/media/6b23ea91151adcdc01d0ca17/Hope_for_Britain.pdf#page=87": {
+    "match": "exact",
+    "url": "https://assets.publishing.service.gov.uk/media/6b23ea91151adcdc01d0ca17/Hope_for_Britain.pdf#page=87",
+    "checked_on": "2026-12-20",
+    "sha256": "e828b057ffa13b0c540d0a60298b7f01c2e7c4407edb5bf1e36a4598fc240c0e"
   },
   "922dccc064415fa7930709b49e30aaaea6ae2f615c8375ecb9e887fcbb3fe91a|https://www.gov.uk/government/news/major-boost-for-young-people-in-telford-as-youth-hub-opens-to-support-them-towards-work": {
     "match": "exact",
@@ -1109,11 +1457,23 @@
     "checked_on": "2026-10-16",
     "sha256": "ad43865dd9295d4ab74c26e2dfb01d42bb9ada1b8de1a5a82be852bca730eb51"
   },
+  "9c380e3e4de037ad58573655ff1cd9ac09ea637e713515607878db57286a3849|https://www.gov.uk/government/news/industry-leaders-join-35m-government-drive-to-back-the-next-generation-of-young-entrepreneurs": {
+    "match": "exact",
+    "url": "https://www.gov.uk/government/news/industry-leaders-join-35m-government-drive-to-back-the-next-generation-of-young-entrepreneurs",
+    "checked_on": "2026-12-06",
+    "sha256": "17f4fb474d0788cb042a235dc09333ad4f8358903d3635b163dfefae3ebe59d0"
+  },
   "9d94c065cc386b4da3a778a802be12716a1073574ec1e8870f44eed61b6dc65f|https://www.gov.uk/government/news/government-and-rolls-royce-agree-25bn-to-build-jet-engines-in-the-uk-and-create-tens-of-thousands-of-jobs": {
     "match": "exact",
     "url": "https://www.gov.uk/government/news/government-and-rolls-royce-agree-25bn-to-build-jet-engines-in-the-uk-and-create-tens-of-thousands-of-jobs",
     "checked_on": "2026-11-01",
     "sha256": "9afb3b7b30d8aab81781cad619a8308446685f5e6e64ba0aff4469f9ecfaf246"
+  },
+  "9e139e69cfa9cbaff558c12c2a3bf508dc35509e9cb83065af7550c13e64d396|https://assets.publishing.service.gov.uk/media/6b23ea91151adcdc01d0ca17/Hope_for_Britain.pdf#page=134": {
+    "match": "exact",
+    "url": "https://assets.publishing.service.gov.uk/media/6b23ea91151adcdc01d0ca17/Hope_for_Britain.pdf#page=134",
+    "checked_on": "2026-12-20",
+    "sha256": "e828b057ffa13b0c540d0a60298b7f01c2e7c4407edb5bf1e36a4598fc240c0e"
   },
   "9e8bbc00b650f90ef76202d5f8bb07e873baec0eabea0bef6b4961c525b96c4d|https://www.gov.uk/government/news/everyday-fixes-to-make-life-easier-for-millions-of-britons": {
     "match": "exact",
@@ -1151,6 +1511,12 @@
     "checked_on": "2026-11-29",
     "sha256": "db556b903a6bfdbfb1c49bdd1cfe76dbf5a605a7b00b005a1daf798bea7772ac"
   },
+  "a35cb5777d84630cd7b78b61bed98199c80ccee4cda88dd05112016c88239d39|https://www.gov.uk/government/publications/maternity-and-neonatal-action-plan-phase-1/maternity-and-neonatal-action-plan-phase-1": {
+    "match": "exact",
+    "url": "https://www.gov.uk/government/publications/maternity-and-neonatal-action-plan-phase-1/maternity-and-neonatal-action-plan-phase-1",
+    "checked_on": "2026-12-13",
+    "sha256": "8072253f2f61d6b0a18156e7abc692dc8b5f8cb678758106b992c72382200c2f"
+  },
   "a3de48cd6d24ab97fd0c1ef98afcb58f065b64754b38da1a49dd3bae71bf6a3e|https://www.gov.uk/government/publications/vat-electronic-invoicing/e-invoicing-requirements": {
     "match": "exact",
     "url": "https://www.gov.uk/government/publications/vat-electronic-invoicing/e-invoicing-requirements",
@@ -1162,6 +1528,12 @@
     "url": "https://www.gov.uk/government/news/plan-to-drive-down-homelessness-for-young-people-leaving-care",
     "checked_on": "2026-11-08",
     "sha256": "d864e8e8df58a9613bb426b798203417e1aac397405de9fce35be348952301c0"
+  },
+  "a451a9d37c923ba2bc52acd81124f48a3bf7ec6eef7828ecb23c64c67b66c9fc|https://www.gov.uk/government/publications/creative-industries-jobs-plan/creative-industries-job-plan": {
+    "match": "exact",
+    "url": "https://www.gov.uk/government/publications/creative-industries-jobs-plan/creative-industries-job-plan",
+    "checked_on": "2026-12-13",
+    "sha256": "ed29dbf1d3f6c7fac597d2a912501c13eb5b3290c7f8c8d6544afb09a6067766"
   },
   "a76e942022b580621c315fde49a3fc060937b639cc4837c5bf909c2c748539f9|https://hansard.parliament.uk/Commons/2026-10-12/debates/BAD9E091-76DE-478A-AD67-00B68C6E7FEE/NationalSecurity": {
     "match": "exact",
@@ -1211,6 +1583,12 @@
     "checked_on": "2026-10-20",
     "sha256": "16e61777c2b4818c64ba63320948e27f08111ad8bac41ce5d3ab6ea75ad23152"
   },
+  "ac52367bf97886d51d3e663e6a4f86d4af210e2bd742f90ad203b9cfb250eb8c|https://hansard.parliament.uk/Commons/2026-12-09/debates/C74E6174-DA48-47C6-9EC0-AA07ED7AE311/Engagements": {
+    "match": "exact",
+    "url": "https://hansard.parliament.uk/Commons/2026-12-09/debates/C74E6174-DA48-47C6-9EC0-AA07ED7AE311/Engagements",
+    "checked_on": "2026-12-13",
+    "sha256": "706ae1f771ac058b8e7f8b7b192144f8d66e0f6e13aefcfbf44b05dfc9d05696"
+  },
   "ac9d2252abd66e76a168e3f5524a83a3047f69385d764a2909158baa9061b006|https://www.gov.uk/government/news/technology-to-bolster-justice-for-victims-as-government-responds-to-leveson": {
     "match": "exact",
     "url": "https://www.gov.uk/government/news/technology-to-bolster-justice-for-victims-as-government-responds-to-leveson",
@@ -1222,6 +1600,12 @@
     "url": "https://questions-statements.parliament.uk/written-statements/detail/2026-10-27/HCWS421",
     "checked_on": "2026-11-01",
     "sha256": "12b6c495e2ea346c51a9d45fec7aba6a37bfed37e05bad1a942168a402af4d40"
+  },
+  "ae16b5aa19e7ad0fa2bb3c8d6ea0b87724f2b5acdcce21bdaef511822d56d655|https://assets.publishing.service.gov.uk/media/6b23ea91151adcdc01d0ca17/Hope_for_Britain.pdf#page=154": {
+    "match": "exact",
+    "url": "https://assets.publishing.service.gov.uk/media/6b23ea91151adcdc01d0ca17/Hope_for_Britain.pdf#page=154",
+    "checked_on": "2026-12-20",
+    "sha256": "e828b057ffa13b0c540d0a60298b7f01c2e7c4407edb5bf1e36a4598fc240c0e"
   },
   "aec592d3a046c14ad8202543ae80deb85c10d645173706d27f7b022c36c9b29f|https://www.gov.uk/government/publications/environment-act-2021-post-legislative-scrutiny-memorandum/environment-act-2021-post-legislative-scrutiny-memorandum": {
     "match": "exact",
@@ -1240,6 +1624,12 @@
     "url": "https://labour.org.uk/updates/stories/andy-burnhams-speech-to-labour-party-conference-2026/",
     "checked_on": "2026-10-20",
     "sha256": "c79d855fc8c2769495952531f555367d6e71dca115ce0f8d0041e640d16c1527"
+  },
+  "b1147888fe4a993c9d29980e94a45d65bb5d8fae4283bef3ba676728dd11f9f8|https://assets.publishing.service.gov.uk/media/6b23ea91151adcdc01d0ca17/Hope_for_Britain.pdf#page=91": {
+    "match": "exact",
+    "url": "https://assets.publishing.service.gov.uk/media/6b23ea91151adcdc01d0ca17/Hope_for_Britain.pdf#page=91",
+    "checked_on": "2026-12-20",
+    "sha256": "e828b057ffa13b0c540d0a60298b7f01c2e7c4407edb5bf1e36a4598fc240c0e"
   },
   "b16e4aaa1c03d5ae982dc72679d39be228f80873d33abfd294525cf948c76aba|https://www.gov.uk/government/news/pm-sets-out-blueprint-for-decade-of-national-renewal": {
     "match": "exact",
@@ -1277,6 +1667,12 @@
     "checked_on": "2026-10-20",
     "sha256": "c79d855fc8c2769495952531f555367d6e71dca115ce0f8d0041e640d16c1527"
   },
+  "b5384fca02ec5573d81872c069dd9b9e4f86164af8046bdbb4df75bd717b5d34|https://assets.publishing.service.gov.uk/media/6b23ea91151adcdc01d0ca17/Hope_for_Britain.pdf#page=103": {
+    "match": "exact",
+    "url": "https://assets.publishing.service.gov.uk/media/6b23ea91151adcdc01d0ca17/Hope_for_Britain.pdf#page=103",
+    "checked_on": "2026-12-20",
+    "sha256": "e828b057ffa13b0c540d0a60298b7f01c2e7c4407edb5bf1e36a4598fc240c0e"
+  },
   "b5933b4c4457ac4c6f512d1da5ae5e4b64bc15827aae3108e106590f7572787f|https://questions-statements.parliament.uk/written-statements/detail/2026-10-12/HCWS363": {
     "match": "exact",
     "url": "https://questions-statements.parliament.uk/written-statements/detail/2026-10-12/HCWS363",
@@ -1313,11 +1709,29 @@
     "checked_on": "2026-10-30",
     "sha256": "80fd9d265ccd097e0329e35a53cd6c3cc6f93a408ac9c5afd8ffe6a6505c8e32"
   },
+  "bb6e45d4ffa786daca1e90612b11519b1f8ea34ee1beca8f93ed612e003439cc|https://assets.publishing.service.gov.uk/media/6b23ea91151adcdc01d0ca17/Hope_for_Britain.pdf#page=78": {
+    "match": "exact",
+    "url": "https://assets.publishing.service.gov.uk/media/6b23ea91151adcdc01d0ca17/Hope_for_Britain.pdf#page=78",
+    "checked_on": "2026-12-20",
+    "sha256": "e828b057ffa13b0c540d0a60298b7f01c2e7c4407edb5bf1e36a4598fc240c0e"
+  },
+  "bbc9fe95428b5011275042ac3ce58fd9fbdab903ea88b0d95c04f7873e757b41|https://www.gov.uk/government/news/bill-to-deliver-truth-for-victims-and-better-protections-for-veterans-of-the-northern-ireland-troubles-returns-to-parliament-tomorrow": {
+    "match": "exact",
+    "url": "https://www.gov.uk/government/news/bill-to-deliver-truth-for-victims-and-better-protections-for-veterans-of-the-northern-ireland-troubles-returns-to-parliament-tomorrow",
+    "checked_on": "2026-12-06",
+    "sha256": "3a2e0fc80677fa76e655f41bb75fd207af54801ff47a6ff6afdd3dbe121855a9"
+  },
   "bbfd7a4e6f1053f18cf51589f313412289f9c59588c85ccf562e84f9c1e68c6a|https://www.gov.uk/government/news/tax-code-notices-go-online-for-millions": {
     "match": "exact",
     "url": "https://www.gov.uk/government/news/tax-code-notices-go-online-for-millions",
     "checked_on": "2026-11-29",
     "sha256": "9658d754fb001f0e2bb9de4b86fc1992be2a0030f165856e256bb0921a7c8727"
+  },
+  "bc2f727368d651d73a2e7827fd5c3ae28ee97ebdc8b3f434bf6d880903e30f42|https://www.gov.uk/government/publications/tackling-fraud-in-the-digital-age/tackling-fraud-in-the-digital-age": {
+    "match": "exact",
+    "url": "https://www.gov.uk/government/publications/tackling-fraud-in-the-digital-age/tackling-fraud-in-the-digital-age",
+    "checked_on": "2026-12-13",
+    "sha256": "228d0332f0be0d173cdaafb976cf2c1f48675ade760da5132d11f93053db6eb8"
   },
   "bcbd7e09f8412be32f4e2f0d9fdca060c2f8a4872419eb353e968df317cdbd95|https://www.gov.uk/government/news/pm-were-capping-ground-rents-at-250": {
     "match": "exact",
@@ -1354,6 +1768,12 @@
     "url": "https://www.gov.uk/government/publications/government-response-to-the-hsccs-report-on-healthy-ageing-and-physical-activity/government-response-to-the-health-and-social-care-committees-eighth-report-of-2024-to-2026-healthy-ageing-physical-activity-in-an-ageing-society",
     "checked_on": "2026-10-25",
     "sha256": "05fdcd9a102f45aae71d0b559caf4a6d5658acae90cccababcf6cc6ef8c1827c"
+  },
+  "bec4ec765f88247df710985c75cee8cdb29790a283a08926ac53e861e823cf89|https://assets.publishing.service.gov.uk/media/6b23ea91151adcdc01d0ca17/Hope_for_Britain.pdf#page=108": {
+    "match": "exact",
+    "url": "https://assets.publishing.service.gov.uk/media/6b23ea91151adcdc01d0ca17/Hope_for_Britain.pdf#page=108",
+    "checked_on": "2026-12-20",
+    "sha256": "e828b057ffa13b0c540d0a60298b7f01c2e7c4407edb5bf1e36a4598fc240c0e"
   },
   "bf09bcfa6c3ea5108d2d81b3dd4e081242201999df09cb05d2e99b22e8896924|https://questions-statements.parliament.uk/written-statements/detail/2026-10-13/HCWS372": {
     "match": "exact",
@@ -1403,6 +1823,12 @@
     "checked_on": "2026-11-22",
     "sha256": "18a00520e80e843896693cbb79dee2d964e79aa8ab03db7344d8705d5fc162f7"
   },
+  "c4044ddc10f853a1a6910128e1a2e6ff16eddc458cddd3d330bcb36dc4159c5d|https://www.gov.uk/government/publications/national-cyber-action-plan/national-cyber-action-plan-html": {
+    "match": "exact",
+    "url": "https://www.gov.uk/government/publications/national-cyber-action-plan/national-cyber-action-plan-html",
+    "checked_on": "2026-12-13",
+    "sha256": "a8ec3e17e07c94a2b9434d31444c92f562e1c622face7d5cb604cbd36095b8e0"
+  },
   "c431306540af1368afd884c0cd4861cdcd0e424a12b4464eab236aaed78300b9|https://www.gov.uk/government/speeches/prime-ministers-speech-on-britain-built-for-all-1-december-2025": {
     "match": "exact",
     "url": "https://www.gov.uk/government/speeches/prime-ministers-speech-on-britain-built-for-all-1-december-2025",
@@ -1421,11 +1847,23 @@
     "checked_on": "2026-10-20",
     "sha256": "7db77227800a600c8a7af44f083f5550e1f32740cb7eee7b50020a718b7d654b"
   },
+  "c7a83d45c2cac309ff372707190d6e8129907bf8c030dda8b1c22701d361cd16|https://assets.publishing.service.gov.uk/media/6b23ea91151adcdc01d0ca17/Hope_for_Britain.pdf#page=84": {
+    "match": "exact",
+    "url": "https://assets.publishing.service.gov.uk/media/6b23ea91151adcdc01d0ca17/Hope_for_Britain.pdf#page=84",
+    "checked_on": "2026-12-20",
+    "sha256": "e828b057ffa13b0c540d0a60298b7f01c2e7c4407edb5bf1e36a4598fc240c0e"
+  },
   "c8bb28e1e3c3fd07992cfff5eb0076cd12a5e4e3008aa812e3b62011b1b4d16e|https://www.gov.uk/government/news/new-online-tool-to-help-parents-choose-the-right-school": {
     "match": "exact",
     "url": "https://www.gov.uk/government/news/new-online-tool-to-help-parents-choose-the-right-school",
     "checked_on": "2026-11-15",
     "sha256": "95fe5e3d9a85171c82d555d12b5540b2f8f317ecae21266df4574d225a7a83f8"
+  },
+  "c9f9639309e3b993d2a2ab07e12dec066360ce700aca8f8e04590b4b1a5a6839|https://www.gov.uk/government/news/defence-jobs-plan-to-tackle-youth-unemployment": {
+    "match": "exact",
+    "url": "https://www.gov.uk/government/news/defence-jobs-plan-to-tackle-youth-unemployment",
+    "checked_on": "2026-12-13",
+    "sha256": "f35dda077129bb0c2fe3f7460476e5486ea3bb41006b1d1397eafabdb77dbda8"
   },
   "ca549c83f23ffc43d5e2f02677332d77892cb5cbd9ca5f241531be2b22593f2b|https://www.gov.uk/government/speeches/pm-words-on-gaza-29-july-2025": {
     "match": "exact",
@@ -1445,6 +1883,18 @@
     "checked_on": "2026-11-01",
     "sha256": "47a75bd03e0ab2ea91f1ad457511eac67aa005c7bd1f3ee3f8408f655f224349"
   },
+  "cbc189bd5d03d4c237daa6a77a8bbcaed70a310d3bf9e453f23c8b0a353b6b28|https://assets.publishing.service.gov.uk/media/6b23ea91151adcdc01d0ca17/Hope_for_Britain.pdf#page=71": {
+    "match": "exact",
+    "url": "https://assets.publishing.service.gov.uk/media/6b23ea91151adcdc01d0ca17/Hope_for_Britain.pdf#page=71",
+    "checked_on": "2026-12-20",
+    "sha256": "e828b057ffa13b0c540d0a60298b7f01c2e7c4407edb5bf1e36a4598fc240c0e"
+  },
+  "cc24013ff1d89d0a167ed2a79933fd083f1aa8c1bc320ababa54fa89dacd6925|https://assets.publishing.service.gov.uk/media/6b23ea91151adcdc01d0ca17/Hope_for_Britain.pdf#page=40": {
+    "match": "exact",
+    "url": "https://assets.publishing.service.gov.uk/media/6b23ea91151adcdc01d0ca17/Hope_for_Britain.pdf#page=40",
+    "checked_on": "2026-12-20",
+    "sha256": "e828b057ffa13b0c540d0a60298b7f01c2e7c4407edb5bf1e36a4598fc240c0e"
+  },
   "ccdc7e2f68ac8acf5149ff7ca25558e14552e8e012570a3176ac0c0e106fc70c|https://www.gov.uk/government/news/technology-to-bolster-justice-for-victims-as-government-responds-to-leveson": {
     "match": "exact",
     "url": "https://www.gov.uk/government/news/technology-to-bolster-justice-for-victims-as-government-responds-to-leveson",
@@ -1456,6 +1906,12 @@
     "url": "https://www.gov.uk/government/news/10000-young-people-to-get-foot-in-the-door-of-britains-tech-sector-as-work-placements-rolled-out-across-the-country",
     "checked_on": "2026-10-25",
     "sha256": "d420f720fea74291d051c3d17fdb3e73d2e2a88ece94589343ea90894e9a4244"
+  },
+  "cec6ba0f6dbaba72c474f331ab99e4de02340974e5ba51c490be5d1eda5ec7aa|https://assets.publishing.service.gov.uk/media/6b23ea91151adcdc01d0ca17/Hope_for_Britain.pdf#page=87": {
+    "match": "exact",
+    "url": "https://assets.publishing.service.gov.uk/media/6b23ea91151adcdc01d0ca17/Hope_for_Britain.pdf#page=87",
+    "checked_on": "2026-12-20",
+    "sha256": "e828b057ffa13b0c540d0a60298b7f01c2e7c4407edb5bf1e36a4598fc240c0e"
   },
   "cee332538330892cadbbfaf19d334801ab17047ff47b78c9165673a077334020|https://www.gov.uk/government/news/disposable-vapes-banned-to-protect-childrens-health": {
     "match": "exact",
@@ -1480,6 +1936,12 @@
     "url": "https://www.gov.uk/government/news/mhra-2030-strategy-to-modernise-patient-centred-regulation-for-the-era-of-ai-and-personalised-medicines",
     "checked_on": "2026-10-16",
     "sha256": "bb4b49a5e27ea86f4caaaa3aa018a3e0dd3acf89bf5134c7efd19297c96b32ad"
+  },
+  "cfd8757ded15263df9b0784b792787a5b6878df74df9292af5aac2575be4dcd0|https://questions-statements.parliament.uk/written-statements/detail/2026-12-04/HCWS536": {
+    "match": "exact",
+    "url": "https://questions-statements.parliament.uk/written-statements/detail/2026-12-04/HCWS536",
+    "checked_on": "2026-12-06",
+    "sha256": "000683aadf6083f023ff0cce935f31d316751de159138f640b38567c00fef0d0"
   },
   "d01ea4e29462cce6598d3f3dd778adae140e6bac132a77d6929a46c46fd30aa5|https://labour.org.uk/updates/stories/andy-burnhams-speech-to-labour-party-conference-2026/": {
     "match": "exact",
@@ -1510,6 +1972,18 @@
     "url": "https://questions-statements.parliament.uk/written-statements/detail/2026-10-13/HCWS374",
     "checked_on": "2026-10-16",
     "sha256": "90916311816a040a9ea9c33ba04bbb172a506c1e6819c72f6b141949677ca6b3"
+  },
+  "d43e09bf19c67ab81d789e99ab558542b5ef9902345497d6db5c5c12b37cbc1d|https://assets.publishing.service.gov.uk/media/6b23ea91151adcdc01d0ca17/Hope_for_Britain.pdf#page=157": {
+    "match": "exact",
+    "url": "https://assets.publishing.service.gov.uk/media/6b23ea91151adcdc01d0ca17/Hope_for_Britain.pdf#page=157",
+    "checked_on": "2026-12-20",
+    "sha256": "e828b057ffa13b0c540d0a60298b7f01c2e7c4407edb5bf1e36a4598fc240c0e"
+  },
+  "d44cb9acf3bb3e96ede1022e247bb2e75fe81563d73fa82ecef5158b71643e5b|https://assets.publishing.service.gov.uk/media/6b23ea91151adcdc01d0ca17/Hope_for_Britain.pdf#page=40": {
+    "match": "exact",
+    "url": "https://assets.publishing.service.gov.uk/media/6b23ea91151adcdc01d0ca17/Hope_for_Britain.pdf#page=40",
+    "checked_on": "2026-12-20",
+    "sha256": "e828b057ffa13b0c540d0a60298b7f01c2e7c4407edb5bf1e36a4598fc240c0e"
   },
   "d4731fd0963c3ea86cc250fb6743e2bb093555f4727fc46e1425f033e3d8d7fb|https://www.gov.uk/government/news/costs-cut-prime-minister-secures-deal-with-eu-to-cut-costs-keep-prices-down-and-create-opportunities-for-young-people-worth-up-to-17-billion-per-year": {
     "match": "exact",
@@ -1547,11 +2021,29 @@
     "checked_on": "2026-11-08",
     "sha256": "379b51d3c8ad7ca50611d2b818a5bb9fe6914ddc67499544747f8fec98f16fd9"
   },
+  "d88a468b9a451abf12527ca6abbbfe4c257b77167169cee75d307fbeda58743f|https://www.gov.uk/government/publications/national-cyber-action-plan/national-cyber-action-plan-html": {
+    "match": "exact",
+    "url": "https://www.gov.uk/government/publications/national-cyber-action-plan/national-cyber-action-plan-html",
+    "checked_on": "2026-12-13",
+    "sha256": "a8ec3e17e07c94a2b9434d31444c92f562e1c622face7d5cb604cbd36095b8e0"
+  },
+  "d9061a7421a0d10eb29763739bddb96328683b34a7cbade9a69b68068e9a391b|https://questions-statements.parliament.uk/written-statements/detail/2026-12-04/HCWS539": {
+    "match": "exact",
+    "url": "https://questions-statements.parliament.uk/written-statements/detail/2026-12-04/HCWS539",
+    "checked_on": "2026-12-06",
+    "sha256": "ddaf916b5b913b8d2495968391163e37d950b878b979c7c77b0665e2c539ee8b"
+  },
   "d90b9caff6ff987a96c2febb30b9054ac15f50e8c0432f17d7fc5b7b81f28020|https://www.gov.uk/government/news/exeter-self-driving-boat-manufacturer-goes-overseas-with-government-backed-finance": {
     "match": "exact",
     "url": "https://www.gov.uk/government/news/exeter-self-driving-boat-manufacturer-goes-overseas-with-government-backed-finance",
     "checked_on": "2026-10-18",
     "sha256": "cb2d6256bd9d4b0892889aed25414eef77a0aca206ffc1bd1c92fda6dd7cc6ff"
+  },
+  "d99714ca0f03e42113356095eaf5f6f76ffeb53779157ad6bc4d5eacf4e83569|https://questions-statements.parliament.uk/written-statements/detail/2026-12-09/HCWS558": {
+    "match": "exact",
+    "url": "https://questions-statements.parliament.uk/written-statements/detail/2026-12-09/HCWS558",
+    "checked_on": "2026-12-13",
+    "sha256": "726c7a1385f0bc07e585ba5dbc046d97a9634b22fa9fddbb3f5ea70cb1c24423"
   },
   "d9e1d0689f6b40ce4d7d69677ffb67785da3933147ee5ac66a1b5fc5fc0adc96|https://www.gov.uk/government/news/beginning-of-the-end-for-thousand-year-old-leasehold-system": {
     "match": "exact",
@@ -1571,11 +2063,23 @@
     "checked_on": "2026-11-15",
     "sha256": "a0160e1adf27956e99594d8425b9a2075b159da51af62022b2a8b5db40a1d8d4"
   },
+  "da8630fbf7157b29ecfaed39b78b729499a31b9988ff876b19ca63e151ece682|https://assets.publishing.service.gov.uk/media/6b23ea91151adcdc01d0ca17/Hope_for_Britain.pdf#page=186": {
+    "match": "exact",
+    "url": "https://assets.publishing.service.gov.uk/media/6b23ea91151adcdc01d0ca17/Hope_for_Britain.pdf#page=186",
+    "checked_on": "2026-12-20",
+    "sha256": "e828b057ffa13b0c540d0a60298b7f01c2e7c4407edb5bf1e36a4598fc240c0e"
+  },
   "dc2e8de04ee53eeed3f798eb888a72ee2804b6c34b45d71851a27348329c388a|https://www.gov.uk/government/news/140-million-boost-to-urgent-care-to-ease-winter-pressures-on-nhs": {
     "match": "exact",
     "url": "https://www.gov.uk/government/news/140-million-boost-to-urgent-care-to-ease-winter-pressures-on-nhs",
     "checked_on": "2026-10-19",
     "sha256": "fe587e89a8b25967e4fea8b820b5b9272278caf7365a0881c20e6cb17e9606d3"
+  },
+  "dcf95b82e67b75317fff861ac74f9eb45950b9aadcddcd3d71c49d6a51868dec|https://www.gov.uk/government/news/new-cctv-pilot-and-guidance-to-keep-children-safe-in-nurseries": {
+    "match": "exact",
+    "url": "https://www.gov.uk/government/news/new-cctv-pilot-and-guidance-to-keep-children-safe-in-nurseries",
+    "checked_on": "2026-12-06",
+    "sha256": "4eb00113092a612171a9dabc430a009e2b7b6dd0ce81a68a7b89d3784aa091db"
   },
   "dd0016b3c0b3863e6f52c7df25daa60aedacb4781a2a9e077a56bfc487feae20|https://www.gov.uk/government/publications/trees-action-plan-for-england-2026-to-2030/trees-action-plan-for-england-2026-to-2030-html-version": {
     "match": "exact",
@@ -1594,6 +2098,12 @@
     "url": "https://questions-statements.parliament.uk/written-statements/detail/2026-10-16/HCWS387",
     "checked_on": "2026-10-18",
     "sha256": "1c87a61e8ba9d89355cb72cb183698c58479d11a33d214616536ce2d011fd9cc"
+  },
+  "debd7dd22e43afeb9c033644959efb90e34c73220867045bc42877426dca0f50|https://www.gov.uk/government/news/thousands-of-new-jobs-for-young-people-as-reindustrialisation-to-drive-opportunity-across-the-country": {
+    "match": "exact",
+    "url": "https://www.gov.uk/government/news/thousands-of-new-jobs-for-young-people-as-reindustrialisation-to-drive-opportunity-across-the-country",
+    "checked_on": "2026-12-13",
+    "sha256": "69670a293146be7b416825d1e2b9fff620387d8170a0157044070c64865a1a8c"
   },
   "dfd313b9ffc8fecce28fc92ff64dfeea91cc36e91be66fbe417fb6dccee57d7d|https://questions-statements.parliament.uk/written-statements/detail/2026-10-26/HCWS412": {
     "match": "exact",
@@ -1661,11 +2171,23 @@
     "checked_on": "2026-11-08",
     "sha256": "379b51d3c8ad7ca50611d2b818a5bb9fe6914ddc67499544747f8fec98f16fd9"
   },
+  "e7cd945f3c94816dc0fd252c8a4b4a2be19fdd811c520c527060ff6716d7bd68|https://assets.publishing.service.gov.uk/media/6b23ea91151adcdc01d0ca17/Hope_for_Britain.pdf#page=85": {
+    "match": "exact",
+    "url": "https://assets.publishing.service.gov.uk/media/6b23ea91151adcdc01d0ca17/Hope_for_Britain.pdf#page=85",
+    "checked_on": "2026-12-20",
+    "sha256": "e828b057ffa13b0c540d0a60298b7f01c2e7c4407edb5bf1e36a4598fc240c0e"
+  },
   "e8676ceb863f4c903134e3097ab0c62109569c457412285b34a8d1bdd89afbab|https://hansard-api.parliament.uk/debates/debate/3C01A9B5-6F3F-4C82-95F2-21BDCBEBF7AC.json": {
     "match": "exact",
     "url": "https://hansard-api.parliament.uk/debates/debate/3C01A9B5-6F3F-4C82-95F2-21BDCBEBF7AC.json",
     "checked_on": "2026-10-30",
     "sha256": "80fd9d265ccd097e0329e35a53cd6c3cc6f93a408ac9c5afd8ffe6a6505c8e32"
+  },
+  "e934e545439f47052a8a160d56e1bff660f2145bef5378a085d34d756dd61034|https://assets.publishing.service.gov.uk/media/6b23ea91151adcdc01d0ca17/Hope_for_Britain.pdf#page=135": {
+    "match": "exact",
+    "url": "https://assets.publishing.service.gov.uk/media/6b23ea91151adcdc01d0ca17/Hope_for_Britain.pdf#page=135",
+    "checked_on": "2026-12-20",
+    "sha256": "e828b057ffa13b0c540d0a60298b7f01c2e7c4407edb5bf1e36a4598fc240c0e"
   },
   "ea3132199cbebd2b06f2b21f8eaa9b7850634e40f3f1726499082c127b3c2d64|https://questions-statements.parliament.uk/written-statements/detail/2026-10-21/HCWS402": {
     "match": "exact",
@@ -1733,11 +2255,47 @@
     "checked_on": "2026-11-15",
     "sha256": "a6a8e9701173bc056ba866011e5d3443cd42362935a27546d2d388b4ab63988d"
   },
+  "f0fd53a868190c9b5025c345ccc4fd343ac73f1b60b34a46c286261ec829bc7b|https://assets.publishing.service.gov.uk/media/6b23ea91151adcdc01d0ca17/Hope_for_Britain.pdf#page=84": {
+    "match": "exact",
+    "url": "https://assets.publishing.service.gov.uk/media/6b23ea91151adcdc01d0ca17/Hope_for_Britain.pdf#page=84",
+    "checked_on": "2026-12-20",
+    "sha256": "e828b057ffa13b0c540d0a60298b7f01c2e7c4407edb5bf1e36a4598fc240c0e"
+  },
+  "f24b077bd4abe2897bf9cb8dc536e756798117a7ae620bbeb72e809d58e067a4|https://assets.publishing.service.gov.uk/media/6b23ea91151adcdc01d0ca17/Hope_for_Britain.pdf#page=35": {
+    "match": "exact",
+    "url": "https://assets.publishing.service.gov.uk/media/6b23ea91151adcdc01d0ca17/Hope_for_Britain.pdf#page=35",
+    "checked_on": "2026-12-20",
+    "sha256": "e828b057ffa13b0c540d0a60298b7f01c2e7c4407edb5bf1e36a4598fc240c0e"
+  },
+  "f28328cf60b190ea10785802c95b1735e537fe31ac3bece974d48de015c9e333|https://www.gov.uk/government/publications/maternity-and-neonatal-action-plan-phase-1/maternity-and-neonatal-action-plan-phase-1": {
+    "match": "exact",
+    "url": "https://www.gov.uk/government/publications/maternity-and-neonatal-action-plan-phase-1/maternity-and-neonatal-action-plan-phase-1",
+    "checked_on": "2026-12-13",
+    "sha256": "8072253f2f61d6b0a18156e7abc692dc8b5f8cb678758106b992c72382200c2f"
+  },
+  "f2a251a2ad0be1f498532ef14ee32bb62d0708f8d0cc270a0869dc30e67ab7ec|https://www.gov.uk/government/consultations/large-load-controllers-tier-1-cyber-assessment-framework-and-associated-guidance/outcome/large-load-controllers-tier-1-cyber-assessment-framework-and-associated-guidance-government-response": {
+    "match": "exact",
+    "url": "https://www.gov.uk/government/consultations/large-load-controllers-tier-1-cyber-assessment-framework-and-associated-guidance/outcome/large-load-controllers-tier-1-cyber-assessment-framework-and-associated-guidance-government-response",
+    "checked_on": "2026-12-06",
+    "sha256": "16fdbecdf4ee49781158462a23127941b9e53a70273241a5a83f0c24119b01dc"
+  },
+  "f39d58c29e6dec14676824bd6f8a8ae7b8ec250112f51dbfc0b79a105180c3ff|https://www.gov.uk/government/publications/creative-industries-jobs-plan/creative-industries-job-plan": {
+    "match": "exact",
+    "url": "https://www.gov.uk/government/publications/creative-industries-jobs-plan/creative-industries-job-plan",
+    "checked_on": "2026-12-13",
+    "sha256": "ed29dbf1d3f6c7fac597d2a912501c13eb5b3290c7f8c8d6544afb09a6067766"
+  },
   "f49158d68adc06ca2a406227b3a64c3bbe969530fe3ba9ef28a4a5517a9d0e12|https://questions-statements.parliament.uk/written-statements/detail/2026-11-12/HCWS470": {
     "match": "exact",
     "url": "https://questions-statements.parliament.uk/written-statements/detail/2026-11-12/HCWS470",
     "checked_on": "2026-11-15",
     "sha256": "556add3cb68696221b94e83deaa1b49b47c82a34c424676baa2fd4ba4e152697"
+  },
+  "f4b86f68168b0416d5506308a872530f75916e6da689b860b0cec0582f2f350d|https://assets.publishing.service.gov.uk/media/6b23ea91151adcdc01d0ca17/Hope_for_Britain.pdf#page=137": {
+    "match": "exact",
+    "url": "https://assets.publishing.service.gov.uk/media/6b23ea91151adcdc01d0ca17/Hope_for_Britain.pdf#page=137",
+    "checked_on": "2026-12-20",
+    "sha256": "e828b057ffa13b0c540d0a60298b7f01c2e7c4407edb5bf1e36a4598fc240c0e"
   },
   "f5442457f55e976b68c9c03fe0e2f2848e25eec86b56c7fd2ee7347af4b0cfc6|https://www.gov.uk/government/publications/vat-supply-of-certain-passenger-transport-services-through-agents/vat-treatment-of-private-hire-vehicle-operators": {
     "match": "exact",
@@ -1793,11 +2351,29 @@
     "checked_on": "2026-10-13",
     "sha256": "f44b4bb943cde778e955dff9f90e2b46cb4e0925dbde9e6e2513633a250649b6"
   },
+  "fdbfe4380273a34fa24efdced394e92da62c233dfa28d9988dad62377acd3864|https://www.gov.uk/government/news/government-to-make-uk-hardest-place-in-the-world-to-conduct-ransomware-cyber-attacks-by-introducing-first-of-its-kind-ban": {
+    "match": "exact",
+    "url": "https://www.gov.uk/government/news/government-to-make-uk-hardest-place-in-the-world-to-conduct-ransomware-cyber-attacks-by-introducing-first-of-its-kind-ban",
+    "checked_on": "2026-12-06",
+    "sha256": "ea5eb37e9770d83ee152d8ad09dbc3d3199380a24ca2a30f8e9ef242526c7ce0"
+  },
   "fe3351c1a0658528112f4d466b3ca405eab5f3613e01e63ed1c6269a24e6aee2|https://www.gov.uk/government/news/major-8-billion-investment-to-upgrade-uk-nuclear-submarine-availability-and-warfighting-readiness": {
     "match": "exact",
     "url": "https://www.gov.uk/government/news/major-8-billion-investment-to-upgrade-uk-nuclear-submarine-availability-and-warfighting-readiness",
     "checked_on": "2026-11-29",
     "sha256": "57d3b583f0049c8d27e0e6d35d8e4903a47f13cc4a8e47de228e2b30d6524a9c"
+  },
+  "fe84f29e593d3c2e46968583ee005b20173c2e8e238eddd4323b2e046d847e28|https://www.gov.uk/government/publications/maternity-and-neonatal-action-plan-phase-1/maternity-and-neonatal-action-plan-phase-1": {
+    "match": "exact",
+    "url": "https://www.gov.uk/government/publications/maternity-and-neonatal-action-plan-phase-1/maternity-and-neonatal-action-plan-phase-1",
+    "checked_on": "2026-12-13",
+    "sha256": "8072253f2f61d6b0a18156e7abc692dc8b5f8cb678758106b992c72382200c2f"
+  },
+  "fe9a3cf723433b71fb215834ee674027db112532f1e5b3e654d517e8bba3855f|https://assets.publishing.service.gov.uk/media/6b23ea91151adcdc01d0ca17/Hope_for_Britain.pdf#page=73": {
+    "match": "exact",
+    "url": "https://assets.publishing.service.gov.uk/media/6b23ea91151adcdc01d0ca17/Hope_for_Britain.pdf#page=73",
+    "checked_on": "2026-12-20",
+    "sha256": "e828b057ffa13b0c540d0a60298b7f01c2e7c4407edb5bf1e36a4598fc240c0e"
   },
   "fefe413db9a0e7ae02f92a62ca937b55966f1e06c281aad52eee37488ea1d4ca|https://www.gov.uk/government/news/government-sets-out-ambition-of-one-million-more-girls-to-be-involved-in-sport-by-fifa-womens-world-cup-2035": {
     "match": "exact",
