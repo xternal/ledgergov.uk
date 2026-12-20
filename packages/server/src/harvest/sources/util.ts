@@ -22,8 +22,44 @@ export class HttpError extends Error {
   }
 }
 
-/** GET a JSON document. Throws HttpError on a non-2xx answer and a plain Error on a body that is not JSON. */
-export async function getJson<T>(doFetch: FetchLike, url: string): Promise<T> {
+/**
+ * How getJson tries again: one wait per retry, in milliseconds. Tests pass short
+ * delays or their own `sleep` so they never wait.
+ */
+export interface RetryOptions {
+  delaysMs: readonly number[];
+  sleep?: (ms: number) => Promise<void>;
+}
+
+/** Three retries after 5 s, 20 s and 60 s (12 Nov 2026: GOV.UK search answered 503 and the day's releases were never read). */
+export const DEFAULT_RETRY: RetryOptions = { delaysMs: [5_000, 20_000, 60_000] };
+
+const realSleep = (ms: number) => new Promise<void>((resolve) => setTimeout(resolve, ms));
+
+/** Worth trying again: 429, any 5xx, a timeout or a network failure. Never another 4xx, and never a body that is not JSON. */
+function retryable(e: unknown): boolean {
+  if (e instanceof HttpError) return e.status === 429 || e.status >= 500;
+  return e instanceof Error && (e.name === "TimeoutError" || e.name === "AbortError" || e instanceof TypeError);
+}
+
+/**
+ * GET a JSON document. Throws HttpError on a non-2xx answer and a plain Error on a body that is not JSON.
+ * HTTP 429, 5xx, timeouts and network failures are tried again after each of `retry.delaysMs`; the last error is thrown.
+ */
+export async function getJson<T>(doFetch: FetchLike, url: string, retry: RetryOptions = DEFAULT_RETRY): Promise<T> {
+  const sleep = retry.sleep ?? realSleep;
+  for (let attempt = 0; ; attempt++) {
+    try {
+      return await getJsonOnce<T>(doFetch, url);
+    } catch (e) {
+      const wait = retry.delaysMs[attempt];
+      if (wait === undefined || !retryable(e)) throw e;
+      await sleep(wait);
+    }
+  }
+}
+
+async function getJsonOnce<T>(doFetch: FetchLike, url: string): Promise<T> {
   const res = await doFetch(url, {
     headers: { accept: "application/json", "user-agent": USER_AGENT },
     signal: AbortSignal.timeout(TIMEOUT_MS),
@@ -101,3 +137,6 @@ export function prose(html: string): string {
   }
   return htmlToText(out);
 }
+
+/** The ids fetchDay reports when a whole source fails (so none of its documents were read that day). */
+export const DAY_SOURCES: readonly string[] = ["hansard", "wms", "govuk", "govuk-papers"];

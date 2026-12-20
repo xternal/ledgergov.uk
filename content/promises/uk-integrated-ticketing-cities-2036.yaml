@@ -1,0 +1,72 @@
+format: openpromises/1
+id: uk-integrated-ticketing-cities-2036
+headline:
+  en: "Contactless ticketing across city transport"
+actor_id: hm-government
+made_on: "2026-12-17"
+venue: parliament
+venue_label:
+  en: >-
+    Command Paper presented to Parliament by the Prime Minister: Hope for Britain (CP 1734)
+area: general_services
+status: in_plan
+status_note:
+  en: >-
+    The plan does not list which city regions count as major.
+responsible:
+  actor_id: hm-government
+origin: llm_intake
+sources:
+  - title: >-
+      Cabinet Office, 17 Dec 2026: Hope for Britain: A ten year plan to take back control (CP 1734), page 82
+    url: https://assets.publishing.service.gov.uk/media/6b23ea91151adcdc01d0ca17/Hope_for_Britain.pdf#page=84
+versions:
+  - version: 1
+    text: >-
+      We will support local leaders to roll out integrated ticketing in major city regions across
+      the country by 2036, allowing people to use contactless pay-as-you-go to travel seamlessly
+      across all local buses, trams, and commuter rail services, without needing to juggle multiple
+      tickets and apps.
+    recorded_on: "2026-12-17"
+    source_url: https://assets.publishing.service.gov.uk/media/6b23ea91151adcdc01d0ca17/Hope_for_Britain.pdf#page=84
+    quote_checked_on: "2026-12-20"
+    parameters:
+      who:
+        en: >-
+          Passengers in major city regions
+      cost:
+        note:
+          en: >-
+            No cost has been published.
+      when:
+        en: >-
+          By 2036
+      deadline: "2036-12-31"
+      funded_by: null
+events:
+  - date: "2026-12-17"
+    type: promised
+    text:
+      en: >-
+        The government sets this out in Hope for Britain, its ten-year plan presented to Parliament
+        by the Prime Minister (page 82)
+  - date: "2026-12-17"
+    type: in_plan
+    text:
+      en: >-
+        Named in an official plan: Hope for Britain, Command Paper CP 1734
+    evidence_url: https://assets.publishing.service.gov.uk/media/6b23ea91151adcdc01d0ca17/Hope_for_Britain.pdf#page=84
+  - date: "2036-12-31"
+    type: deadline
+    text:
+      en: >-
+        Integrated ticketing due in major city regions
+replies: []
+reviews:
+  - by: AI Journalist
+    kind: automated
+    "on": "2026-12-20"
+    note:
+      en: >-
+        Quote checked word for word at the source; dates, figures and links checked against the
+        cited sources.

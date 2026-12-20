@@ -1,0 +1,76 @@
+format: openpromises/1
+id: uk-rail-60p-mile-cap-2027
+headline:
+  en: "Cap long-distance rail fares at 60p a mile"
+actor_id: hm-government
+made_on: "2026-12-17"
+venue: parliament
+venue_label:
+  en: >-
+    Command Paper presented to Parliament by the Prime Minister: Hope for Britain (CP 1734)
+area: general_services
+status: in_plan
+status_note:
+  en: >-
+    The timetable on page 83 lists “The launch of Great British Railways, bringing an end to rip-off
+    fares through a 60p per mile cap on long distance journeys” under “By the end of the next year”,
+    read as 2027. Page 190 says cutting rail fares and free buses for 16- and 17-year-olds will be
+    paid for by a £550 million reprioritisation.
+responsible:
+  actor_id: hm-government
+origin: llm_intake
+sources:
+  - title: >-
+      Cabinet Office, 17 Dec 2026: Hope for Britain: A ten year plan to take back control (CP 1734), page 78
+    url: https://assets.publishing.service.gov.uk/media/6b23ea91151adcdc01d0ca17/Hope_for_Britain.pdf#page=80
+versions:
+  - version: 1
+    text: >-
+      We will cap the price paid for long distances at 60p a mile benefiting around 5 million
+      passenger journeys a year.
+    recorded_on: "2026-12-17"
+    source_url: https://assets.publishing.service.gov.uk/media/6b23ea91151adcdc01d0ca17/Hope_for_Britain.pdf#page=80
+    quote_checked_on: "2026-12-20"
+    parameters:
+      who:
+        en: >-
+          Long-distance rail passengers, about 5 million journeys a year
+      cost:
+        note:
+          en: >-
+            No cost has been published.
+      when:
+        en: >-
+          By the end of 2027, with the launch of Great British Railways
+      deadline: "2027-12-31"
+      funded_by:
+        en: >-
+          Reprioritisation of £550 million, shared with free bus travel for 16- and 17-year-olds
+          (page 190)
+events:
+  - date: "2026-12-17"
+    type: promised
+    text:
+      en: >-
+        The government sets this out in Hope for Britain, its ten-year plan presented to Parliament
+        by the Prime Minister (page 78)
+  - date: "2026-12-17"
+    type: in_plan
+    text:
+      en: >-
+        Named in an official plan: Hope for Britain, Command Paper CP 1734
+    evidence_url: https://assets.publishing.service.gov.uk/media/6b23ea91151adcdc01d0ca17/Hope_for_Britain.pdf#page=80
+  - date: "2027-12-31"
+    type: deadline
+    text:
+      en: >-
+        60p a mile cap on long-distance fares due
+replies: []
+reviews:
+  - by: AI Journalist
+    kind: automated
+    "on": "2026-12-20"
+    note:
+      en: >-
+        Quote checked word for word at the source; dates, figures and links checked against the
+        cited sources.

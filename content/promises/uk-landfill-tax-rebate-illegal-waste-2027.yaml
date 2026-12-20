@@ -1,0 +1,78 @@
+format: openpromises/1
+id: uk-landfill-tax-rebate-illegal-waste-2027
+headline:
+  en: Landfill tax rebate for councils clearing illegal waste
+actor_id: hm-government
+made_on: "2026-12-10"
+venue: press_release
+venue_label:
+  en: Press release (Department for Environment, Food & Rural Affairs)
+area: housing_env
+status: promised
+status_note:
+  en: >-
+    The Landfill Tax Rebate Scheme gives councils back the landfill tax they pay when they clear
+    illegal waste sites. The release says it will launch in a test phase next year, read here as
+    during 2027. It does not say how councils will apply. The card moves when the scheme opens and
+    councils receive rebates.
+responsible:
+  actor_id: hm-government
+origin: llm_intake
+sources:
+  - title: >-
+      Department for Environment, Food & Rural Affairs press release, 10 Dec 2026: Government to cut
+      councils' bills for clearing illegal waste sites
+    url: https://www.gov.uk/government/news/government-to-cut-councils-bills-for-clearing-illegal-waste-sites
+versions:
+  - version: 1
+    text: >-
+      The scheme will launch in a test phase next year, backed by £10 million of government funding.
+      In the second year, £12.5 million has been set aside, and £15 million has been earmarked for
+      the final year.
+    recorded_on: "2026-12-10"
+    source_url: https://www.gov.uk/government/news/government-to-cut-councils-bills-for-clearing-illegal-waste-sites
+    quote_checked_on: "2026-12-13"
+    parameters:
+      who:
+        en: Councils in England that clear illegal waste sites, and the communities near them
+      cost:
+        range: [0.01125, 0.0125, 0.01375]
+        quality: sourced
+        by:
+          kind: official
+          name: Defra
+        note:
+          en: >-
+            The government's own figures: £10 million in the first year, £12.5 million in the second
+            and £15 million in the third, £37.5 million in all, shown as £12.5 million a year on
+            average. Low–high is an editorial ±10% because the source gives central figures only.
+        sources:
+          - title: >-
+              Department for Environment, Food & Rural Affairs press release, 10 Dec 2026:
+              Government to cut councils' bills for clearing illegal waste sites
+            url: https://www.gov.uk/government/news/government-to-cut-councils-bills-for-clearing-illegal-waste-sites
+      when:
+        en: Test phase from 2027, over three years
+      deadline: "2027-12-31"
+      funded_by:
+        en: Government funding of £10 million, £12.5 million and £15 million over three years
+events:
+  - date: "2026-12-10"
+    type: promised
+    text:
+      en: >-
+        The government says a Landfill Tax Rebate Scheme for councils clearing illegal waste sites
+        will launch in a test phase next year, backed by £10 million
+  - date: "2027-12-31"
+    type: deadline
+    text:
+      en: Landfill Tax Rebate Scheme test phase due to launch in 2027
+replies: []
+reviews:
+  - by: AI Journalist
+    kind: automated
+    "on": "2026-12-13"
+    note:
+      en: >-
+        Quote checked word for word at the source; dates, figures and links checked against the
+        cited sources.

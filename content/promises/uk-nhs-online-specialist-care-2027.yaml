@@ -1,0 +1,71 @@
+format: openpromises/1
+id: uk-nhs-online-specialist-care-2027
+headline:
+  en: "Specialist care through the NHS App"
+actor_id: hm-government
+made_on: "2026-12-17"
+venue: parliament
+venue_label:
+  en: >-
+    Command Paper presented to Parliament by the Prime Minister: Hope for Britain (CP 1734)
+area: health
+status: in_plan
+status_note:
+  en: >-
+    The plan says using it “will be a choice, not an obligation”. The card moves when the first
+    specialist services open through the app.
+responsible:
+  actor_id: hm-government
+origin: llm_intake
+sources:
+  - title: >-
+      Cabinet Office, 17 Dec 2026: Hope for Britain: A ten year plan to take back control (CP 1734), page 152
+    url: https://assets.publishing.service.gov.uk/media/6b23ea91151adcdc01d0ca17/Hope_for_Britain.pdf#page=154
+versions:
+  - version: 1
+    text: >-
+      From 2027, NHS Online will give people in England the option of receiving planned specialist
+      care through the NHS App, connecting them with NHS clinicians anywhere in the country.
+    recorded_on: "2026-12-17"
+    source_url: https://assets.publishing.service.gov.uk/media/6b23ea91151adcdc01d0ca17/Hope_for_Britain.pdf#page=154
+    quote_checked_on: "2026-12-20"
+    parameters:
+      who:
+        en: >-
+          NHS patients in England needing planned specialist care
+      cost:
+        note:
+          en: >-
+            No cost has been published.
+      when:
+        en: >-
+          From 2027
+      deadline: "2027-12-31"
+      funded_by: null
+events:
+  - date: "2026-12-17"
+    type: promised
+    text:
+      en: >-
+        The government sets this out in Hope for Britain, its ten-year plan presented to Parliament
+        by the Prime Minister (page 152)
+  - date: "2026-12-17"
+    type: in_plan
+    text:
+      en: >-
+        Named in an official plan: Hope for Britain, Command Paper CP 1734
+    evidence_url: https://assets.publishing.service.gov.uk/media/6b23ea91151adcdc01d0ca17/Hope_for_Britain.pdf#page=154
+  - date: "2027-12-31"
+    type: deadline
+    text:
+      en: >-
+        Planned specialist care through the NHS App due
+replies: []
+reviews:
+  - by: AI Journalist
+    kind: automated
+    "on": "2026-12-20"
+    note:
+      en: >-
+        Quote checked word for word at the source; dates, figures and links checked against the
+        cited sources.

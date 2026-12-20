@@ -1,0 +1,31 @@
+# One weekly editor's desk run over one intake pull request (docs/desk/ROUTINE.md, step 7).
+# Since 19 October 2026 `candidates` counts quotes (each draft's `quote` and each of its `also`) and
+# `drafts` counts draft files; every quote has exactly one outcome, so the outcomes add up to `candidates`.
+intake_date: "2026-12-06"
+triaged_on: "2026-12-13"
+by: Claude as AI Journalist (weekly ledger desk, Pavel's Mac)
+pull_request: 276
+sources_read: 2
+drafts: 2
+candidates: 4
+outcomes:
+  card: 3
+  reworded: 0
+  duplicate: 0
+  existing: 1
+  grant: 0
+  done: 0
+  process: 0
+  broad: 0
+  event: 0
+  cap: 0
+  other: 0
+quotes_exact: 3
+new_actors: []
+cards:
+  - uk-end-corridor-care-2028
+  - uk-children-a-and-e-four-hours-2028
+  - uk-45000-apprenticeships-a-year-2030
+reworded: []
+dropped:
+  - { draft: 2026-12-06-govuk-health-secretary-sets-plan-for-nhs-to-eradicate-corridor-car-1, quote: "also[0]", code: existing, note: "neighbourhood support teams for the frail and elderly from spring are the dedicated support of uk-neighbourhood-care-half-million-2027 (by April 2027)" }

@@ -1,0 +1,71 @@
+format: openpromises/1
+id: uk-smartphone-guidance-consultation-2027
+headline:
+  en: "Consult on no smartphones for primary-age children"
+actor_id: hm-government
+made_on: "2026-12-17"
+venue: parliament
+venue_label:
+  en: >-
+    Command Paper presented to Parliament by the Prime Minister: Hope for Britain (CP 1734)
+area: education
+status: in_plan
+status_note:
+  en: >-
+    The timetable on page 135 lists the consultation under “By the end of next year”, read as 2027.
+    The promise is the consultation on guidance, not a ban.
+responsible:
+  actor_id: hm-government
+origin: llm_intake
+sources:
+  - title: >-
+      Cabinet Office, 17 Dec 2026: Hope for Britain: A ten year plan to take back control (CP 1734), page 126
+    url: https://assets.publishing.service.gov.uk/media/6b23ea91151adcdc01d0ca17/Hope_for_Britain.pdf#page=128
+versions:
+  - version: 1
+    text: >-
+      We will consult on new guidance that children of primary school age or younger should not be
+      allowed to have smartphones, working with parents, communities and schools.
+    recorded_on: "2026-12-17"
+    source_url: https://assets.publishing.service.gov.uk/media/6b23ea91151adcdc01d0ca17/Hope_for_Britain.pdf#page=128
+    quote_checked_on: "2026-12-20"
+    parameters:
+      who:
+        en: >-
+          Children of primary school age or younger; their parents and schools
+      cost:
+        note:
+          en: >-
+            No cost has been published.
+      when:
+        en: >-
+          Consultation by the end of 2027
+      deadline: "2027-12-31"
+      funded_by: null
+events:
+  - date: "2026-12-17"
+    type: promised
+    text:
+      en: >-
+        The government sets this out in Hope for Britain, its ten-year plan presented to Parliament
+        by the Prime Minister (page 126)
+  - date: "2026-12-17"
+    type: in_plan
+    text:
+      en: >-
+        Named in an official plan: Hope for Britain, Command Paper CP 1734
+    evidence_url: https://assets.publishing.service.gov.uk/media/6b23ea91151adcdc01d0ca17/Hope_for_Britain.pdf#page=128
+  - date: "2027-12-31"
+    type: deadline
+    text:
+      en: >-
+        Consultation on smartphone guidance due
+replies: []
+reviews:
+  - by: AI Journalist
+    kind: automated
+    "on": "2026-12-20"
+    note:
+      en: >-
+        Quote checked word for word at the source; dates, figures and links checked against the
+        cited sources.

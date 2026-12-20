@@ -1,0 +1,59 @@
+format: openpromises/1
+id: uk-early-years-ofsted-inspections-2026
+headline:
+  en: Inspect every nursery at least every four years
+actor_id: hm-government
+made_on: "2026-12-02"
+venue: press_release
+venue_label:
+  en: Press release (Department for Education)
+area: education
+status: promised
+status_note:
+  en: >-
+    The release says additional funding will let Ofsted inspect every new early years provider
+    within its first 18 months and inspect all providers at least once every four years, alongside
+    stronger Ofsted powers. It gives no start date and no amount. The card moves when Ofsted's
+    inspection arrangements change to match.
+responsible:
+  actor_id: hm-government
+origin: llm_intake
+sources:
+  - title: >-
+      Department for Education press release, 2 Dec 2026: New CCTV pilot and guidance to keep
+      children safe in nurseries
+    url: https://www.gov.uk/government/news/new-cctv-pilot-and-guidance-to-keep-children-safe-in-nurseries
+versions:
+  - version: 1
+    text: >-
+      Additional funding will enable Ofsted to inspect all new early years providers within their
+      first 18 months and ensure inspections take place at least once every four years.
+    recorded_on: "2026-12-02"
+    source_url: https://www.gov.uk/government/news/new-cctv-pilot-and-guidance-to-keep-children-safe-in-nurseries
+    quote_checked_on: "2026-12-06"
+    parameters:
+      who:
+        en: Children and parents using early years providers in England
+      cost:
+        note:
+          en: The release mentions additional funding for Ofsted but gives no amount.
+      when:
+        en: Not stated
+      funded_by:
+        en: Additional funding for Ofsted; no amount given
+events:
+  - date: "2026-12-02"
+    type: promised
+    text:
+      en: >-
+        The government says extra funding will let Ofsted inspect new early years providers within
+        18 months and all providers at least once every four years
+replies: []
+reviews:
+  - by: AI Journalist
+    kind: automated
+    "on": "2026-12-06"
+    note:
+      en: >-
+        Quote checked word for word at the source; dates, figures and links checked against the
+        cited sources.

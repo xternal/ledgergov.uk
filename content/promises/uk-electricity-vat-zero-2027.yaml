@@ -8,7 +8,7 @@ venue: press_release
 venue_label:
   en: "Press release (Wales Office)"
 area: taxes
-status: promised
+status: in_plan
 status_note:
   en: >-
     The Budget extends by three months the zero rate of VAT on household electricity tracked on the
@@ -55,6 +55,14 @@ events:
     text:
       en: >-
         0% VAT on household electricity due to last until 30 June 2027
+  - date: "2026-12-17"
+    type: in_plan
+    text:
+      en: >-
+        Named in Hope for Britain, the government's ten-year plan presented to Parliament (CP 1734,
+        page 85): “The commitment to maintain zero VAT on electricity bills will be extended to the
+        end of June 2027”
+    evidence_url: https://assets.publishing.service.gov.uk/media/6b23ea91151adcdc01d0ca17/Hope_for_Britain.pdf#page=87
 replies: []
 reviews:
   - by: AI Journalist

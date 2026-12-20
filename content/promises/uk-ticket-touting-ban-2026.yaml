@@ -1,0 +1,62 @@
+format: openpromises/1
+id: uk-ticket-touting-ban-2026
+headline:
+  en: Ban reselling event tickets for profit
+actor_id: hm-government
+made_on: "2026-12-01"
+venue: press_release
+venue_label:
+  en: Press release (Department for Digital, Culture, Media and Sport)
+area: culture
+status: promised
+status_note:
+  en: >-
+    The government had committed to publish the Bill in draft during this session; it now says it
+    will introduce it within weeks. The rules would apply to any platform reselling tickets to UK
+    fans, social media included, with fines of up to 10% of global turnover from the Competition and
+    Markets Authority. No date is given for the ban to take effect. The card moves when the Bill is
+    introduced and again when it becomes law.
+responsible:
+  actor_id: hm-government
+origin: llm_intake
+sources:
+  - title: >-
+      Department for Digital, Culture, Media and Sport press release, 1 Dec 2026: Ticket touting to
+      be banned as Prime Minister accelerates law
+    url: https://www.gov.uk/government/news/ticket-touting-to-be-banned-as-prime-minister-accelerates-law
+versions:
+  - version: 1
+    text: >-
+      The Government will accelerate bringing a new law to Parliament within weeks to dismantle the
+      operating model of ticket touts by making it illegal to sell tickets to a variety of live
+      events for profit.
+    recorded_on: "2026-12-01"
+    source_url: https://www.gov.uk/government/news/ticket-touting-to-be-banned-as-prime-minister-accelerates-law
+    quote_checked_on: "2026-12-06"
+    parameters:
+      who:
+        en: >-
+          Fans buying tickets to live music, comedy, theatre and sport; ticket touts and resale
+          platforms
+      cost:
+        note:
+          en: No cost has been published.
+      when:
+        en: Bill to be brought to Parliament within weeks of 1 December 2026
+      funded_by: null
+events:
+  - date: "2026-12-01"
+    type: promised
+    text:
+      en: >-
+        The government says it will bring a law to Parliament within weeks to make it illegal to
+        sell tickets to live events for profit
+replies: []
+reviews:
+  - by: AI Journalist
+    kind: automated
+    "on": "2026-12-06"
+    note:
+      en: >-
+        Quote checked word for word at the source; dates, figures and links checked against the
+        cited sources.

@@ -1,0 +1,72 @@
+format: openpromises/1
+id: uk-youth-club-library-green-space-2036
+headline:
+  en: "Youth club, library and green space for all"
+actor_id: hm-government
+made_on: "2026-12-17"
+venue: parliament
+venue_label:
+  en: >-
+    Command Paper presented to Parliament by the Prime Minister: Hope for Britain (CP 1734)
+area: culture
+status: in_plan
+status_note:
+  en: >-
+    The plan calls it a pledge under its “pride in every postcode” programme, and asks for “a
+    roadmap to restore youth clubs and facilities” by the end of 2027 (see the separate card). It
+    does not say how access will be measured.
+responsible:
+  actor_id: hm-government
+origin: llm_intake
+sources:
+  - title: >-
+      Cabinet Office, 17 Dec 2026: Hope for Britain: A ten year plan to take back control (CP 1734), page 33
+    url: https://assets.publishing.service.gov.uk/media/6b23ea91151adcdc01d0ca17/Hope_for_Britain.pdf#page=35
+versions:
+  - version: 1
+    text: >-
+      Restoring pride in every postcode means that by 2036, everyone should have access to a youth
+      club, library and accessible high-quality green space.
+    recorded_on: "2026-12-17"
+    source_url: https://assets.publishing.service.gov.uk/media/6b23ea91151adcdc01d0ca17/Hope_for_Britain.pdf#page=35
+    quote_checked_on: "2026-12-20"
+    parameters:
+      who:
+        en: >-
+          Everyone in the UK, and young people above all
+      cost:
+        note:
+          en: >-
+            No cost has been published.
+      when:
+        en: >-
+          By 2036
+      deadline: "2036-12-31"
+      funded_by: null
+events:
+  - date: "2026-12-17"
+    type: promised
+    text:
+      en: >-
+        The government sets this out in Hope for Britain, its ten-year plan presented to Parliament
+        by the Prime Minister (page 33)
+  - date: "2026-12-17"
+    type: in_plan
+    text:
+      en: >-
+        Named in an official plan: Hope for Britain, Command Paper CP 1734
+    evidence_url: https://assets.publishing.service.gov.uk/media/6b23ea91151adcdc01d0ca17/Hope_for_Britain.pdf#page=35
+  - date: "2036-12-31"
+    type: deadline
+    text:
+      en: >-
+        Everyone due to have access to a youth club, library and green space
+replies: []
+reviews:
+  - by: AI Journalist
+    kind: automated
+    "on": "2026-12-20"
+    note:
+      en: >-
+        Quote checked word for word at the source; dates, figures and links checked against the
+        cited sources.

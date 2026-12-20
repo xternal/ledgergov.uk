@@ -1,0 +1,83 @@
+format: openpromises/1
+id: uk-council-housing-fund-60bn-2028
+headline:
+  en: "£60bn Council Housing Delivery Fund from 2028"
+actor_id: hm-government
+made_on: "2026-12-17"
+venue: parliament
+venue_label:
+  en: >-
+    Command Paper presented to Parliament by the Prime Minister: Hope for Britain (CP 1734)
+area: housing_env
+status: in_plan
+status_note:
+  en: >-
+    The plan says the money “will start from April 2028 and will be fully funded by reprioritisation
+    within the capital envelope”, and that council house funding will no longer be run by “a
+    Whitehall quango” but by local leaders. The card moves when the fund opens.
+responsible:
+  actor_id: hm-government
+origin: llm_intake
+sources:
+  - title: >-
+      Cabinet Office, 17 Dec 2026: Hope for Britain: A ten year plan to take back control (CP 1734), page 71
+    url: https://assets.publishing.service.gov.uk/media/6b23ea91151adcdc01d0ca17/Hope_for_Britain.pdf#page=73
+versions:
+  - version: 1
+    text: >-
+      First, we will establish a 10-year, £60 billion Council Housing Delivery Fund.
+    recorded_on: "2026-12-17"
+    source_url: https://assets.publishing.service.gov.uk/media/6b23ea91151adcdc01d0ca17/Hope_for_Britain.pdf#page=73
+    quote_checked_on: "2026-12-20"
+    parameters:
+      who:
+        en: >-
+          Councils building homes in England; people waiting for council homes
+      cost:
+        range: [5.4, 6.0, 6.6]
+        quality: sourced
+        by:
+          kind: official
+          name: Cabinet Office
+        note:
+          en: >-
+            £60 billion over 10 years, or £6 billion a year on average; the plan gives no yearly
+            profile. Low–high is an editorial ±10% because the plan gives one figure.
+        sources:
+          - title: "Cabinet Office: Hope for Britain (CP 1734), page 71"
+            url: https://assets.publishing.service.gov.uk/media/6b23ea91151adcdc01d0ca17/Hope_for_Britain.pdf#page=73
+      when:
+        en: >-
+          Starts in April 2028 and runs for 10 years
+      deadline: "2028-04-30"
+      funded_by:
+        en: >-
+          Reprioritisation within the government's capital budget (“the capital envelope”), from
+          April 2028 (page 71)
+events:
+  - date: "2026-12-17"
+    type: promised
+    text:
+      en: >-
+        The government sets this out in Hope for Britain, its ten-year plan presented to Parliament
+        by the Prime Minister (page 71)
+  - date: "2026-12-17"
+    type: in_plan
+    text:
+      en: >-
+        Named in an official plan: Hope for Britain, Command Paper CP 1734
+    evidence_url: https://assets.publishing.service.gov.uk/media/6b23ea91151adcdc01d0ca17/Hope_for_Britain.pdf#page=73
+  - date: "2028-04-30"
+    type: deadline
+    text:
+      en: >-
+        Council Housing Delivery Fund due to launch
+replies: []
+reviews:
+  - by: AI Journalist
+    kind: automated
+    "on": "2026-12-20"
+    note:
+      en: >-
+        Quote checked word for word at the source; dates, figures and links checked against the
+        cited sources.

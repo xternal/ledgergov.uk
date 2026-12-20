@@ -1,0 +1,70 @@
+format: openpromises/1
+id: uk-halve-knife-crime-2034
+headline:
+  en: "Halve knife crime by June 2034"
+actor_id: hm-government
+made_on: "2026-12-17"
+venue: parliament
+venue_label:
+  en: >-
+    Command Paper presented to Parliament by the Prime Minister: Hope for Britain (CP 1734)
+area: public_order
+status: in_plan
+status_note:
+  en: >-
+    The plan restates an existing government pledge; this card records it from the plan. The plan
+    does not name the baseline or the measure.
+responsible:
+  actor_id: hm-government
+origin: llm_intake
+sources:
+  - title: >-
+      Cabinet Office, 17 Dec 2026: Hope for Britain: A ten year plan to take back control (CP 1734), page 98
+    url: https://assets.publishing.service.gov.uk/media/6b23ea91151adcdc01d0ca17/Hope_for_Britain.pdf#page=100
+versions:
+  - version: 1
+    text: >-
+      The government has pledged to halve knife crime by June 2034, and we are making progress.
+    recorded_on: "2026-12-17"
+    source_url: https://assets.publishing.service.gov.uk/media/6b23ea91151adcdc01d0ca17/Hope_for_Britain.pdf#page=100
+    quote_checked_on: "2026-12-20"
+    parameters:
+      who:
+        en: >-
+          Everyone, and young people above all
+      cost:
+        note:
+          en: >-
+            No cost has been published.
+      when:
+        en: >-
+          By June 2034
+      deadline: "2034-06-30"
+      funded_by: null
+events:
+  - date: "2026-12-17"
+    type: promised
+    text:
+      en: >-
+        The government sets this out in Hope for Britain, its ten-year plan presented to Parliament
+        by the Prime Minister (page 98)
+  - date: "2026-12-17"
+    type: in_plan
+    text:
+      en: >-
+        Named in an official plan: Hope for Britain, Command Paper CP 1734
+    evidence_url: https://assets.publishing.service.gov.uk/media/6b23ea91151adcdc01d0ca17/Hope_for_Britain.pdf#page=100
+  - date: "2034-06-30"
+    type: deadline
+    text:
+      en: >-
+        Knife crime due to be halved
+replies: []
+reviews:
+  - by: AI Journalist
+    kind: automated
+    "on": "2026-12-20"
+    note:
+      en: >-
+        Quote checked word for word at the source; dates, figures and links checked against the
+        cited sources.

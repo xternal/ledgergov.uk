@@ -8,7 +8,7 @@ venue: press_release
 venue_label:
   en: Press release (MHCLG), notes to editors
 area: housing_env
-status: promised
+status: in_plan
 status_note:
   en: >-
     The government describes this as the third and final phase of Awaab's Law in social housing,
@@ -55,6 +55,14 @@ events:
     type: deadline
     text:
       en: End of 2027 (editorial date for "in 2027")
+  - date: "2026-12-17"
+    type: in_plan
+    text:
+      en: >-
+        Named in Hope for Britain, the government's ten-year plan presented to Parliament (CP 1734,
+        page 74): “Extend Awaab’s Law so that any defect in a social home causing a significant
+        hazard has to be fixed rapidly”
+    evidence_url: https://assets.publishing.service.gov.uk/media/6b23ea91151adcdc01d0ca17/Hope_for_Britain.pdf#page=76
 replies: []
 reviews:
   - by: AI Journalist

@@ -8,7 +8,7 @@ venue: speech
 venue_label:
   en: Leader's speech, Labour Party Conference 2026
 area: economic_affairs
-status: promised
+status: in_plan
 status_note:
   en: >-
     The Department for Energy Security and Net Zero announced Great British Grid the same day: a
@@ -66,6 +66,14 @@ events:
       en: >-
         The Prime Minister announces Great British Grid, a publicly owned branch of Great British
         Energy, at Labour's conference
+  - date: "2026-12-17"
+    type: in_plan
+    text:
+      en: >-
+        Named in Hope for Britain, the government's ten-year plan presented to Parliament (CP 1734,
+        page 90): “Greater public control with Great British Grid a major owner of infrastructure
+        assets”
+    evidence_url: https://assets.publishing.service.gov.uk/media/6b23ea91151adcdc01d0ca17/Hope_for_Britain.pdf#page=92
 replies: []
 reviews:
   - by: AI Journalist

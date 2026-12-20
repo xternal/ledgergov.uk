@@ -1,0 +1,48 @@
+# One weekly editor's desk run over one intake pull request (docs/desk/ROUTINE.md, step 7).
+# Since 19 October 2026 `candidates` counts quotes (each draft's `quote` and each of its `also`) and
+# `drafts` counts draft files; every quote has exactly one outcome, so the outcomes add up to `candidates`.
+intake_date: "2026-12-08"
+triaged_on: "2026-12-13"
+by: Claude as AI Journalist (weekly ledger desk, Pavel's Mac)
+pull_request: 278
+sources_read: 11
+drafts: 11
+candidates: 20
+outcomes:
+  card: 4
+  reworded: 0
+  duplicate: 4
+  existing: 3
+  grant: 1
+  done: 1
+  process: 4
+  broad: 1
+  event: 0
+  cap: 2
+  other: 0
+quotes_exact: 4
+new_actors:
+  - lisa-nandy
+cards:
+  - uk-criminal-barristers-fees-2027
+  - uk-civil-legal-aid-thresholds-2026
+  - uk-children-stranger-contact-rules-2027
+  - uk-ai-chatbots-child-safety-2027
+reworded: []
+dropped:
+  - { draft: 2026-12-08-govuk-defence-jobs-plan-to-tackle-youth-unemployment-1, quote: "quote", code: existing, note: "at least 14,000 defence apprenticeships by 2035 is uk-defence-apprentices-14000-2035; the 40,000 opportunities a year in the same release are quoted on uk-defence-youth-opportunities-2030 (intake 2026-12-07)" }
+  - { draft: 2026-12-08-govuk-generational-moment-as-government-acts-on-landmark-antisemit-1, quote: "quote", code: broad, note: "a package of training, guidance and reporting measures with no target or date" }
+  - { draft: 2026-12-08-govuk-government-and-ofsted-turn-page-to-new-era-of-school-account-1, quote: "quote", code: process, note: "a £15,000 headteacher incentive payment pilot in two mission areas" }
+  - { draft: 2026-12-08-govuk-government-and-ofsted-turn-page-to-new-era-of-school-account-1, quote: "also[0]", code: duplicate, note: "no Ofsted inspections in the week before Christmas or during national tests: the same change as the Ofsted release (cap)" }
+  - { draft: 2026-12-08-govuk-government-and-ofsted-turn-page-to-new-era-of-school-account-1, quote: "also[1]", code: process, note: "a new online dashboard for school leaders" }
+  - { draft: 2026-12-08-govuk-ofsted-announces-changes-to-school-inspections-to-alleviate--1, quote: "quote", code: cap, note: "Ofsted to stop routine school inspections in the last week before Christmas or the summer break and in SATs week; no start date given (https://www.gov.uk/government/news/ofsted-announces-changes-to-school-inspections-to-alleviate-pressure-and-publishes-new-5-year-strategy)" }
+  - { draft: 2026-12-08-govuk-outcome-criminal-legal-aid-proposals-for-advocates-graduated-fee-sch-1, quote: "quote", code: duplicate, note: "the 6% AGFS uplift is uk-criminal-barristers-fees-2027" }
+  - { draft: 2026-12-08-govuk-over-300-million-of-investment-delivered-in-six-months-to-re-1, quote: "quote", code: grant, note: "£3 million Semiconductor Skills in Schools programme delivered by UKESF" }
+  - { draft: 2026-12-08-hansard-03aa62d2-1, quote: "quote", code: existing, note: "social media age of 16 is uk-social-media-ban-under-16s-2027" }
+  - { draft: 2026-12-08-hansard-03aa62d2-1, quote: "also[1]", code: cap, note: "close the logged-out infinite feed loophole; overnight curfews and no autoplay or personalised feeds for 16 and 17-year-olds; no date (Hansard, Social Media: Age of Access, 8 Dec 2026)" }
+  - { draft: 2026-12-08-hansard-da81651e-1, quote: "quote", code: duplicate, note: "the same Ofsted inspection pauses as the Ofsted release (cap)" }
+  - { draft: 2026-12-08-wms-hcws547-1, quote: "quote", code: duplicate, note: "AGFS funding and the 9 March 2027 date are on uk-criminal-barristers-fees-2027" }
+  - { draft: 2026-12-08-wms-hcws547-1, quote: "also[0]", code: process, note: "legislation already laid for housing and immigration legal aid fee uplifts from 18 January 2027" }
+  - { draft: 2026-12-08-wms-hcws547-1, quote: "also[1]", code: done, note: "mileage rate rises from 45p to 55p on 17 December 2026" }
+  - { draft: 2026-12-08-wms-hcws547-1, quote: "also[2]", code: existing, note: "non-means-tested legal aid for bereaved families at inquests through the Public Office (Accountability) Bill is part of uk-hillsborough-law-2025" }
+  - { draft: 2026-12-08-wms-hcws549-1, quote: "quote", code: process, note: "domestic abuse court model tested in two magistrates’ courts, no date" }

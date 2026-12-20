@@ -1,0 +1,73 @@
+format: openpromises/1
+id: uk-lords-elected-senate-2029
+headline:
+  en: "Replace the Lords with an elected Senate"
+actor_id: hm-government
+made_on: "2026-12-17"
+venue: parliament
+venue_label:
+  en: >-
+    Command Paper presented to Parliament by the Prime Minister: Hope for Britain (CP 1734)
+area: general_services
+status: in_plan
+status_note:
+  en: >-
+    The plan names the new chamber the Senate of the Nations and Regions. “By the end of this
+    Parliament” is read as 9 July 2029, when this Parliament dissolves automatically if no election
+    is called sooner. The card moves when a bill is introduced, then when it becomes law.
+responsible:
+  actor_id: hm-government
+origin: llm_intake
+sources:
+  - title: >-
+      Cabinet Office, 17 Dec 2026: Hope for Britain: A ten year plan to take back control (CP 1734), page 38
+    url: https://assets.publishing.service.gov.uk/media/6b23ea91151adcdc01d0ca17/Hope_for_Britain.pdf#page=40
+versions:
+  - version: 1
+    text: >-
+      So we will replace the Lords with a representative second chamber, while retaining the primacy
+      of the Commons. And we will waste no time in doing it. We will legislate in this Parliament.
+    recorded_on: "2026-12-17"
+    source_url: https://assets.publishing.service.gov.uk/media/6b23ea91151adcdc01d0ca17/Hope_for_Britain.pdf#page=40
+    quote_checked_on: "2026-12-20"
+    parameters:
+      who:
+        en: >-
+          Voters across the UK; members of the House of Lords
+      cost:
+        note:
+          en: >-
+            No cost has been published.
+      when:
+        en: >-
+          Legislation in this Parliament; the new chamber is “derived from votes cast at the next
+          general election”
+      deadline: "2029-07-09"
+      funded_by: null
+events:
+  - date: "2026-12-17"
+    type: promised
+    text:
+      en: >-
+        The government sets this out in Hope for Britain, its ten-year plan presented to Parliament
+        by the Prime Minister (page 38)
+  - date: "2026-12-17"
+    type: in_plan
+    text:
+      en: >-
+        Named in an official plan: Hope for Britain, Command Paper CP 1734
+    evidence_url: https://assets.publishing.service.gov.uk/media/6b23ea91151adcdc01d0ca17/Hope_for_Britain.pdf#page=40
+  - date: "2029-07-09"
+    type: deadline
+    text:
+      en: >-
+        Legislation to replace the Lords due by the end of this Parliament
+replies: []
+reviews:
+  - by: AI Journalist
+    kind: automated
+    "on": "2026-12-20"
+    note:
+      en: >-
+        Quote checked word for word at the source; dates, figures and links checked against the
+        cited sources.

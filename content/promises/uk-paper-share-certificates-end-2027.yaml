@@ -1,0 +1,64 @@
+format: openpromises/1
+id: uk-paper-share-certificates-end-2027
+headline:
+  en: Replace paper share certificates with digital records
+actor_id: hm-government
+made_on: "2026-12-07"
+venue: press_release
+venue_label:
+  en: Press release (HM Treasury)
+area: economic_affairs
+status: promised
+status_note:
+  en: >-
+    Part of a package on digital financial markets. The release says the change is subject to
+    Parliamentary approval and final readiness work, and that existing shareholders keep their
+    rights and need not act. It does not say which law will make the change. The card moves when the
+    legislation is made, and again when paper certificates stop on 6 December 2027.
+responsible:
+  actor_id: hm-government
+origin: llm_intake
+sources:
+  - title: >-
+      HM Treasury press release, 7 Dec 2026: Britain steps up push to lead next generation of global
+      financial markets
+    url: https://www.gov.uk/government/news/britain-steps-up-push-to-lead-next-generation-of-global-financial-marke
+versions:
+  - version: 1
+    text: >-
+      From 6 December 2027, subject to Parliamentary approval and final readiness work, paper share
+      certificates will be replaced by digital records. Existing shareholders will keep their rights
+      and ownership arrangements and will not need to take action.
+    recorded_on: "2026-12-07"
+    source_url: https://www.gov.uk/government/news/britain-steps-up-push-to-lead-next-generation-of-global-financial-marke
+    quote_checked_on: "2026-12-13"
+    parameters:
+      who:
+        en: Shareholders who hold paper share certificates, and the companies that issue them
+      cost:
+        note:
+          en: No cost has been published.
+      when:
+        en: From 6 December 2027
+      deadline: "2027-12-06"
+      funded_by: null
+events:
+  - date: "2026-12-07"
+    type: promised
+    text:
+      en: >-
+        The Treasury says paper share certificates will be replaced by digital records from 6
+        December 2027, subject to Parliamentary approval
+  - date: "2027-12-06"
+    type: deadline
+    text:
+      en: Paper share certificates due to be replaced by digital records from 6 December 2027
+replies: []
+reviews:
+  - by: AI Journalist
+    kind: automated
+    "on": "2026-12-13"
+    note:
+      en: >-
+        Quote checked word for word at the source; dates, figures and links checked against the
+        cited sources.
