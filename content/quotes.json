@@ -647,6 +647,12 @@
     "checked_on": "2026-12-06",
     "sha256": "afd87fa272367e25cbf4b2d1faef88d7d0893ac3e6af52d6e97476c82186e47a"
   },
+  "40cbea9967b99532e1d82399ea21b34bc4aeb0a4f250e3167f736c01dc5446d3|https://assets.publishing.service.gov.uk/media/6b23ea91151adcdc01d0ca17/Hope_for_Britain.pdf#page=40": {
+    "match": "exact",
+    "url": "https://assets.publishing.service.gov.uk/media/6b23ea91151adcdc01d0ca17/Hope_for_Britain.pdf#page=40",
+    "checked_on": "2026-12-20",
+    "sha256": "e828b057ffa13b0c540d0a60298b7f01c2e7c4407edb5bf1e36a4598fc240c0e"
+  },
   "416b2e2ea99dc2dc6b1ee6838992c31781c5c725127fcf3c73953004c9c01120|https://www.gov.uk/government/publications/future-market-arrangements-for-gas-supply-and-power-generation/policy-paper-on-gas-future-market-arrangements-for-supply-and-power-generation": {
     "match": "exact",
     "url": "https://www.gov.uk/government/publications/future-market-arrangements-for-gas-supply-and-power-generation/policy-paper-on-gas-future-market-arrangements-for-supply-and-power-generation",

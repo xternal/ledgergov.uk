@@ -8,15 +8,15 @@ venue: parliament
 venue_label:
   en: Commons statement
 area: education
-status: promised
+status: in_plan
 status_note:
   en: >-
-    No start date was given in the statement. The Cabinet's Rewiring the State statement (31 July
-    2026) lists mayors' control of the budget for 16- to 19-year-olds among the agreed reforms and
-    says a white paper this autumn will set out a timetable for implementation. Autumn Budget 2026
-    and the Fiscal Devolution Roadmap published with it do not mention the 16-19 budget; the Budget
-    says the Rewiring the State Delivery Plan, due before the end of 2026, will set out further
-    details on English devolution (para 4.58).
+    No start date was given in the statement. Hope for Britain, the government's ten-year plan
+    of 17 December 2026, says the government will "begin devolving control of the more than £9
+    billion 16-19 budget to strategic authorities in England" (page 132), and the Department for
+    Education's release the same day says that "from 2028, Strategic Authorities will shape the
+    education provision for 16-19 year olds in their areas, backed by devolved funding". Neither
+    gives a month. The card moves when the funding is devolved.
 responsible:
   actor_id: hm-government
 origin: llm_intake
@@ -33,6 +33,14 @@ sources:
       DfE press release, 10 Sep 2026: Local leaders have say on reforms to prepare youngsters for
       work
     url: https://www.gov.uk/government/news/local-leaders-have-say-on-reforms-to-prepare-youngsters-for-work
+  - title: >-
+      Cabinet Office, 17 Dec 2026: Hope for Britain: A ten year plan to take back control (CP
+      1734), page 132
+    url: https://assets.publishing.service.gov.uk/media/6b23ea91151adcdc01d0ca17/Hope_for_Britain.pdf#page=134
+  - title: >-
+      Department for Education press release, 17 Dec 2026: Reclaiming childhood: Young people
+      at heart of Government's Plan for Britain
+    url: https://www.gov.uk/government/news/reclaiming-childhood-young-people-at-heart-of-governments-plan-for-britain
 versions:
   - version: 1
     text: >-
@@ -78,6 +86,14 @@ events:
       en: >-
         Lucy Powell tells the Commons that mayors will control the 16-19 education budget for the
         first time
+  - date: "2026-12-17"
+    type: in_plan
+    text:
+      en: >-
+        Named in Hope for Britain, the government's ten-year plan presented to Parliament
+        (CP 1734, page 132): “As we begin devolving control of the more than £9 billion
+        16-19 budget to strategic authorities in England”
+    evidence_url: https://assets.publishing.service.gov.uk/media/6b23ea91151adcdc01d0ca17/Hope_for_Britain.pdf#page=134
 replies: []
 corrections:
   - date: "2026-10-08"

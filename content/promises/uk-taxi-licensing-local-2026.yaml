@@ -9,13 +9,16 @@ venue_label:
   en: >-
     Prime Minister's Questions
 area: economic_affairs
-status: promised
+status: in_plan
 status_note:
   en: >-
-    Peter Lamb MP asked whether the Prime Minister would act so that taxis are licensed in the areas
-    in which they operate, saying licensing authorities no longer know who is driving cabs in their
-    area. Andy Burnham answered yes and said he would correct this in this House. No plan, Bill or
-    date was given. The card moves when the government sets out how it will end cross-border hire.
+    Asked at Prime Minister's Questions whether taxis will be licensed in the areas where they
+    operate, Andy Burnham said yes. On 15 December 2026 the Department for Transport confirmed
+    it will cut licensing authorities "from 263 mostly district and borough councils to fewer
+    than 70 local transport authorities" through a future bill, calling it a first step "while
+    developing wider legislation to go further and ensure drivers are licensed in the areas
+    where they intend to work". Hope for Britain repeats both (page 102). No date is given; the
+    card moves when that legislation is published.
 responsible:
   actor_id: hm-government
 origin: llm_intake
@@ -23,6 +26,14 @@ sources:
   - title: >-
       Hansard, House of Commons, 18 Nov 2026: Engagements (Prime Minister's Questions)
     url: https://hansard.parliament.uk/Commons/2026-11-18/debates/A8A9B825-68F6-494E-AD08-4723820DA876/Engagements
+  - title: >-
+      Department for Transport press release, 15 Dec 2026: Passenger protections boosted in
+      taxi and private hire vehicle licensing shake-up
+    url: https://www.gov.uk/government/news/passenger-protections-boosted-in-taxi-and-private-hire-vehicle-licensing-shake-up
+  - title: >-
+      Cabinet Office, 17 Dec 2026: Hope for Britain: A ten year plan to take back control (CP
+      1734), page 102
+    url: https://assets.publishing.service.gov.uk/media/6b23ea91151adcdc01d0ca17/Hope_for_Britain.pdf#page=104
 versions:
   - version: 1
     text: >-
@@ -52,6 +63,14 @@ events:
       en: >-
         Asked whether he will ensure taxis are licensed in the areas where they operate, the Prime
         Minister says yes
+  - date: "2026-12-17"
+    type: in_plan
+    text:
+      en: >-
+        Named in Hope for Britain, the government's ten-year plan presented to Parliament
+        (CP 1734, page 102): “developing legislation to ensure drivers are licensed in the
+        areas where they intend to work”
+    evidence_url: https://assets.publishing.service.gov.uk/media/6b23ea91151adcdc01d0ca17/Hope_for_Britain.pdf#page=104
 replies: []
 reviews:
   - by: AI Journalist

@@ -8,14 +8,16 @@ venue: parliament
 venue_label:
   en: Commons statement
 area: social_protection
-status: promised
+status: in_plan
 status_note:
   en: >-
-    Made in the Minister for Social Care and Mental Health's statement on the national care service.
-    She said the agreement will put care workers "under the protective umbrella of collective
-    bargaining", and later in the debate that the government is "cracking on" with it. She gave no
-    date and did not say over what period the half a billion pounds is spent. The card moves when
-    the agreement is made or a date is set.
+    Made in the Minister for Social Care and Mental Health's statement on the national care
+    service, with no date. Hope for Britain, the government's ten-year plan of 17 December 2026,
+    says the agreement is "coming into force in April 2028" (page 166), and the Prime Minister
+    said the same in his Commons statement that day. The provisional local government finance
+    settlement the same day includes "£500 million in 2028-29 to support the first-ever Fair Pay
+    Agreement", a provisional figure. The card moves when the money is confirmed in the final
+    settlement or the agreement takes effect.
 responsible:
   actor_id: hm-government
 origin: llm_intake
@@ -24,6 +26,17 @@ sources:
       Hansard, House of Commons, 15 Oct 2026: National Care Service (Minister for Social Care and
       Mental Health's statement)
     url: https://hansard.parliament.uk/Commons/2026-10-15/debates/971754D8-183E-459F-8404-390D4E0A0C0E/NationalCareService
+  - title: >-
+      Cabinet Office, 17 Dec 2026: Hope for Britain: A ten year plan to take back control (CP
+      1734), page 166
+    url: https://assets.publishing.service.gov.uk/media/6b23ea91151adcdc01d0ca17/Hope_for_Britain.pdf#page=168
+  - title: >-
+      Prime Minister's Office, 17 Dec 2026: PM statement to the House of Commons
+    url: https://www.gov.uk/government/news/pm-statement-to-the-house-of-commons-17-december-2026
+  - title: >-
+      Written ministerial statement HCWS618, 17 Dec 2026: Provisional Local Government Finance
+      Settlement 2027-28
+    url: https://questions-statements.parliament.uk/written-statements/detail/2026-12-17/HCWS618
 versions:
   - version: 1
     text: >-
@@ -48,6 +61,14 @@ events:
       en: >-
         The Minister for Social Care and Mental Health tells the Commons the government will
         introduce the first fair pay agreement in adult social care, backed by half a billion pounds
+  - date: "2026-12-17"
+    type: in_plan
+    text:
+      en: >-
+        Named in Hope for Britain, the government's ten-year plan presented to Parliament
+        (CP 1734, page 166): “The Fair Pay Agreement for social care staff, coming into
+        force in April 2028”
+    evidence_url: https://assets.publishing.service.gov.uk/media/6b23ea91151adcdc01d0ca17/Hope_for_Britain.pdf#page=168
 replies: []
 reviews:
   - by: AI Journalist

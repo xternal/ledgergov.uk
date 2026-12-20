@@ -1,0 +1,75 @@
+format: openpromises/1
+id: uk-votes-at-16-2026
+headline:
+  en: "Give 16- and 17-year-olds the vote"
+actor_id: hm-government
+made_on: "2026-12-17"
+venue: parliament
+venue_label:
+  en: >-
+    Command Paper presented to Parliament by the Prime Minister: Hope for Britain (CP 1734)
+area: general_services
+status: in_plan
+status_note:
+  en: >-
+    The plan says the Representation of the People Bill is “currently in its final stages in
+    Parliament” and will extend the vote in UK elections to 1.7 million 16- and 17-year-olds. The
+    day before, the government's response to the Electoral Commission's report on the 2026
+    elections, with a foreword signed by the democracy minister Florence Eshalomi, said Labour's
+    manifesto “committed to extending the franchise to give 16- and 17-year olds the right to vote”.
+    No date is given. The card moves when the Bill receives Royal Assent, and again when 16- and
+    17-year-olds first vote.
+responsible:
+  actor_id: hm-government
+origin: llm_intake
+sources:
+  - title: >-
+      Cabinet Office, 17 Dec 2026: Hope for Britain: A ten year plan to take back control (CP 1734), page 38
+    url: https://assets.publishing.service.gov.uk/media/6b23ea91151adcdc01d0ca17/Hope_for_Britain.pdf#page=40
+  - title: >-
+      Ministry of Housing, Communities and Local Government, 16 Dec 2026: Electoral Commission's
+      report on the 2026 mayoral and local elections: government response
+    url: https://www.gov.uk/government/publications/electoral-commissions-report-on-the-2026-mayoral-and-local-elections-government-response/electoral-commissions-report-on-the-2026-mayoral-and-local-elections-government-response
+versions:
+  - version: 1
+    text: >-
+      The Representation of the People Bill, currently in its final stages in Parliament, will
+      extend the franchise for UK elections to 1.7 million 16- and 17-year-olds.
+    recorded_on: "2026-12-17"
+    source_url: https://assets.publishing.service.gov.uk/media/6b23ea91151adcdc01d0ca17/Hope_for_Britain.pdf#page=40
+    quote_checked_on: "2026-12-20"
+    parameters:
+      who:
+        en: >-
+          About 1.7 million 16- and 17-year-olds across the UK
+      cost:
+        note:
+          en: >-
+            No cost has been published.
+      when:
+        en: >-
+          When the Representation of the People Bill becomes law
+      funded_by: null
+events:
+  - date: "2026-12-17"
+    type: promised
+    text:
+      en: >-
+        The government sets this out in Hope for Britain, its ten-year plan presented to Parliament
+        by the Prime Minister (page 38)
+  - date: "2026-12-17"
+    type: in_plan
+    text:
+      en: >-
+        Named in an official plan, Hope for Britain (CP 1734), and in the Representation of the
+        People Bill, which the plan says is in its final stages in Parliament
+    evidence_url: https://assets.publishing.service.gov.uk/media/6b23ea91151adcdc01d0ca17/Hope_for_Britain.pdf#page=40
+replies: []
+reviews:
+  - by: AI Journalist
+    kind: automated
+    "on": "2026-12-20"
+    note:
+      en: >-
+        Quote checked word for word at the source; dates, figures and links checked against the
+        cited sources.
