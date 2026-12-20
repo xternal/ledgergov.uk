@@ -1,0 +1,66 @@
+format: openpromises/1
+id: uk-ai-chatbots-child-safety-2027
+headline:
+  en: Bring AI chatbots under online safety law
+actor_id: lisa-nandy
+made_on: "2026-12-08"
+venue: parliament
+venue_label:
+  en: Commons statement
+area: culture
+status: promised
+status_note:
+  en: >-
+    Two steps: rules on sexualised chatbot features for children in May, then bringing chatbots
+    fully within the illegal content duties of the Online Safety Act 2023, which Ofcom enforces.
+    "Next summer" is read as by 31 August 2027. The statement does not say how the changes will be
+    made. The card moves when the regulations are laid.
+responsible:
+  actor_id: hm-government
+origin: llm_intake
+sources:
+  - title: >-
+      Hansard, House of Commons, 8 Dec 2026: Social Media: Age of Access (Culture Secretary's
+      statement)
+    url: https://hansard.parliament.uk/Commons/2026-12-08/debates/03AA62D2-258B-4292-B687-162BEE7E6257/SocialMediaAgeOfAccess
+versions:
+  - version: 1
+    text: >-
+      In May, we will regulate AI chatbots to restrict sexualised features for children, and next
+      summer we will bring those chatbots fully within the illegal content duties under the Online
+      Safety Act 2023, empowering Ofcom to investigate and enforce against those that fail to
+      protect users.
+    recorded_on: "2026-12-08"
+    source_url: https://hansard.parliament.uk/Commons/2026-12-08/debates/03AA62D2-258B-4292-B687-162BEE7E6257/SocialMediaAgeOfAccess
+    quote_checked_on: "2026-12-13"
+    parameters:
+      who:
+        en: Children and other users of AI chatbots
+      cost:
+        note:
+          en: No cost has been published.
+      when:
+        en: Sexualised features restricted in May 2027; illegal content duties by summer 2027
+      deadline: "2027-08-31"
+      funded_by: null
+events:
+  - date: "2026-12-08"
+    type: promised
+    text:
+      en: >-
+        The Culture Secretary says AI chatbots will be regulated to restrict sexualised features for
+        children in May and brought fully within the Online Safety Act's illegal content duties next
+        summer
+  - date: "2027-08-31"
+    type: deadline
+    text:
+      en: AI chatbots due to be brought within the illegal content duties by summer 2027
+replies: []
+reviews:
+  - by: AI Journalist
+    kind: automated
+    "on": "2026-12-13"
+    note:
+      en: >-
+        Quote checked word for word at the source; dates, figures and links checked against the
+        cited sources.

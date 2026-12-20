@@ -1,0 +1,17 @@
+format: openpromises/1
+id: lisa-nandy
+kind: person
+name:
+  en: Lisa Nandy
+party_id: labour
+# The draft gives no party; the UK Parliament Members API (members-api.parliament.uk, checked
+# 13 December 2026) gives member 4082, Labour, MP for Wigan. Its contact record lists no official
+# social accounts, so there is no same_as.
+roles:
+  - title:
+      en: Secretary of State for Digital, Culture, Media and Sport
+    source:
+      url: https://hansard.parliament.uk/Commons/2026-12-08/debates/03AA62D2-258B-4292-B687-162BEE7E6257/SocialMediaAgeOfAccess
+      quote: The Secretary of State for Digital, Culture, Media and Sport (Lisa Nandy)
+identifiers:
+  parliament_member_id: 4082
