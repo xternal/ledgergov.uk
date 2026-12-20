@@ -815,6 +815,12 @@
     "checked_on": "2026-12-20",
     "sha256": "70347ba048406f7e1278aa418eeccc7db782730e7c1ff00ea27a64b7ea88ce2a"
   },
+  "4d9971941cd38a9f5734c0290ac819f32ca8fe5991c5813f2f54cb5437acf849|https://www.gov.uk/government/publications/ban-on-the-sale-of-high-caffeine-energy-drinks-to-children-under-16-draft-implementation-guidance/ban-on-the-sale-of-high-caffeine-energy-drinks-to-children-under-16-in-england-draft-implementation-guidance": {
+    "match": "exact",
+    "url": "https://www.gov.uk/government/publications/ban-on-the-sale-of-high-caffeine-energy-drinks-to-children-under-16-draft-implementation-guidance/ban-on-the-sale-of-high-caffeine-energy-drinks-to-children-under-16-in-england-draft-implementation-guidance",
+    "checked_on": "2026-12-20",
+    "sha256": "1c389099b7f6d24b91df638602bb7809be875a1a5c233dc9f597cdc88f08e584"
+  },
   "4e0e060751ae15797ecce89f76aff3e3891bbaceb1843d9ff9ac2061d6426252|https://www.gov.uk/government/news/uk-cracks-down-on-online-abuse-ahead-of-international-summitseeking-to-end-violence-against-women-and-girls": {
     "match": "exact",
     "url": "https://www.gov.uk/government/news/uk-cracks-down-on-online-abuse-ahead-of-international-summitseeking-to-end-violence-against-women-and-girls",
@@ -838,6 +844,12 @@
     "url": "https://www.gov.uk/government/news/pm-from-today-britain-will-value-the-hard-hat-as-much-as-the-graduation-cap",
     "checked_on": "2026-10-20",
     "sha256": "7a58c90c634e2ec796419f2bb9762dcec7fccd3e148895533491fe6ab900af71"
+  },
+  "50b7f38dcb86a5c5fe78380db5fdcb9de475b77a8461d4ce5b5d9781f56ea99e|https://www.gov.uk/government/publications/managing-a-robust-and-resilient-supply-of-medicines-2026-update/managing-a-robust-and-resilient-supply-of-medicines-2026-update": {
+    "match": "exact",
+    "url": "https://www.gov.uk/government/publications/managing-a-robust-and-resilient-supply-of-medicines-2026-update/managing-a-robust-and-resilient-supply-of-medicines-2026-update",
+    "checked_on": "2026-12-20",
+    "sha256": "f1723b980d2708a4132b4e0975bf2ad917da89f99e4159e4c0d7c18593842e88"
   },
   "50d95caa10a2e68463de70f2c122f7b87dc009f1cda245ce23e7d2e3fae1a835|https://assets.publishing.service.gov.uk/media/6b23ea91151adcdc01d0ca17/Hope_for_Britain.pdf#page=137": {
     "match": "exact",

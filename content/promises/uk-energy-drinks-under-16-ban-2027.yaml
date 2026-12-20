@@ -1,0 +1,72 @@
+format: openpromises/1
+id: uk-energy-drinks-under-16-ban-2027
+headline:
+  en: Ban on selling energy drinks to under-16s
+actor_id: hm-government
+made_on: "2026-12-17"
+venue: press_release
+venue_label:
+  en: >-
+    Draft implementation guidance (Department of Health and Social Care): ban on the sale of
+    high-caffeine energy drinks to children under 16 in England
+area: health
+status: promised
+status_note:
+  en: >-
+    The draft High-Caffeine Energy Drinks (Prohibition of Sale to Children) (England) Regulations
+    2026 would ban selling high-caffeine energy drinks to people under 16 and from vending machines
+    in England. The guidance says the draft regulations have been laid but are subject to
+    Parliamentary approval and have not yet been made. The decision was first published in the
+    consultation outcome of 16 July 2026, which expects the ban to come into force in April 2027.
+    The card moves when the regulations are made.
+responsible:
+  actor_id: hm-government
+origin: llm_intake
+sources:
+  - title: >-
+      Department of Health and Social Care, 17 Dec 2026: Ban on the sale of high-caffeine energy
+      drinks to children under 16 in England: draft implementation guidance
+    url: https://www.gov.uk/government/publications/ban-on-the-sale-of-high-caffeine-energy-drinks-to-children-under-16-draft-implementation-guidance/ban-on-the-sale-of-high-caffeine-energy-drinks-to-children-under-16-in-england-draft-implementation-guidance
+  - title: >-
+      Department of Health and Social Care, consultation outcome (July 2026): Banning the sale of
+      high-caffeine energy drinks to children
+    url: https://www.gov.uk/government/consultations/banning-the-sale-of-high-caffeine-energy-drinks-to-children/outcome/banning-the-sale-of-high-caffeine-energy-drinks-to-children-consultation-outcome
+versions:
+  - version: 1
+    text: >-
+      The government intends for the regulations to come into force on 6 April 2027.
+      Businesses should use the period before the regulations come into force to review their
+      arrangements and prepare for the new requirements.
+    recorded_on: "2026-12-17"
+    source_url: https://www.gov.uk/government/publications/ban-on-the-sale-of-high-caffeine-energy-drinks-to-children-under-16-draft-implementation-guidance/ban-on-the-sale-of-high-caffeine-energy-drinks-to-children-under-16-in-england-draft-implementation-guidance
+    quote_checked_on: "2026-12-20"
+    parameters:
+      who:
+        en: Children under 16 in England, and the businesses that sell high-caffeine energy drinks
+      cost:
+        note:
+          en: The guidance gives no cost.
+      when:
+        en: From 6 April 2027
+      deadline: "2027-04-06"
+      funded_by: null
+events:
+  - date: "2026-12-17"
+    type: promised
+    text:
+      en: >-
+        The Department of Health and Social Care publishes draft guidance saying the ban on selling
+        high-caffeine energy drinks to under-16s is intended to come into force on 6 April 2027
+  - date: "2027-04-06"
+    type: deadline
+    text:
+      en: Ban on selling high-caffeine energy drinks to under-16s due to come into force
+replies: []
+reviews:
+  - by: AI Journalist
+    kind: automated
+    "on": "2026-12-20"
+    note:
+      en: >-
+        Quote checked word for word at the source; dates, figures and links checked against the
+        cited sources.
