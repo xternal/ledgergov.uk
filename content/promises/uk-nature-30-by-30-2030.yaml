@@ -1,0 +1,70 @@
+format: openpromises/1
+id: uk-nature-30-by-30-2030
+headline:
+  en: "Protect 30% of land and sea for nature"
+actor_id: hm-government
+made_on: "2026-12-17"
+venue: parliament
+venue_label:
+  en: >-
+    Command Paper presented to Parliament by the Prime Minister: Hope for Britain (CP 1734)
+area: housing_env
+status: in_plan
+status_note:
+  en: >-
+    The UK's existing “30 by 30” commitment, restated in the plan. Measured by the share of land and
+    sea that counts as protected and well managed for nature.
+responsible:
+  actor_id: hm-government
+origin: llm_intake
+sources:
+  - title: >-
+      Cabinet Office, 17 Dec 2026: Hope for Britain: A ten year plan to take back control (CP 1734), page 106
+    url: https://assets.publishing.service.gov.uk/media/6b23ea91151adcdc01d0ca17/Hope_for_Britain.pdf#page=108
+versions:
+  - version: 1
+    text: >-
+      We are committed to conserving 30% of our land and seas for nature by 2030.
+    recorded_on: "2026-12-17"
+    source_url: https://assets.publishing.service.gov.uk/media/6b23ea91151adcdc01d0ca17/Hope_for_Britain.pdf#page=108
+    quote_checked_on: "2026-12-20"
+    parameters:
+      who:
+        en: >-
+          Nature in the UK; landowners and farmers
+      cost:
+        note:
+          en: >-
+            No cost has been published.
+      when:
+        en: >-
+          By 2030
+      deadline: "2030-12-31"
+      funded_by: null
+events:
+  - date: "2026-12-17"
+    type: promised
+    text:
+      en: >-
+        The government sets this out in Hope for Britain, its ten-year plan presented to Parliament
+        by the Prime Minister (page 106)
+  - date: "2026-12-17"
+    type: in_plan
+    text:
+      en: >-
+        Named in an official plan: Hope for Britain, Command Paper CP 1734
+    evidence_url: https://assets.publishing.service.gov.uk/media/6b23ea91151adcdc01d0ca17/Hope_for_Britain.pdf#page=108
+  - date: "2030-12-31"
+    type: deadline
+    text:
+      en: >-
+        30% of land and sea due to be conserved for nature
+replies: []
+reviews:
+  - by: AI Journalist
+    kind: automated
+    "on": "2026-12-20"
+    note:
+      en: >-
+        Quote checked word for word at the source; dates, figures and links checked against the
+        cited sources.

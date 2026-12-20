@@ -8,7 +8,7 @@ venue: parliament
 venue_label:
   en: Budget statement, House of Commons
 area: economic_affairs
-status: promised
+status: in_plan
 status_note:
   en: >-
     The Budget document says the government has asked Ofgem to abolish gas standing charges on
@@ -66,5 +66,13 @@ events:
     type: deadline
     text:
       en: Due by the end of 2027 (the Budget document's date)
+  - date: "2026-12-17"
+    type: in_plan
+    text:
+      en: >-
+        Named in Hope for Britain, the government's ten-year plan presented to Parliament (CP 1734,
+        page 85): “Gas standing charges will be abolished by the end of 2027, coupled with targeted
+        mitigations”
+    evidence_url: https://assets.publishing.service.gov.uk/media/6b23ea91151adcdc01d0ca17/Hope_for_Britain.pdf#page=87
 replies: []
 reviews: []

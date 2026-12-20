@@ -1,0 +1,83 @@
+format: openpromises/1
+id: uk-cut-quango-consultancy-budgets-2028
+headline:
+  en: "Cut budgets for quangos and consultants"
+actor_id: hm-government
+made_on: "2026-12-17"
+venue: parliament
+venue_label:
+  en: >-
+    Command Paper presented to Parliament by the Prime Minister: Hope for Britain (CP 1734)
+area: general_services
+status: in_plan
+status_note:
+  en: >-
+    The plan says the saving “will match directly the funding necessary to cut peak fares and
+    provide free bus travel for 16- and 17-year-olds”, which page 190 puts at £550 million. Checked
+    against departmental budgets for 2028-29.
+responsible:
+  actor_id: hm-government
+origin: llm_intake
+sources:
+  - title: >-
+      Cabinet Office, 17 Dec 2026: Hope for Britain: A ten year plan to take back control (CP 1734), page 192
+    url: https://assets.publishing.service.gov.uk/media/6b23ea91151adcdc01d0ca17/Hope_for_Britain.pdf#page=194
+versions:
+  - version: 1
+    text: >-
+      Instead of cross-government guidance, which external commentators have noted is often ignored
+      and poorly monitored, we will adjust departmental day-to-day budgets from April 2028 to
+      reflect this ambition to reduce waste, particularly on arm’s-length bodies, and on consultancy
+      and communications spending.
+    recorded_on: "2026-12-17"
+    source_url: https://assets.publishing.service.gov.uk/media/6b23ea91151adcdc01d0ca17/Hope_for_Britain.pdf#page=194
+    quote_checked_on: "2026-12-20"
+    parameters:
+      who:
+        en: >-
+          Government departments and arm's-length bodies
+      cost:
+        range: [-0.605, -0.55, -0.495]
+        quality: sourced
+        by:
+          kind: official
+          name: Cabinet Office
+        note:
+          en: >-
+            Negative because it saves money: the saving is set to match the £550 million for rail
+            fares and free buses (pages 190 and 192). Low–high is an editorial ±10% because the plan gives one figure.
+        sources:
+          - title: "Cabinet Office: Hope for Britain (CP 1734), page 192"
+            url: https://assets.publishing.service.gov.uk/media/6b23ea91151adcdc01d0ca17/Hope_for_Britain.pdf#page=194
+      when:
+        en: >-
+          From April 2028
+      deadline: "2028-04-30"
+      funded_by: null
+events:
+  - date: "2026-12-17"
+    type: promised
+    text:
+      en: >-
+        The government sets this out in Hope for Britain, its ten-year plan presented to Parliament
+        by the Prime Minister (page 192)
+  - date: "2026-12-17"
+    type: in_plan
+    text:
+      en: >-
+        Named in an official plan: Hope for Britain, Command Paper CP 1734
+    evidence_url: https://assets.publishing.service.gov.uk/media/6b23ea91151adcdc01d0ca17/Hope_for_Britain.pdf#page=194
+  - date: "2028-04-30"
+    type: deadline
+    text:
+      en: >-
+        Departmental budgets due to be cut for waste
+replies: []
+reviews:
+  - by: AI Journalist
+    kind: automated
+    "on": "2026-12-20"
+    note:
+      en: >-
+        Quote checked word for word at the source; dates, figures and links checked against the
+        cited sources.

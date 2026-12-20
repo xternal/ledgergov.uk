@@ -1,0 +1,73 @@
+format: openpromises/1
+id: uk-warm-homes-million-fuel-poverty-2029
+headline:
+  en: "Lift a million households out of fuel poverty"
+actor_id: hm-government
+made_on: "2026-12-17"
+venue: parliament
+venue_label:
+  en: >-
+    Command Paper presented to Parliament by the Prime Minister: Hope for Britain (CP 1734)
+area: housing_env
+status: in_plan
+status_note:
+  en: >-
+    Listed under “By the end of this Parliament, we will deliver:”. “By the end of this Parliament”
+    is read as 9 July 2029, when this Parliament dissolves automatically if no election is called
+    sooner. Page 85 says the Warm Homes Plan will upgrade homes “with solar panels, batteries and
+    clean heating”. Measured by the official fuel poverty statistics.
+responsible:
+  actor_id: hm-government
+origin: llm_intake
+sources:
+  - title: >-
+      Cabinet Office, 17 Dec 2026: Hope for Britain: A ten year plan to take back control (CP 1734), page 74
+    url: https://assets.publishing.service.gov.uk/media/6b23ea91151adcdc01d0ca17/Hope_for_Britain.pdf#page=76
+versions:
+  - version: 1
+    text: >-
+      More secure, safer homes, lifting up to a million households out of fuel poverty by
+      environmentally upgrading their homes through our Warm Homes Plan.
+    recorded_on: "2026-12-17"
+    source_url: https://assets.publishing.service.gov.uk/media/6b23ea91151adcdc01d0ca17/Hope_for_Britain.pdf#page=76
+    quote_checked_on: "2026-12-20"
+    parameters:
+      who:
+        en: >-
+          Households in fuel poverty
+      cost:
+        note:
+          en: >-
+            No cost has been published.
+      when:
+        en: >-
+          By the end of this Parliament
+      deadline: "2029-07-09"
+      funded_by: null
+events:
+  - date: "2026-12-17"
+    type: promised
+    text:
+      en: >-
+        The government sets this out in Hope for Britain, its ten-year plan presented to Parliament
+        by the Prime Minister (page 74)
+  - date: "2026-12-17"
+    type: in_plan
+    text:
+      en: >-
+        Named in an official plan: Hope for Britain, Command Paper CP 1734
+    evidence_url: https://assets.publishing.service.gov.uk/media/6b23ea91151adcdc01d0ca17/Hope_for_Britain.pdf#page=76
+  - date: "2029-07-09"
+    type: deadline
+    text:
+      en: >-
+        Up to a million households due to be lifted out of fuel poverty
+replies: []
+reviews:
+  - by: AI Journalist
+    kind: automated
+    "on": "2026-12-20"
+    note:
+      en: >-
+        Quote checked word for word at the source; dates, figures and links checked against the
+        cited sources.
