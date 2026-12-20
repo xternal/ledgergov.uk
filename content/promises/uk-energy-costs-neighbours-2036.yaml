@@ -8,7 +8,7 @@ venue: speech
 venue_label:
   en: Leader's speech, Labour Party Conference 2026
 area: economic_affairs
-status: promised
+status: in_plan
 status_note:
   en: >-
     Stated as an aim ("I want"). The Prime Minister said British businesses and billpayers pay some
@@ -52,6 +52,14 @@ events:
     type: deadline
     text:
       en: Energy costs due to be in line with neighbours (editorial date, 10 years from the speech)
+  - date: "2026-12-17"
+    type: in_plan
+    text:
+      en: >-
+        Named in Hope for Britain, the government's ten-year plan presented to Parliament (CP 1734,
+        page 90): “Energy costs in line with our European counterparts to give lasting relief to
+        families and businesses through cheap, clean, homegrown power”
+    evidence_url: https://assets.publishing.service.gov.uk/media/6b23ea91151adcdc01d0ca17/Hope_for_Britain.pdf#page=92
 replies: []
 reviews:
   - by: AI Journalist

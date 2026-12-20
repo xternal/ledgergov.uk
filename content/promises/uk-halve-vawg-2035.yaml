@@ -9,7 +9,7 @@ venue_label:
   en: >-
     Press release (Foreign, Commonwealth & Development Office)
 area: public_order
-status: promised
+status: in_plan
 status_note:
   en: >-
     A restatement: the release, on a London summit on violence against women and girls set for 27-28
@@ -62,6 +62,13 @@ events:
     text:
       en: >-
         Violence against women and girls due to be halved, a decade after the mission was announced
+  - date: "2026-12-17"
+    type: in_plan
+    text:
+      en: >-
+        Named in Hope for Britain, the government's ten-year plan presented to Parliament (CP 1734,
+        page 18): “meeting our commitment to halve violence against women and girls this decade”
+    evidence_url: https://assets.publishing.service.gov.uk/media/6b23ea91151adcdc01d0ca17/Hope_for_Britain.pdf#page=20
 replies: []
 reviews:
   - by: AI Journalist

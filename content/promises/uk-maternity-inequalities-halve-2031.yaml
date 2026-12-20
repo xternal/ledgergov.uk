@@ -1,0 +1,72 @@
+format: openpromises/1
+id: uk-maternity-inequalities-halve-2031
+headline:
+  en: "Halve inequalities in maternity outcomes"
+actor_id: hm-government
+made_on: "2026-12-17"
+venue: parliament
+venue_label:
+  en: >-
+    Command Paper presented to Parliament by the Prime Minister: Hope for Britain (CP 1734)
+area: health
+status: in_plan
+status_note:
+  en: >-
+    “Over the next five years” is counted from the plan's publication on 17 December 2026. The plan
+    does not give the baseline gaps.
+responsible:
+  actor_id: hm-government
+origin: llm_intake
+sources:
+  - title: >-
+      Cabinet Office, 17 Dec 2026: Hope for Britain: A ten year plan to take back control (CP 1734), page 155
+    url: https://assets.publishing.service.gov.uk/media/6b23ea91151adcdc01d0ca17/Hope_for_Britain.pdf#page=157
+versions:
+  - version: 1
+    text: >-
+      As a first step towards this, we are setting a target to halve inequalities associated with
+      ethnicity and deprivation in maternal mortality, stillbirth, neonatal mortality, preterm birth
+      and brain injury over the next five years.
+    recorded_on: "2026-12-17"
+    source_url: https://assets.publishing.service.gov.uk/media/6b23ea91151adcdc01d0ca17/Hope_for_Britain.pdf#page=157
+    quote_checked_on: "2026-12-20"
+    parameters:
+      who:
+        en: >-
+          Mothers and babies from ethnic minorities and deprived areas
+      cost:
+        note:
+          en: >-
+            No cost has been published.
+      when:
+        en: >-
+          Over the next five years, read as by December 2031
+      deadline: "2031-12-31"
+      funded_by: null
+events:
+  - date: "2026-12-17"
+    type: promised
+    text:
+      en: >-
+        The government sets this out in Hope for Britain, its ten-year plan presented to Parliament
+        by the Prime Minister (page 155)
+  - date: "2026-12-17"
+    type: in_plan
+    text:
+      en: >-
+        Named in an official plan: Hope for Britain, Command Paper CP 1734
+    evidence_url: https://assets.publishing.service.gov.uk/media/6b23ea91151adcdc01d0ca17/Hope_for_Britain.pdf#page=157
+  - date: "2031-12-31"
+    type: deadline
+    text:
+      en: >-
+        Inequalities in maternity outcomes due to be halved
+replies: []
+reviews:
+  - by: AI Journalist
+    kind: automated
+    "on": "2026-12-20"
+    note:
+      en: >-
+        Quote checked word for word at the source; dates, figures and links checked against the
+        cited sources.

@@ -9,7 +9,7 @@ venue_label:
   en: >-
     Press release (Department for Work and Pensions)
 area: social_protection
-status: promised
+status: in_plan
 status_note:
   en: >-
     Part of the government’s response to the Milburn review. Mayors and local leaders are to shape
@@ -63,6 +63,14 @@ events:
     text:
       en: >-
         Locally led youth services due to have started
+  - date: "2026-12-17"
+    type: in_plan
+    text:
+      en: >-
+        Named in Hope for Britain, the government's ten-year plan presented to Parliament (CP 1734,
+        page 133): “We will introduce a new opportunity and support guarantee, putting power into
+        local hands through a devolved Youth Opportunity Service”
+    evidence_url: https://assets.publishing.service.gov.uk/media/6b23ea91151adcdc01d0ca17/Hope_for_Britain.pdf#page=135
 replies: []
 reviews:
   - by: AI Journalist
