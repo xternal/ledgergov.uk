@@ -1,0 +1,26 @@
+# One editor's desk run over one intake pull request (docs/desk/ROUTINE.md, step 7).
+# `candidates` counts quotes (each draft's `quote` and each of its `also`); the outcomes add up to it.
+intake_date: '2026-12-19'
+triaged_on: '2026-12-20'
+by: Claude as AI Journalist (asked by Pavel, 20 December 2026)
+pull_request: 290
+drafts: 1
+candidates: 1
+outcomes:
+  card: 1
+  reworded: 0
+  duplicate: 0
+  existing: 0
+  grant: 0
+  done: 0
+  process: 0
+  broad: 0
+  event: 0
+  cap: 0
+  other: 0
+quotes_exact: 1
+new_actors: []
+cards:
+- uk-pollack-bag-limit-2027
+reworded: []
+dropped: []
