@@ -827,6 +827,12 @@
     "checked_on": "2026-12-20",
     "sha256": "70347ba048406f7e1278aa418eeccc7db782730e7c1ff00ea27a64b7ea88ce2a"
   },
+  "4d9971941cd38a9f5734c0290ac819f32ca8fe5991c5813f2f54cb5437acf849|https://www.gov.uk/government/publications/ban-on-the-sale-of-high-caffeine-energy-drinks-to-children-under-16-draft-implementation-guidance/ban-on-the-sale-of-high-caffeine-energy-drinks-to-children-under-16-in-england-draft-implementation-guidance": {
+    "match": "exact",
+    "url": "https://www.gov.uk/government/publications/ban-on-the-sale-of-high-caffeine-energy-drinks-to-children-under-16-draft-implementation-guidance/ban-on-the-sale-of-high-caffeine-energy-drinks-to-children-under-16-in-england-draft-implementation-guidance",
+    "checked_on": "2026-12-20",
+    "sha256": "1c389099b7f6d24b91df638602bb7809be875a1a5c233dc9f597cdc88f08e584"
+  },
   "4e0e060751ae15797ecce89f76aff3e3891bbaceb1843d9ff9ac2061d6426252|https://www.gov.uk/government/news/uk-cracks-down-on-online-abuse-ahead-of-international-summitseeking-to-end-violence-against-women-and-girls": {
     "match": "exact",
     "url": "https://www.gov.uk/government/news/uk-cracks-down-on-online-abuse-ahead-of-international-summitseeking-to-end-violence-against-women-and-girls",
