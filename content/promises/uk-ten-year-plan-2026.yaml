@@ -8,19 +8,21 @@ venue: speech
 venue_label:
   en: First speech as Prime Minister, Downing Street
 area: general_services
-status: promised
+status: delivered
 status_note:
   en: >-
-    "Later this year" is recorded as a deadline of 31 December 2026. The speech says the plan will
-    lay out a path from where Britain is now to where he believes people want it to be, but not
-    what it will cover or in what form it will be published. The card moves when the plan is
-    published.
+    Delivered on 17 December 2026, before the end-of-year deadline: the government published Hope
+    for Britain: A ten year plan to take back control (CP 1734), presented to Parliament by the
+    Prime Minister. The promises the plan makes are tracked on their own cards, listed on the
+    ledger's Hope for Britain page.
 responsible:
   actor_id: hm-government
 origin: llm_intake
 sources:
   - title: "Prime Minister's Office: Andy Burnham's first speech as Prime Minister, 20 July 2026"
     url: https://www.gov.uk/government/speeches/andy-burnhams-first-speech-as-prime-minister-20-july-2026
+  - title: "Cabinet Office, 17 Dec 2026: Hope for Britain: A ten year plan to take back control (CP 1734)"
+    url: https://www.gov.uk/government/publications/hope-for-britain
 versions:
   - version: 1
     text: >-
@@ -53,6 +55,13 @@ events:
     type: deadline
     text:
       en: Plan due "later this year" (editorial date, end of 2026)
+  - date: "2026-12-17"
+    type: delivered
+    text:
+      en: >-
+        The government publishes Hope for Britain, its ten-year plan, presented to Parliament by the
+        Prime Minister as Command Paper CP 1734
+    evidence_url: https://www.gov.uk/government/publications/hope-for-britain
 replies: []
 reviews:
   - by: AI Journalist
