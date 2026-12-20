@@ -1,0 +1,77 @@
+format: openpromises/1
+id: uk-maternity-triage-15-minutes-2027
+headline:
+  en: Maternity triage within 15 minutes by July 2027
+actor_id: hm-government
+made_on: "2026-12-10"
+venue: press_release
+venue_label:
+  en: "Maternity and neonatal action plan: phase 1"
+area: health
+status: promised
+status_note:
+  en: >-
+    Women with urgent concerns during pregnancy should get a first assessment within 15 minutes of
+    arriving. The press release the same day says up to £50 million will go into maternity triage
+    services and that a new performance standard will be trialled. The progress paper published with
+    the plan gives the date as 31 July 2027. The card moves when the NHS reports how many units meet
+    the specification.
+responsible:
+  actor_id: hm-government
+origin: llm_intake
+sources:
+  - title: >-
+      Department of Health and Social Care, 10 Dec 2026: Maternity and neonatal action plan: phase 1
+    url: https://www.gov.uk/government/publications/maternity-and-neonatal-action-plan-phase-1/maternity-and-neonatal-action-plan-phase-1
+  - title: >-
+      Department of Health and Social Care press release, 10 Dec 2026: £70 million to boost safety
+      and care for women and babies
+    url: https://www.gov.uk/government/news/70-million-to-boost-safety-and-care-for-women-and-babies
+  - title: >-
+      Hansard, House of Commons, 10 Dec 2026: Patient Safety: Maternity Services and Urgent Care
+      (Minister for Secondary Care's statement)
+    url: https://hansard.parliament.uk/Commons/2026-12-10/debates/1DAEA783-1AAA-4992-B862-AEC31B294A4B/PatientSafetyMaternityServicesAndUrgentCare
+  - title: >-
+      Department of Health and Social Care, 10 Dec 2026: Progress against Baroness Amos’s
+      recommendations
+    url: https://www.gov.uk/government/publications/maternity-and-neonatal-action-plan-phase-1/progress-against-baroness-amoss-recommendations
+versions:
+  - version: 1
+    text: >-
+      NHS organisations will fully implement the National Maternity Triage Specification by July
+      2027, including its existing expectation that women receive an initial triage assessment
+      within 15 minutes.
+    recorded_on: "2026-12-10"
+    source_url: https://www.gov.uk/government/publications/maternity-and-neonatal-action-plan-phase-1/maternity-and-neonatal-action-plan-phase-1
+    quote_checked_on: "2026-12-13"
+    parameters:
+      who:
+        en: Pregnant women with urgent concerns in England
+      cost:
+        note:
+          en: Up to £50 million for maternity triage services; no period stated.
+      when:
+        en: By July 2027
+      deadline: "2027-07-31"
+      funded_by: null
+events:
+  - date: "2026-12-10"
+    type: promised
+    text:
+      en: >-
+        The maternity and neonatal action plan says NHS organisations will fully implement the
+        National Maternity Triage Specification, with a first assessment within 15 minutes, by July
+        2027
+  - date: "2027-07-31"
+    type: deadline
+    text:
+      en: Maternity triage specification due to be fully implemented by July 2027
+replies: []
+reviews:
+  - by: AI Journalist
+    kind: automated
+    "on": "2026-12-13"
+    note:
+      en: >-
+        Quote checked word for word at the source; dates, figures and links checked against the
+        cited sources.

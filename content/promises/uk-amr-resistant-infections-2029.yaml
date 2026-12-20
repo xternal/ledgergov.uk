@@ -1,0 +1,64 @@
+format: openpromises/1
+id: uk-amr-resistant-infections-2029
+headline:
+  en: No rise in drug-resistant infections by 2029
+actor_id: hm-government
+made_on: "2026-12-04"
+venue: press_release
+venue_label:
+  en: >-
+    UK 2024 to 2029 antimicrobial resistance national action plan: year 2 progress report
+area: health
+status: promised
+status_note:
+  en: >-
+    The first human health target of the UK national action plan on antimicrobial resistance for
+    2024 to 2029, restated in the plan's year 2 progress report. Against this target the report says
+    the UK is moving away from it: the number of specified drug-resistant infections has risen above
+    the 2019 baseline. The card moves when official figures for 2029 are published.
+responsible:
+  actor_id: hm-government
+origin: llm_intake
+sources:
+  - title: >-
+      Department of Health and Social Care, 4 Dec 2026: UK 2024 to 2029 antimicrobial resistance
+      national action plan: year 2 progress report
+    url: https://www.gov.uk/government/publications/uk-5-year-action-plan-for-amr-year-2-progress-report/uk-2024-to-2029-antimicrobial-resistance-national-action-plan-year-2-progress-report
+versions:
+  - version: 1
+    text: >-
+      By 2029, prevent any increase in a specified set of drug-resistant infections in humans
+      compared with the 2019 baseline.
+    recorded_on: "2026-12-04"
+    source_url: https://www.gov.uk/government/publications/uk-5-year-action-plan-for-amr-year-2-progress-report/uk-2024-to-2029-antimicrobial-resistance-national-action-plan-year-2-progress-report
+    quote_checked_on: "2026-12-06"
+    parameters:
+      who:
+        en: People in the UK
+      cost:
+        note:
+          en: No cost has been published.
+      when:
+        en: By 2029, compared with 2019
+      deadline: "2029-12-31"
+      funded_by: null
+events:
+  - date: "2026-12-04"
+    type: promised
+    text:
+      en: >-
+        The government's year 2 progress report restates the target to prevent any increase in
+        specified drug-resistant infections by 2029 compared with 2019
+  - date: "2029-12-31"
+    type: deadline
+    text:
+      en: Drug-resistant infections in humans due to be no higher than in 2019 by 2029
+replies: []
+reviews:
+  - by: AI Journalist
+    kind: automated
+    "on": "2026-12-06"
+    note:
+      en: >-
+        Quote checked word for word at the source; dates, figures and links checked against the
+        cited sources.

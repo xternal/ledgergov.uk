@@ -1,0 +1,40 @@
+# One weekly editor's desk run over the week's big GOV.UK documents (docs/desk/ROUTINE.md, steps 6 and 7).
+# Counts are of the commitments weighed in the documents read; each has exactly one outcome.
+intake_date: "2026-12-13" # documents published 6 to 13 December 2026 (GOV.UK search, policy and engagement)
+triaged_on: "2026-12-13"
+by: Claude as AI Journalist (weekly ledger desk, Pavel's Mac)
+pull_request: 282
+sources_read: 5
+candidates: 0
+outcomes:
+  card: 0
+  reworded: 0
+  duplicate: 0
+  existing: 0
+  grant: 0
+  done: 0
+  process: 0
+  broad: 0
+  event: 0
+  cap: 0
+  other: 0
+quotes_exact: 0
+new_actors: []
+cards: []
+reworded: []
+documents:
+  - { title: "England wildlife disease strategy (Defra, 10 Dec)", url: "https://www.gov.uk/government/publications/england-wildlife-disease-strategy/england-wildlife-disease-strategy", cards: [] }
+  - { title: "Progress report: illegal AI-generated harms (8 Dec)", url: "https://www.gov.uk/government/publications/progress-report-illegal-ai-generated-harms/progress-report-illegal-ai-generated-harms", cards: [] }
+  - { title: "Update on post-issuance plans for the Digital Gilt Instrument (DIGIT) pilot (HM Treasury, 7 Dec)", url: "https://www.gov.uk/government/publications/update-on-post-issuance-plans-for-the-digital-gilt-instrument-digit-pilot/update-on-post-issuance-plans-for-the-digital-gilt-instrument-digit-pilot", cards: [] }
+  - { title: "5-year education cooperation framework between the UK and China (7 Dec)", url: "https://www.gov.uk/government/publications/5-year-education-cooperation-framework-between-the-uk-and-china/uk-and-china-education-cooperation-framework", cards: [] }
+  - { title: "Skills Passport Insight Report (9 Dec)", url: "https://www.gov.uk/government/publications/skills-passport-insight-report/skills-passport-insight-report", cards: [] }
+skipped: # listed by the search but not read in full
+  - "69 documents listed; 11 were already read by the daily intake (drafts on intake/2026-12-07 to intake/2026-12-11: Creative Industries Jobs Plan, UK-Ghana Security Dialogue communique, National Cyber Action Plan, Action Plan on Illegal Imports of Products of Animal Origin, Energy Resilience Strategy, Fuel Duty extension, Maternity and neonatal action plan and its Amos progress paper, India-UK Economic and Financial Dialogue, Tackling Fraud in the Digital Age, the Advocates' Graduated Fee Scheme consultation response)"
+  - "Not new this week (older documents updated, by first publication date): Economic Crime Plan 2026 to 2029 (3 December), Anti-money laundering and asset recovery strategy 2026 to 2029 (September 2026), Industrial Strategy Jobs Plans (July 2026), Defence Diplomacy Strategy (March 2026), National Flood and Coastal Erosion Risk Management Strategy (2020), Manchester Prison action plan (2019)"
+  - "New this week but published as PDF only, so no HTML to check a quote against: Advanced Manufacturing Jobs Plan (7 Dec) and Defence Jobs Plan (8 Dec), whose headline figures are on cards from their press releases (uk-45000-apprenticeships-a-year-2030, uk-defence-youth-opportunities-2030); DEMAT: The Dematerialisation Market Action Taskforce (7 Dec)"
+  - "Committee agendas, communiques, modern slavery statements, privacy and technical notices, the STRB evidence and the DESNZ evaluation framework: no UK commitment with a date or figure"
+  - Open consultations and calls for evidence (proposals, not commitments), and consultation outcomes on technical rules
+dropped: []
+# The documents read hold no new government commitment with an outcome and a date or figure: the Skills Passport
+# report promises more detail in 2027, and the DIGIT update is about collateral and trading after issuance, with details
+# to follow "in due course" (issuance itself is uk-digit-digital-gilt-2027).

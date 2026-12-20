@@ -1,0 +1,73 @@
+format: openpromises/1
+id: uk-bereavement-care-pathway-2027
+headline:
+  en: Bereavement care for families who lose a baby
+actor_id: hm-government
+made_on: "2026-12-10"
+venue: press_release
+venue_label:
+  en: "Maternity and neonatal action plan: phase 1"
+area: health
+status: promised
+status_note:
+  en: >-
+    The National Bereavement Care Pathway covers stillbirth and neonatal death. The press release
+    the same day says up to £15 million will go into bereavement support and maternity mental health
+    services. "By August 2027" is read as by 31 August 2027. The card moves when the NHS reports
+    that all organisations have implemented the pathway.
+responsible:
+  actor_id: hm-government
+origin: llm_intake
+sources:
+  - title: >-
+      Department of Health and Social Care, 10 Dec 2026: Maternity and neonatal action plan: phase 1
+    url: https://www.gov.uk/government/publications/maternity-and-neonatal-action-plan-phase-1/maternity-and-neonatal-action-plan-phase-1
+  - title: >-
+      Department of Health and Social Care press release, 10 Dec 2026: £70 million to boost safety
+      and care for women and babies
+    url: https://www.gov.uk/government/news/70-million-to-boost-safety-and-care-for-women-and-babies
+  - title: >-
+      Department of Health and Social Care, 10 Dec 2026: Progress against Baroness Amos’s
+      recommendations
+    url: https://www.gov.uk/government/publications/maternity-and-neonatal-action-plan-phase-1/progress-against-baroness-amoss-recommendations
+versions:
+  - version: 1
+    text: >-
+      By August 2027, all NHS organisations will implement the National Bereavement Care Pathway for
+      stillbirth and neonatal death, providing more consistent, compassionate and personalised care
+      for bereaved families.
+    recorded_on: "2026-12-10"
+    source_url: https://www.gov.uk/government/publications/maternity-and-neonatal-action-plan-phase-1/maternity-and-neonatal-action-plan-phase-1
+    quote_checked_on: "2026-12-13"
+    parameters:
+      who:
+        en: Families whose baby dies before or soon after birth, in England
+      cost:
+        note:
+          en: >-
+            Up to £15 million for bereavement support and maternity mental health services; no
+            period stated.
+      when:
+        en: By August 2027
+      deadline: "2027-08-31"
+      funded_by: null
+events:
+  - date: "2026-12-10"
+    type: promised
+    text:
+      en: >-
+        The maternity and neonatal action plan says all NHS organisations will implement the
+        National Bereavement Care Pathway by August 2027
+  - date: "2027-08-31"
+    type: deadline
+    text:
+      en: National Bereavement Care Pathway due in all NHS organisations by August 2027
+replies: []
+reviews:
+  - by: AI Journalist
+    kind: automated
+    "on": "2026-12-13"
+    note:
+      en: >-
+        Quote checked word for word at the source; dates, figures and links checked against the
+        cited sources.
