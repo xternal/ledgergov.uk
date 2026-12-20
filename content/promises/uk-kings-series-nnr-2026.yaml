@@ -1,7 +1,7 @@
 format: openpromises/1
 id: uk-kings-series-nnr-2026
 headline:
-  en: Create or extend 25 nature reserves by 2027
+  en: "Create 25 new nature reserves by 2028"
 actor_id: natural-england
 made_on: "2026-10-07"
 venue: press_release
@@ -13,8 +13,9 @@ status_note:
   en: >-
     Natural England's notice of 19 March 2026 says Seven Sisters became the 13th National Nature
     Reserve in the King's Series, halfway to 25; Lyscombe in Dorset was declared on 15 September
-    2026 as the latest. That notice gives the target date as 2028, while the 7 October 2026 release
-    says 2027; the card uses the date in the quote and reads "by 2027" as the end of 2027.
+    2026 as the latest. Its release of 16 December 2026 says the 25 will be "created by 2028", a
+    year later than the 2027 given on 7 October 2026; the card follows the newer words and reads
+    "by 2028" as the end of 2028.
 responsible:
   actor_id: natural-england
 origin: llm_intake
