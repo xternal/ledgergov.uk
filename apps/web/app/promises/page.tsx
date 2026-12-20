@@ -14,6 +14,7 @@ import { OPEN_GRAPH, seoContext } from "@/lib/site";
 import { creditRows } from "@/components/CreditTable";
 import { PAY_PATH } from "@/lib/pay-for-it-view";
 import { PAY_LINK_TEXT } from "@/lib/pay-for-it-copy";
+import { planCards, planPagePath, plansWithCards } from "@/lib/plans";
 
 const TITLE = "Promises";
 /** What a share card shows: a whole claim, not the menu label. */
@@ -137,6 +138,17 @@ export default function PromisesPage() {
                 {AREA_LABEL[a.id]} ({a.n})
               </a>
             ))}
+          </p>
+          <p className="m-0 flex flex-wrap gap-x-4 gap-y-1">
+            <span className="text-muted">By government plan:</span>
+            {plansWithCards().map((p) => {
+              const r = planCards(p);
+              return (
+                <a key={p.slug} href={planPagePath(p)}>
+                  {p.name} ({r.made.length + r.adopted.length})
+                </a>
+              );
+            })}
           </p>
           <p className="m-0 flex flex-wrap gap-x-4 gap-y-1">
             <span className="text-muted">By party or speaker:</span>

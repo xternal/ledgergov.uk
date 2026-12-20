@@ -1,0 +1,295 @@
+# One editor's desk run over one intake pull request (docs/desk/ROUTINE.md, step 7).
+# `candidates` counts quotes (each draft's `quote` and each of its `also`); the outcomes add up to it.
+intake_date: '2026-12-17'
+triaged_on: '2026-12-20'
+by: Claude as AI Journalist (asked by Pavel, 20 December 2026)
+pull_request: 288
+sources_read: 37
+drafts: 20
+candidates: 70
+outcomes:
+  card: 5
+  reworded: 0
+  duplicate: 3
+  existing: 47
+  grant: 5
+  done: 4
+  process: 5
+  broad: 1
+  event: 0
+  cap: 0
+  other: 0
+quotes_exact: 5
+new_actors:
+- jim-mcmahon
+cards:
+- uk-water-failing-firms-public-ownership-2029
+- uk-send-deficits-95pc-grant-2028
+- uk-national-water-strategy-2027
+- uk-oil-gas-revenue-levy-2026
+- uk-council-tax-3pc-limit-2029
+reworded: []
+dropped:
+- draft: 2026-12-17-govuk-failing-water-companies-to-be-brought-into-public-or-not-for-1
+  quote: also[0]
+  code: existing
+  note: 'nine reservoirs: uk-nine-reservoirs-2050'
+- draft: 2026-12-17-govuk-new-medicines-could-reach-patients-faster-as-prime-minister--1
+  quote: quote
+  code: grant
+  note: £34.5m UKRI Mission One award
+- draft: 2026-12-17-govuk-outcome-bordesley-railway-station-closure-outcome-of-consultation-1
+  quote: quote
+  code: process
+  note: station closure decision, to be ratified by ORR
+- draft: 2026-12-17-govuk-outcome-crynodeb-o-ymatebion-ir-ymgynghoriad-ac-ymateb-y-llywodraeth-1
+  quote: quote
+  code: process
+  note: Welsh version of the UK ETS amending SI in spring 2027
+- draft: 2026-12-17-govuk-outcome-summary-of-responses-and-government-response-1
+  quote: quote
+  code: process
+  note: UK ETS amending statutory instrument in spring 2027
+- draft: 2026-12-17-govuk-over-80-billion-for-councils-to-deliver-vital-services-1
+  quote: quote
+  code: grant
+  note: £40m to help councils prepare for the surcharge (the surcharge is uk-high-value-council-tax-2028)
+- draft: 2026-12-17-govuk-over-80-billion-for-councils-to-deliver-vital-services-1
+  quote: also[0]
+  code: existing
+  note: uk-mayoral-business-rates-share-2027
+- draft: 2026-12-17-govuk-over-80-billion-for-councils-to-deliver-vital-services-1
+  quote: also[1]
+  code: existing
+  note: uk-mayoral-business-rates-share-2027
+- draft: 2026-12-17-govuk-over-80-billion-for-councils-to-deliver-vital-services-1
+  quote: also[2]
+  code: existing
+  note: uk-household-energy-payment-2027
+- draft: 2026-12-17-govuk-over-80-billion-for-councils-to-deliver-vital-services-1
+  quote: also[4]
+  code: existing
+  note: uk-send-costs-central-budget-2028
+- draft: 2026-12-17-govuk-paper-10-year-plan-for-britain-water-background-technical-note-1
+  quote: quote
+  code: existing
+  note: uk-water-bill-2027
+- draft: 2026-12-17-govuk-paper-10-year-plan-for-britain-water-background-technical-note-1
+  quote: also[1]
+  code: existing
+  note: uk-nine-reservoirs-2050
+- draft: 2026-12-17-govuk-paper-digitisation-of-uk-share-ownership-changes-to-paper-share-ce-1
+  quote: quote
+  code: existing
+  note: uk-paper-share-certificates-end-2027, same date
+- draft: 2026-12-17-govuk-paper-policy-paper-on-gas-future-market-arrangements-for-supply-an-1
+  quote: quote
+  code: process
+  note: CfD design changes from allocation round 9
+- draft: 2026-12-17-govuk-paper-policy-paper-on-gas-future-market-arrangements-for-supply-an-1
+  quote: also[0]
+  code: broad
+  note: 'more low-carbon generation onto Wholesale CfDs "where these deliver value for money": no target or date'
+- draft: 2026-12-17-govuk-pm-announces-60bn-fund-for-biggest-council-house-building-re-1
+  quote: quote
+  code: existing
+  note: uk-surplus-land-councils-free-2027
+- draft: 2026-12-17-govuk-pm-announces-60bn-fund-for-biggest-council-house-building-re-1
+  quote: also[0]
+  code: existing
+  note: uk-private-rented-cpo-law-2027
+- draft: 2026-12-17-govuk-pm-statement-to-the-house-of-commons-17-december-2026-1
+  quote: quote
+  code: existing
+  note: uk-council-housing-fund-60bn-2028 and uk-private-rented-cpo-law-2027
+- draft: 2026-12-17-govuk-pm-statement-to-the-house-of-commons-17-december-2026-1
+  quote: also[0]
+  code: existing
+  note: uk-household-energy-payment-2027; VAT and renewables obligation already done
+- draft: 2026-12-17-govuk-pm-statement-to-the-house-of-commons-17-december-2026-1
+  quote: also[1]
+  code: existing
+  note: uk-care-fair-pay-agreement-2026 (Alison McGovern); the Prime Minister adds a start date of April 2028, for
+    an editor
+- draft: 2026-12-17-govuk-pm-statement-to-the-house-of-commons-17-december-2026-1
+  quote: also[2]
+  code: existing
+  note: uk-lords-elected-senate-2029
+- draft: 2026-12-17-govuk-pms-10-year-plan-for-britain-end-to-rip-off-rail-fares-and-f-1
+  quote: quote
+  code: existing
+  note: uk-free-bus-16-17-2028
+- draft: 2026-12-17-govuk-pms-10-year-plan-for-britain-end-to-rip-off-rail-fares-and-f-1
+  quote: also[0]
+  code: existing
+  note: uk-rail-60p-mile-cap-2027
+- draft: 2026-12-17-govuk-pms-10-year-plan-for-britain-end-to-rip-off-rail-fares-and-f-1
+  quote: also[1]
+  code: existing
+  note: uk-rail-public-ownership-2027
+- draft: 2026-12-17-govuk-pms-10-year-plan-for-britain-end-to-rip-off-rail-fares-and-f-1
+  quote: also[2]
+  code: existing
+  note: uk-integrated-ticketing-cities-2036
+- draft: 2026-12-17-govuk-prime-minister-launches-hope-for-britain-a-ten-year-plan-to--1
+  quote: quote
+  code: existing
+  note: uk-devolution-every-corner-2028
+- draft: 2026-12-17-govuk-prime-minister-launches-hope-for-britain-a-ten-year-plan-to--1
+  quote: also[0]
+  code: existing
+  note: uk-rail-60p-mile-cap-2027
+- draft: 2026-12-17-govuk-prime-minister-launches-hope-for-britain-a-ten-year-plan-to--1
+  quote: also[1]
+  code: existing
+  note: uk-free-bus-16-17-2028
+- draft: 2026-12-17-govuk-prime-minister-launches-hope-for-britain-a-ten-year-plan-to--1
+  quote: also[2]
+  code: existing
+  note: uk-council-housing-fund-60bn-2028
+- draft: 2026-12-17-govuk-prime-minister-launches-hope-for-britain-a-ten-year-plan-to--1
+  quote: also[3]
+  code: existing
+  note: uk-youth-club-library-green-space-2036; the 2030 date for the most deprived towns is in its plan
+- draft: 2026-12-17-govuk-prime-minister-launches-hope-for-britain-a-ten-year-plan-to--1
+  quote: also[4]
+  code: existing
+  note: uk-lords-elected-senate-2029
+- draft: 2026-12-17-govuk-prime-minister-launches-hope-for-britain-a-ten-year-plan-to--1
+  quote: also[5]
+  code: existing
+  note: uk-urgent-care-at-home-400m-2028
+- draft: 2026-12-17-govuk-prime-minister-launches-hope-for-britain-a-ten-year-plan-to--1
+  quote: also[6]
+  code: existing
+  note: uk-hospices-100m-a-year
+- draft: 2026-12-17-govuk-reclaiming-childhood-young-people-at-heart-of-governments-pl-1
+  quote: quote
+  code: existing
+  note: uk-free-bus-16-17-2028
+- draft: 2026-12-17-govuk-reclaiming-childhood-young-people-at-heart-of-governments-pl-1
+  quote: also[0]
+  code: existing
+  note: uk-youth-work-placements-25000-2026
+- draft: 2026-12-17-govuk-reclaiming-childhood-young-people-at-heart-of-governments-pl-1
+  quote: also[1]
+  code: grant
+  note: £60m for 16-19 education
+- draft: 2026-12-17-govuk-reclaiming-childhood-young-people-at-heart-of-governments-pl-1
+  quote: also[2]
+  code: existing
+  note: uk-youth-apprenticeships-50000-2029
+- draft: 2026-12-17-govuk-reclaiming-childhood-young-people-at-heart-of-governments-pl-1
+  quote: also[3]
+  code: existing
+  note: uk-neet-therapy-75000-2028
+- draft: 2026-12-17-govuk-reclaiming-childhood-young-people-at-heart-of-governments-pl-1
+  quote: also[4]
+  code: existing
+  note: uk-local-youth-services-2027
+- draft: 2026-12-17-govuk-reclaiming-childhood-young-people-at-heart-of-governments-pl-1
+  quote: also[5]
+  code: existing
+  note: uk-mayors-16-19-budget-2026 (Lucy Powell); this release adds "from 2028", for an editor
+- draft: 2026-12-17-govuk-stronger-emergency-preparedness-to-improve-building-safety-1
+  quote: quote
+  code: existing
+  note: uk-grenfell-recommendations-2029
+- draft: 2026-12-17-govuk-young-people-urged-to-get-free-menb-jab-as-deadline-extended-1
+  quote: quote
+  code: done
+  note: first-dose deadline already extended to 12 February
+- draft: 2026-12-17-hansard-4c0d357f-1
+  quote: quote
+  code: existing
+  note: uk-council-housing-fund-60bn-2028
+- draft: 2026-12-17-hansard-4c0d357f-1
+  quote: also[0]
+  code: existing
+  note: uk-gas-standing-charges-2027 and uk-electricity-standing-charges-2028
+- draft: 2026-12-17-hansard-4c0d357f-1
+  quote: also[1]
+  code: existing
+  note: uk-rail-60p-mile-cap-2027
+- draft: 2026-12-17-hansard-4c0d357f-1
+  quote: also[2]
+  code: existing
+  note: uk-bus-cap-2-2026 and uk-buses-public-control-2036
+- draft: 2026-12-17-hansard-4c0d357f-1
+  quote: also[3]
+  code: existing
+  note: uk-nato-5pc-2035-2025
+- draft: 2026-12-17-hansard-4c0d357f-1
+  quote: also[4]
+  code: existing
+  note: uk-care-fair-pay-agreement-2026; April 2028 start, for an editor
+- draft: 2026-12-17-hansard-4c0d357f-1
+  quote: also[5]
+  code: existing
+  note: uk-free-bus-16-17-2028
+- draft: 2026-12-17-hansard-4c0d357f-1
+  quote: also[6]
+  code: existing
+  note: uk-lords-elected-senate-2029
+- draft: 2026-12-17-hansard-fc3fadaa-1
+  quote: quote
+  code: duplicate
+  note: uk-send-deficits-95pc-grant-2028
+- draft: 2026-12-17-hansard-fc3fadaa-1
+  quote: also[0]
+  code: done
+  note: 2027-28 core spending power set by the settlement
+- draft: 2026-12-17-hansard-fc3fadaa-1
+  quote: also[1]
+  code: existing
+  note: uk-rough-sleepers-route-off-street-2026
+- draft: 2026-12-17-hansard-fc3fadaa-1
+  quote: also[2]
+  code: existing
+  note: uk-business-rates-100pc-local-2029 (John Healey, 100%); the minister now says 80% by the end of the decade,
+    a narrower figure from another person, for an editor
+- draft: 2026-12-17-hansard-fc3fadaa-1
+  quote: also[3]
+  code: grant
+  note: £30m for standalone fire and rescue authorities
+- draft: 2026-12-17-hansard-fc3fadaa-1
+  quote: also[4]
+  code: duplicate
+  note: uk-council-tax-3pc-limit-2029
+- draft: 2026-12-17-hansard-fc3fadaa-1
+  quote: also[5]
+  code: process
+  note: proposed 5% plus £150 limit for named councils, still a proposal
+- draft: 2026-12-17-wms-hcws617-1
+  quote: quote
+  code: done
+  note: 2027-28 police funding set by the settlement
+- draft: 2026-12-17-wms-hcws617-1
+  quote: also[0]
+  code: existing
+  note: 'neighbourhood officers: uk-neighbourhood-police-3000-2026 (delivered); sustaining them adds nothing to
+    check'
+- draft: 2026-12-17-wms-hcws618-1
+  quote: quote
+  code: duplicate
+  note: uk-send-deficits-95pc-grant-2028
+- draft: 2026-12-17-wms-hcws618-1
+  quote: also[0]
+  code: done
+  note: 2028-29 spending power set by the multi-year settlement
+- draft: 2026-12-17-wms-hcws618-1
+  quote: also[1]
+  code: existing
+  note: uk-business-rates-100pc-local-2029; 80% by the end of the decade, for an editor
+- draft: 2026-12-17-wms-hcws618-1
+  quote: also[2]
+  code: existing
+  note: uk-rough-sleepers-route-off-street-2026
+- draft: 2026-12-17-wms-hcws618-1
+  quote: also[3]
+  code: grant
+  note: fire funding floor
+- draft: 2026-12-17-wms-hcws618-1
+  quote: also[4]
+  code: existing
+  note: uk-care-fair-pay-agreement-2026; £500m in 2028-29

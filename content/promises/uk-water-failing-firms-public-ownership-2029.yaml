@@ -1,0 +1,69 @@
+format: openpromises/1
+id: uk-water-failing-firms-public-ownership-2029
+headline:
+  en: Power to take failing water firms public
+actor_id: hm-government
+made_on: "2026-12-17"
+venue: press_release
+venue_label:
+  en: Press release (Prime Minister's Office, No 10)
+area: housing_env
+status: promised
+status_note:
+  en: >-
+    Published with Hope for Britain, the government's ten-year plan, on 17 December 2026. The
+    release says that by the end of this Parliament the government will have repealed the ban on
+    public ownership, begun new regulation law and created a power to put seriously and
+    persistently failing water monopolies into public or not-for-profit ownership. It does not
+    name any company or say how the power will be used. "The end of this Parliament" is read as
+    9 July 2029, when Parliament must dissolve; the card moves when a Bill with this power is
+    introduced.
+responsible:
+  actor_id: hm-government
+origin: llm_intake
+sources:
+  - title: >-
+      Press release (Prime Minister's Office, No 10), 17 Dec 2026: Failing water companies to
+      be brought into public or not-for-profit ownership under PM's water overhaul in his
+      10-year Plan for Britain: 17 December 2026
+    url: https://www.gov.uk/government/news/failing-water-companies-to-be-brought-into-public-or-not-for-profit-ownership-under-pms-water-overhaul-in-his-10-year-plan-for-britain-17-december-202
+versions:
+  - version: 1
+    text: >-
+      By the end of this Parliament, the government will have repealed the ideological ban on
+      public ownership, commenced landmark legislation to transform regulation of the sector,
+      and created the power to put seriously and persistently failing monopolies that have
+      failed to turn themselves around into mutual, not-for-profit or public ownership models.
+    recorded_on: "2026-12-17"
+    source_url: https://www.gov.uk/government/news/failing-water-companies-to-be-brought-into-public-or-not-for-profit-ownership-under-pms-water-overhaul-in-his-10-year-plan-for-britain-17-december-202
+    quote_checked_on: "2026-12-20"
+    parameters:
+      who:
+        en: Water customers and water companies in England
+      cost:
+        note:
+          en: >-
+            No cost has been published.
+      when:
+        en: By the end of this Parliament (read as 9 July 2029, when it must dissolve)
+      deadline: "2029-07-09"
+events:
+  - date: "2026-12-17"
+    type: promised
+    text:
+      en: >-
+        The government says it will create a power to put failing water monopolies into
+        public or not-for-profit ownership by the end of this Parliament
+  - date: "2029-07-09"
+    type: deadline
+    text:
+      en: Power over failing water monopolies due by the end of this Parliament
+replies: []
+reviews:
+  - by: AI Journalist
+    kind: automated
+    "on": "2026-12-20"
+    note:
+      en: >-
+        Quote checked word for word at the source; dates, figures and links checked against the
+        cited sources.
