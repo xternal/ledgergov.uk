@@ -7,9 +7,9 @@ pull_request: 295
 sources_read: 6
 candidates: 8
 outcomes:
-  card: 2
+  card: 1
   reworded: 0
-  duplicate: 0
+  duplicate: 1
   existing: 0
   grant: 0
   done: 0
@@ -18,15 +18,14 @@ outcomes:
   event: 0
   cap: 0
   other: 0
-quotes_exact: 2
+quotes_exact: 1
 new_actors: []
 cards:
   - uk-energy-drinks-under-16-ban-2027
-  - uk-nhs-aseptic-medicine-hubs-2026
 reworded: []
 documents:
   - { title: "Ban on the sale of high-caffeine energy drinks to children under 16 in England: draft implementation guidance (DHSC, 17 Dec)", url: "https://www.gov.uk/government/publications/ban-on-the-sale-of-high-caffeine-energy-drinks-to-children-under-16-draft-implementation-guidance/ban-on-the-sale-of-high-caffeine-energy-drinks-to-children-under-16-in-england-draft-implementation-guidance", cards: [uk-energy-drinks-under-16-ban-2027] }
-  - { title: "Managing a robust and resilient supply of medicines: 2026 update (DHSC, 16 Dec)", url: "https://www.gov.uk/government/publications/managing-a-robust-and-resilient-supply-of-medicines-2026-update/managing-a-robust-and-resilient-supply-of-medicines-2026-update", cards: [uk-nhs-aseptic-medicine-hubs-2026] }
+  - { title: "Managing a robust and resilient supply of medicines: 2026 update (DHSC, 16 Dec)", url: "https://www.gov.uk/government/publications/managing-a-robust-and-resilient-supply-of-medicines-2026-update/managing-a-robust-and-resilient-supply-of-medicines-2026-update", cards: [] }
   - { title: "Hydrogen policy update: December 2026 (DESNZ, 15 Dec)", url: "https://www.gov.uk/government/publications/hydrogen-policy-update-december-2026/backing-uk-industry-a-focused-approach-to-hydrogen", cards: [] }
   - { title: "Reforming the packaging waste recycling note (PRN) system: government response (Defra, 17 Dec)", url: "https://www.gov.uk/government/consultations/reforming-the-packing-waste-recycling-note-prn-system/outcome/summary-of-responses-and-government-response", cards: [] }
   - { title: "Government Response to the Ethics and Integrity Commission's Report (Cabinet Office, 16 Dec)", url: "https://www.gov.uk/government/publications/government-response-to-the-ethics-and-integrity-commissions-report/government-response-to-the-ethics-and-integrity-commissions-report-html", cards: [] }
@@ -37,6 +36,7 @@ skipped: # listed by the search but not read in full
   - "New this week but PDF only and not read: Oak National Academy strategic remit and funding, Delivering the SAF Mandate, Key stage 4 performance measures response, youth justice oversight and funding response, House of Lords Numeracy for Life response, Children's Commissioner's review of education in young offender institutions"
   - "Open consultations and calls for evidence (proposals, not commitments), fisheries management plans, prison action plans, tax technical notes and committee or framework documents"
 dropped:
+  - { source: managing-a-robust-and-resilient-supply-of-medicines-2026-update, code: duplicate, quote: "The first of 4 aseptic manufacturing hubs will begin production in Southampton in 2026", note: "already uk-aseptic-hubs-2026, published from the 16 December intake (PR 297) while this run was open; this run's card uk-nhs-aseptic-medicine-hubs-2026 was removed (Pavel, 20 Dec 2026)" }
   - { source: hydrogen-policy-update-december-2026, code: process, quote: "we are currently developing Version 5 of the LCHS and expect it will be published in 2027" }
   - { source: hydrogen-policy-update-december-2026, code: process, quote: "The government intends to publish an updated Jet Zero Strategy in early 2027" }
   - { source: prn-government-response, code: process, quote: "We will make these changes via an amending statutory instrument (SI) in spring 2027." }
