@@ -1,0 +1,15 @@
+format: openpromises/1
+id: sarah-sackman
+kind: person
+name:
+  en: Sarah Sackman
+party_id: labour
+# The role is the speaker's role in the draft, from Parliament's own record of this statement;
+# the stored statement text does not print it, so there is no quote. An editor can add one.
+roles:
+  - title:
+      en: Minister of State for Courts and Legal Services
+    source:
+      url: https://questions-statements.parliament.uk/written-statements/detail/2026-12-16/HCWS595
+identifiers:
+  parliament_member_id: 5204

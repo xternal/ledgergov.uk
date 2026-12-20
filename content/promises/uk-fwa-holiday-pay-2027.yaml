@@ -1,0 +1,69 @@
+format: openpromises/1
+id: uk-fwa-holiday-pay-2027
+headline:
+  en: "Fair Work Agency to enforce holiday pay"
+actor_id: sarah-sackman
+made_on: "2026-12-16"
+venue: parliament
+venue_label:
+  en: >-
+    Written ministerial statement
+area: economic_affairs
+status: promised
+status_note:
+  en: >-
+    Made in the statement on reforms to the Employment Tribunal. The Fair Work Agency was set up
+    earlier in 2026; the statement says it will take on holiday pay cases first and other
+    statutory pay rights over time, to relieve pressure on the tribunal. "Late 2027" is read as
+    the end of 2027. The card moves when the Agency starts taking holiday pay cases.
+responsible:
+  actor_id: hm-government
+origin: llm_intake
+sources:
+  - title: >-
+      Written ministerial statement HCWS595, 16 Dec 2026: Reforms to the Employment Tribunal
+    url: https://questions-statements.parliament.uk/written-statements/detail/2026-12-16/HCWS595
+versions:
+  - version: 1
+    text: >-
+      Over time, our intention is for the FWA to take on cases relating to the enforcement of
+      additional statutory pay rights, beginning with holiday pay from late 2027. This will
+      relieve pressure on the Employment Tribunal.
+    recorded_on: "2026-12-16"
+    source_url: https://questions-statements.parliament.uk/written-statements/detail/2026-12-16/HCWS595
+    quote_checked_on: "2026-12-20"
+    parameters:
+      who:
+        en: >-
+          Workers owed holiday pay, and employers
+      cost:
+        note:
+          en: >-
+            No cost is given in the statement.
+      when:
+        en: >-
+          From late 2027
+      deadline: "2027-12-31"
+      funded_by: null
+events:
+  - date: "2026-12-16"
+    type: promised
+    text:
+      en: >-
+        In a written statement, the courts minister says the Fair Work Agency will take on
+        holiday pay cases from late 2027
+  - date: "2027-12-31"
+    type: deadline
+    text:
+      en: >-
+        Holiday pay cases due to move to the Fair Work Agency (late 2027, read as the end of
+        2027)
+replies: []
+reviews:
+  - by: AI Journalist
+    kind: automated
+    "on": "2026-12-20"
+    note:
+      en: >-
+        Quote checked word for word at the source; dates, figures and links checked against the
+        cited sources.
