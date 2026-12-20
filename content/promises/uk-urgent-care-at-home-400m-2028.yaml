@@ -1,0 +1,86 @@
+format: openpromises/1
+id: uk-urgent-care-at-home-400m-2028
+headline:
+  en: "£400m a year for urgent care at home"
+actor_id: hm-government
+made_on: "2026-12-17"
+venue: parliament
+venue_label:
+  en: >-
+    Command Paper presented to Parliament by the Prime Minister: Hope for Britain (CP 1734)
+area: social_protection
+status: in_plan
+status_note:
+  en: >-
+    Page 21 gives the cost: “£400 million a year from April 2028 to provide urgent care at home to
+    prevent hospital admissions”. Page 190 says it is paid for by a higher Immigration Health
+    Surcharge and savings from the reform.
+responsible:
+  actor_id: hm-government
+origin: llm_intake
+sources:
+  - title: >-
+      Cabinet Office, 17 Dec 2026: Hope for Britain: A ten year plan to take back control (CP 1734), page 167
+    url: https://assets.publishing.service.gov.uk/media/6b23ea91151adcdc01d0ca17/Hope_for_Britain.pdf#page=169
+versions:
+  - version: 1
+    text: >-
+      So from April 2028, where someone living with frailty is deemed at risk of going to hospital,
+      we will provide a coherent package of urgent and intensive short-term support, including 24/7
+      carer phone calls and direct medical assistance at home, and appropriate repairs and
+      adjustments to homes if required.
+    recorded_on: "2026-12-17"
+    source_url: https://assets.publishing.service.gov.uk/media/6b23ea91151adcdc01d0ca17/Hope_for_Britain.pdf#page=169
+    quote_checked_on: "2026-12-20"
+    parameters:
+      who:
+        en: >-
+          Frail older people at risk of going to hospital
+      cost:
+        range: [0.36, 0.4, 0.44]
+        quality: sourced
+        by:
+          kind: official
+          name: Cabinet Office
+        note:
+          en: >-
+            £400 million a year (page 21). Low–high is an editorial ±10% because the plan gives one
+            figure.
+        sources:
+          - title: "Cabinet Office: Hope for Britain (CP 1734), page 167"
+            url: https://assets.publishing.service.gov.uk/media/6b23ea91151adcdc01d0ca17/Hope_for_Britain.pdf#page=169
+      when:
+        en: >-
+          From April 2028
+      deadline: "2028-04-30"
+      funded_by:
+        en: >-
+          A higher Immigration Health Surcharge paid upfront, and savings freed up by the reform
+          (page 190)
+events:
+  - date: "2026-12-17"
+    type: promised
+    text:
+      en: >-
+        The government sets this out in Hope for Britain, its ten-year plan presented to Parliament
+        by the Prime Minister (page 167)
+  - date: "2026-12-17"
+    type: in_plan
+    text:
+      en: >-
+        Named in an official plan: Hope for Britain, Command Paper CP 1734
+    evidence_url: https://assets.publishing.service.gov.uk/media/6b23ea91151adcdc01d0ca17/Hope_for_Britain.pdf#page=169
+  - date: "2028-04-30"
+    type: deadline
+    text:
+      en: >-
+        Urgent care at home for frail people due to start
+replies: []
+reviews:
+  - by: AI Journalist
+    kind: automated
+    "on": "2026-12-20"
+    note:
+      en: >-
+        Quote checked word for word at the source; dates, figures and links checked against the
+        cited sources.

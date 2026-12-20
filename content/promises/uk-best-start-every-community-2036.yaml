@@ -1,0 +1,73 @@
+format: openpromises/1
+id: uk-best-start-every-community-2036
+headline:
+  en: "A Best Start offer in every community"
+actor_id: hm-government
+made_on: "2026-12-17"
+venue: parliament
+venue_label:
+  en: >-
+    Command Paper presented to Parliament by the Prime Minister: Hope for Britain (CP 1734)
+area: education
+status: in_plan
+status_note:
+  en: >-
+    Listed under “By the end of 2036, we will deliver:”. Page 123 says it starts “with areas
+    suffering the most disadvantage”.
+responsible:
+  actor_id: hm-government
+origin: llm_intake
+sources:
+  - title: >-
+      Cabinet Office, 17 Dec 2026: Hope for Britain: A ten year plan to take back control (CP 1734), page 135
+    url: https://assets.publishing.service.gov.uk/media/6b23ea91151adcdc01d0ca17/Hope_for_Britain.pdf#page=137
+versions:
+  - version: 1
+    text: >-
+      A high-quality Best Start offer in every community, bringing together health, early learning
+      and family support through hubs and outreach, so families get the help they need, when they
+      need it as part of our Live Well programme to bring together health support and early
+      learning.
+    recorded_on: "2026-12-17"
+    source_url: https://assets.publishing.service.gov.uk/media/6b23ea91151adcdc01d0ca17/Hope_for_Britain.pdf#page=137
+    quote_checked_on: "2026-12-20"
+    parameters:
+      who:
+        en: >-
+          Families with young children in England
+      cost:
+        note:
+          en: >-
+            No cost has been published.
+      when:
+        en: >-
+          By the end of 2036
+      deadline: "2036-12-31"
+      funded_by: null
+events:
+  - date: "2026-12-17"
+    type: promised
+    text:
+      en: >-
+        The government sets this out in Hope for Britain, its ten-year plan presented to Parliament
+        by the Prime Minister (page 135)
+  - date: "2026-12-17"
+    type: in_plan
+    text:
+      en: >-
+        Named in an official plan: Hope for Britain, Command Paper CP 1734
+    evidence_url: https://assets.publishing.service.gov.uk/media/6b23ea91151adcdc01d0ca17/Hope_for_Britain.pdf#page=137
+  - date: "2036-12-31"
+    type: deadline
+    text:
+      en: >-
+        Best Start offer due in every community
+replies: []
+reviews:
+  - by: AI Journalist
+    kind: automated
+    "on": "2026-12-20"
+    note:
+      en: >-
+        Quote checked word for word at the source; dates, figures and links checked against the
+        cited sources.

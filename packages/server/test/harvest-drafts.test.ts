@@ -4,7 +4,7 @@ import { join } from "node:path";
 import { afterEach, describe, expect, it } from "vitest";
 import { parse } from "yaml";
 import { DraftFile } from "@ledger/schema";
-import { checkDrafts, draftFromCandidate, draftYaml, knownQuotes, prBody, writeDrafts } from "../src/harvest/drafts";
+import { checkDrafts, draftFromCandidate, draftYaml, knownQuotes, prBody, readAgain, writeDrafts } from "../src/harvest/drafts";
 import type { Candidate, HarvestReport, SourceDoc } from "../src/harvest/types";
 
 const DATE = "2026-10-06";
@@ -335,6 +335,19 @@ describe("prBody", () => {
     expect(Array.from(quoteCell.replace(/\\/g, "").replace(/​/g, "")).length).toBe(160 + 2);
     expect(quoteCell.endsWith("…”")).toBe(true);
     expect(md).toContain("### A \\| title");
+  });
+
+  it("names the sources to read again for the day (12 Nov 2026: GOV.UK search answered 503)", () => {
+    const errors = [
+      { sourceId: "govuk", message: "HTTP 503 from www.gov.uk/api/search.json" },
+      { sourceId: "govuk-papers", message: "HTTP 503 from www.gov.uk/api/search.json" },
+    ];
+    const md = prBody(report([cand("hansard-19e8c247", Q_BUS)], { errors }), { now: NOW });
+    expect(md).toContain("### Errors: 2");
+    expect(md).toContain(`**Read again for ${DATE}:** \`govuk\`, \`govuk-papers\` (nothing from these sources was read).`);
+    expect(md).toContain(`\`pnpm harvest -- day --date ${DATE} --dry-run\``);
+    expect(readAgain(DATE, [{ sourceId: "wms-hcws353", message: "HTTP 503" }])[0]).toContain(`**Read again for ${DATE}:** the 1 document listed above.`);
+    expect(readAgain(DATE, [])).toEqual([]);
   });
 
   it("says so when there is nothing to review", () => {

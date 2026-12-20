@@ -1,0 +1,62 @@
+format: openpromises/1
+id: uk-ajax-579-vehicles-2026
+headline:
+  en: Make General Dynamics deliver all 579 Ajax vehicles
+actor_id: luke-pollard
+made_on: "2026-12-01"
+venue: parliament
+venue_label:
+  en: Commons statement
+area: defence
+status: promised
+status_note:
+  en: >-
+    Made in a Commons statement after the Simcock review found that the Ajax armoured vehicle's
+    initial operating capability was declared too early. The minister said the government will hold
+    General Dynamics to the full contract: all 579 vehicles up to capability drop 4, with the
+    improvements set out in his written statement. He said he would not set a date for that
+    delivery. The card moves when the Ministry of Defence reports how many vehicles have been
+    delivered to that standard.
+responsible:
+  actor_id: hm-government
+origin: llm_intake
+sources:
+  - title: >-
+      Hansard, House of Commons, 1 Dec 2026: Armoured Cavalry Programme (statement by the Minister
+      for Defence Readiness and Industry)
+    url: https://hansard.parliament.uk/Commons/2026-12-01/debates/82BE72D9-32C0-45E1-BECD-93B5CDF01F0E/ArmouredCavalryProgramme
+versions:
+  - version: 1
+    text: >-
+      It was, however, the contract that this Government were bound by when we came to office, and
+      so we will hold General Dynamics to delivering that contract in full. That means delivering
+      all the platforms—the 579 Ajax variants—up to capability drop 4, including the improvements
+      that I have detailed for the House in my written ministerial statement.
+    recorded_on: "2026-12-01"
+    source_url: https://hansard.parliament.uk/Commons/2026-12-01/debates/82BE72D9-32C0-45E1-BECD-93B5CDF01F0E/ArmouredCavalryProgramme
+    quote_checked_on: "2026-12-06"
+    parameters:
+      who:
+        en: The British Army; General Dynamics, the contractor
+      cost:
+        note:
+          en: No cost has been published.
+      when:
+        en: Not stated; the minister said he would not set a date
+      funded_by: null
+events:
+  - date: "2026-12-01"
+    type: promised
+    text:
+      en: >-
+        The Minister for Defence Readiness and Industry says the government will hold General
+        Dynamics to delivering all 579 Ajax vehicles up to capability drop 4
+replies: []
+reviews:
+  - by: AI Journalist
+    kind: automated
+    "on": "2026-12-06"
+    note:
+      en: >-
+        Quote checked word for word at the source; dates, figures and links checked against the
+        cited sources.

@@ -1,0 +1,68 @@
+format: openpromises/1
+id: uk-health-conditions-into-work-300k-2026
+headline:
+  en: Help 300,000 disabled people into work
+actor_id: hm-government
+made_on: "2026-12-01"
+venue: press_release
+venue_label:
+  en: Press release (Department for Work and Pensions)
+area: social_protection
+status: promised
+status_note:
+  en: >-
+    The release says the government is helping 300,000 disabled people and people with long-term
+    health conditions into work with tailored support over the next five years, paid for by a £3.5
+    billion fund for schemes such as Pathways to Work, WorkWell and Connect to Work. It does not say
+    when the five years started or how many people have been helped so far. The card moves when the
+    government reports how many people the schemes have helped into work.
+responsible:
+  actor_id: hm-government
+origin: llm_intake
+sources:
+  - title: >-
+      Department for Work and Pensions press release, 1 Dec 2026: Free training to help small
+      businesses support employee health and tackle workplace sickness
+    url: https://www.gov.uk/government/news/free-training-to-help-small-businesses-support-employee-health-and-tackle-workplace-sickness
+versions:
+  - version: 1
+    text: >-
+      As well as the publication of the Timms Review which will help lay the path for sustainable
+      reform for welfare, we are helping 300,000 disabled people and people with long-term health
+      conditions into work with tailored support over the next five years.
+
+      This will be made possible thanks to the £3.5 billion fund that the government is investing
+      into employment support schemes like Pathways to Work, WorkWell and Connect to Work.
+    recorded_on: "2026-12-01"
+    source_url: https://www.gov.uk/government/news/free-training-to-help-small-businesses-support-employee-health-and-tackle-workplace-sickness
+    quote_checked_on: "2026-12-06"
+    parameters:
+      who:
+        en: Disabled people and people with long-term health conditions
+      cost:
+        note:
+          en: >-
+            The release names a £3.5 billion fund for employment support schemes but does not say
+            over how many years it is spent, so no yearly figure is shown.
+      when:
+        en: Over the next five years, counted from the release of 1 December 2026
+      funded_by:
+        en: >-
+          The £3.5 billion fund the government is investing in employment support schemes such as
+          Pathways to Work, WorkWell and Connect to Work
+events:
+  - date: "2026-12-01"
+    type: promised
+    text:
+      en: >-
+        The government says it is helping 300,000 disabled people and people with long-term health
+        conditions into work over the next five years
+replies: []
+reviews:
+  - by: AI Journalist
+    kind: automated
+    "on": "2026-12-06"
+    note:
+      en: >-
+        Quote checked word for word at the source; dates, figures and links checked against the
+        cited sources.

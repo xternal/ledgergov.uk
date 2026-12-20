@@ -1,0 +1,71 @@
+format: openpromises/1
+id: uk-community-energy-1000-2030
+headline:
+  en: "1,000 community energy projects by 2030"
+actor_id: hm-government
+made_on: "2026-12-17"
+venue: parliament
+venue_label:
+  en: >-
+    Command Paper presented to Parliament by the Prime Minister: Hope for Britain (CP 1734)
+area: housing_env
+status: in_plan
+status_note:
+  en: >-
+    Delivered through Great British Energy's Local Power Plan.
+responsible:
+  actor_id: hm-government
+origin: llm_intake
+sources:
+  - title: >-
+      Cabinet Office, 17 Dec 2026: Hope for Britain: A ten year plan to take back control (CP 1734), page 89
+    url: https://assets.publishing.service.gov.uk/media/6b23ea91151adcdc01d0ca17/Hope_for_Britain.pdf#page=91
+versions:
+  - version: 1
+    text: >-
+      The government is also delivering a huge expansion of community energy with over 1,000 local
+      projects by 2030 - where the rewards of clean power head back into community hands through our
+      Local Power Plan.
+    recorded_on: "2026-12-17"
+    source_url: https://assets.publishing.service.gov.uk/media/6b23ea91151adcdc01d0ca17/Hope_for_Britain.pdf#page=91
+    quote_checked_on: "2026-12-20"
+    parameters:
+      who:
+        en: >-
+          Communities running local energy projects
+      cost:
+        note:
+          en: >-
+            No cost has been published.
+      when:
+        en: >-
+          By 2030
+      deadline: "2030-12-31"
+      funded_by: null
+events:
+  - date: "2026-12-17"
+    type: promised
+    text:
+      en: >-
+        The government sets this out in Hope for Britain, its ten-year plan presented to Parliament
+        by the Prime Minister (page 89)
+  - date: "2026-12-17"
+    type: in_plan
+    text:
+      en: >-
+        Named in an official plan: Hope for Britain, Command Paper CP 1734
+    evidence_url: https://assets.publishing.service.gov.uk/media/6b23ea91151adcdc01d0ca17/Hope_for_Britain.pdf#page=91
+  - date: "2030-12-31"
+    type: deadline
+    text:
+      en: >-
+        Over 1,000 community energy projects due
+replies: []
+reviews:
+  - by: AI Journalist
+    kind: automated
+    "on": "2026-12-20"
+    note:
+      en: >-
+        Quote checked word for word at the source; dates, figures and links checked against the
+        cited sources.

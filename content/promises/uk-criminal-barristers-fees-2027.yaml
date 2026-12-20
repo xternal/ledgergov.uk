@@ -1,0 +1,85 @@
+format: openpromises/1
+id: uk-criminal-barristers-fees-2027
+headline:
+  en: Criminal defence barristers' fees up at least 6%
+actor_id: hm-government
+made_on: "2026-12-08"
+venue: press_release
+venue_label:
+  en: Press release (Ministry of Justice)
+area: public_order
+status: promised
+status_note:
+  en: >-
+    The uplift is to the Advocates' Graduated Fee Scheme, the legal aid fees paid to criminal
+    defence advocates, after a consultation. The courts minister's written statement the same day
+    says legislation is being laid to bring the changes into effect on 9 March 2027. The card moves
+    when the regulations are made and the higher fees are paid.
+responsible:
+  actor_id: hm-government
+origin: llm_intake
+sources:
+  - title: >-
+      Ministry of Justice press release, 8 Dec 2026: New legal package to make justice more
+      affordable
+    url: https://www.gov.uk/government/news/new-legal-package-to-make-justice-more-affordable
+  - title: "Written ministerial statement HCWS547, 8 Dec 2026: Legal Aid"
+    url: https://questions-statements.parliament.uk/written-statements/detail/2026-12-08/HCWS547
+  - title: >-
+      Ministry of Justice, 8 Dec 2026: Criminal legal aid: Proposals for Advocates’ Graduated Fee
+      Scheme reform, consultation response
+    url: https://www.gov.uk/government/consultations/criminal-legal-aid-proposals-for-advocates-graduated-fee-scheme-reform/outcome/criminal-legal-aid-proposals-for-advocates-graduated-fee-scheme-reform-consultation-response
+versions:
+  - version: 1
+    text: >-
+      Alongside this, to help attract and retain talented barristers and deliver swifter justice for
+      victims, the Government is also increasing overall funding for criminal defence advocates by a
+      £34 million annual investment. All fees will be increased by at least 6%, alongside a series
+      of targeted measures which, overall, will increase funding by 11%.
+    recorded_on: "2026-12-08"
+    source_url: https://www.gov.uk/government/news/new-legal-package-to-make-justice-more-affordable
+    quote_checked_on: "2026-12-13"
+    parameters:
+      who:
+        en: >-
+          Criminal defence barristers and other advocates paid through legal aid, and the people
+          they represent
+      cost:
+        range: [0.0306, 0.034, 0.0374]
+        quality: sourced
+        by:
+          kind: official
+          name: Ministry of Justice
+        note:
+          en: >-
+            The government's own figure: £34 million a year more for criminal defence advocates.
+            Low–high is an editorial ±10% because the source gives a central figure only.
+        sources:
+          - title: >-
+              Ministry of Justice press release, 8 Dec 2026: New legal package to make justice more
+              affordable
+            url: https://www.gov.uk/government/news/new-legal-package-to-make-justice-more-affordable
+      when:
+        en: From 9 March 2027
+      deadline: "2027-03-09"
+      funded_by: null
+events:
+  - date: "2026-12-08"
+    type: promised
+    text:
+      en: >-
+        The government commits £34 million a year more for criminal defence advocates, raising all
+        fees by at least 6%
+  - date: "2027-03-09"
+    type: deadline
+    text:
+      en: Higher fees for criminal defence advocates due to take effect on 9 March 2027
+replies: []
+reviews:
+  - by: AI Journalist
+    kind: automated
+    "on": "2026-12-13"
+    note:
+      en: >-
+        Quote checked word for word at the source; dates, figures and links checked against the
+        cited sources.

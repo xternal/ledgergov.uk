@@ -9,7 +9,7 @@ venue_label:
   en: >-
     Written ministerial statement
 area: social_protection
-status: promised
+status: in_plan
 status_note:
   en: >-
     Alan Milburn’s final report on young people and work recommended the guarantee, backed by
@@ -61,6 +61,14 @@ events:
       en: >-
         The Work and Pensions Secretary commits to an Opportunity and Support Guarantee, as the
         Milburn review recommended
+  - date: "2026-12-17"
+    type: in_plan
+    text:
+      en: >-
+        Named in Hope for Britain, the government's ten-year plan presented to Parliament (CP 1734,
+        page 135): “An Opportunity and Support Guarantee to get young people earning or learning to
+        end the NEET crisis”
+    evidence_url: https://assets.publishing.service.gov.uk/media/6b23ea91151adcdc01d0ca17/Hope_for_Britain.pdf#page=137
 replies: []
 reviews:
   - by: AI Journalist

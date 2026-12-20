@@ -1,0 +1,71 @@
+format: openpromises/1
+id: uk-decent-homes-all-rented-2036
+headline:
+  en: "Decent Homes Standard for all rented homes"
+actor_id: hm-government
+made_on: "2026-12-17"
+venue: parliament
+venue_label:
+  en: >-
+    Command Paper presented to Parliament by the Prime Minister: Hope for Britain (CP 1734)
+area: housing_env
+status: in_plan
+status_note:
+  en: >-
+    Listed under “By the end of 2036, we will deliver:”. The card moves when the strengthened
+    standard is set in law and applies to private rented homes.
+responsible:
+  actor_id: hm-government
+origin: llm_intake
+sources:
+  - title: >-
+      Cabinet Office, 17 Dec 2026: Hope for Britain: A ten year plan to take back control (CP 1734), page 74
+    url: https://assets.publishing.service.gov.uk/media/6b23ea91151adcdc01d0ca17/Hope_for_Britain.pdf#page=76
+versions:
+  - version: 1
+    text: >-
+      All social and privately rented homes subject to a strengthened Decent Homes Standard,
+      ensuring that all homes are safe, warm, and damp-free.
+    recorded_on: "2026-12-17"
+    source_url: https://assets.publishing.service.gov.uk/media/6b23ea91151adcdc01d0ca17/Hope_for_Britain.pdf#page=76
+    quote_checked_on: "2026-12-20"
+    parameters:
+      who:
+        en: >-
+          Social and private tenants in England
+      cost:
+        note:
+          en: >-
+            No cost has been published.
+      when:
+        en: >-
+          By the end of 2036
+      deadline: "2036-12-31"
+      funded_by: null
+events:
+  - date: "2026-12-17"
+    type: promised
+    text:
+      en: >-
+        The government sets this out in Hope for Britain, its ten-year plan presented to Parliament
+        by the Prime Minister (page 74)
+  - date: "2026-12-17"
+    type: in_plan
+    text:
+      en: >-
+        Named in an official plan: Hope for Britain, Command Paper CP 1734
+    evidence_url: https://assets.publishing.service.gov.uk/media/6b23ea91151adcdc01d0ca17/Hope_for_Britain.pdf#page=76
+  - date: "2036-12-31"
+    type: deadline
+    text:
+      en: >-
+        All rented homes due to meet a strengthened Decent Homes Standard
+replies: []
+reviews:
+  - by: AI Journalist
+    kind: automated
+    "on": "2026-12-20"
+    note:
+      en: >-
+        Quote checked word for word at the source; dates, figures and links checked against the
+        cited sources.
