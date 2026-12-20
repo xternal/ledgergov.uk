@@ -1,0 +1,41 @@
+# Draft from automatic intake. Not published.
+# Editors: check the quote against the source, fill the card, move it to
+# content/promises/ (see content/README.md), or delete it.
+
+# The quote is source_span of sources/govuk-uk-secures-12-billion-in-fishing-quota-deals-for-2027.txt beside this file
+# (JavaScript string offsets). pnpm validate re-checks it character for character.
+
+draft: llm_intake
+intake_date: "2026-12-19"
+source:
+  id: govuk-uk-secures-12-billion-in-fishing-quota-deals-for-2027
+  kind: govuk_press_release
+  url: https://www.gov.uk/government/news/uk-secures-12-billion-in-fishing-quota-deals-for-2027
+  title: UK secures £1.2 billion in fishing quota deals for 2027
+  date: "2026-12-19"
+  venue_label: Press release (Department for Environment, Food & Rural Affairs)
+quote: >-
+  On pollack, the UK rolled over last year’s arrangement and will introduce a legal limit of 3
+  pollack per recreational fisher per day in 2027.
+source_span: [3631, 3772]
+speaker:
+  name: HM Government
+  role: Department for Environment, Food & Rural Affairs
+  party: null
+  member_id: null
+  actor_id: hm-government
+  check: segment # the source's own data (or the uploader) says this person spoke these words
+# Unverified suggestions from the language model. Editors confirm each one at the source.
+suggested:
+  policy_area: economic_affairs
+  who: recreational fishers
+  how_much: null
+  when: "2027"
+  funded_by: null
+  deadline: null
+why: >-
+  The UK will bring in a legally binding bag limit of 3 pollack per recreational fisher per day
+  during 2027.
+confidence: 0.8
+model: claude-opus-5-5
+status: to_review
