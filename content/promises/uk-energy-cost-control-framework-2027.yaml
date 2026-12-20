@@ -8,7 +8,7 @@ venue: parliament
 venue_label:
   en: Budget statement, House of Commons
 area: economic_affairs
-status: promised
+status: in_plan
 status_note:
   en: >-
     The Budget document says the government will introduce a comprehensive Cost Control Framework
@@ -62,5 +62,13 @@ events:
     type: deadline
     text:
       en: Due at the spending review in 2027 (editorial date, end of 2027)
+  - date: "2026-12-17"
+    type: in_plan
+    text:
+      en: >-
+        Named in Hope for Britain, the government's ten-year plan presented to Parliament (CP 1734,
+        page 85): “And we will ensure no new policy costs will be put on bills until a comprehensive
+        Cost Control Framework is in place at the Spending Review in 2027”
+    evidence_url: https://assets.publishing.service.gov.uk/media/6b23ea91151adcdc01d0ca17/Hope_for_Britain.pdf#page=87
 replies: []
 reviews: []

@@ -1,0 +1,69 @@
+# One weekly editor's desk run over one intake pull request (docs/desk/ROUTINE.md, step 7).
+# Since 19 October 2026 `candidates` counts quotes (each draft's `quote` and each of its `also`) and
+# `drafts` counts draft files; every quote has exactly one outcome, so the outcomes add up to `candidates`.
+intake_date: "2026-12-10"
+triaged_on: "2026-12-13"
+by: Claude as AI Journalist (weekly ledger desk, Pavel's Mac)
+pull_request: 280
+sources_read: 13
+drafts: 13
+candidates: 42
+outcomes:
+  card: 7
+  reworded: 0
+  duplicate: 18
+  existing: 8
+  grant: 0
+  done: 2
+  process: 4
+  broad: 0
+  event: 0
+  cap: 3
+  other: 0
+quotes_exact: 7
+new_actors: []
+cards:
+  - uk-apache-drone-wingmen-2030
+  - uk-landfill-tax-rebate-illegal-waste-2027
+  - uk-maternity-triage-15-minutes-2027
+  - uk-halve-baby-maternal-deaths-2036
+  - uk-named-midwife-every-woman-2029
+  - uk-bereavement-care-pathway-2027
+  - uk-halve-maternity-inequalities-2031
+reworded: []
+dropped:
+  - { draft: 2026-12-10-govuk-70-million-to-boost-safety-and-care-for-women-and-babies-1, quote: "quote", code: duplicate, note: "continuity of care from a named midwife is uk-named-midwife-every-woman-2029" }
+  - { draft: 2026-12-10-govuk-70-million-to-boost-safety-and-care-for-women-and-babies-1, quote: "also[0]", code: duplicate, note: "a midwifery leader in every unit to support continuity of care: on uk-named-midwife-every-woman-2029" }
+  - { draft: 2026-12-10-govuk-70-million-to-boost-safety-and-care-for-women-and-babies-1, quote: "also[1]", code: duplicate, note: "up to £50 million for maternity triage: on uk-maternity-triage-15-minutes-2027" }
+  - { draft: 2026-12-10-govuk-70-million-to-boost-safety-and-care-for-women-and-babies-1, quote: "also[2]", code: duplicate, note: "up to £15 million for bereavement support: on uk-bereavement-care-pathway-2027" }
+  - { draft: 2026-12-10-govuk-70-million-to-boost-safety-and-care-for-women-and-babies-1, quote: "also[3]", code: duplicate, note: "the National Bereavement Care Pathway is uk-bereavement-care-pathway-2027" }
+  - { draft: 2026-12-10-govuk-70-million-to-boost-safety-and-care-for-women-and-babies-1, quote: "also[4]", code: cap, note: "every family to have the right to request an independent investigation, no date (£70 million maternity release)" }
+  - { draft: 2026-12-10-govuk-70-million-to-boost-safety-and-care-for-women-and-babies-1, quote: "also[5]", code: process, note: "a modern service framework of national maternity standards by summer 2027" }
+  - { draft: 2026-12-10-govuk-national-programme-set-to-drive-evidence-led-action-against--1, quote: "quote", code: existing, note: "NDAs no longer silencing victims of crime from January is uk-nda-harassment-ban-2027" }
+  - { draft: 2026-12-10-govuk-national-programme-set-to-drive-evidence-led-action-against--1, quote: "also[0]", code: existing, note: "halving violence against women and girls in a decade is uk-halve-vawg-2035" }
+  - { draft: 2026-12-10-govuk-national-programme-set-to-drive-evidence-led-action-against--1, quote: "also[1]", code: existing, note: "restricting social media for under-16s is uk-social-media-ban-under-16s-2027" }
+  - { draft: 2026-12-10-govuk-paper-energy-resilience-strategy-1, quote: "quote", code: process, note: "an Energy System Emergency Response Coordinator inside government, subject to legislation" }
+  - { draft: 2026-12-10-govuk-paper-extension-to-the-cut-in-fuel-duty-rates-to-july-2027-1, quote: "quote", code: existing, note: "the 5p fuel duty cut to 30 June 2027 is uk-fuel-duty-5p-cut-2027" }
+  - { draft: 2026-12-10-govuk-paper-extension-to-the-cut-in-fuel-duty-rates-to-july-2027-1, quote: "also[0]", code: existing, note: "the end of the cut on 1 July 2027 is part of uk-fuel-duty-5p-cut-2027" }
+  - { draft: 2026-12-10-govuk-paper-maternity-and-neonatal-action-plan-phase-1-1, quote: "also[0]", code: cap, note: "up to £60 million in 2026 to 2027 for maternity and neonatal facilities and equipment, plus £11 million revenue from 2027 to 2028 (maternity and neonatal action plan)" }
+  - { draft: 2026-12-10-govuk-paper-maternity-and-neonatal-action-plan-phase-1-1, quote: "also[3]", code: cap, note: "new home birth standards published by early 2027 and implemented by December 2027; the progress paper says March 2028 (maternity and neonatal action plan)" }
+  - { draft: 2026-12-10-govuk-paper-maternity-and-neonatal-action-plan-phase-1-1, quote: "also[5]", code: existing, note: "Healthy Babies in every area from April 2027 is uk-healthy-babies-every-hub-2026" }
+  - { draft: 2026-12-10-govuk-paper-progress-against-baroness-amoss-recommendations-1, quote: "quote", code: duplicate, note: "the same £60 million estates investment as the action plan (cap)" }
+  - { draft: 2026-12-10-govuk-paper-progress-against-baroness-amoss-recommendations-1, quote: "also[0]", code: duplicate, note: "home birth standard: the same commitment as the action plan (cap)" }
+  - { draft: 2026-12-10-govuk-paper-progress-against-baroness-amoss-recommendations-1, quote: "also[1]", code: duplicate, note: "a named midwife by March 2029 is uk-named-midwife-every-woman-2029" }
+  - { draft: 2026-12-10-govuk-paper-progress-against-baroness-amoss-recommendations-1, quote: "also[2]", code: duplicate, note: "the bereavement care pathway by August 2027 is uk-bereavement-care-pathway-2027" }
+  - { draft: 2026-12-10-govuk-paper-progress-against-baroness-amoss-recommendations-1, quote: "also[3]", code: duplicate, note: "the right to request an independent investigation: the same as the £70 million release (cap)" }
+  - { draft: 2026-12-10-govuk-paper-progress-against-baroness-amoss-recommendations-1, quote: "also[4]", code: duplicate, note: "triage within 15 minutes by 31 July 2027 is uk-maternity-triage-15-minutes-2027" }
+  - { draft: 2026-12-10-govuk-paper-progress-against-baroness-amoss-recommendations-1, quote: "also[5]", code: duplicate, note: "halving maternity inequalities in five years is uk-halve-maternity-inequalities-2031" }
+  - { draft: 2026-12-10-govuk-support-for-investment-and-skilled-jobs-as-120-million-fund--1, quote: "quote", code: process, note: "applications to the £120 million ceramics fund open in February 2027" }
+  - { draft: 2026-12-10-govuk-two-more-areas-take-the-next-step-towards-reorganisation-1, quote: "quote", code: process, note: "timetable for local government reorganisation (elections May 2028, vesting 1 April 2029), subject to final decisions early next year" }
+  - { draft: 2026-12-10-hansard-1daea783-1, quote: "quote", code: duplicate, note: "triage within 15 minutes by July is uk-maternity-triage-15-minutes-2027" }
+  - { draft: 2026-12-10-hansard-1daea783-1, quote: "also[0]", code: duplicate, note: "a named midwife by March 2029 is uk-named-midwife-every-woman-2029" }
+  - { draft: 2026-12-10-hansard-1daea783-1, quote: "also[1]", code: duplicate, note: "halving maternity inequalities in five years is uk-halve-maternity-inequalities-2031" }
+  - { draft: 2026-12-10-hansard-1daea783-1, quote: "also[2]", code: duplicate, note: "ending corridor care by December 2028 is uk-end-corridor-care-2028 (intake 2026-12-06)" }
+  - { draft: 2026-12-10-hansard-1daea783-1, quote: "also[3]", code: duplicate, note: "95% of children within four hours by March 2028 is uk-children-a-and-e-four-hours-2028 (intake 2026-12-06)" }
+  - { draft: 2026-12-10-hansard-27581948-1, quote: "quote", code: duplicate, note: "the national exposure and real-time vulnerability centre is uk-nerv-vulnerability-centre-2026 (intake 2026-12-09)" }
+  - { draft: 2026-12-10-hansard-27581948-1, quote: "also[0]", code: existing, note: "ransomware legislation and Computer Misuse Act reform are uk-national-security-bill-cyber-2026" }
+  - { draft: 2026-12-10-wms-hcws564-1, quote: "quote", code: existing, note: "the 10-year Skilled Worker qualifying period from 27 January 2027 is uk-earned-settlement-10-years-2026" }
+  - { draft: 2026-12-10-wms-hcws564-1, quote: "also[0]", code: done, note: "visit visa suspension for Eritrean nationals in force on 10 December 2026" }
+  - { draft: 2026-12-10-wms-hcws564-1, quote: "also[1]", code: done, note: "the Temporary Shortage List replaces the previous lists" }

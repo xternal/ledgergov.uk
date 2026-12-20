@@ -1,0 +1,65 @@
+format: openpromises/1
+id: uk-apache-drone-wingmen-2030
+headline:
+  en: Drone wingmen flying with Apache helicopters by 2030
+actor_id: hm-government
+made_on: "2026-12-10"
+venue: press_release
+venue_label:
+  en: Press release (Ministry of Defence)
+area: defence
+status: promised
+status_note:
+  en: >-
+    Under Project NYX, Anduril UK will build autonomous drones to fly alongside Apache helicopters
+    for reconnaissance, targeting, strike and electronic warfare, with a human taking every decision
+    to use weapons. The release says the Defence Investment Plan committed £220 million to the
+    programme and that Anduril's platform will be unveiled in 2027. "In 2030" is read as by the end
+    of 2030. The card moves when the drones enter service.
+responsible:
+  actor_id: hm-government
+origin: llm_intake
+sources:
+  - title: >-
+      Ministry of Defence press release, 10 Dec 2026: Apache drone 'loyal wingmen' to be delivered
+      by Anduril UK as Defence signs latest uncrewed contract
+    url: https://www.gov.uk/government/news/apache-drone-loyal-wingmen-to-be-delivered-by-anduril-uk-as-defence-signs-latest-uncrewed-contract
+versions:
+  - version: 1
+    text: The programme aims to have this capability operating with Apaches in 2030.
+    recorded_on: "2026-12-10"
+    source_url: https://www.gov.uk/government/news/apache-drone-loyal-wingmen-to-be-delivered-by-anduril-uk-as-defence-signs-latest-uncrewed-contract
+    quote_checked_on: "2026-12-13"
+    parameters:
+      who:
+        en: Apache helicopter crews
+      cost:
+        note:
+          en: >-
+            The Defence Investment Plan committed £220 million to the programme, with no period
+            stated.
+      when:
+        en: Operating with Apaches in 2030
+      deadline: "2030-12-31"
+      funded_by:
+        en: The Defence Investment Plan
+events:
+  - date: "2026-12-10"
+    type: promised
+    text:
+      en: >-
+        The Ministry of Defence says the Project NYX drones should be operating with Apache
+        helicopters in 2030
+  - date: "2030-12-31"
+    type: deadline
+    text:
+      en: Drone wingmen due to operate with Apaches in 2030
+replies: []
+reviews:
+  - by: AI Journalist
+    kind: automated
+    "on": "2026-12-13"
+    note:
+      en: >-
+        Quote checked word for word at the source; dates, figures and links checked against the
+        cited sources.

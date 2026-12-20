@@ -1,0 +1,59 @@
+format: openpromises/1
+id: uk-fraud-victims-charter-2027
+headline:
+  en: Fraud victims charter by the end of 2027
+actor_id: hm-government
+made_on: "2026-12-11"
+venue: press_release
+venue_label:
+  en: Tackling Fraud in the Digital Age
+area: public_order
+status: promised
+status_note:
+  en: >-
+    The Home Office says the charter will set out to victims what happens next after a fraud, and
+    explore how law enforcement, industry and the third sector can make the support offered more
+    consistent. The document does not say what rights the charter will give. The card moves when the
+    Home Office publishes it.
+responsible:
+  actor_id: hm-government
+origin: llm_intake
+sources:
+  - title: "Home Office, 11 Dec 2026: Tackling Fraud in the Digital Age"
+    url: https://www.gov.uk/government/publications/tackling-fraud-in-the-digital-age/tackling-fraud-in-the-digital-age
+versions:
+  - version: 1
+    text: >-
+      To further improve the support provided to victims, the Home Office has also committed to
+      publishing a Fraud Victims Charter by the end of 2027.
+    recorded_on: "2026-12-11"
+    source_url: https://www.gov.uk/government/publications/tackling-fraud-in-the-digital-age/tackling-fraud-in-the-digital-age
+    quote_checked_on: "2026-12-13"
+    parameters:
+      who:
+        en: Victims of fraud
+      cost:
+        note:
+          en: No cost has been published.
+      when:
+        en: By the end of 2027
+      deadline: "2027-12-31"
+      funded_by: null
+events:
+  - date: "2026-12-11"
+    type: promised
+    text:
+      en: The Home Office commits to publishing a Fraud Victims Charter by the end of 2027
+  - date: "2027-12-31"
+    type: deadline
+    text:
+      en: Fraud Victims Charter due by the end of 2027
+replies: []
+reviews:
+  - by: AI Journalist
+    kind: automated
+    "on": "2026-12-13"
+    note:
+      en: >-
+        Quote checked word for word at the source; dates, figures and links checked against the
+        cited sources.

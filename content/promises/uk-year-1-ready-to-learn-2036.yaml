@@ -1,0 +1,71 @@
+format: openpromises/1
+id: uk-year-1-ready-to-learn-2036
+headline:
+  en: "Every child ready to learn in Year 1"
+actor_id: hm-government
+made_on: "2026-12-17"
+venue: parliament
+venue_label:
+  en: >-
+    Command Paper presented to Parliament by the Prime Minister: Hope for Britain (CP 1734)
+area: education
+status: in_plan
+status_note:
+  en: >-
+    A separate card tracks the nearer goal of 75% of five-year-olds ready for school by 2028.
+    Measured by the Early Years Foundation Stage Profile.
+responsible:
+  actor_id: hm-government
+origin: llm_intake
+sources:
+  - title: >-
+      Cabinet Office, 17 Dec 2026: Hope for Britain: A ten year plan to take back control (CP 1734), page 123
+    url: https://assets.publishing.service.gov.uk/media/6b23ea91151adcdc01d0ca17/Hope_for_Britain.pdf#page=125
+versions:
+  - version: 1
+    text: >-
+      Taken together, these changes will help us reach our ambitious goal that by 2036, all children
+      in England will leave Reception ready to learn in Year 1.
+    recorded_on: "2026-12-17"
+    source_url: https://assets.publishing.service.gov.uk/media/6b23ea91151adcdc01d0ca17/Hope_for_Britain.pdf#page=125
+    quote_checked_on: "2026-12-20"
+    parameters:
+      who:
+        en: >-
+          Children in England starting school
+      cost:
+        note:
+          en: >-
+            No cost has been published.
+      when:
+        en: >-
+          By 2036
+      deadline: "2036-12-31"
+      funded_by: null
+events:
+  - date: "2026-12-17"
+    type: promised
+    text:
+      en: >-
+        The government sets this out in Hope for Britain, its ten-year plan presented to Parliament
+        by the Prime Minister (page 123)
+  - date: "2026-12-17"
+    type: in_plan
+    text:
+      en: >-
+        Named in an official plan: Hope for Britain, Command Paper CP 1734
+    evidence_url: https://assets.publishing.service.gov.uk/media/6b23ea91151adcdc01d0ca17/Hope_for_Britain.pdf#page=125
+  - date: "2036-12-31"
+    type: deadline
+    text:
+      en: >-
+        All children due to leave Reception ready to learn
+replies: []
+reviews:
+  - by: AI Journalist
+    kind: automated
+    "on": "2026-12-20"
+    note:
+      en: >-
+        Quote checked word for word at the source; dates, figures and links checked against the
+        cited sources.
