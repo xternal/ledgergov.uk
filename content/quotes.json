@@ -1049,6 +1049,12 @@
     "checked_on": "2026-10-27",
     "sha256": "80d5d6d4ed6c271b1d8ae57b16e18fa255662c1e8fba75da8755311b6f75f91e"
   },
+  "97132215c49b6a82799055751dd67b4f7679869527472900046225e1e8f7e4a7|https://www.gov.uk/government/news/left-behind-towns-to-get-youth-clubs-libraries-and-access-to-green-space-in-major-reversal-of-austerity-cuts": {
+    "match": "exact",
+    "url": "https://www.gov.uk/government/news/left-behind-towns-to-get-youth-clubs-libraries-and-access-to-green-space-in-major-reversal-of-austerity-cuts",
+    "checked_on": "2026-12-20",
+    "sha256": "9415966dbd21e914431ca7d36d6d56748966156962c100c51bd075f5b135a6dc"
+  },
   "97251af046e9ced0a0ee371c477881400a256ef389261a69ad598d3cf76740c1|https://questions-statements.parliament.uk/written-statements/detail/2026-10-12/HCWS356": {
     "match": "exact",
     "url": "https://questions-statements.parliament.uk/written-statements/detail/2026-10-12/HCWS356",
@@ -1252,6 +1258,12 @@
     "url": "https://www.gov.uk/government/publications/organic-action-plan-for-england/organic-action-plan-for-england",
     "checked_on": "2026-10-18",
     "sha256": "32eed2cda284256ace33f9fd1ff077423bbfe31d2a40fd9cfaeab75d134c9249"
+  },
+  "b2dc65c5a0da860009b27f0bb81c87b595790595d4a4e6ac25c8c5e263d94c55|https://www.gov.uk/government/news/left-behind-towns-to-get-youth-clubs-libraries-and-access-to-green-space-in-major-reversal-of-austerity-cuts": {
+    "match": "exact",
+    "url": "https://www.gov.uk/government/news/left-behind-towns-to-get-youth-clubs-libraries-and-access-to-green-space-in-major-reversal-of-austerity-cuts",
+    "checked_on": "2026-12-20",
+    "sha256": "9415966dbd21e914431ca7d36d6d56748966156962c100c51bd075f5b135a6dc"
   },
   "b2fea3b2b96aea655e510f9b1ac1111f25cf786e05196adc1699da813dc12358|https://questions-statements.parliament.uk/written-statements/detail/2026-10-13/HCWS369": {
     "match": "exact",
