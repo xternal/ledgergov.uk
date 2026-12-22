@@ -1,0 +1,43 @@
+# Draft from automatic intake. Not published.
+# Editors: check the quote against the source, fill the card, move it to
+# content/promises/ (see content/README.md), or delete it.
+
+# The quote is source_span of sources/govuk-paper-draft-humber-river-basin-management-plan-2026-summary-of-the.txt beside this file
+# (JavaScript string offsets). pnpm validate re-checks it character for character.
+
+draft: llm_intake
+intake_date: "2026-12-21"
+source:
+  id: govuk-paper-draft-humber-river-basin-management-plan-2026-summary-of-the
+  kind: govuk_policy_paper
+  url: https://www.gov.uk/government/publications/draft-humber-river-basin-management-plan-2026-summary-of-the-programme-of-measures/draft-humber-river-basin-management-plan-2026-summary-of-the-programme-of-measures
+  title: >-
+    Draft Humber River Basin Management Plan 2026: summary of the programme of measures
+  date: "2026-12-21"
+  venue_label: Policy paper (Environment Agency)
+quote: >-
+  The Environment Act 2021 target is to halve river and estuary lengths polluted by harmful metals
+  from abandoned metal mines by 2038, against the 2022 baseline of 1,491km.
+source_span: [122957, 123127]
+speaker:
+  name: HM Government
+  role: Environment Agency
+  party: null
+  member_id: null
+  actor_id: hm-government
+  check: segment # the source's own data (or the uploader) says this person spoke these words
+# Unverified suggestions from the language model. Editors confirm each one at the source.
+suggested:
+  policy_area: housing_env
+  who: Rivers and estuaries polluted by abandoned metal mines in England
+  how_much: null
+  when: by 2038
+  funded_by: null
+  deadline: "2038-12-31"
+why: >-
+  Restates the existing Environment Act 2021 statutory target to halve the length of rivers and
+  estuaries polluted by harmful metals from abandoned metal mines by 2038; editors should quote the
+  original target.
+confidence: 0.5
+model: claude-opus-5-5
+status: to_review

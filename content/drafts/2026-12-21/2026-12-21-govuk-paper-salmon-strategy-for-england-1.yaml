@@ -1,0 +1,42 @@
+# Draft from automatic intake. Not published.
+# Editors: check the quote against the source, fill the card, move it to
+# content/promises/ (see content/README.md), or delete it.
+
+# The quote is source_span of sources/govuk-paper-salmon-strategy-for-england.txt beside this file
+# (JavaScript string offsets). pnpm validate re-checks it character for character.
+
+draft: llm_intake
+intake_date: "2026-12-21"
+source:
+  id: govuk-paper-salmon-strategy-for-england
+  kind: govuk_policy_paper
+  url: https://www.gov.uk/government/publications/salmon-strategy-for-england/salmon-strategy-for-england
+  title: Salmon strategy for England
+  date: "2026-12-21"
+  venue_label: Policy paper (Environment Agency)
+quote: >-
+  We have committed to improve 105 barriers to salmon migration across the 42 PSRs by 2032 working
+  with partner organisations.
+source_span: [11498, 11622]
+speaker:
+  name: Environment Agency
+  role: null
+  party: null
+  member_id: null
+  actor_id: null
+  check: unverified # only the model says so; check who said it
+# Unverified suggestions from the language model. Editors confirm each one at the source.
+suggested:
+  policy_area: housing_env
+  who: Salmon in England's 42 Principal Salmon Rivers
+  how_much: null
+  when: by 2032
+  funded_by: null
+  deadline: null
+why: >-
+  Restates an earlier commitment (NASCO Salmon Conservation Commitments Report for England) to
+  improve 105 barriers to salmon migration across England's 42 Principal Salmon Rivers by 2032;
+  editors should quote the original.
+confidence: 0.6
+model: claude-opus-5-5
+status: to_review

@@ -1,0 +1,708 @@
+Draft Humber River Basin Management Plan 2026: summary of the programme of measures
+1. Introduction
+This summary sets out proposed measures to protect and improve the water environment in the Humber River Basin District (RBD) and meet water body and protected area objectives. It covers the main pressures and challenges, known as significant water management issues (SWMIs), and the measures needed across sectors to address them.
+Delivery requires action from all partners: government and its agencies, local authorities, water companies, land managers, other businesses and third sector organisations.
+1.1 What this document covers
+The actions needed to meet water body environmental objectives are set out in detail in the proposed programmes of measures. These include on-the-ground actions, such as sewage treatment works improvements, and the delivery mechanisms needed to deliver them. These are being consulted on separately to the draft river basin management plans on the water body programmes of measures consultation website.
+In this summary, section 3 explains the overarching priorities that apply across significant water management issues, while section 4 describes the main delivery mechanisms, programmes, policies and strategic initiatives for each issue, including regulatory and voluntary initiatives. For the detailed actions needed to meet water body environmental objectives, see the separate water body programmes of measures described above. For a more detailed list of mechanisms, programmes and initiatives, see the programmes of measures: mechanisms summary.
+Throughout this summary, where current delivery arrangements may be insufficient to achieve environmental objectives, it identifies gaps, uncertainties and barriers to delivery. It also identifies where further investigation, evidence, policy development, investment, coordination or engagement may be needed.
+1.2 How to read and comment on the proposals
+The draft river basin management plan consultation will help test the proposed strategic approach, improve understanding of delivery challenges and opportunities, and inform further development of the programmes of measures. These programmes set out the scale of action needed to address the SWMIs affecting the Humber RBD. Many actions needed to achieve water body and protected area objectives depend on new or strengthened delivery mechanisms, investment and partnership working. Feedback will help identify how existing approaches can be enhanced and barriers to delivery addressed.
+We welcome views on whether the proposed measures are proportionate to the scale of the challenges identified, whether the delivery mechanisms and funding arrangements are sufficient to support implementation, and how action could be better coordinated across organisations, sectors and catchments to maximise environmental outcomes. We are also interested in views on how programmes can be targeted effectively, how benefits can be sustained over the long term, and where additional policy, regulatory, financial or partnership mechanisms may be needed to support delivery.
+2. The Humber RBD: main issues and proposed response
+2.1 The Humber RBD and its main pressures
+The Humber RBD covers an area of approximately 26,100 km2 and extends from the West Midlands in the south to North Yorkshire in the north, and from Staffordshire in the west to Lincolnshire and the Humber Estuary in the east. More than 12 million people live and work within the RBD, which includes major urban centres such as Birmingham, Leeds, Bradford, Sheffield, Nottingham, Leicester, Hull and Grimsby. The RBD drains around 20% of England’s land area and contains a diverse mix of urban, industrial, agricultural and rural landscapes.
+The Humber RBD supports a rich diversity of wildlife and habitats of national and international importance. It includes extensive rivers, lakes, groundwater, estuarine and coastal waters, with catchments ranging from the uplands of the Peak District, Pennines and North York Moors to the lowland river valleys of the Trent and Ouse and the chalk landscapes of the Yorkshire and Lincolnshire Wolds. The RBD contains numerous protected areas, including internationally important wetlands, peatlands, rivers, estuaries and coastal habitats which support migratory fish, waterbirds and other priority species. The Humber Estuary and Greater Wash are internationally important for their mudflats, saltmarshes, coastal lagoons and bird populations.
+The Humber Estuary is one of the largest estuaries in the United Kingdom and is internationally recognised for its ecological importance. It also supports major ports, industry, manufacturing, logistics and energy infrastructure that play a vital role in the regional and national economy. The interaction between environmental protection, economic growth, navigation, flood risk management and climate adaptation is therefore a particularly important challenge within the RBD.
+The RBD supports a diverse economy, including manufacturing, energy generation, mineral extraction, ports, logistics and distribution, alongside some of England’s most productive agricultural land. Agriculture remains a dominant land use across much of the RBD, with arable farming, livestock production and horticulture contributing significantly to food production and rural communities. However, nutrient pollution, soil erosion, sediment runoff, pesticide use and pressures on water resources remain significant challenges in many catchments and contribute to failures to achieve environmental objectives.
+Many water bodies continue to face pressures from physical modification, nutrient enrichment, wastewater discharges, chemical pollution, invasive non-native species and changes to flows and water levels. Physical modification is one of the most significant pressures within the RBD, reflecting centuries of navigation, land drainage, flood risk management and industrial development. Large parts of the Humber catchment contain heavily modified rivers, estuaries and drainage systems where restoring ecological connectivity, fish passage and more natural processes remains a key priority.
+The Humber RBD also has a long history of mining, manufacturing and industrial activity. While substantial environmental improvements have been achieved, legacy pollution from historic coal mining, metal mining, quarrying and industrial land continues to affect some rivers and groundwater. Abandoned mines alone affect 63 surface water and groundwater bodies across the RBD, while harmful metals associated with historic mining continue to impact rivers in parts of the Yorkshire and Derbyshire Pennines.
+Water resource management is another major challenge. Although pressures vary across the RBD, abstraction, population growth and climate change are increasing pressure on both surface water and groundwater resources. Environmentally sensitive rivers, wetlands, estuaries and the internationally important chalk streams of the Yorkshire Wolds are particularly vulnerable to changes in flows, groundwater levels and water quality.
+Climate change is expected to increase the frequency and severity of droughts, flooding, extreme rainfall and coastal change across the RBD. These changes will increase risks to water quality, water availability, habitats and infrastructure. Protecting and improving rivers, wetlands, groundwater, chalk streams, estuaries and coastal waters will be essential to supporting nature recovery, climate resilience, sustainable growth and thriving communities throughout the Humber RBD.
+For more information on the pressures and challenges in the Humber RBD you might be interested in reading our Challenges for the water environment narratives. You can find more information on the challenges arising from agriculture and rural land management, physical modification and more information on estuaries and coasts and peatlands amongst many other topics.
+2.2 Delivery picture at a glance
+Table 1: Summary of the most common actions within the water body programme of measures by significant water management issue (SWMI)
+Skip past table 1
+SWMI
+Most common action
+Second most common action
+Third most common action
+All other actions
+Agriculture and rural sector
+Improve land management
+43% (760)
+Targeted regulatory farm inspections
+21% (380)
+Nutrient Management Plan
+11% (200)
+25% (450)
+Physical Modifications
+Improve/maintain geomorphological diversity
+12% (150)
+Implement channel maintenance strategy
+10% (130)
+Enable fish passage
+9% (120)
+69% (890)
+Chemicals
+Ensure safe storage of pollutants
+64% (100)
+Prohibit/control use of substances
+9% (20)
+Remove contaminated soil/sediment
+7% (10)
+20% (30)
+Water Industry Wastewater
+Improve STWs
+41% (280)
+Review/vary/enforce discharge permits
+17% (120)
+Reduce impact of intermittent discharges
+17% (120)
+25% (170)
+INNS
+Reduce extent of INNS
+58% (30)
+Investigate established INNS impacts
+24% (10)
+Investigate management methods
+9% (<10)
+9% (<10)
+Towns, cities, transport and private sewage
+Mitigate transport drainage outfalls
+38% (110)
+Mitigate urban drainage outfalls
+32% (90)
+Ensure septic tanks compliant
+14% (40)
+15% (40)
+Water Levels and Flows
+Cap licence
+43% (70)
+Address unsustainable abstraction through permit review
+11% (20)
+Implement water level management strategy
+10% (20)
+35% (60)
+Abandoned Mines
+Control diffuse pollution from abandoned metal mines
+31% (30)
+Control diffuse coal-mine pollution
+27% (20)
+Treat abandoned coal-mine discharges
+22% (20)
+20% (20)
+Table 1 shows the three most common actions for each significant water management issue, with all other actions grouped together. Percentages and action counts are provisional estimates for the consultation and have been rounded up to the nearest whole number. Consultation and ongoing partner engagement will help refine the data and strengthen the evidence base.
+Table 2: Summary count of measures to tackle the main significant water management issues (SWMI) in the Humber RBD
+Skip past table 2
+SWMI
+Measures with Delivery Mechanisms
+Measures with Mechanism yet to be identified
+Total
+Pollution from Agriculture
+23
+1,805
+1,828
+Physical Modifications
+42
+1,266
+1,308
+Chemicals in the Water Environment (see note)
+4
+155
+159
+Pollution from Water Industry Wastewater
+347
+332
+679
+Invasive Non-Native Species
+0
+45
+45
+Towns, Cities, Transport and Private Sewage Treatment
+3
+273
+276
+Water Levels and Flows
+93
+75
+168
+Pollution from Abandoned Mines
+1
+82
+83
+Total
+513
+4,033
+4,546
+Table note: many chemical measures are delivered through national measures that apply across the RBD, so the number of measures shown may underrepresent the scale of activity.
+Table 2 shows the total number of on-the-ground measures (with and without delivery mechanisms) to tackle the main SWMIs in the Humber RBD. Figures are rounded up.
+Many actions needed to meet water body objectives do not yet have a clear delivery mechanism. Consultation and engagement with partners will help check that the draft plans and water body programmes of measures include the right actions and clarify how to deliver them.
+Where there is flexibility in choosing or delivering actions, follow the principles in the ‘Implementing the river basin management plans’ section in the Humber RBD overview to achieve the greatest benefits for people and the environment.
+3. Overarching Priorities
+River basin management plans (RBMPs) balance competing pressures through a statutory framework. Aligning planning, permitting and investment with overarching priorities can support sustainable growth, protect public health and meet statutory environmental targets. Gaps, uncertainties and barriers to delivery are discussed alongside the relevant priorities and measures.
+This section discusses six overarching priorities and their associated measures for the Humber RBD. These priorities support improvements to the water environment across multiple pressures, locations and objectives.
+3.1 Sustainable growth and driving investment
+Environmental recovery and sustainable growth are interdependent: a healthy environment supports communities, investment and prosperity, while recovery needs investment, planning and delivery at scale. The Environment Agency, Department for Environment, Food and Rural Affairs (Defra), the Ministry of Housing, Communities and Local Government (MHCLG), planning and responsible authorities, infrastructure providers, developers, water companies and other public bodies must jointly plan and deliver growth within environmental limits.
+A key priority and cross-cutting measure is taking a more strategic and proactive approach to spatial planning. Earlier use of environmental evidence can help identify and address issues such as water availability, wastewater treatment capacity, receiving water capacity, flood risk, nutrient constraints and land contamination before they become barriers to development. It should also identify nature recovery requirements before development proposals are finalised. This helps protect and improve waters while enabling homes, infrastructure and economic development.
+Development plans and Spatial Development Strategies (SDSs) should draw on river basin management plans, Local Nature Recovery Strategies (LNRSs), Environmental Delivery Plans and water company plans. Planning across local authority boundaries can align growth with catchment-scale environmental needs and investment in water supply, drainage and wastewater infrastructure.
+New towns provide opportunities to embed water supply, wastewater infrastructure, flood risk management and nature recovery in planning from the outset. Mayors, strategic authorities and combined authorities have an important role in bringing partners together across local authority boundaries to align growth, infrastructure investment and environmental recovery.
+Habitat restoration, sustainable drainage, blue-green infrastructure and other nature-based solutions can support water quality, biodiversity and climate resilience. Responsible authorities and delivery partners should implement LNRS priorities, with Biodiversity Net Gain (BNG) helping to secure wider environmental benefits, including through Nationally Significant Infrastructure Projects.
+Marine Recovery Action Plans are being explored with Natural England, the Marine Management Organisation and partners to identify recovery priorities and attract investment. A proposed Coastal Partnership Delivery and Coordination Programme could strengthen local delivery capacity and coordinate restoration and funding across catchment, estuarine and marine environments.
+3.1.1 Economic growth measures in the Humber RBD
+Growth in population, housing, infrastructure and emerging industries is increasing water demand, runoff and wastewater pressures across the Humber RBD, particularly in major urban areas such as Birmingham, Leeds, Sheffield, Nottingham, Leicester, Hull and Grimsby. Future economic development, industrial activity and climate change are expected to increase pressure on both surface water and groundwater resources, particularly during prolonged dry periods.
+The Environment Agency will work with government, local councils, mayoral authorities, water companies, developers and infrastructure providers to integrate environmental protection and enhancement into strategic planning. Development should consider water resources, water quality constraints, wastewater treatment capacity, the capacity of receiving waters to accommodate additional discharges, drainage, groundwater vulnerability, flood risk, Drinking Water Protected Areas (DrWPAs), protected habitats and designated sites.
+Water Resources Management Plans and Drainage and Wastewater Management Plans should identify combined growth, urbanisation and climate pressures and inform development and investment. Investment must provide wastewater capacity while protecting receiving waters. Water efficiency, leakage reduction and sustainable supplies protect rivers, wetlands and groundwater; Water Industry National Environment Programme (WINEP) treatment upgrades, permit changes and operational improvements reduce nutrients and growth-related pressures.
+Priority measures include:
+Investing in wastewater networks, drainage capacity, surface water management and sustainable drainage systems (SuDS) to manage runoff, reduce flood risk and strengthen infrastructure and community resilience.
+Using river basin management plans and LNRSs to guide river restoration, habitat enhancement, connectivity improvements and nature-based solutions.
+Reducing chemical pollution risks from highways through work led by National Highways and supported by the Environment Agency; improving understanding of tyre-derived chemicals and prioritising those posing the greatest risks for consideration under UK REACH.
+Applying prevention measures, risk assessment and biosecurity requirements to limit the introduction and spread of invasive non-native species through construction, recreation, trade and water transfers. These risks are particularly relevant to the Humber RBD’s major ports, estuaries, navigable rivers, reservoirs, canals and urban waterways. Shipping, freight transport, boating, angling, water sports and wet equipment can transfer species between water bodies, while canals and navigable waterways connect the Trent, Ouse and neighbouring catchments.
+Implementing updated national standards for SuDS to help manage urban run-off from new development and infrastructure
+Further information on urban and agricultural pressures is provided in the Towns, Cities and Transport Summary programme of measures and the Agriculture Summary programme of measures. Considering these pressures early will help accommodate growth while reducing pollution, strengthening resilience and protecting the water environment.
+3.2 Preventing deterioration – the baseline
+Preventing deterioration is a fundamental objective and baseline of river basin management planning and underpins the delivery of programmes of measures. The Water Environment (Water Framework Directive) (England and Wales) Regulations 2017, referred to here as the WFD Regulations, require the condition of water bodies to be maintained and protected from decline while improvements are pursued. This applies to ecological and chemical status, groundwater quantitative and chemical status and protected area objectives. Preventing deterioration safeguards the existing benefits of the current water environment and is often more effective and less costly than repairing damage.
+Population growth and development, abstraction, agriculture and wastewater pollution, emerging contaminants, legacy pollution and climate change increase deterioration risks. Drought, prolonged low flows and extreme rainfall can intensify these pressures on water resources.
+Monitoring, modelling, compliance information, investigations, local evidence and third-party data, including citizen science, can be used to help identify risks early. Where deterioration occurs, investigations can establish causes and guide action to prevent further decline and support recovery.
+The programmes of measures include actions designed to address actual or potential deterioration, alongside actions intended to improve environmental condition. Delivery mechanisms include environmental permitting, abstraction licensing, the WINEP, inspections and enforcement, environmental assessments and planning processes, agricultural schemes and restoration programmes.
+3.2.1 Measures to prevent deterioration in the Humber RBD
+Agriculture and the rural sector
+In the Humber RBD, preventing deterioration means protecting rivers, lakes, wetlands, estuaries, coastal waters and groundwater from nutrient enrichment, sediment, pesticides and other agricultural diffuse pollution. The RBD contains some of England’s most productive agricultural landscapes and nationally important wetlands, estuaries and coastal habitats. Diffuse agricultural pollution remains a significant challenge, including nutrient runoff, soil erosion, sediment losses, pesticides and faecal contamination affecting both freshwater and coastal environments.
+Physical modification
+Planning and permitting assessments identify risks from new physical modifications and secure appropriate mitigation. Humber RBD priorities include improving ecological connectivity, fish passage and restoring natural processes across heavily modified rivers, drainage systems, estuaries and coastal environments. This is particularly important in the Trent, Aire, Calder, Don, Rother and Soar catchments, the lowland drainage systems of the Humber headwaters and the Humber Estuary itself. The RBD also includes internationally important chalk streams of the Yorkshire Wolds, which are particularly sensitive to physical modification and changes to natural river processes.
+Chemicals
+In the Humber RBD, investigations into chemical pollution help address pressures associated with historic mining, quarrying, steelmaking, manufacturing and other industrial activities, alongside agricultural pressures. The Humber RBD also has extensive agricultural land use and major urban centres that contribute to chemical pressures. The WINEP includes actions for English water and sewerage companies to:
+prevent chemical status deterioration from growth in wastewater treatment works catchments;
+maintain chemical discharge limits where catchment growth would increase pollution pressures;
+prevent or address deterioration in DrWPAs through catchment and wastewater treatment measures, avoiding increased treatment needs.
+Water industry wastewater
+Wastewater measures address actual or potential deterioration through treatment upgrades, tighter permit limits and operational improvements, reducing phosphorus, ammonia and other pollutants.
+In some Humber RBD catchments, interacting pressures obscure the causes of deterioration. Investigations into phosphorus, nitrogen, wastewater discharges, pesticides and heavy metal pollution will improve understanding of causes and identify effective solutions. Nutrient pollution affecting fish, invertebrates and plants remains a particular priority.
+Nutrient treatment upgrades can also reduce other pollutants, while storm overflow improvements can benefit several ecological and water quality indicators.
+Invasive non-native species
+Risk assessment, surveillance, early detection and biosecurity help prevent invasive non-native species from entering or spreading between water bodies. Rapid response to new incursions supports this prevention-first approach.
+In the Humber RBD, priorities are major ports, estuaries, reservoirs, navigable rivers, canals and urban waterways. The RBD’s extensive canal and navigation network provides pathways for spread between catchments, while shipping, boating and recreation create opportunities for repeated introductions. Strong biosecurity, surveillance and early intervention are therefore important to protect vulnerable habitats and water bodies.
+Towns, cities, transport and private sewage
+In the Humber RBD, major urban centres, transport infrastructure, industrial activity and development pressures make early risk identification a priority. Investigations, monitoring, feasibility studies and surveillance will inform targeted action before significant environmental harm occurs. Measures include addressing drainage pathways, sewer misconnections, polluted urban runoff and transport-related pollution.
+Water levels and flows
+The National Infrastructure Commission estimated that new water supplies equivalent to the water consumed by over nine million people would be needed by the mid-2030’s. Responding to the scale of that challenge, the Regulators’ Alliance for Progressing Infrastructure (RAPID) was formed. Water companies are developing a range of Strategic Resource Options and major projects to a timeline set out in RAPID’s gated process.
+Recent assessments show that more than 200 water bodies have deteriorated since the previous classification cycle. Around 39% of these deteriorations are associated with increased abstraction pressures; others reflect improved evidence rather than new environmental impacts.
+The Humber RBD includes a diverse mix of urban, industrial and agricultural catchments. While water availability varies across the RBD, abstraction pressures can affect both surface waters and groundwater resources, particularly during prolonged dry periods. Future growth and climate change are expected to increase pressure on available water resources. Measures focus on improving abstraction sustainability, supporting resilient public water supplies, protecting environmentally sensitive water bodies and improving the resilience of rivers and wetlands through catchment-based approaches.
+Humber RBD priorities include protecting environmentally sensitive rivers, wetlands, groundwater-dependent habitats and chalk streams from abstraction pressures, future development and climate change. The RBD includes important groundwater-fed rivers and chalk stream systems associated with the Yorkshire Wolds, alongside nationally important rivers, wetlands and estuarine habitats. Maintaining sustainable abstraction and balancing future water resource demands with environmental needs remain key priorities.
+Where abstraction has contributed to deterioration, action includes licence reductions, licence caps and other mitigation.
+More frequent and prolonged low flows linked to climate change will increase the challenge of balancing water use with environmental protection.
+Monitoring, improved evidence and adaptive management will guide co-ordinated action on abstraction, water efficiency, catchment management and environmental improvement.
+Abandoned mines
+In the Humber RBD, priorities include addressing pollution from historic coal and metal mining and identifying where rising mine water or contaminated land could threaten rivers, groundwater, drinking water resources and sensitive habitats. Pollution from abandoned mines continues to affect a number of water bodies through iron-rich mine water associated with the extensive Yorkshire, Derbyshire and Nottinghamshire coalfields and from historic lead and zinc mining in the Yorkshire and Derbyshire Pennines.
+The Mining Remediation Authority uses monitoring and risk-based prioritisation to target intervention. Its Coal Programme, Inland Salinity Programme and Water and Abandoned Metal Mines Programme develop treatment and prevention measures for priority sites, affected water bodies and groundwater resources. Remediation of legacy mine pollution remains an important component of river recovery and preventing deterioration across the RBD.
+Monitoring, maintenance and long-term operational funding are essential to sustain treatment schemes, prevent increased pollution and secure long-term environmental improvements. Recent and ongoing work has demonstrated that targeted intervention can significantly reduce pollutant loads and improve ecological condition, although long-term management will continue to be required in many catchments.
+3.3 Protected areas
+There are many areas where the water environment is especially valued for its uses or sensitive to particular pressures such as nutrients. Although protected areas have specific legal protections and requirements under their own respective legislation, the WFD Regulations also require the relevant standards and objectives for these areas to be met, bringing them into the river basin planning framework. They are a priority for action to make sure they achieve their objectives and protect the benefits they provide.
+Bathing water protected areas
+The Bathing Waters Regulations 2013, as amended, apply to both England and Wales, and protect bathers’ health by setting microbiological standards based on 2 faecal indicator organisms: E. coli and intestinal enterococci. These bacteria indicate human and animal waste contamination and associated illness risks. Sources include sewage, livestock, urban drainage, birds, wildlife, pets and seaweed. Designated bathing waters are expected to achieve at least a sufficient classification and must maintain their baseline to prevent deterioration.
+Bathing waters have traditionally been coastal or lake locations, but interest in river bathing has recently grown. England has 464 designated bathing waters, including 20 river sites designated since 2021. The Humber RBD contains 25 designated bathing waters.
+River sites often face greater water quality challenges because they are closer to pollution sources with less dilution and self-purification than lakes or coastal waters. Some may therefore not meet bathing water standards. Evidence about river suitability for bathing is limited because monitoring for faecal indicator organisms is not required before designation.
+Drinking water protected areas
+Protecting drinking water sources safeguards public health, reduces treatment needs and strengthens climate resilience. Objectives are to prevent water quality deterioration, reduce purification needs, achieve good groundwater chemical status and reverse upward pollution trends. Nutrient and chemical pollution are damaging many sources, with development, population growth and climate change adding pressure. Measures include catchment action, pollution prevention and water company programmes. Safeguard zones help deliver Drinking Water Protected Area objectives by targeting pollution-control measures where drinking water sources are at risk, preventing deterioration and reducing the need for additional treatment.
+Safeguard zone action plans are available through the Farmers and Land Managers website. Further information on DrWPAs is available in the Drinking water protected areas: challenges for the water environment publication.
+Measures include catchment action, pollution prevention and water company programmes. Safeguard zones target pollution control where sources are at risk. Across England, water company business plans for 2025 to 2030 fund 171 schemes to prevent deterioration in DrWPAs. Banning substances that are difficult to remove from abstracted water can also reduce risks. Nitrate measures address current sources, while other contamination may reflect historic land use, including past herbicide use. Where source control is limited, measures focus on monitoring and water company action to manage risks to public supplies.
+Sensitive areas under the Urban Waste Water Treatment Regulations
+Sensitive areas designated as eutrophic under the Urban Waste Water Treatment Regulations address nutrient pollution from urban wastewater. Eutrophication occurs when excess nutrients cause excessive growth of algae and plants, damaging water quality and ecology. Evidence from rivers, lakes and reservoirs informs proposed designations and supports application of Defra and UK Technical Advisory Group guidance on nutrient standards under the Water Environment (WFD) Regulations.
+Exceeding a nutrient standard alone is not enough to establish the risk of biological impacts. Weight-of-evidence assessments combine classification results with wider evidence to identify water bodies with a confirmed problem and target costly regulatory measures. The assessments are available in the supporting information for river basin management plans.
+Across England, rivers and catchments associated with eutrophic sensitive areas cover 65% of the country. Phosphorus reduction is required at large sewage treatment works serving these areas. The latest designation review was completed in May 2023, with another planned for May 2027.
+The 2024 Water Industry Price Review (PR24) includes around £4 billion of planned capital investment in phosphorus reduction at approximately 1,800 sewage treatment works in England. PR24 is predicted to reduce phosphorus loads discharged from sewage treatment works to rivers by 87% by 2030, compared with 2000 loads. It supports progress towards good ecological status for phosphorus under the Water Environment (WFD) Regulations and compliance with the Urban Waste Water Treatment Regulations.
+Habitats Sites and Ramsar sites
+Water-dependent Habitats Sites, including Special Areas of Conservation (SACs) and Special Protection Areas (SPAs), are considered protected areas. Ramsar sites are treated in the same way as Habitats Sites. The environmental objective for these sites is to reach and maintain favourable conservation status, with functioning habitats that support the species for which the sites were designated.
+The draft programmes of measures have been developed with Natural England, the statutory nature conservation body responsible for assessing site condition. Recovery of protected habitats depends on increasing the abundance and resilience of protected species, expanding and connecting habitats, and helping sites adapt to climate change. Monitoring and evidence-led management track progress and support self-sustaining habitats and species.
+Measures include improvements to degraded water quality and hydrology, habitat restoration and enhancement, improving land management, reducing pressures on species and habitats and control of invasive species. Action may be required both within and beyond site boundaries.
+Habitats Sites investigations assess how designated features with specialised needs respond to new or increasing pressures and identify options for adapting management. Protected Site Strategies address multiple pressures that site-level management alone cannot resolve.
+For coastal Habitats Sites, we will work with partners and across government to trial regional marine recovery action plans, identifying priority habitats and species, pressures, restoration opportunities and investable projects. The plans will coordinate source-to-sea action through river basin management plans, marine protected areas and other protected sites to support ecological benefits, resilience and favourable conservation status.
+Across England, more than 75% of measures to improve Habitats Site protected areas do not currently have allocated funding. Many funding sources require applications or bids within specific timeframes, so funding availability can be uncertain.
+3.3.1 Protected area measures in the Humber RBD
+The following measures aim to ensure that protected area objectives are achieved across the Humber RBD. Delivery should target the pressures affecting each site, combining site-specific interventions with catchment-wide action where diffuse pollution is widespread.
+Agriculture and the rural sector
+Agriculture and rural land management measures help protect and restore drinking water sources, safeguard zones, SACs, SPAs, Ramsar sites and bathing waters. Humber priorities include internationally important peatlands and moorlands of the Pennines and North York Moors, the Humber Estuary, the Greater Wash, extensive floodplain and wetland habitats, and internationally important chalk streams of the Yorkshire Wolds. These habitats are sensitive to nutrients, sediment, pesticides, faecal indicator organisms, invasive non-native species and water resource pressures.
+Action must address pollution at source while supporting habitat recovery, ecological connectivity and climate resilience.
+Diffuse Water Pollution Plans coordinate targeted action on nutrient and sediment pollution, aligning regulation, advice, incentives and partnership delivery to restore rivers, wetlands, peatlands and other water-dependent habitats.
+Physical modifications and habitat restoration
+Physical modifications can prevent protected habitats and species from meeting conservation objectives. Humber priorities include improving fish passage, removing or modifying barriers, restoring more natural channel processes and reconnecting rivers with their floodplains. This is particularly important in major migratory fish rivers including the Trent, Ouse and Derwent, as well as within the Humber Estuary and Yorkshire Wolds chalk streams.
+In estuarine and coastal habitats, creation and restoration schemes help natural processes adapt to climate change and sea-level rise. Measures also support peatland restoration, floodplain recovery and habitat improvements across internationally important estuarine and coastal sites.
+In the Humber RBD, a large proportion of measures for Habitats Sites focus on managing designated habitats, particularly blanket bog, fen and sand dune systems. Measures to improve sewage treatment works, restore seagrass and native oyster beds, and improve river connectivity are also important components of protected area recovery.
+Chemicals
+Reducing chemical pollution protects freshwater, estuarine and coastal habitats and designated drinking water sources, benefiting wildlife and human health while reducing treatment needs.
+In the Humber RBD, there are 37 designated groundwater Safeguard Zones. Nitrate is the main pressure in 34 zones, with measures focused on reducing agricultural nitrate pollution; 5 zones also have measures to manage other chemicals.
+For surface water DrWPAs in the Humber RBD, 34 schemes to prevent deterioration, five improvement schemes and one investigation have been funded through AMP8. Many schemes focus on peatland restoration to reduce colour, while others address pesticide pollution, runoff, turbidity and nutrient pressures. These measures are expected to deliver wider benefits for biodiversity, carbon storage and natural flood management.
+Ongoing measures include:
+targeting action through safeguard zones where drinking water contamination risks are greatest
+promoting the sustainable use of pesticides and plant protection products, particularly within drinking water catchments, for instance through the Voluntary Initiative
+working with stakeholders to develop future measures for estuarine and coastal waters
+Water industry wastewater
+Wastewater measures protect DrWPAs, bathing waters, Sites of Special Scientific Interest, SACs and SPAs. Humber priorities include peatland habitats, internationally important rivers, chalk streams, estuaries and coastal protected areas, including the Humber Estuary and Greater Wash. WINEP drivers are specifically targeted at protecting these sites. Measures include investigations, treatment works improvements and tighter permit limits where needed.
+For bathing waters, reducing continuous and intermittent sewage discharges helps control faecal indicator organisms and protect public health. Investigations and measures target waters classified as poor, at risk of becoming poor or needing action to prevent deterioration; site-identification investigations form part of the PR24.
+Maintaining assets is essential to bathing water quality. DWMPs provide a framework for identifying long-term investment needs. Continuous sewage discharges affecting bathing waters typically require disinfection, traditionally carbon-intensive ultraviolet treatment. Alternatives under trial include performic acid dosing, ozonation and ultrafiltration. Storm overflow measures mainly increase sewer capacity and remove surface water from combined sewers.
+The Storm Overflows Discharge Reduction Plan (SODRP), required by the Environment Act 2021, requires water companies to significantly reduce harmful pathogens from storm overflows discharging near designated bathing waters. Improvements to assets identified under the plan are scheduled for Asset Management Period 8 (2025 to 2030).
+For Habitats Sites and other nature conservation designations, investigations and improvements target nutrient and organic pollution. Storm overflows affecting protected areas are prioritised for investigation and improvement through conventional engineering, nature-based or hybrid schemes.
+A number of investigations are planned to support phosphorus reduction and the protection of Sensitive Areas. These investigations will identify the causes of phosphorus pollution in rivers, streams, reservoirs and protected areas and target future investment.
+Invasive non-native species (INNS)
+Invasive non-native species can alter habitats, outcompete native species and prevent favourable conservation status.
+In the Humber RBD, biosecurity, monitoring, control and eradication will focus on where they offer the greatest benefit to rivers, chalk streams, wetlands, estuaries and protected habitats. The RBD’s ports, estuaries, canals and navigable waterways provide pathways for the spread of invasive species, making prevention and early intervention particularly important. Measures for protected sites include biosecurity, monitoring and species control where required.
+Pollution from towns, cities, transport and private sewage
+Urban runoff, transport infrastructure, contaminated land, industrial activities and private sewage systems can affect protected habitats, drinking water sources and bathing waters across the Humber RBD. Targeted investigations, environmental permitting, planning controls, compliance activity and remedial action will address these pressures, including risks associated with historic industrial activity, urban drainage and coastal development.
+Partnership measures include work with Network Rail to reduce herbicide risks to DrWPAs. Investigating and correcting drainage misconnections prevents foul water entering surface water systems, while SuDS can reduce faecal bacteria in highway runoff and help protect bathing waters.
+Activities within or near protected sites will continue to be assessed through environmental permitting and Habitats Regulations Assessment, with mitigation required where risks are identified.
+Changes to water levels and flows
+Rivers, wetlands, chalk streams, estuaries and groundwater-dependent habitats within the Humber RBD rely on sufficient flows, groundwater levels and good water quality. Unsustainable abstraction and changes in water availability can threaten conservation and other protected area objectives.
+WRMPs, WINEP, the Abstraction Permit Review (APR) programme and catchment initiatives will help restore sustainable flows and water levels and strengthen climate resilience across protected rivers, wetlands, chalk streams and groundwater-dependent habitats.
+Pollution from abandoned mines
+Historic mine pollution can affect protected rivers, wetlands and estuaries. In the Humber RBD, abandoned coal and metal mines continue to affect protected environments through iron-rich mine water, heavy metals and contaminated sediments. Approximately 143 km of rivers are affected by harmful metals associated with historic mining in the Swale, Ure, Nidd and Upper Ouse catchments.
+Remediation must consider each site’s protected features, avoiding unintended harm to habitats or species that have developed on mineral-rich substrates. Potential measures will continue to be assessed through the Water and Abandoned Metal Mines Programme and Mining Remediation Authority programmes.
+3.4 Climate change
+England is experiencing hotter, drier summers, warmer, wetter winters, rising sea levels and more frequent extreme weather. These changes affect rivers, groundwater, wetlands, estuaries and coasts. Adaptation is needed alongside emissions reduction because greenhouse gases already in the atmosphere will drive continued change. The changes that we are already seeing and what we can expect in the years ahead, in each of England’s RBDs, is described in The climate emergency: challenges for the water environment.
+Actions set out within the programme of measures support adaptation by:
+protecting water resources from drought and prolonged dry weather
+reducing pollution pressures associated with lower flows, higher temperatures and intense rainfall
+helping habitats and species adapt by restoring natural processes and ecological connectivity, providing shade or refuge
+tackling INNS which climate change can help spread
+reducing flood impacts through catchment-wide approaches
+Restoring rivers, wetlands, floodplains, coasts and estuaries can deliver several benefits together: greater resilience to drought and flooding, reduced diffuse pollution and healthier habitats. Measures should target species and habitats best adapted to future conditions.
+Planning, land use decisions, permit reviews and supporting investigations should account for future temperatures, river flows, groundwater levels, rainfall and coastal processes, and their effects on water quality, ecological status and protected habitats.
+3.4.1 Climate change measures in the Humber RBD
+Agriculture and the rural sector
+Agricultural measures support adaptation to water scarcity, intense rainfall and flooding while reducing runoff, soil erosion and nutrient losses.
+Key measures include:
+Improve water efficiency, reduce abstraction pressures and increase environmentally sustainable on-farm water storage.
+Use crop choices and rotations suited to future conditions and improve soil structure and water retention.
+Use real-time monitoring and better data to support water management and catchment-scale collaboration.
+Restore wetlands, peatlands and floodplains where they support sustainable land management and water quality, including peatland restoration within the Pennines and North York Moors and floodplain restoration across major river catchments.
+Create and manage woodland, agroforestry and other habitats to slow runoff and reduce erosion; support natural flood management and floodplain reconnection.
+Physical modifications and habitat restoration
+River restoration, floodplain reconnection, wetland and peatland restoration, woodland creation, barrier removal, natural flood management and managed realignment restore natural processes and improve habitat connectivity. Together, they support resilience to drought, flooding and sea level rise. These measures are particularly important within the Humber Estuary, major migratory fish rivers including the Trent, Ouse and Derwent, and the internationally important chalk streams of the Yorkshire Wolds.
+Chemicals
+Measures include investigating how changing rainfall affects pesticide losses from agricultural land and pollution from urban runoff. This will improve understanding of risks as heavier rainfall carries chemicals into water bodies and lower summer flows reduce dilution.
+Water industry wastewater
+The SODRP provides a long-term approach to reducing storm overflow spills while accounting for climate pressures. Water companies must also consider climate change, population growth and urbanisation in drainage and wastewater management plans (DWMPs).
+Wastewater treatment improvements, tighter discharge controls and reduced pollutant loads help protect sensitive water bodies. In the Humber RBD, these measures address pressures from heavier rainfall, storm overflows and periods of drought that reduce dilution, strengthening the resilience of rivers, wetlands, chalk streams, estuaries and coastal habitats. Nutrient reduction measures are particularly important because of the combined pressures from wastewater and agriculture across the RBD.
+Invasive non-native species (INNS)
+Warming water temperatures, altered flows and extreme events may help invasive non-native species establish and spread. Horizon scanning, risk assessment and targeted investigations can identify emerging risks and support early intervention.
+The Humber RBD includes major ports, estuaries, navigable rivers, reservoirs and a dense canal network that provide pathways for invasive species to spread. Models that combine future climate conditions with port activity, large population centres, recreation sites and connected waterways can help target monitoring and prevention. Water transfers require risk assessment, monitoring and effective controls to limit new pathways for spread.
+Habitat restoration and reductions in other environmental pressures can improve ecosystem resilience to invasive species.
+Pollution from towns, cities, transport and private sewage
+Sustainable drainage systems, green infrastructure and other nature-based solutions slow runoff and capture pollutants before they reach water bodies. Improvements to transport and urban drainage, private sewage treatment systems and contaminated land management help reduce pollution risks from heavier rainfall.
+Strategic planning, permitting, infrastructure investment and catchment-based action support a preventative, adaptive approach.
+Industrial cooling water
+Higher air and water temperatures may increase cooling demand while reducing the capacity of receiving waters to absorb thermal discharges without ecological effects.
+We are developing a strategic approach to industrial cooling water management. Measures include improving the evidence base, accounting for climate change in permitting and working with industry on more sustainable cooling technologies and practices.
+Changes to water levels and flows
+Hotter, drier summers and changing rainfall patterns will put additional pressure on water supplies, rivers, wetlands, chalk streams and groundwater-dependent habitats. Lower river flows also reduce pollutant dilution.
+The Humber RBD includes a diverse mix of urban, industrial and agricultural catchments. While water availability varies across the RBD, abstraction pressures can affect both surface waters and groundwater resources, particularly during prolonged dry periods. Future growth and climate change are expected to increase pressure on available water resources.
+The National Framework for Water Resources, abstraction reform, regional planning and investment in resilient supplies support adaptation. Measures focus on improving abstraction sustainability, supporting resilient public water supplies, protecting environmentally sensitive water bodies and improving the resilience of rivers, wetlands and chalk streams through catchment-based approaches. Land management, wetland restoration, natural flood management and sustainable drainage can improve infiltration, water retention and natural storage. Environmental Land Management schemes can support soil improvements and reduce pressure on sensitive water bodies during drought.
+Pollution from abandoned mines
+More intense rainfall can erode mine spoil, mobilise metals and contaminated sediment, and increase risks from mine water discharges, old shafts and shallow workings. These risks are particularly relevant within the former coalfields of Yorkshire, Derbyshire and Nottinghamshire and historic lead and zinc mining areas of the Yorkshire and Derbyshire Pennines. During dry periods, continuing mine water discharges may form a larger share of river flow, reducing dilution.
+Catchment studies assess these risks, while treatment schemes and diffuse interventions are designed for a range of future conditions. Measures that slow runoff and stabilise contaminated ground can also support natural flood management and carbon storage through vegetation.
+3.5 Nature recovery and nature-based solutions
+Healthy water environments are essential for nature recovery from source to sea. Water-dependent species and habitats face decline from pollution, unsustainable water use, farming and land management changes, physical modification, invasive non-native species and climate change. Working with nature to enhance habitats, restore natural processes, and address pressures across catchments and coasts is fundamental to river basin planning.
+Biodiversity loss both reflects and worsens declining catchment health. Combined land-use, water-use and climate pressures require action to reduce pollution, restore natural processes and habitat connectivity, and sustain water conditions for wildlife and long-term resilience.
+Actions within the programmes of measures improve habitats and reduce pressures on biodiversity. However, some rare and threatened species and habitats need conditions closer to natural than those associated with good or high ecological status, as well as ongoing management. Many occur in water-dependent Habitats Sites (SACs and SPAs) or water-dependent Ramsar sites. Achieving favourable conservation status may therefore require additional action beyond that needed to meet water body objectives.
+Water-dependent Sites of Special Scientific Interest (SSSIs) are not considered protected areas in RBMPs, but improvements are likely to align with that needed to support water body objectives. A collaborative source-to-sea approach must balance objectives across catchments, rivers, estuaries and coasts.
+Nature-based solutions (NbS) address societal, environmental and economic challenges through actions to protect, sustainably manage, and restore natural and modified ecosystems, benefiting people and nature. NbS complement source control, benefiting water supply, flood management, carbon storage, navigation, recreation and wellbeing. Wetland creation, tree planting and peatland restoration can reduce diffuse pollution, improve water storage, increase habitat connectivity and support biodiversity. Restoring estuarine and coastal habitats, including saltmarsh, seagrass and native oyster reefs, may help trap and stabilise sediment, support natural filtration and increase climate resilience.
+3.5.1 Nature recovery measures in the Humber RBD
+Delivery of nature recovery measures depends on collaboration across all sectors and the proposed regional water councils supported by clear responsibilities, effective partnerships and monitoring that demonstrates environmental outcomes. Taking a catchment-based approach and aligning with LNRSs and Protected Site Strategies will enhance benefits. Delivery will also be supported through major partnership initiatives including the Great Yorkshire Rivers Partnership, River Restoration Plans for the Dove Valley and River Derwent SACs, and landscape-scale peatland restoration across the Pennines and North York Moors.
+Agriculture and the rural sector
+Sustainable rural land management and habitat restoration can reduce nutrient, sediment and pesticide pollution. Examples include riparian buffer strips, wetland and peatland restoration, and targeted woodland creation along rivers, floodplains and wider catchments. In the Humber RBD, restoration of peatlands, wetlands, floodplains and chalk stream habitats can improve carbon storage, water regulation and resilience to climate change while supporting nature recovery.
+Physical modification
+Healthy ecosystems need diverse habitats throughout species’ life cycles; physical modifications disrupt these conditions and natural processes. Actions within the Humber RBD programme of measures include river restoration, habitat enhancement and fish passage improvements through barrier removal or modification, floodplain reconnection and restoration of more natural channel processes. Measures focus particularly on improving ecological connectivity across the Trent, Ouse, Derwent, Aire, Calder, Don and Soar catchments.
+In estuarine and coastal waters, measures to restore intertidal habitats, saltmarsh and other coastal habitats can strengthen ecological resilience and complement upstream action. In the Humber RBD programme of measures, a large proportion of nature recovery measures focus on restoring habitat quality, reconnecting rivers and floodplains, improving migratory fish passage and protecting internationally important estuarine and chalk stream environments.
+Chemicals in the water environment
+Actions to address chemical pollution combine habitat restoration, nature-based solutions and catchment-scale action to intercept pollution, improve water quality and reconnect habitats. Particular priorities include reducing the impacts of historic industrial contamination, mining legacies and agricultural chemical pressures associated with the RBD’s industrial heritage and extensive agricultural land use.
+Pollution from water industry wastewater
+Actions to address pollution from wastewater are expected to reduce nutrient enrichment, organic pollution and other ecological pressures, supporting Humber rivers, wetlands, estuaries, chalk streams and protected sites. Nutrient reduction measures will also support recovery of internationally important habitats associated with the Humber Estuary and other designated waters.
+The WINEP also includes innovative measures for catchment permits, catchment-scale delivery mechanisms and collaboration between organisations to reduce pollution loads and reliance on traditional engineering alone.
+Invasive non-native species
+The Humber Estuary, major ports, navigable rivers, reservoirs and extensive canal network provide routes for invasive non-native species to spread. Source-to-sea biosecurity, monitoring and early detection should be complemented by habitat restoration. The RBD’s connected waterways and transport links make prevention and early intervention particularly important.
+Catchment partnerships, ports, navigation authorities and harbour authorities can coordinate monitoring, share information and support rapid responses. Measures to control invasive species and improve ecological resilience also support wider nature recovery objectives.
+Pollution from towns, cities, transport and private sewage systems
+Sustainable drainage systems, green infrastructure and other nature-based solutions can reduce urban pollution while improving habitat connectivity, climate adaptation and flood management. Combining water quality improvements with habitat restoration and creation supports LNRS and BNG.
+Changes to water levels and flows
+Sustainable water use and water level management support water-dependent habitats and resilience to drought. Maintaining sustainable abstraction and protecting rivers, wetlands, peatlands, estuaries, groundwater-dependent ecosystems and chalk streams helps support nature recovery and climate resilience across the Humber RBD.
+Pollution from abandoned mines
+Mine remediation reduces pollution at source and supports aquatic wildlife recovery. In the Humber RBD, reducing pollution from historic coal and metal mining is an important part of nature recovery. Measures delivered through the Mining Remediation Authority’s Coal Programme, Inland Salinity Programme and Water and Abandoned Metal Mines Programme help reduce contaminant loading, improve river habitats and support recovery of aquatic ecosystems.
+Wetland creation, tree planting and vegetation restoration can complement treatment and diffuse pollution controls, stabilise contaminated soils and provide habitat and Biodiversity Net Gain. Downstream habitat restoration is not a substitute for source control.
+3.6 Investigations
+The programmes of measures set out the actions needed to meet water body environmental objectives and the delivery mechanisms needed to deliver them. For these draft plans, the programmes of measures include investigations where further evidence is needed to understand a problem or identify appropriate action. Where sufficient evidence is available, actions can be justified and prioritised for delivery; where the causes of a problem remain uncertain, further investigation is identified.
+Investigations check whether standards and objectives remain appropriate, confirm environmental problems or deterioration, identify their causes and assess whether potential measures are technically feasible, proportionate and cost-effective. They also identify mitigation for Heavily Modified Water Bodies (HMWBs) and assess risks of future deterioration. Where immediate improvements are infeasible or disproportionately costly, investigations explore longer-term solutions.
+Investigations draw on monitoring, modelling, permit compliance information, local knowledge, specialist studies, citizen science and data from partners and stakeholders. A pragmatic weight-of-evidence approach brings this evidence together to support classification and decisions on further investigation, monitoring or measures. The level of certainty required should be proportionate to the decision; not all uncertainty needs to be removed.
+In compiling the water body programmes of measures, the Environment Agency has identified approximately 6,200 cases where further work is needed to identify measures with confidence:
+Approximately 80% relate to understanding the reasons for not achieving good, the reasons for deterioration or the risks of deterioration.
+Approximately 20% relate to identifying the measures required.
+3.6.1 Investigations in the Humber RBD
+The Environment Agency undertakes investigations, with technical leads using evidence and expert judgement to determine the appropriate approach. Where multiple pressures act together, this may involve investigating them together at catchment scale.
+Humber RBD priorities include investigating the causes of nutrient pollution, wastewater impacts, chemical contamination, physical modifications and the impacts of invasive non-native species. A significant number of investigations focus on understanding physical modification pressures, identifying technically feasible solutions and improving ecological connectivity. Investigations into historic mining impacts, heavy metals, pesticides and other chemical pressures are also important features of the programme.
+Monitoring, feasibility studies and surveillance will identify water quality risks from urban development, transport infrastructure, drainage pathways, wastewater discharges, industrial activity, emerging contaminants and climate change before significant harm occurs. Targeted investigations will provide the evidence needed to identify effective actions and support future investment.
+WINEP investigations assess water company impacts including nutrient pollution, wastewater discharges and abstraction pressures. Investigations into phosphorus and nitrogen pollution affecting fish, invertebrates and plants, permit reviews, intermittent discharges and chemical pressures including pesticides and metals will guide future investment and environmental improvement. The Chemicals Investigation Programme (CIP) examines emerging chemicals in wastewater and biosolids, while other investigations improve understanding of pollution pathways and ecological impacts.
+4. Tackling specific significant water management issues in the Humber RBD
+4.1 Pollution from agriculture and the rural sector
+4.1.1 Overview
+Farming, forestry and other rural activities support the Humber RBD economy but also put pressure on water quality and resources; actions set out within the programme of measures aim to address these pressures and build resilience. The RBD contains a diverse landscape of upland peatlands and moors, river valleys, productive lowland farmland, wetlands, estuaries and coastal environments, supporting some of England’s most extensive and productive agricultural areas. Arable farming, livestock production, horticulture and mixed farming systems make a major contribution to food production and the rural economy.
+Reducing pollution from agriculture and the rural sector requires coordinated regulation, advice, incentives, targeted land management and innovation to protect water quality and water resources in the Humber RBD. Diffuse agricultural pollution remains a significant challenge, with nutrient runoff, soil erosion, sedimentation, pesticide pollution and faecal contamination affecting rivers, lakes, estuaries, groundwater and internationally important habitats.
+4.1.2 Measures to reduce water pollution from farming
+A step change in delivery across regulatory compliance, ELM scheme uptake, land-use change, and innovation and systems change is needed, with action focused on the greatest pollution risks.
+Meeting this plan’s objectives and statutory Environment Act water-quality targets requires faster delivery.
+Policy and regulatory delays and slow uptake of effective measures have limited reductions in agricultural nitrogen, phosphorus and sediment pollution. Stronger action is needed.
+The Agriculture Water Quality Environment Act Target Delivery Plan identifies four delivery pillars:
+regulatory compliance
+ELM scheme uptake
+land-use change
+innovation and systems change
+Combining these pillars reduces pollution at source while maintaining productive farms.
+Delivery should focus on nutrient and sediment losses, livestock impacts, slurry and manure management and diffuse pollution, particularly in sensitive catchments.
+The programme of measures includes:
+strengthening regulation and compliance through targeted inspections, evidence-led regulatory reform and proportionate controls on higher-risk activities
+targeting advice and incentives towards priority catchments through ELM schemes and other funding mechanisms
+improving soil, slurry and nutrient management through better infrastructure, nutrient planning and sustainable soil management
+applying nutrients in the right amounts, in the right place and at the right time
+reducing input pressures through lower-input farming systems, precision agriculture and sustainable use of fertilisers, manures, pesticides and plant protection products
+using digital and artificial intelligence tools to improve decision-making and reduce pollution
+managing livestock access to watercourses and establishing riparian buffers
+targeting land-use change where it will deliver significant water-quality benefits
+using nature-based solutions, including wetlands, field margins, hedgerows, peatland restoration, woodland creation and natural flood management
+reviewing land application of sewage sludge and other organic materials
+supporting innovation through catchment partnerships, farmer-led initiatives and research
+Together, these measures will help improve water quality, support protected area objectives and prevent deterioration.
+Regulation and compliance
+Regulation underpins agricultural pollution reduction and water protection. Principal regulations are listed in the programmes of measures: mechanisms summary.
+Government funding has recently increased the number of Environment Agency farm inspections, targeting catchments where agricultural pollution affects protected areas or prevents good ecological status. Priorities include Diffuse Water Pollution Plan catchments, nutrient neutrality areas, water-dependent protected sites, and dairy and beef farms, which account for a significant share of agricultural pollution incidents.
+Evidence-led compliance should target the greatest risks to water body status, protected areas and deterioration. Proportionate regulation needs clear advice and enforcement where activities pollute or breach legal requirements.
+Advice and incentives
+Regulation works best with trusted advice and targeted incentives.
+Farmer-led initiatives such as Championing the Farmed Environment, alongside Catchment Sensitive Farming and ELM schemes, support cleaner water, healthier soils, biodiversity, carbon storage and productive farms.
+Public and private funding should benefit the environment and farm businesses without replacing regulatory compliance. Advice and incentives should support action beyond legal minima, productivity and resilience. Funding and support measures should build, rather than replace, compliance and go beyond baselines.
+ELM schemes, including the Sustainable Farming Incentive, are England’s main advice and incentive programmes (see the programmes of measures: mechanisms summary).
+The Land Use Framework notes that the Sustainable Farming Incentive was not primarily designed to target water quality geographically. Future schemes should better target the greatest reductions in nitrogen, phosphorus and sediment losses.
+In the Humber RBD, target farming systems and catchments where advice and incentives can most reduce nutrient, sediment and pesticide pollution while supporting sustainable water management. Priorities include nutrient management, soil health, sustainable livestock management, riparian habitat creation, floodplain restoration, peatland restoration and protection of internationally important rivers, wetlands, estuaries and chalk streams.
+Delivery relies on partnerships between farmers, water companies, local authorities, regulators and environmental organisations.
+Land-use change
+Targeted land management can reduce pollution before it reaches rivers, lakes, estuaries or groundwater.
+The Land Use Framework balances food production, nature recovery, climate resilience, renewable energy, housing and infrastructure. It estimates that around 9% of agricultural land may shift to other uses, including woodland, peatland restoration, habitat creation, renewable energy infrastructure and development.
+Measures include woodland creation, agroforestry, wetland restoration, riparian buffers, floodplain reconnection and converting arable land to grassland. They are most effective on high-risk land or where runoff connects directly to water bodies.
+Targeted land-use change can significantly increase pollution reductions and should complement regulation, advice, incentives and partnership working.
+In the Humber RBD, action should focus on reducing nutrient, sediment and pesticide losses to protect rivers, estuaries, wetlands, groundwater, chalk streams and protected areas. Land-use change can also strengthen climate resilience, nature recovery, carbon storage and natural flood management.
+Prioritise river corridors, floodplains, peatlands and other locations where land-use change intercepts pollutants before they reach rivers, estuaries and groundwater, while supporting sustainable land and water management. Restoration of peatlands, wetlands and habitat networks can also contribute to wider recovery of the Pennines, North York Moors and the Humber catchment.
+Innovation and systems change
+Innovation should complement regulation, land management and infrastructure investment. Evidence and technology help identify pollution sources, target action and assess whether measures are working.
+Sediment fingerprinting, digital mapping and environmental data analysis help identify pressures and prioritise action. The Agriculture Land Environmental Risk and Opportunity Tool (ALERT) combines environmental data to target advice, regulation and partnership activity for greatest benefit.
+National datasets and decision-support tools help farmers, advisers and regulators reduce nutrient losses to water. Remote sensing helps identify environmental risks and target inspections.
+Near-real-time monitoring, smart metering and precision irrigation support efficient water use during drought and water scarcity.
+In the Humber RBD, nutrient planning, precision agriculture, environmental monitoring, digital mapping and catchment modelling can clarify nutrient, sediment and pesticide pressures, improve the targeting of action and support sustainable water use. These approaches can reduce costs and risks while strengthening partnerships between farmers, regulators, catchment organisations and water companies.
+Reducing pollution risks from sewage sludge
+Recycling sewage sludge returns nutrients and organic matter to farmland, reducing manufactured fertiliser use. However, wastewater treatment can concentrate metals, per- and polyfluoroalkyl substances (PFAS), pathogens, microplastics and excess nutrients from domestic wastewater, industry and runoff. Poor sludge management risks soils, groundwater, surface waters and ecosystems.
+We enforce the Sludge (Use in Agriculture) Regulations 1989 in England. These support beneficial recycling but they may not fully reflect current understanding of emerging contaminants, and compliance assurance has relied on industry monitoring and reporting.
+Farmers and land managers choose whether to accept sludge for its nutrients and organic matter amid concerns about PFAS, microplastics, antimicrobial resistance and nutrient surpluses. Most sludge is treated, commonly by anaerobic digestion producing biogas and biosolids.
+Nutrient pressures affecting rivers, wetlands, estuaries, chalk streams and protected habitats in the Humber RBD make careful sludge management essential. Applications must protect surface water and groundwater, prevent nutrient enrichment and support water-quality and protected area objectives.
+Alternative treatment and disposal routes need significant investment and policy development to scale up. In 2026, Defra consulted on bringing sludge spreading under the Environmental Permitting (England and Wales) Regulations 2016 to strengthen contaminant oversight, monitoring, enforcement and standards to protect soil and water while enabling safe recycling.
+Future arrangements should provide a clear regulatory baseline, reliable sludge quality information and stronger oversight of storage and land application, while considering the environmental impacts of alternative treatment and disposal routes.
+4.1.3 Reducing pollution from forest management
+Woodland creation and sustainable forestry management benefit water quality, biodiversity and flood management, but poorly planned operations can increase sediment loss, disrupt drainage and cause pollution.
+In the Humber RBD, commercial forestry and mixed woodlands form an important part of many upland and rural landscapes, particularly within the Pennines and North York Moors, and provide economic and environmental benefits. Creation, harvesting and drainage can nevertheless increase local erosion, sediment delivery and hydrological disturbance.
+Where forestry prevents good ecological status, measures should:
+comply with the UK Forestry Standard
+strengthen collaboration among forestry managers, regulators and catchment partnerships
+minimise soil disturbance and compaction during creation, harvesting and restocking
+manage roads, tracks, drainage and timber extraction to limit sediment runoff and protect watercourses
+store fuels, oils and chemicals safely
+restore and protect peatlands and other priority habitats
+use woodland creation and management for natural flood management where appropriate
+Target woodland creation to suit habitats, soils, water availability and landscape character, avoiding inappropriate planting on deep peat and other sensitive habitats.
+4.1.4 Reducing pollution from degraded peatlands
+Peatland restoration helps prevent deterioration by reducing erosion and pollution, protecting water supplies, and supporting biodiversity, carbon storage and natural flood management. Peatland restoration is particularly important in the Humber RBD, which contains extensive peatland and blanket bog habitats within the North and South Pennine Moors and the North York Moors. Restoration measures can reduce erosion, improve water quality, increase biodiversity and support long-term climate resilience.
+Restoration should be integrated with agriculture, forestry and other catchment land uses to reduce sediment and dissolved organic carbon losses, protect drinking water sources and support the objectives of protected areas. However, an estimated 80% of England’s peatlands are degraded as a result of drainage, overgrazing, burning, forestry, agricultural improvement and historic land management practices. This degradation can release sediment, pollutants and dissolved organic carbon into the water environment, threatening rivers, reservoirs and drinking water supplies, while some impacts may remain under-recorded.
+Degraded peatlands are also less able to regulate water, store carbon and support wildlife, and are more vulnerable to drought, erosion and wildfire. Restoring peatland hydrology through measures such as blocking or reprofiling drains and gullies, stabilising water levels and revegetating bare peat with characteristic species, including sphagnum mosses, can help reverse these impacts. Restoration programmes should also address damaging grazing and recreational pressures, restore forested peatlands to bog habitat where appropriate, avoid new planting on deep peat, and include long-term monitoring to ensure environmental improvements are sustained.
+4.1.5 Reducing pollution from horse keeping
+We need to reduce local pollution from horse keeping through better paddock management, appropriate stocking, restricted access to watercourses, and safe manure storage: wider environmental regulation could provide a clearer baseline for the sector.
+Horses qualify as agricultural animals only when used to farm agricultural land or reared for meat or hides. Commercial and recreational premises, including livery yards, are not always agricultural holdings and are usually regulated differently.
+Overstocking, poaching, compaction and poor drainage threaten water quality, especially in continuously grazed paddocks with little grass cover, rotation or rest.
+Risks include sediment runoff from gateways, tracks and feeding areas; nutrients, pathogens and organic matter from manure and bedding; and polluted runoff from manure heaps, muck stores and shelters reaching drains, watercourses or groundwater.
+Poorly managed equine holdings and livery yards can cause locally significant nutrient, sediment and bacterial pollution in rural and peri-urban Humber RBD catchments.
+Bringing the equine sector within wider environmental regulation, such as the Farming Rules for Water, could establish a clearer baseline and improve the sector’s environmental performance.
+4.2 Physical Modification
+4.2.1 Overview
+Physical modification is a major pressure affecting the Humber RBD, reflecting the diverse and heavily managed nature of its river systems, estuaries and coastal waters. Weirs, locks, embankments, culverts, flood defences, land drainage infrastructure and channel modifications support navigation, flood management, agriculture, water supply and development but can disrupt habitats, ecological connectivity and natural processes. These changes can reduce ecosystem resilience and limit ecological recovery.
+River, wetland, estuarine and coastal restoration aim to recover ecological function while supporting nature recovery, climate resilience and sustainable growth.
+Humber RBD priorities are to improve ecological connectivity, address the impacts of barriers, improve fish and eel passage and restore natural processes across rivers, estuaries and coastal waters. Many opportunities relate to major migratory fish rivers including the Trent, Ouse and Derwent, the internationally significant Humber Estuary and the chalk streams of the Yorkshire Wolds.
+Artificial and Heavily Modified Water Bodies (AHMWBs) play a particularly important role within the basin. In the Humber RBD, mitigation measures are strongly linked to flood risk management, land drainage and coastal modification. Many of the identified actions seek to improve ecological condition while maintaining the benefits provided by these systems. Typical measures include habitat enhancement, connectivity improvements, sediment management and opportunities to restore natural processes where these are feasible.
+4.2.2 Investigations and evidence
+Restoration requires evidence gathering, options appraisal and mitigation assessment before implementation. Turning investigations into funded, deliverable projects is essential to address more pressures in future planning cycles. Refer to Investigations section above for more information.
+Delivering at scale
+Many restoration and mitigation measures lack funding and delivery routes. This may be because measures are at an early stage of development or that delivery arrangements require further clarification; it does not necessarily indicate an absence of delivery activity or funding. The draft river basin management plan and programmes of measures consultations offer partners an opportunity to strengthen the evidence and identify additional mechanisms.
+Funding and legislative constraints may remain for some physical modification measures, alongside the need to strengthen coordination across sectors and funding programmes. The recently announced regional water councils offer an opportunity to improve collaboration across sectors, coordination of funding opportunities and alignment of delivery with regional priorities across multiple outcomes.
+Delivering at scale in the Humber RBD requires better catchment, estuary and coastal-scale coordination. Given the size of the RBD and the extent of engineered water management infrastructure, partnership working is particularly important to align restoration, flood-risk management, land drainage and environmental improvement. Initiatives such as the Great Yorkshire Rivers Partnership demonstrate how long-term partnership approaches can support wider nature recovery, climate resilience and water-quality objectives.
+Increasing focus on physical modification
+The Environment Agency is strengthening delivery through:
+Nature-based solutions: Increasing the use of approaches that restore natural processes and benefit people, nature and climate resilience.
+Streamlining permitting: Working with Catchment Based Approach (CaBA) partners to deliver nature recovery projects faster and more efficiently, while maintaining environmental safeguards. This includes new regulatory position statements, a dedicated nature recovery permitting service, improved guidance and support, and the use of regulatory sandboxes in priority estuarine and coastal areas to test innovative restoration techniques.
+Improving the evidence base: Assessing geomorphological condition to target the greatest ecological benefits and identify technically feasible restoration opportunities.
+Planning and development: Using planning to support river restoration, remove unnecessary modifications and restore natural processes.
+Fish passage and connectivity: Exploring migration barrier reductions, suitable delivery mechanisms and whether additional legislation is needed.
+Estuarine and coastal restoration: Working with partners on managed realignment, saltmarsh restoration, seagrass recovery and native oyster restoration to reconnect and restore habitats.
+Sediment management: Understanding sediment movement across catchments, estuaries and coasts to restore natural processes and build resilience to climate change and sea level rise.
+4.2.3 Turning measures into delivery
+Many actions with identified delivery mechanisms rely on collaborative initiatives, making partnership-led delivery important.
+Within the Humber RBD, delivery of physical modification improvements will be supported by a range of national and local funding mechanisms alongside partnership working across catchments, estuaries and coastal communities. Catchment Based Approach partnerships, Internal Drainage Boards, local authorities, navigation authorities, environmental organisations, water companies, landowners and community groups will all have important roles in developing and delivering restoration projects.
+Delivery is likely to focus strongly on improving ecological connectivity and addressing barriers to fish migration through fish and eel passage improvements, structure modification and river restoration. These measures are particularly important within the Trent, Ouse, Derwent, Aire, Calder, Don and Soar catchments, where historic modifications continue to affect ecological condition.
+Partnership initiatives such as the Great Yorkshire Rivers Partnership provide important opportunities to identify, prioritise and deliver restoration projects at catchment scale. These initiatives can help move measures from investigation into implementation while improving habitat quality and restoring natural processes.
+The Humber RBD also contains internationally important estuarine and coastal habitats. Working across catchments, estuaries and the wider coastal zone will help identify opportunities to improve habitat connectivity, support natural processes and enhance ecological function while recognising the flood risk management, navigation and economic functions of these environments. Coastal partnership work can also support restoration of habitats such as seagrass, saltmarsh and native oyster beds, helping improve resilience to climate change and sea-level rise.
+4.3 Chemicals in the water environment
+4.3.1 Overview
+Wastewater, industry, agriculture, contaminated land and urban runoff release chemicals into water. Key concerns are metals, persistent organic pollutants, pesticides, pharmaceuticals, per- and polyfluoroalkyl substances (PFAS), microplastics and emerging contaminants.
+Chemical pressures in the Humber RBD reflect the presence of major urban centres including Birmingham, Leeds, Sheffield, Nottingham, Leicester, Hull and Grimsby, together with a long history of mining, quarrying, steelmaking, manufacturing and other industrial activity. Agricultural pesticide, insecticide and herbicide use also contributes to pressures in rural catchments. Historic industrial activity, mining and contaminated land continue to influence chemical risks in some rivers, estuaries and groundwater bodies.
+Chemicals can harm wildlife, affect ecosystem health and put pressure on protected areas and drinking water sources. Measures combine regulation, monitoring, research and partnerships to reduce pollution, tackle legacy contamination and clarify emerging risks to wildlife, ecosystems, protected areas and drinking water.
+All sectors can contribute through statutory restrictions, voluntary changes in use and behaviour, and evidence to inform risk-based management.
+The programmes of measures: mechanisms summary covers statutory measures, voluntary action by public bodies and non-governmental organisations, and academic and NGO research.
+4.3.2 Persistent organic pollutants (POPs)
+Persistent organic pollutants (POPs) persist and accumulate in sediments and wildlife. Slow recovery makes early identification and action important.
+Historic industry, ports, manufacturing, mining and shipping continue to influence chemical pressures in some catchments and estuaries. Measures focus on addressing legacy contamination and understanding ongoing sources where they continue to affect the water environment.
+Polybrominated diphenyl ethers (PBDEs), former flame retardants, remain a significant challenge despite use restrictions.
+Key ongoing measures include:
+Delivering international commitments under the Stockholm Convention
+Identifying waste streams containing POPs
+Diverting POP-containing waste to destruction routes where appropriate
+Investigating and managing legacy contamination where evidence shows ongoing water risks
+4.3.3 Metals
+Historic metal and coal mining are significant chemical pressures within the Humber RBD. Abandoned mine workings and mine wastes continue to release metals to rivers, groundwater and estuaries. Pollution from abandoned metal mines affects 26 surface water bodies, with approximately 143 km of rivers impacted by harmful metals, particularly cadmium, lead and zinc, within the Swale, Ure, Nidd and Upper Ouse catchments.
+Contaminated land, mine drainage and metal releases from former mining and industrial sites continue to affect water quality. Historic contamination associated with mining, steelmaking, metal processing and manufacturing also remains important within some catchments.
+Persistent, bioaccumulative and toxic mercury enters the environment through historic contamination, atmospheric deposition and some ongoing uses.
+Key ongoing measures include:
+water treatment schemes and remediation of contaminated areas
+delivering commitments under the Minamata Convention
+restrictions on mercury-containing products
+management of amalgam waste from dental practices
+Investigating and remediating historic contamination posing ongoing water body risks
+Measures to reduce contaminant loading are being progressed through the Water and Abandoned Metal Mines Programme. Management of coal mine waters is delivered through the Mining Remediation Authority’s Coal Programme and Inland Salinity Programme, while potential measures to reduce the impacts of abandoned metal mines continue to be assessed through the Water and Abandoned Metal Mines Programme.
+4.3.4 Per- and polyfluoroalkyl substances (PFAS)
+Per- and polyfluoroalkyl substances (PFAS) are synthetic chemicals used in industrial and consumer products. Their persistence and mobility allow them to remain for decades; conventional wastewater treatment removes them poorly.
+Source control can reduce chemicals poorly removed by treatment. Three PFAS face international POPs restrictions; perfluorooctane sulfonate (PFOS) is the only PFAS with a UK environmental quality standard (EQS) under the 2015 Directions. See the PFOS narrative for more information.
+Further PFAS restrictions are under consideration. HSE and the Environment Agency are progressing UK REACH proposals for firefighting foams; the EU is developing wider class-based restrictions. Government has committed to UK REACH reform by December 2028 for closer trading-partner alignment while retaining regulatory independence. Its PFAS Plan covers sources, pathways, evidence, monitoring and reduced environmental and human exposure.
+Developing the evidence base
+Ongoing measures include:
+Monitoring more than 60 PFAS in freshwater and more than 40 in biota to assess exposure
+Investigating PFAS sources, pathways and risks through national monitoring, risk-screening and targeted studies
+Convening a PFAS Regulators Group and strengthening collaboration to deliver PFAS Plan actions
+Planned measures include:
+Expanding monitoring and analytical capability across environmental media, including saline water
+Evidence-led, risk-based regulation
+Ongoing measures include:
+Implementing environmental permitting, waste controls and POPs requirements
+Identifying potentially contaminated sites early, including through PFAS Site Profiles published by CL:AIRE (Contaminated Land: Applications in Real Environments)
+Water industry and UK regulator collaboration through CIP to identify PFOS sources and inform future regulation
+Providing evidence and technical advice for PFAS environmental standards, thresholds and regulation
+Developing guidance for contaminated land, groundwater, waste and remediation, including CL:AIRE’s Lines of Evidence approach for assessing the effectiveness of PFAS remediation technologies
+Planned measures include:
+Assessing PFAS in waste, landfill leachate, wastewater and biosolids, including treatment and disposal options
+Refining risk-screening to target investigations and regulation at the highest-risk sites and sectors
+Developing consistent regulatory and permitting guidance, including reviewing proportionate permitting of groundwater activities
+Supporting future standards, thresholds and regulation where evidence indicates further action
+4.3.5 Polycyclic aromatic hydrocarbons (PAHs)
+Polycyclic aromatic hydrocarbons (PAHs) arise mainly from combustion, including domestic wood burners, industry and transport. Their diffuse, widespread sources make control difficult.
+Historic industry, urban development, transport infrastructure and former industrial activities contribute PAH pressures. Historic mining, quarrying, steelmaking, manufacturing, ports and other industrial activities may also contribute local contamination in some catchments and estuaries.
+Key measures include:
+Reducing industrial emissions to meet permit limits
+REACH restrictions on the public use of PAH sources such as creosote
+Limits on the maximum PAH content in products used in consumer settings
+Legislating to prohibit the sale of the most polluting fuels
+Communication campaigns on domestic burners’ environmental impacts
+New local authority powers to tackle pollution hotspots
+Working with industry on standards for new fuels
+4.3.6 Pesticides and veterinary medicines
+Pesticides and veterinary medicines can affect non-target wildlife when they enter water. Measures reduce exposure through stewardship, education and risk management.
+Pesticides, herbicides and veterinary medicines remain important pressures in many Humber catchments. The RBD contains extensive arable, horticultural and mixed farming systems, and agricultural land use contributes significantly to these pressures.
+Key ongoing measures include:
+Promoting responsible pesticide and plant protection product use, especially in drinking water protected catchments, through public bodies and farming organisations including the National Farmers’ Union
+Engaging farmers through Integrated Pest Management (IPM), Catchment Sensitive Farming, the Voluntary Initiative and Countryside Stewardship
+Delivering the UK Pesticides National Action Plan 2025, including updated plant protection product guidance and wider IPM adoption
+Developing a Cross-Government Pharmaceuticals in the Environment (PiE) Group strategy on veterinary medicine and pharmaceutical impacts on non-target species
+Raising awareness through the Veterinary Medicines Directorate (VMD), veterinary associations, chemicals authorisation holders and campaigns such as Be Spot-on Aware
+Key planned measures include:
+Delivering Pharmaceuticals in the Environment (PiE) Roadmap actions on fipronil and imidacloprid detected in water
+Improving pharmaceutical monitoring and researching environmental and health risks from pesticides, biocides and veterinary medicines
+Promoting risk-based pet parasite treatment and reducing unnecessary routine applications
+Improving advice, training and product stewardship for biologically active substances
+4.3.7 Endocrine disrupting chemicals
+Some chemicals disrupt endocrine systems in humans and wildlife; understanding of these effects continues to develop.
+Key ongoing measures include:
+Water industry and UK regulator collaboration through CIP to assess endocrine disruption in river fish across England and Wales
+Key planned measures include:
+Updating Classification, Labelling, and Packaging assessment requirements to consider endocrine disrupting properties
+4.3.8 Pharmaceuticals and antimicrobial resistance
+Exposure to antimicrobial substances, including pharmaceuticals, influences antimicrobial resistance. Even low pharmaceutical concentrations may affect wildlife and ecological processes.
+The Humber RBD’s major urban centres, industrial areas and wastewater infrastructure make pharmaceutical pathways important for water quality protection. Wastewater discharges in urban and industrial catchments may contribute to pharmaceutical and antimicrobial pressures.
+Key ongoing measures include:
+Researching environmental antimicrobial resistance (AMR) presence, fate and impacts to support the UK 5-year AMR National Action Plan (2024-2029) and government’s long-term AMR vision
+Monitoring pharmaceutical and antimicrobial presence and distribution in water
+Water industry and UK regulator collaboration through CIP to monitor AMR and pharmaceuticals in wastewater and biosolids
+Reducing unnecessary prescribing, including through social prescribing, and promoting safe medicine disposal through community pharmacies rather than household waste or drains
+4.3.9 Microplastics
+Microplastics are particles smaller than 5mm, manufactured for products such as cosmetics and fertilisers or released as plastics, including bottles and clothing, break down. Their persistence, ubiquity and potential toxicity cause concern.
+Potential RBD sources include urban runoff, wastewater, transport, industry, historic industrial land and maritime activity associated with the Humber Estuary, major ports and coastal waters.
+Key ongoing measures include:
+Regulator and partner collaboration, including Cefas, on current and emerging microplastic risks
+Banning microbeads in wash-off cosmetics.
+Water industry and UK regulator collaboration through CIP on microplastics in wastewater and biosolids
+National Highways research to quantify and mitigate Strategic Road Network tyre wear particles
+4.3.10 Chemicals of emerging concern
+New substances continuously enter the market, creating potential water pressures. Many chemicals of emerging concern lack environmental quality standards or formal thresholds but have sufficient evidence to consider future action.
+Key ongoing measures include:
+The Environment Agency’s Prioritisation and Early Warning System gathers nominations, screens and prioritises emerging substances to enable proactive regulatory controls
+Targeted and non-targeted screening for emerging chemicals
+Water industry and UK regulator collaboration through the CIP on emerging chemicals in wastewater and biosolids
+Information-sharing through NORMAN, an international network of 70 organisations
+Government will set out changes to Priority Substances and associated EQSs in due course, potentially including emerging substances.
+4.3.11 Trichloroethylene (TCE)
+Trichloroethylene (TCE) causes more groundwater body failures nationally than any other individual pollutant. Measures include Part IIA of the Environmental Protection Act, led by local authorities, and groundwater safeguard zones.
+Former industrial sites, contaminated land and the legacy of mining, quarrying and heavy industry remain important Humber RBD risks for TCE and other groundwater pollutants.
+4.4 Pollution from Water Industry Wastewater
+4.4.1 Overview
+Wastewater services protect public health and the environment. Despite decades of improvements, discharges remain an important pressure within the Humber RBD. The RBD contains major urban populations, nationally important rivers, wetlands, estuaries, chalk streams and protected habitats that depend on good water quality. Nutrient pollution, wastewater discharges, storm overflows and chemical contamination can affect rivers, lakes, wetlands, estuaries and coastal waters. Actions set out in the programmes of measures tackle nutrients, storm overflows, pollution incidents and emerging contaminants while building resilience to climate change and growth.
+4.4.2 Water industry wastewater
+The industry treats domestic and business wastewater before discharge. Actions set out in the programmes of measures provide evidence for regulators and companies to target improvements and meet environmental obligations.
+Delivery of measures
+Ofwat’s Water Industry Price Review (PR) allocates funding through customer bills, including for environmental obligations. Water companies deliver investment through five-year Asset Management Plans (AMPs). This programme of measures spans two AMPs: AMP8 (2025-2030) and AMP9 (2030-2035).
+Most measures use established regulatory and investment programmes. WINEP, funded through the Price Review, is the main environmental mechanism, translating RBMP priorities into permit changes, treatment upgrades, nature-based solutions, catchment schemes and investigations.
+DWMPs assess wastewater pressures over at least 25 years, covering climate change, population growth and urbanisation. They identify investment needs and opportunities to strengthen resilience and reduce environmental impacts.
+Stronger regulation, enforcement and scrutiny of company performance, backed by new powers under the Water (Special Measures) Act 2025 and requirements to publish Pollution Incident Reduction Plans, aim to improve compliance and reduce pollution risks.
+Continuous discharges
+Many Humber measures target continuous discharges, such as treated wastewater effluent, which can contain nutrients, chemicals and other pollutants affecting water quality and ecology.
+Excess phosphorus contributes to water body failures through eutrophication, damaging aquatic habitats and ecological resilience. Tighter permits, treatment improvements and nature-based solutions, including wetlands and reed beds, will reduce nutrient loads entering rivers and lakes.
+Nutrient pollution is a major wastewater pressure in the Humber RBD. A significant proportion of measures are targeted at understanding and reducing the impacts of both phosphorus and nitrogen from intermittent and continuous wastewater discharges. Investigations will determine whether nutrient pollution is affecting fish, invertebrates and plants, while tighter permits and treatment improvements will help protect freshwater, estuarine and coastal habitats.
+The Chemical Investigations Programme and WINEP schemes identify pollutant sources and practical controls. Specific investigations are also targeted at heavy metal pollution, pesticides and other chemical issues identified within the RBD. Further AMP9 measures are expected as evidence on emerging pollutants develops. Many interventions should reduce both nutrients and chemicals.
+Intermittent discharges
+Storm and emergency overflows protect homes and businesses from flooding during heavy rainfall and operational failures but can release untreated wastewater.
+Measures target discharges contributing to environmental failures or affecting protected areas through infrastructure improvements, operational controls, investigations and enhanced monitoring. The government’s SODRP provides the long-term framework for reducing their frequency and environmental impact.
+Ammonia is an important pressure. Treatment improvements, permit compliance and operational changes will reduce ammonia impacts from intermittent and other wastewater pollution on fish, invertebrates and other aquatic life.
+Humber RBD investigations will assess storm overflow spills and intermittent discharges to identify effective measures and target investment for greatest environmental benefit. Improvements to storm tanks, storm overflows and discharge permits form an important part of the programme.
+Options include greater sewer capacity, surface water separation from combined sewers, reduced inflow and infiltration, and better wastewater infrastructure performance.
+Additional pressures
+Equipment failures, sewer misconnections and network leaks can cause unplanned wastewater releases. Investigations, targeted maintenance, sewer rehabilitation, correction of confirmed misconnections and other source-specific actions will address them.
+Humber RBD wastewater pressures interact with urbanisation, industrial activity, agricultural pollution, surface water runoff and climate change pressures. Catchment-based delivery must consider their combined effects and avoid transferring pressures between sources.
+4.5 Invasive Non-Native Species
+4.5.1 Overview
+Invasive non-native species (INNS) threaten native species, habitats, infrastructure, fisheries, recreation and ecosystem resilience. The Humber RBD includes large urban and industrial centres, major ports and estuaries, reservoirs, navigable rivers and a dense canal network. These features create many opportunities for invasive non-native species to be introduced and spread, particularly through shipping, freight, boating, angling, water sports and wet equipment. Canals and navigable waterways connect the Trent, Ouse and neighbouring systems, providing routes for species to spread between catchments and across natural drainage boundaries. Repeated introductions are more likely around the Humber Estuary, ports, marinas, reservoirs and urban waterways. Strong biosecurity is therefore important to prevent the introduction and spread of invasive non-native species.
+National measures enable local planning and action through legislation, coordination, risk assessment, alert systems and species action plans. The national measures provide a framework for actions, whilst also acting to reduce the INNS pressure and associated risk of deterioration across England. National measures include border controls, biosecurity campaigns such as Check, Clean, Dry, and Pathway Action Plans addressing high-risk activities such as water transfers, recreation, construction and trade. Surveillance and contingency planning support early detection and rapid response, while eradication and long-term control programmes target priority aquatic species.
+Prevention is the most effective approach. Biosecurity, early detection, rapid response and targeted management help prevent introductions, slow established species’ spread and protect vulnerable waters, habitats and protected areas.
+4.5.2 Species summary
+The eleven primary invasive non-native species or species groups of most concern have been recorded across 192 water bodies nationally. North American signal crayfish is the most widespread pressure, affecting 137 water bodies across 9 river basin districts; around two-thirds are in Anglian and Thames RBDs. Evidence suggests that its impact is suspected in 51 water bodies, probable in 29 and confirmed in 57.
+The second most widespread category, “other plants”, is recorded in 16 water bodies across 6 river basin districts. Floating pennywort and “other riparian plants” are each recorded in 15 water bodies. Floating pennywort is particularly concentrated in the Thames RBD, while many measures in the “other riparian plants” category involve managing Himalayan balsam.
+The category “others not in list” occurs in 12 water bodies across 5 river basin districts. Chinese mitten crab occurs in 5 water bodies, mainly in Anglian RBD. Other fish, other invertebrates and other crayfish affect relatively few water bodies; topmouth gudgeon and water fern each occur in one water body.
+In the Humber RBD, invasive non-native species pressures are concentrated around major river systems, canals, navigations and connected water environments. Recorded categories include North American signal crayfish, floating pennywort and other invasive species. Signal crayfish is the most widespread recorded category within the RBD.
+Only a small proportion of water bodies where INNS are present and environmental objectives are not being achieved currently have INNS recorded as a reason for not achieving good, with associated measures identified. Further assessment of INNS impacts is underway, and we expect the final plans to identify more cases where INNS are a reason for not achieving good.
+Confidence in the evidence varies between INNS because their environmental effects can be difficult to detect, track and attribute to a cause. Continued monitoring and investigation are therefore important nationally and regionally.
+Humber priorities are to prevent introductions, slow the spread of established species, clarify ecological impacts and protect vulnerable habitats and species through strong biosecurity, monitoring and early intervention. Given the RBD’s major ports, navigable waterways and extensive canal network, prevention remains particularly important.
+Previous RBMPs treated restoring good ecological status as technically infeasible where this required addressing the impacts of INNS that could not be eradicated. We now recognise that reducing other pressures and applying some control measures can help improve ecological status. Where established INNS contribute to a water body not achieving good ecological status, investigative measures have been added to identify appropriate, technically feasible mitigation. Options include controlling INNS directly, preventing further spread, reducing other environmental pressures and restoring habitats to improve ecological resilience.
+Around 120 such investigative measures have been identified across all RBDs, including around 10 in the Humber RBD.
+4.6 Pollution from Towns, Cities, Transport and Private Sewage Systems
+Pollution from towns, cities, transport and private sewage systems significantly affects the Humber RBD. The RBD drains approximately 20% of England’s land area and is home to more than 12 million people, with populations concentrated in major urban centres including Birmingham, Leeds, Bradford, Sheffield, Nottingham, Leicester, Hull and Grimsby. Urban runoff, transport drainage, industrial activities, contaminated land and private sewage systems affect rivers, groundwater, estuaries and coastal waters. Historic industrial activity, mineral extraction and continuing development pressures contribute to a complex mix of water quality challenges.
+Climate change, population growth, ageing infrastructure and emerging contaminants add pressure. The programme identifies sources, prevents deterioration and improves water quality while supporting sustainable growth and nature recovery.
+4.6.1 Key Delivery Gaps and Future Needs
+PFAS, pharmaceuticals, personal care products and other emerging contaminants require better evidence, monitoring, risk assessment and, where appropriate, environmental standards and proportionate controls. Source control, permit reviews and collaboration with government, regulators, industry and researchers remain important.
+Many small sewage discharges follow standard rules known as the General Binding Rules and are not registered with the Environment Agency. This means information is limited about where they are, the condition of the systems they come from and their combined effects on the environment. Better information, operator awareness and policy development could strengthen oversight and protection.
+Resource and funding constraints limit investigations, prevention and compliance, particularly for activities without permit-charge income. Additional resources and sustainable funding may be needed to accelerate improvements.
+Where sources and pathways are uncertain, investigations, monitoring and trials will identify priorities for action and investment.
+Legacy contamination, groundwater recovery, climate change and emerging contaminants require action beyond this planning cycle. Work with government and delivery partners will build the evidence, regulation and investment needed.
+4.6.2 Spatial Planning Initiatives
+We will work proactively with government, local councils, mayoral authorities, developers and environmental partners on strategic spatial planning. Early assessment of water availability, wastewater treatment and receiving water capacity, contamination, flood risk and environmental objectives will help protect and improve waters while supporting sustainable growth.
+We will work with Defra and MHCLG to strengthen the links between development planning and river basin management planning. We will also work with the Marine Management Organisation to support a coordinated approach from source to sea.
+Development should use river basin management plans, LNRSs and environmental evidence to identify habitat restoration, sustainable drainage systems, BNG and other nature-based solutions for water quality, nature recovery and climate resilience.
+Early strategic planning in the Humber RBD is essential to manage pressures from growth, wastewater infrastructure, urban drainage and sensitive receiving waters. Integrated water management initiatives and catchment-scale planning can help align growth, flood-risk management, infrastructure investment and environmental improvement. This can help avoid constraints and delays to development while improving outcomes for people and nature.
+Identifying risks from land contamination and dealing with that contamination helps previously developed land to be reused safely. Local councils’ duties under Part 2A of the Environmental Protection Act 1990 and the Land Contamination Risk Management framework support this work.
+4.6.3 Regulated Industry Discharges
+To prevent and reduce pollution from industrial sites, the Environmental Permitting Regulations and Best Available Techniques (BAT) control the release of pollutants into water, air and land.
+Permit reviews will take account of changes to Best Available Techniques (BAT) standards. These reviews will help control priority pollutants and prevent industrial pollution.
+We are developing guidance on releases of PFAS. Where appropriate, we will review permits and use other regulatory controls to address the risks from these releases.
+Regulation will support the development of new technologies that reduce carbon emissions, including hydrogen production, carbon capture and low-carbon heating systems. The level of regulation will be proportionate to the risks involved.
+In the Humber RBD, permit reviews and compliance work will address localised industrial pressures associated with mining, quarrying, manufacturing, ports, logistics and urban development. Particular attention will be given to heavily industrialised urban and estuarine areas where industrial activity continues to influence water quality.
+As climate change increases industrial cooling pressures, we will strengthen the evidence base and ensure future permitting decisions consider rising temperatures, lower flows and thermal discharges.
+The Control of Major Accident Hazards Regulations will continue to manage major accident risks and reduce serious pollution incidents at industrial sites.
+4.6.4 Trade and Other Non-Sewage Discharges
+Discharges outside sewage treatment works and regulated industrial installations include process effluents, cooling water, quarry dewatering, aquaculture and site drainage.
+Suspended solids, oils, nutrients and chemicals can affect surface waters and groundwater; risks depend on the activity and receiving environment’s sensitivity.
+In many Humber catchments, the initial priority is to establish how these activities contribute to environmental failures, particularly where urban, industrial, agricultural and transport-related pressures interact.
+Findings will guide permit reviews, compliance work, site audits, pollution-prevention visits and improved operating and remediation practices. A national framework will guide reviews of existing environmental permits. Surface water priorities will be discharges linked to failures of good ecological or chemical status and chemical concerns. Groundwater Compliance Action Plans will prioritise reviews and compliance work for existing permitted discharges.
+4.6.5 Water Quality Highways Programme
+Road, rail and other transport runoff can carry hydrocarbons, metals, sediments, tyre wear particles and road salts into water bodies.
+In the Humber RBD, major transport routes including the M18, M62, A63 and A160 cross important catchments and sensitive water environments. Humberside Airport, the ports of Hull and Grimsby, and major rail networks including the East Coast Main Line also contribute to transport-related pollution risks.
+National Highways is improving high-risk Strategic Road Network discharges during RIS3 (2026 to 2031).
+We will work with local councils and transport partners to better understand pollution from the wider transport network and identify suitable action. Sustainable drainage, pollution control measures and nature-based solutions remain important in reducing this pollution, especially in sensitive catchments, DrWPAs and Source Protection Zones.
+4.6.6 Private Sewage Treatment Works
+Properties not connected to the public sewer network use private sewage systems, from septic tanks and package plants to larger treatment works.
+Poor maintenance, overloading or unsuitable locations can release nutrients, bacteria and other pollutants into rivers and groundwater.
+In rural Humber catchments, individual system failures can combine into significant cumulative impacts, particularly where small sewage discharges affect sensitive rivers, wetlands and groundwater.
+We will investigate suspected contributions to environmental failures and use permitting, compliance and enforcement where necessary. Feasibility studies and trials will identify effective interventions and help improve compliance at private sewage treatment works.
+Guidance and partnership work will promote operator responsibilities and good practice.
+4.6.7 Land Contamination
+Historic and current land contamination can have lasting effects on rivers, groundwater, wetlands and drinking water supplies.
+Industry, waste disposal, mining, quarrying, fuel storage and other historic land uses have left contamination in soils and groundwater for decades. Historic mining, industrial activity and former manufacturing sites remain important sources of legacy contamination across parts of the RBD.
+Work with local councils, developers, landowners and regulators will manage risks through planning, remediation, permitting and site management. Priorities are drinking water supplies, DrWPAs, protected sites and water bodies failing environmental objectives.
+These measures reduce pollutant inputs and support sustainable regeneration and land reuse.
+4.7 Changes to water levels and flows
+4.7.1 Overview
+Sustainable water levels and flows protect the environment, support growth and maintain long-term water security in the Humber RBD. It includes a diverse mix of urban, industrial and agricultural catchments. While water availability varies across the RBD, abstraction pressures can affect both surface waters and groundwater resources, particularly during prolonged dry periods. Future growth and climate change are expected to increase pressure on available water resources.
+Climate change, abstraction and growing demand can threaten river flows, groundwater, wetlands, chalk streams and groundwater-dependent ecosystems, particularly during prolonged dry periods.
+Actions in the programmes of measures include improving abstraction sustainability, improving water efficiency, strengthening resilience and protecting water-dependent environments through coordinated stakeholder action.
+4.7.2 Water resources
+Water industry
+The water industry has an important role in addressing flow and level pressures. Water Resources Management Plans (WRMPs) assess future pressures and identify how to balance supply and demand securely while protecting the environment.
+Leakage reduction, smart metering, water efficiency and behaviour change initiatives, alongside investment in resilient supplies, reduce demand and pressure on rivers and groundwater.
+The WINEP delivers investigations and schemes to address unsustainable abstraction and improve flows in rivers, wetlands and groundwater-dependent habitats.
+WINEP water resource actions include permit changes, non-permit measures and investigations. Many of the investigations assess environmental risks from future abstraction growth.
+Water company investment in the Humber RBD will be targeted to meet future water needs while reducing pressures on rivers, wetlands, groundwater, chalk streams and protected sites. Regional planning and WRMPs will support delivery of resilient water supplies while protecting the environment.
+Non-water industry
+Abstraction for agriculture, industry, power generation and other sectors affects rivers, wetlands and groundwater. In the Humber RBD, abstraction supports agriculture, industry and public water supply. While water availability varies across the RBD, abstraction pressures can affect environmentally sensitive rivers, wetlands, chalk streams and groundwater-dependent habitats, particularly during prolonged dry periods.
+We review abstraction licences through the APR programme against environmental evidence and legal requirements to ensure sustainable use without unacceptable impacts. A catchment approach will be taken, helping to balance the needs of abstractors with the needs of the environment.
+Monitoring and environmental assessments identify both abstraction impacts and where action is needed. In England, actions addressing non-water company flow and level pressures include licence changes and non-licence measures.
+Where harm is identified, measures include licence changes, abstraction reductions, revised operating regimes, water recirculation, river and wetland management, fish passage improvements, nature-based solutions and river restoration.
+Other options include changing abstraction patterns or locations, voluntary water-use reductions, managed aquifer recharge and modified flow releases.
+These reviews will help restore sustainable abstraction, support resilience and environmental recovery across the Humber RBD.
+Groundwater
+Groundwater provides drinking water and water for businesses and helps sustain rivers, wetlands, chalk streams and groundwater-dependent habitats during dry periods. Stable groundwater levels support protected habitats and species. Managing abstraction in a sustainable way remains important in the Humber RBD, particularly where groundwater supports environmentally sensitive water bodies and public water supply.
+Climate change, future demand and local abstraction pressures can affect groundwater levels and the resilience of rivers, wetlands and other water-dependent ecosystems.
+Maintaining sustainable groundwater levels and reliable water supplies depends on several approaches working together. These include abstraction licensing, Water Resources Management Plans (WRMPs), the WINEP, regional water resources planning and catchment partnerships.
+Heavily modified water bodies
+Reservoirs, dams, weirs, water storage and large transfers of water can substantially change natural river flows. In some water bodies, achieving good ecological status would not be practicable without compromising their main use, such as supplying water.
+These heavily modified water bodies (HMWBs) have a different environmental objective, called Good Ecological Potential (GEP). This is assessed against practical measures that reduce environmental impacts while allowing the water body to continue serving its intended use.
+Around 13% of England’s surface water bodies are designated as heavily modified because of their use for water supply. In the Humber RBD, reservoirs and other modified water bodies make an important contribution to public water supply, agriculture, industry and water-resource resilience. Managing them appropriately helps meet environmental objectives while maintaining secure water supplies and economic activity.
+4.8 Pollution from Abandoned Mines
+4.8.1 Overview
+Abandoned mine pollution affects rivers, groundwater, estuaries, habitats and protected sites across the Humber RBD. The RBD has a substantial legacy of coal and metal mining, including the Yorkshire, Derbyshire and Nottinghamshire coalfields together with historic lead and zinc mining in the Yorkshire and Derbyshire Pennines. Although many of these mines closed decades ago, abandoned mine workings and mine wastes continue to release pollutants into the water environment.
+Pollution from abandoned mines affects 63 surface water and groundwater bodies across the RBD, including approximately 143 km of rivers impacted by harmful metals such as cadmium, lead and zinc. Government-funded remediation and long-term management therefore play an important role in reducing pollution, restoring water bodies and preventing deterioration.
+4.8.2 Abandoned metal mines
+In England, abandoned metal mines that closed before 2000 pollute about 1,491km (3%) of rivers and estuaries and affect 116 surface water bodies, often preventing good ecological or chemical status.
+Abandoned metal mine pollution also affects 19 groundwater bodies, mainly through impacts on connected surface waters.
+In the Humber RBD, abandoned metal mine pollution affects 26 surface water bodies. Historic lead and zinc mining within the Yorkshire and Derbyshire Pennines continues to affect rivers through releases of cadmium, lead and zinc. Approximately 143 km of rivers are impacted by harmful metals associated with abandoned metal mines, particularly within the Swale, Ure, Nidd and Upper Ouse catchments.
+The Environment Act 2021 target is to halve river and estuary lengths polluted by harmful metals from abandoned metal mines by 2038, against the 2022 baseline of 1,491km.
+The Water and Abandoned Metal Mines Programme, a partnership between the Mining Remediation Authority, Environment Agency and Defra, is the main delivery mechanism.
+The programme prioritises major pollution sources, using catchment studies to identify measures. Feasibility and design assess:
+the expected reduction in pollution
+technical feasibility
+land access
+planning and permitting requirements
+engineering options
+whole-life costs and benefits
+Viable measures progress to construction and long-term operation, with monitoring to confirm pollution reductions, environmental improvements and contributions to the target.
+The Environment Improvement Plan 2025 estimates a ten-fold programme expansion is needed by 2038, including up to 40 additional mine water treatment schemes and a similar number of diffuse interventions.
+Interim requirements for 2030 are:
+complete 55 catchment studies
+construct 20 diffuse interventions
+deliver 8 mine water treatment schemes
+The programme is on track for its 2038 target and 2030 requirements, having delivered 5 treatment schemes, 20 diffuse interventions and 7 catchment studies, with 14 further studies planned this year.
+Research and innovation aim to reduce treatment costs, carbon emissions and land needs, improve performance and understand ecological and biodiversity benefits.
+Delivery depends on long-term capital and operational funding, specialists, suitable land, planning, permitting and site-specific engineering.
+The natural geology with high background metal levels, combined with mining pollution, can limit remediation. Meeting every environmental quality standard may not be technically feasible even where a scheme substantially reduces pollution entering a river.
+4.8.3 Abandoned coal mines
+Abandoned coal mines release iron-rich water, forming orange ochre that smothers riverbeds and harms habitats and aquatic life. Historic coal mining associated with the Great Northern Coalfield continues to affect parts of the Humber RBD and remains an important source of legacy pollution.
+Rising mine water can affect overlying groundwater bodies and drinking-water aquifers, with salinity threatening long-term water-resource resilience in some areas.
+Abandoned mines affect a total of 63 surface water and groundwater bodies across the RBD. These include 27 surface water bodies affected by coal mining, five groundwater bodies affected by coal mining and two groundwater bodies affected by both coal and non-coal mining impacts. Remediation of legacy pollution remains an important measure for achieving environmental objectives and supporting river recovery.
+Since 1994, the Mining Remediation Authority has managed these pressures through its Coal Programme and Inland Salinity Programme, funded by the Department for Energy Security and Net Zero.
+The Authority operates 47 mine water treatment schemes in England. Across Great Britain, its schemes have protected or improved more than 350 km of rivers and prevent more than 3,700 tonnes of iron entering watercourses annually.
+Rising saline groundwater associated with former coal mining poses an additional risk to groundwater bodies and drinking water supplies in some parts of the RBD. The Inland Salinity Programme therefore plays an important role in protecting water resources and preventing deterioration.
+The Inland Salinity Programme develops measures to protect priority groundwater resources from rising mine water. Both programmes reduce pollution and prevent deterioration.
+Long-term success depends on sustained monitoring, specialist expertise, operational funding and partnership working. Continued delivery through the Mining Remediation Authority’s Coal Programme, Inland Salinity Programme and the Water and Abandoned Metal Mines Programme will be important for reducing pollutant loading, improving ecological condition and contributing towards the statutory target to halve the length of rivers polluted by harmful metals from abandoned metal mines by 2038.
+5. Next steps
+We will revise these draft Summary Programmes of Measures in light of feedback from the consultation and related stakeholder engagement. We will develop implementation plans for the measures we will deliver, and support delivery partners to develop their own plans, setting out how to deliver the measures and achieve benefits for water, wildlife and communities across the Humber RBD. For more information on how to approach delivery of programmes of measures, see the Implementation section within the Humber RBD overview document.
