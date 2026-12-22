@@ -1,0 +1,120 @@
+# Draft from automatic intake. Not published.
+# Editors: check the quote against the source, fill the card, move it to
+# content/promises/ (see content/README.md), or delete it.
+
+# The quote is source_span of sources/govuk-new-industry-and-lower-bills-for-communities-in-wales-throug.txt beside this file
+# (JavaScript string offsets). pnpm validate re-checks it character for character.
+
+draft: llm_intake
+intake_date: "2026-12-21"
+source:
+  id: govuk-new-industry-and-lower-bills-for-communities-in-wales-throug
+  kind: govuk_press_release
+  url: https://www.gov.uk/government/news/new-industry-and-lower-bills-for-communities-in-wales-through-ten-year-plan-for-britain
+  title: >-
+    New industry and lower bills for communities in Wales through ten-year Plan for Britain
+  date: "2026-12-21"
+  venue_label: Press release (Wales Office)
+quote: >-
+  The planned tax on gas bills will be scrapped in 2028, and electricity standing charges reformed
+  so the fixed cost of being connected comes down.
+source_span: [5923, 6068]
+speaker:
+  name: HM Government
+  role: Wales Office
+  party: null
+  member_id: null
+  actor_id: hm-government
+  check: segment # the source's own data (or the uploader) says this person spoke these words
+# Unverified suggestions from the language model. Editors confirm each one at the source.
+suggested:
+  policy_area: taxes
+  who: Gas and electricity bill payers
+  how_much: null
+  when: "2028"
+  funded_by: null
+  deadline: null
+why: >-
+  Commits to scrapping the planned tax on gas bills in 2028 and reforming electricity standing
+  charges so they fall.
+# The same speaker's other commitments in this source, folded into this draft so one source
+# gives one draft. Each quote is exactly its source_span too. Decide each one: a card of its own,
+# part of another card, or dropped.
+also:
+  - quote: >-
+      80% of households in Scotland, Wales and England will stop paying standing charges on their
+      gas bills in another measure aimed at bringing down energy bills during the cost of living
+      crisis.
+    source_span: [5732, 5922]
+    suggested:
+      policy_area: housing_env
+      who: 80% of households in Scotland, Wales and England
+      how_much: null
+      when: null
+      funded_by: null
+      deadline: null
+    why: Commits to removing gas standing charges for 80% of households in Great Britain.
+    confidence: 0.7
+  - quote: >-
+      Under a new national energy blueprint, Great British Energy and Great British Grid will bring
+      energy costs in line with European levels by 2036.
+    source_span: [6069, 6213]
+    suggested:
+      policy_area: housing_env
+      who: Energy bill payers
+      how_much: null
+      when: by 2036
+      funded_by: null
+      deadline: null
+    why: >-
+      Commits to bringing UK energy costs down to European levels by 2036 through Great British
+      Energy and Great British Grid.
+    confidence: 0.75
+  - quote: >-
+      Great British Railways will scrap rip-off anytime fares and cap long-distance fares at 60p per
+      mile, so travelling for work, study or to see family costs less.
+    source_span: [6306, 6465]
+    suggested:
+      policy_area: economic_affairs
+      who: Rail passengers, including in Wales
+      how_much: null
+      when: null
+      funded_by: null
+      deadline: null
+    why: >-
+      Commits to capping long-distance rail fares at 60p per mile and scrapping anytime fares.
+    confidence: 0.75
+  - quote: >-
+      Great British Railways, launching next year, will also bring simpler ticketing, a new loyalty
+      scheme, more punctual services and satellite WiFi across the network.
+    source_span: [6549, 6712]
+    suggested:
+      policy_area: economic_affairs
+      who: Rail passengers
+      how_much: null
+      when: next year (2027)
+      funded_by: null
+      deadline: null
+    why: >-
+      Commits to launching Great British Railways next year with simpler ticketing, a loyalty scheme
+      and satellite WiFi.
+    confidence: 0.6
+  - quote: >-
+      A new Senate of the Nations and Regions will replace the House of Lords. We will legislate
+      during this Parliament, and the new chamber will be drawn from votes cast at the next general
+      election.
+    source_span: [7322, 7516]
+    suggested:
+      policy_area: general_services
+      who: null
+      how_much: null
+      when: Legislation during this Parliament; chamber drawn from the next general election
+      funded_by: null
+      deadline: null
+    why: >-
+      Commits to legislating this Parliament to replace the House of Lords with an elected Senate of
+      the Nations and Regions drawn from votes at the next general election.
+    confidence: 0.75
+confidence: 0.75
+model: claude-opus-5-5
+status: to_review
