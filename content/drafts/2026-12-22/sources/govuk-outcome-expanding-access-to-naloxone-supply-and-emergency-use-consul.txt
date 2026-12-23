@@ -1,0 +1,307 @@
+Expanding access to naloxone: supply and emergency use - consultation outcome
+Summary
+We ran a UK-wide consultation on proposals to widen access to take-home and emergency-use naloxone through amendments to the Human Medicines Regulations 2012 (HMRs).
+We analysed all responses and found that there was strong support for the proposals outlined in the consultation. The main findings were:
+an average of 96% of respondents agreed or strongly agreed with the proposals to enable hostels, day centres and outreach services for people experiencing homelessness to supply naloxone without a prescription
+82% of respondents agreed or strongly agreed with the proposal to remove record-keeping requirements for pharmacists providing take-home naloxone
+90% of respondents agreed or strongly agreed with the proposal to allow workplaces concerned with opioid contamination to procure naloxone
+93% of respondents agreed or strongly agreed with the proposal to enable the supply of naloxone through a publicly accessible emergency locked box
+As a result, we intend to proceed with making the necessary legislative changes as soon as possible, subject to parliamentary approval.
+Introduction
+Almost a third (31%) of deaths of people experiencing homelessness in England and Wales were related to drug poisoning in 2025. Expanding access to life-saving naloxone through homelessness services will help to address a major cause of preventable death among this population. It also contributes to the government’s wider priority on supporting people who are rough sleeping and experiencing homelessness.
+As a result, the Department of Health and Social Care (DHSC), the Department of Health (Northern Ireland), the Scottish Government and the Welsh Government consulted on new proposals to widen access to take-home and emergency-use naloxone. The proposals included:
+extending the power to supply take-home naloxone to hostels, day centres and outreach services for people experiencing rough sleeping or homelessness
+removing the record-keeping requirements for pharmacists supplying take-home naloxone
+clearly enabling organisations whose employees may be at risk of opioid contamination (accidental exposure) as part of their employment to procure a stock of naloxone for emergency purposes
+creating a new route of supply by enabling publicly accessible naloxone for emergency use using a locked box model
+Approach to analysing responses
+In the consultation, we asked questions in 2 forms:
+multiple-choice questions that were mandatory
+free-text responses that were optional
+The consultation asked about the extent to which respondents agreed or disagreed with the proposals. All questions were optional and gave respondents the opportunity to explain their answer or provide more information in a free-text box.
+Where respondents were invited to answer a multiple-choice question, we counted and confirmed the responses and expressed these as absolute figures and percentages. We used the quantitative data to create graphs that set out the distribution of responses.
+We used a process of qualitative analysis for the free text responses and tagged them with appropriate themes. More than one person analysed responses, and we compared outcomes for consistency. We identified the main themes and these form the basis of this consultation response. We have included all answers from both complete and incomplete responses in our analysis.
+Who responded to the consultation
+In total, we received 1,101 responses, of which 851 were completed. Several organisations sent more information by email to support their survey responses. We received responses from all 4 UK nations.
+Of the 1,101 responses, 836 were from individuals and 265 from organisations. The organisations included:
+charities
+professional representative bodies
+NHS trusts
+drug treatment service providers
+commissioners
+private companies
+community interest companies
+pharmaceutical representatives
+housing organisations
+criminal justice sector representatives
+The 836 individuals who provided information on where they live came from across the UK. This included:
+65% from England
+19% from Scotland
+12% from Wales
+1% from Northern Ireland
+Overall themes
+We identified the main themes across the consultation responses, which were as follows.
+Support for the legislation
+Respondents said that they supported the legislation and were pleased to see changes being made. They highlighted the essential role of naloxone in saving lives.
+Increasing accessibility for people most at risk
+Respondents recognised the steps to widen access to naloxone. They raised the need for clear governance, accountability and funding mechanisms to avoid uneven distribution across the UK. Respondents also said that implementing the proposed changes should not be a burden for services supplying the naloxone.
+Synthetic opioids
+Some respondents emphasised the importance of expanding access to naloxone to prevent more deaths from overdoses while the prevalence of synthetic opioids is increasing.
+Training
+Many respondents highlighted that training in how to use naloxone is critical to ensure safe and confident use.
+Public awareness
+Many respondents emphasised the need to increase the general public’s awareness of naloxone.
+Wider support and harm reduction
+Some respondents emphasised that naloxone should not be treated as a standalone intervention and needs to be embedded within wider harm reduction, referral and treatment pathways.
+Responses to consultation proposals
+Expanding route 1 to homeless and rough sleeping support organisations
+The vast majority of respondents agreed that hostels, day centres and outreach services should be able to supply naloxone without a prescription. On average, 96% agreed or strongly agreed with the proposed changes.
+Figure 1: hostels to supply naloxone without a prescription
+Skip past table 1
+Response
+Percentage
+Strongly agree
+89%
+Agree
+8%
+Neither agree nor disagree
+1%
+Disagree
+0%
+Strongly disagree
+1%
+Don’t know
+2%
+Note: figures may not add up to 100% due to rounding.
+Figure 2: day centres to supply naloxone without a prescription
+Skip past table 2
+Response
+Percentage
+Strongly agree
+88%
+Agree
+8%
+Neither agree nor disagree
+1%
+Disagree
+0%
+Strongly disagree
+1%
+Don’t know
+2%
+Figure 3: outreach services to supply naloxone without a prescription
+Skip past table 3
+Response
+Percentage
+Strongly agree
+89%
+Agree
+7%
+Neither agree nor disagree
+1%
+Disagree
+0%
+Strongly disagree
+1%
+Don’t know
+2%
+The majority of respondents showed clear support for expanding route 1 supply to homelessness settings. Many emphasised this would help reach people at the highest risk of opioid overdose who may not be in contact with drug and alcohol treatment services.
+A number of responses suggested that this expansion should be further supported by national funding and by clearer governance and accountability. They thought this would ensure the expansion is implemented consistently across the UK.
+Local councils are responsible for commissioning drug treatment services as part of their public health responsibilities. They provide funding for naloxone supplied through drug treatment services based on their assessment of local need. DHSC currently has no plans to provide additional or ringfenced funding for this provision. Local councils and public health services may want to support wider provision of naloxone, but their resources are limited. Other services and organisations that want to provide take-home naloxone may need to fund this themselves.
+Several respondents raised concerns about how homelessness services are defined in the draft statutory instrument. They suggested that the current legal definitions may be too narrow and risk excluding:
+supported accommodation, which is housing with care, support or supervision to help residents live as independently as possible, either in shared or self-contained homes, on a single site or across several locations
+dispersed accommodation, which is housing provided in separate properties across different locations in the community, either shared or self-contained, where any support can be given through visits to residents at home
+housing first-type provision, which is housing for people experiencing homelessness that does not require them to be ‘housing ready’, and offers ongoing support, through private rented, council or housing association tenancies
+in-tenancy floating support, which is housing support to help vulnerable people manage their homes, maintain tenancies and prevent homelessness
+They also emphasised the need to use non-stigmatising language to describe these support services and the people they serve.
+We had based the definitions of hostels, outreach services and day centres proposed in the consultation on existing legislation. However, housing services provide different types of support, and feedback from the consultation included concerns that the definitions may not cover every service model.
+We recognise that people at risk of opioid overdose may also receive support in temporary accommodation and other accommodation-based services. So, we have amended the draft statutory instrument to reflect this. It now makes clear that supported and temporary accommodation are included if they are wholly or partly publicly funded. These services must also support people who are at risk of homelessness and have a substance use need.
+Removing record-keeping requirements for pharmacists providing take-home naloxone
+Respondents strongly supported removing the record-keeping requirements for pharmacists supplying take-home naloxone. They felt this would bring pharmacists in line with other route 1 listed suppliers. It would also help ensure people at risk of overdose can access naloxone without having to provide personal details, which may otherwise act as a barrier.
+Figure 4: removing record-keeping requirements for pharmacists providing take-home naloxone
+Skip past table 4
+Response
+Percentage
+Strongly agree
+64%
+Agree
+18%
+Neither agree nor disagree
+8%
+Disagree
+7%
+Strongly disagree
+1%
+Don’t know
+2%
+Several responses were concerned about removing all record-keeping requirements. They argued for an approach to data that balances anonymity with monitoring who accesses naloxone. Some respondents also said it was unclear exactly what requirements we are proposing to remove.
+This proposed change only removes the formal requirement for pharmacists to keep a record when they sell or supply naloxone. It brings them in line with other suppliers of take-home naloxone. However, as this provision is optional, pharmacists may still decide to keep a record of supply if they want to.
+Enabling workplaces concerned about opioid contamination to procure naloxone for emergency use
+Respondents showed strong support for the proposal to allow workplaces concerned with opioid contamination to procure naloxone. Overall, 90% agreed or strongly agreed with the changes. Respondents highlighted the need for this provision as a safety measure for people handling illicit substances, for example in agencies such as Border Force. Many respondents suggested other workplaces that could benefit, including:
+waste management facilities
+healthcare settings
+homelessness services
+police, prisons and custody environments
+retail and leisure settings
+The proposed amendments to the HMRs do not name individual workplaces. This is to ensure that the legislation is broad enough to cover workplaces already known to be at risk of opioid contamination, as well as any new settings that may emerge in future.
+If a workplace is concerned about the risk of opioid contamination and it provides naloxone to its employees for emergency use, it could be defined as a ‘drug treatment service’ for that limited purpose. The proposed amendments clarify this, which means that any workplace with a legitimate concern about opioid contamination can procure and stock naloxone as a safety measure.
+This provision is intended only as an internal workplace safety measure for employees who may handle illicit substances and need naloxone to save a life in an emergency. It does not allow naloxone to be supplied to anyone outside the organisation, including members of the public.
+Some respondents noted that the risk of accidental overdose from opioid contamination is very low. They emphasised the importance of avoiding any language that could overstate occupational risk, increase anxiety or contribute to the stigma around opioid use.
+Although the risk of accidental overdose is low, the increasing prevalence of synthetic opioids means that naloxone is an appropriate precautionary safety measure in settings where there may be a risk of exposure.
+Figure 5: allowing workplaces concerned with opioid contamination to procure naloxone
+Skip past table 5
+Response
+Percentage
+Strongly agree
+72%
+Agree
+18%
+Neither agree nor disagree
+5%
+Disagree
+1%
+Strongly disagree
+1%
+Don’t know
+3%
+Figure 6: other organisations that may benefit from naloxone for emergency use
+Respondents were asked: aside from government enforcement authorities and lab testing facilities, do you know of any other organisations whose employees are at risk of opioid contamination who may benefit from procuring naloxone for emergency use?
+Skip past table 6
+Response
+Percentage
+Yes
+29%
+No
+54%
+Did not answer
+17%
+Creating a new route of supply for naloxone through publicly accessible emergency locked boxes
+Feedback from respondents
+Respondents strongly supported creating a new route of supply for naloxone through publicly accessible emergency locked boxes. In total, 93% agreed or strongly agreed with the proposal.
+Most respondents also agreed that this approach could help increase public awareness of naloxone. The majority supported including both nasal and injectable formulations in the locked box, while 10% disagreed. Among those who disagreed, views were mixed on whether the box should contain only the nasal or injectable formulation. Respondents who preferred the nasal formulation said it may be easier for members of the public to use and could reduce the risk of needle-stick injury. Respondents also noted the risk of theft if needles were to be stored in the box. Others preferred the injectable formulation, noting that people may need multiple or higher doses to respond to overdoses involving synthetic opioids.
+Most respondents agreed that NHS bodies or other publicly funded services should supply and operate emergency locked boxes. A small number of respondents suggested that third sector and private sector organisations should also be able to do this. In the proposals, third sector organisations funded by local councils, such as drug treatment services and public-funded charities, will be able to supply and operate locked boxes. This approach is intended to ensure there is appropriate governance and accountability for how locked boxes are operated.
+A number of respondents said further evidence should be gathered on the use of locked boxes. They called for national guidance to set standards on safety, usability and consistency across local areas. Some respondents noted that the effect of locked boxes on reducing overdose deaths will depend on their location, accessibility and ease of use. They suggested that where they are placed should be based on data and where users would want to have them.
+Respondents also highlighted the importance of clear governance, accountability, proportionate training and system leadership to support successful implementation.
+We plan to undertake further work to build the evidence base. This will help us to understand how effective supplying naloxone in a publicly accessible emergency locked box is at reducing opioid overdoses. It will also provide data showing how best to support people at risk of opioid overdoes in public places, such as people experiencing homelessness. This contributes to the government’s wider priority on supporting people who are rough sleeping and experiencing homelessness.
+We also intend to publish guidance after the legislation comes into force. This will set out the safety conditions and governance arrangements needed to supply naloxone through publicly accessible locked boxes.
+Some respondents said that without national funding, there is a risk of uneven rollout across local areas and called for dedicated funding to support implementation. We currently have no plans to provide additional national funding for locked boxes. It will be for local areas and organisations to decide whether to fund locked boxes, based on local need and priorities.
+Some respondents suggested that integration with emergency response systems would be an important feature of the locked box model. We are continuing to assess whether this is feasible, recognising that implementation may vary depending on local emergency response systems.
+Feedback from the Commission on Human Medicines
+In September 2026, we asked the Commission on Human Medicines (CHM) about the proposed locked box supply model. CHM advises the government on the safety, efficacy and quality of medicinal products. It also advises the Medicines and Healthcare products Regulatory Agency (MHRA).
+CHM supported the proposal to increase access to naloxone through publicly accessible locked boxes. It agreed that creating this new route for supplying naloxone (when using the intranasal product) did not create significant additional risks compared with how naloxone is currently used.
+CHM recommended using the nasal formulation only. This is because it is easier to use than injectable naloxone and is less likely to injure either the person giving naloxone or the person receiving it.
+CHM also recommended integrating the locked boxes with emergency services to ensure an ambulance call out was automatically triggered when accessing the box.
+CHM emphasised the need for safeguards, such as adequate training and the provision of personal protective equipment, to ensure the safety of both the person experiencing an overdose and the person giving them naloxone. It also highlighted the need for effective call handler training to ensure that the person was correctly diagnosed as having an opioid overdose and would benefit from receiving naloxone.
+Response to CHM recommendations
+In response to these recommendations, we have amended the draft statutory instrument so that the:
+locked box model permits only the nasal formulation of naloxone
+locked box provider is responsible for providing any personal protective equipment, such as gloves and masks
+CHM recommended integrating locked boxes with emergency services. We want this to become standard practice. However, implementation may vary depending on location, so we are assessing how practical it would be.
+We will publish further detail in guidance after the legislation comes into force. This will include operational advice on using locked boxes that reflects CHM’s advice.
+Figure 7: enabling the supply of naloxone through a publicly accessible emergency locked box
+Skip past table 7
+Response
+Percentage
+Strongly agree
+79%
+Agree
+14%
+Neither agree nor disagree
+3%
+Disagree
+2%
+Strongly disagree
+1%
+Don’t know
+1%
+Figure 8: the supply of naloxone through a publicly accessible emergency locked box model as a helpful tool in increasing public awareness of naloxone
+Skip past table 8
+Response
+Percentage
+Strongly agree
+76%
+Agree
+17%
+Neither agree nor disagree
+3%
+Disagree
+1%
+Strongly disagree
+1%
+Don’t know
+1%
+Note: figures may not add up to 100% due to rounding.
+Figure 9: publicly accessible emergency locked boxes supplied and operated by organisations that provide an NHS or other publicly funded service
+Skip past table 9
+Response
+Percentage
+Strongly agree
+61%
+Agree
+23%
+Neither agree nor disagree
+10%
+Disagree
+2%
+Strongly disagree
+1%
+Don’t know
+2%
+Not applicable
+1%
+Figure 10: an emergency locked box should include both nasal and injectable naloxone products
+Skip past table 10
+Response
+Percentage
+Strongly agree
+65%
+Agree
+14%
+Neither agree nor disagree
+7%
+Disagree
+8%
+Strongly disagree
+2%
+Don’t know
+2%
+Not applicable
+1%
+Wider comments on naloxone and the legislation
+Over-the-counter availability
+Some respondents suggested that making naloxone available over the counter would improve access further and help normalise its use as an emergency medicine.
+MHRA oversees the regulatory process for reclassifying a medicine to make it available over the counter. It is important to note that injectable naloxone would automatically be classified as a prescription-only medicine because it is injected.
+Reclassifying a medicine is a different process from amending legislation, which is how we plan on implementing these proposals.
+Wider locations for naloxone availability
+Respondents suggested that naloxone should be available in a wider range of locations where overdose risk may arise, including:
+settings linked to the night-time economy, such as pubs and nightclubs
+education settings
+public spaces
+transport hubs
+The proposed emergency locked box model could help address this. It would enable naloxone to be made available in more public locations, without each location needing to procure and hold its own stock.
+Community pharmacy scheme
+A number of respondents highlighted the potential value of a take-home naloxone community pharmacy scheme. They suggested that community pharmacies could provide an accessible, familiar and less stigmatising way for people to get naloxone, particularly for those who are not in contact with drug and alcohol treatment services.
+Existing legislation already enables pharmacists to supply take-home naloxone without a prescription. Removing the record-keeping requirement is intended to bring pharmacists in line with other route 1 suppliers and reduce potential barriers to access.
+Training and public awareness
+Some respondents called for national, standardised training to support safe and confident use of naloxone across different settings. Respondents also emphasised the importance of public awareness campaigns to help people understand what naloxone is, when it should be used and who can administer it in an emergency.
+Training needs are likely to vary depending on the audience and setting, for example between people with lived experience, families and carers, frontline workers, workplaces and members of the public. Guidance will need to support proportionate training and awareness-raising that is appropriate to the route of supply and the people most likely to use naloxone in that context.
+Peer-to-peer supply and reducing stigma
+Respondents highlighted the importance of promoting peer-to-peer supply and reducing stigma around naloxone and opioid overdose. They said that people with lived and living experience, families, friends and wider community members can play an important role in ensuring naloxone reaches those most likely to witness or experience an overdose.
+We recognise the important role that peer-to-peer supply can play in widening access to naloxone. We encourage people who have received appropriate training to work with local drug and alcohol treatment services to support safe and effective provision.
+Advice from the Information Commissioner’s Office
+To comply with Article 36(4) of the UK General Data Protection Regulations, we consulted the Information Commissioner’s Office (ICO) in November 2026. This is because we are proposing to expand the existing powers to collect information to include the additional naloxone providers in our proposed legislative measures. The ICO raised no issues.
+Statutory duties and legal framework
+Public sector equality duty
+The public sector equality duty for this consultation is set out in the consultation document.
+Over half (54%) of respondents agreed with our assessment that the proposals would not affect people differently or have an adverse impact on any of the protected characteristics listed in the consultation document. A further 20% said they did not know, 20% did not answer the question, and 5% said the proposals could have an effect.
+Duties in Northern Ireland: equality and rural screening
+The equality and rural screening duties for Northern Ireland are set out in the consultation document.
+Two-fifths (40%) of respondents agreed with our assessment that the proposals would not affect people differently because they live in rural areas of Northern Ireland. A further 33% said they did not know, 23% neither agreed nor disagreed, and 5% disagreed.
+Territorial adoption
+This is a UK-wide response to the consultation. Any expansion of access to naloxone will be across the whole of the UK. We will be progressing the legislative changes required as a UK-wide statutory instrument through the usual processes.
+Parliamentary process
+The UK-wide statutory instrument is being made using the powers in the Medicines and Medical Devices Act 2021. The final statutory instrument will need to be debated and approved in both houses of Parliament and in the Northern Ireland Assembly.
+Conclusion and next steps
+Responses to this consultation showed overwhelming support for the proposals to expand access to take-home and emergency-use naloxone.
+We will now take forward the legislative changes outlined in the consultation. We aim to bring these changes into law as soon as possible, subject to parliamentary approval.
+We have engaged and consulted people across the UK throughout this process, and we will continue to do this as we implement the proposals.

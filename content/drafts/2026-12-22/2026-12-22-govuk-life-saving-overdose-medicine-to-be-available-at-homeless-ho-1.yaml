@@ -1,0 +1,70 @@
+# Draft from automatic intake. Not published.
+# Editors: check the quote against the source, fill the card, move it to
+# content/promises/ (see content/README.md), or delete it.
+
+# The quote is source_span of sources/govuk-life-saving-overdose-medicine-to-be-available-at-homeless-ho.txt beside this file
+# (JavaScript string offsets). pnpm validate re-checks it character for character.
+
+draft: llm_intake
+intake_date: "2026-12-22"
+source:
+  id: govuk-life-saving-overdose-medicine-to-be-available-at-homeless-ho
+  kind: govuk_press_release
+  url: https://www.gov.uk/government/news/life-saving-overdose-medicine-to-be-available-at-homeless-hostels
+  title: Life-saving overdose medicine to be available at homeless hostels
+  date: "2026-12-22"
+  venue_label: Press release (Department of Health and Social Care)
+quote: >-
+  Medicine that saves the lives of people suffering an opioid overdose will become more readily
+  available next year thanks to a change in the law.
+
+  Following an extensive consultation, the government will enable eligible services for homeless
+  people to supply naloxone without a prescription.
+source_span: [437, 726]
+speaker:
+  name: HM Government
+  role: Department of Health and Social Care
+  party: null
+  member_id: null
+  actor_id: hm-government
+  check: segment # the source's own data (or the uploader) says this person spoke these words
+# Unverified suggestions from the language model. Editors confirm each one at the source.
+suggested:
+  policy_area: health
+  who: >-
+    Hostels, day centres, outreach teams and eligible providers of temporary and supported
+    accommodation for homeless people
+  how_much: null
+  when: next year (2027)
+  funded_by: null
+  deadline: "2027-12-31"
+why: >-
+  The government will change the law in 2027 so that hostels, day centres, outreach teams and
+  eligible temporary and supported accommodation providers can supply naloxone without a
+  prescription.
+# The same speaker's other commitments in this source, folded into this draft so one source
+# gives one draft. Each quote is exactly its source_span too. Decide each one: a card of its own,
+# part of another card, or dropped.
+also:
+  - quote: >-
+      Under the new proposals, councils in England can apply to join a £500,000 pilot scheme to test
+      the use of naloxone in secure boxes, located in sites with higher concentrations of
+      homelessness, where overdoses are most likely to occur.
+
+      The pilot will run for 12 months at around 6 sites, with an expected launch in early 2027,
+      after new regulations have come into force.
+    source_span: [1313, 1682]
+    suggested:
+      policy_area: health
+      who: Councils in England with high concentrations of homelessness
+      how_much: £500,000
+      when: expected launch in early 2027, running for 12 months
+      funded_by: null
+      deadline: null
+    why: >-
+      A £500,000 pilot of public naloxone emergency boxes will launch at around 6 sites in England
+      in early 2027 and run for 12 months.
+    confidence: 0.5
+confidence: 0.8
+model: claude-opus-5-5
+status: to_review

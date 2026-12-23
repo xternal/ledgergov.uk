@@ -1,0 +1,46 @@
+# Draft from automatic intake. Not published.
+# Editors: check the quote against the source, fill the card, move it to
+# content/promises/ (see content/README.md), or delete it.
+
+# The quote is source_span of sources/govuk-outcome-expanding-access-to-naloxone-supply-and-emergency-use-consul.txt beside this file
+# (JavaScript string offsets). pnpm validate re-checks it character for character.
+
+draft: llm_intake
+intake_date: "2026-12-22"
+source:
+  id: govuk-outcome-expanding-access-to-naloxone-supply-and-emergency-use-consul
+  kind: govuk_consultation_outcome
+  url: https://www.gov.uk/government/consultations/expanding-access-to-naloxone-supply-and-emergency-use/outcome/expanding-access-to-naloxone-supply-and-emergency-use-consultation-outcome
+  title: "Expanding access to naloxone: supply and emergency use - consultation outcome"
+  date: "2026-12-22"
+  venue_label: Consultation outcome (Department of Health and Social Care)
+quote: >-
+  We will now take forward the legislative changes outlined in the consultation. We aim to bring
+  these changes into law as soon as possible, subject to parliamentary approval.
+source_span: [25121, 25294]
+speaker:
+  name: HM Government
+  role: Department of Health and Social Care
+  party: null
+  member_id: null
+  actor_id: hm-government
+  check: segment # the source's own data (or the uploader) says this person spoke these words
+# Unverified suggestions from the language model. Editors confirm each one at the source.
+suggested:
+  policy_area: health
+  who: >-
+    Hostels, day centres, outreach services and publicly funded supported and temporary
+    accommodation; pharmacists; workplaces at risk of opioid contamination; NHS and publicly funded
+    services operating locked boxes; people at risk of opioid overdose across the UK
+  how_much: null
+  when: as soon as possible, subject to parliamentary approval
+  funded_by: null
+  deadline: null
+why: >-
+  The government commits to amend the Human Medicines Regulations UK-wide so that homelessness
+  services can supply naloxone without a prescription, pharmacists no longer have to keep supply
+  records, at-risk workplaces can stock naloxone and naloxone can be supplied through public
+  emergency locked boxes.
+confidence: 0.55
+model: claude-opus-5-5
+status: to_review
