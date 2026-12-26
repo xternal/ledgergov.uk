@@ -6,81 +6,81 @@
     },
     {
       "source_id": "ons_psf",
-      "vintage": "PSF-2026-11"
+      "vintage": "PSF-2026-12"
     }
   ],
   "results": [
     {
       "forecast_id": "obr:EFO-2026-03:fiscal.psnb:2025-26",
-      "outturn": 134.327,
+      "outturn": 130.691,
       "outturn_source_id": "ons_psf",
-      "outturn_vintage": "PSF-2026-11",
+      "outturn_vintage": "PSF-2026-12",
       "outturn_quality": "sourced",
-      "result": "miss_above",
-      "miss": 1.592,
-      "miss_pct": 1.2,
-      "error": 1.592,
-      "error_pct": 1.2
+      "result": "miss_below",
+      "miss": 2.044,
+      "miss_pct": 1.54,
+      "error": -2.044,
+      "error_pct": -1.54
     },
     {
       "forecast_id": "obr:EFO-2026-03:fiscal.psnd:2025-26",
-      "outturn": 2916.8,
+      "outturn": 2915.9,
       "outturn_source_id": "ons_psf",
-      "outturn_vintage": "PSF-2026-11",
+      "outturn_vintage": "PSF-2026-12",
       "outturn_quality": "sourced",
       "result": "miss_below",
-      "miss": 5.507,
-      "miss_pct": 0.19,
-      "error": -5.507,
-      "error_pct": -0.19
+      "miss": 6.407,
+      "miss_pct": 0.22,
+      "error": -6.407,
+      "error_pct": -0.22
     },
     {
       "forecast_id": "obr:EFO-2026-03:fiscal.psnd_pct_gdp:2025-26",
-      "outturn": 93.0,
+      "outturn": 92.9,
       "outturn_source_id": "ons_psf",
-      "outturn_vintage": "PSF-2026-11",
+      "outturn_vintage": "PSF-2026-12",
       "outturn_quality": "sourced",
       "result": "miss_below",
-      "miss": 1.31,
-      "miss_pct": 1.39,
-      "error": -1.31,
-      "error_pct": -1.39
+      "miss": 1.41,
+      "miss_pct": 1.5,
+      "error": -1.41,
+      "error_pct": -1.5
     },
     {
       "forecast_id": "obr:EFO-2026-03:receipts.total:2025-26",
-      "outturn": 1231.271,
+      "outturn": 1232.306,
       "outturn_source_id": "ons_psf",
-      "outturn_vintage": "PSF-2026-11",
+      "outturn_vintage": "PSF-2026-12",
       "outturn_quality": "sourced",
       "result": "miss_below",
-      "miss": 3.982,
-      "miss_pct": 0.32,
-      "error": -3.982,
-      "error_pct": -0.32
+      "miss": 2.947,
+      "miss_pct": 0.24,
+      "error": -2.947,
+      "error_pct": -0.24
     },
     {
       "forecast_id": "obr:EFO-2026-03:spending.debt_interest:2025-26",
-      "outturn": 108.632,
+      "outturn": 108.631,
       "outturn_source_id": "ons_psf",
-      "outturn_vintage": "PSF-2026-11",
+      "outturn_vintage": "PSF-2026-12",
       "outturn_quality": "approx",
       "result": "miss_below",
-      "miss": 1.05,
+      "miss": 1.051,
       "miss_pct": 0.96,
-      "error": -1.05,
+      "error": -1.051,
       "error_pct": -0.96
     },
     {
       "forecast_id": "obr:EFO-2026-03:spending.tme:2025-26",
-      "outturn": 1365.598,
+      "outturn": 1362.997,
       "outturn_source_id": "ons_psf",
-      "outturn_vintage": "PSF-2026-11",
+      "outturn_vintage": "PSF-2026-12",
       "outturn_quality": "sourced",
       "result": "miss_below",
-      "miss": 2.39,
-      "miss_pct": 0.17,
-      "error": -2.39,
-      "error_pct": -0.17
+      "miss": 4.991,
+      "miss_pct": 0.36,
+      "error": -4.991,
+      "error_pct": -0.36
     },
     {
       "forecast_id": "ons:NPP-2024based-2026-04-28:people.births:2025",

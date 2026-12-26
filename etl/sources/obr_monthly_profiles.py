@@ -19,6 +19,7 @@ Sheet "Monthly Profiles" (found by name; rows by label, months by their header, 
     title row   "<Month YYYY> EFO forecast: Receipts and spending profiles for YYYY-YY"
                 -> vintage "EFO-YYYY-MM" (the forecast the path belongs to) and the year
     header row  the twelve months "Apr" .. "Mar"; the "<Mon>YY EFO Forecast" column holds the year
+                ("Mar26" in the March 2026 file, "Oct 26" in the October 2026 one)
     "Public sector net borrowing"
                 -> psf.psnb_ex for each month (kind forecast, £bn), the measure ONS publishes as DZLS
                 -> fiscal.psnb for the year (kind forecast, £bn)
@@ -73,7 +74,7 @@ _ABBR = {m.lower(): i for i, m in enumerate(calendar.month_abbr) if m}
 FY_ORDER = [4, 5, 6, 7, 8, 9, 10, 11, 12, 1, 2, 3]
 _LINK = re.compile(r"/download/([a-z]+)-(\d{4})-economic-and-fiscal-outlook-monthly-profiles/?", re.I)
 _TITLE = re.compile(r"^([A-Za-z]+) (\d{4}) EFO forecast: .*profiles for (\d{4})-(\d{2})\b", re.I)
-_YEAR_HEADER = re.compile(r"^[a-z]{3}\d{2} efo forecast$")  # "Mar26 EFO Forecast"
+_YEAR_HEADER = re.compile(r"^[a-z]{3} ?\d{2} efo forecast$")  # "Mar26 EFO Forecast", "Oct 26 EFO Forecast"
 _PUBLISHED = re.compile(r"(\d{1,2}) ([A-Za-z]{3,9}) (\d{4})\s*$")
 
 
