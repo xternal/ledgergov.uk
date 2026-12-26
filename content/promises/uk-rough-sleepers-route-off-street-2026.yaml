@@ -81,6 +81,11 @@ events:
         rough had at least one offer of a route off the street by the end of October, a month after
         funding reached local areas on 30 September
     evidence_url: https://www.gov.uk/government/news/thousands-sleeping-rough-offered-a-route-off-the-streets
+  - date: 2026-12-26
+    type: deadline_missed
+    text:
+      en: The deadline passed with no evidence of delivery recorded. An editor confirms or corrects this within 30 days.
+    auto: true
 replies: []
 reviews:
   - by: AI Journalist
