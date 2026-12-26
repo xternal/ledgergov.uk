@@ -90,6 +90,11 @@ events:
         a route off the streets in November, up 75% on October, and that the December figures will
         be published in January
     evidence_url: https://www.gov.uk/government/news/pm-a-route-off-the-streets-for-everyone-who-needs-it-this-christmas
+  - date: 2026-12-26
+    type: deadline_missed
+    text:
+      en: The deadline passed with no evidence of delivery recorded. An editor confirms or corrects this within 30 days.
+    auto: true
 replies: []
 reviews:
   - by: AI Journalist
