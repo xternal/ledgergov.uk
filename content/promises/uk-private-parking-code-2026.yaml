@@ -72,6 +72,11 @@ events:
         Parking (Code of Practice) Act 2019 after its 40 days before Parliament, and comes into force
         on 21 December 2026
     evidence_url: https://www.gov.uk/government/publications/private-parking-code-of-practice
+  - date: 2026-12-26
+    type: deadline_missed
+    text:
+      en: The deadline passed with no evidence of delivery recorded. An editor confirms or corrects this within 30 days.
+    auto: true
 replies: []
 reviews:
   - by: AI Journalist

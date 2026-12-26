@@ -14,98 +14,100 @@
     "2027-02",
     "2027-03"
   ],
-  "through": "2026-10",
+  "through": "2026-11",
   "outturn": {
     "values": [
-      23.114,
-      19.043,
-      13.038,
-      -0.242,
-      16.435,
-      22.881,
-      17.036
+      22.933,
+      18.713,
+      12.712,
+      -0.473,
+      16.057,
+      22.132,
+      16.378,
+      8.675
     ],
     "cumulative": [
-      23.114,
-      42.157,
-      55.195,
-      54.953,
-      71.388,
-      94.269,
-      111.305
+      22.933,
+      41.646,
+      54.358,
+      53.885,
+      69.942,
+      92.074,
+      108.452,
+      117.127
     ],
     "provenance": {
       "quality": "sourced",
       "source_id": "ons_psf",
-      "vintage": "PSF-2026-11",
-      "method_note": "Public sector net borrowing excluding public sector banks (PSNB ex, ONS series DZLS) in each month, as published in the ONS release of PSF-2026-11."
+      "vintage": "PSF-2026-12",
+      "method_note": "Public sector net borrowing excluding public sector banks (PSNB ex, ONS series DZLS) in each month, as published in the ONS release of PSF-2026-12."
     }
   },
   "so_far": {
     "outturn": {
-      "bn": 111.305,
+      "bn": 117.127,
       "quality": "sourced",
       "source_id": "ons_psf",
-      "vintage": "PSF-2026-11",
-      "method_note": "Sum of the monthly values ONS published for April to October 2026 (series DZLS). The ONS bulletin gives the same total for the financial year so far."
+      "vintage": "PSF-2026-12",
+      "method_note": "Sum of the monthly values ONS published for April to November 2026 (series DZLS). The ONS bulletin gives the same total for the financial year so far."
     },
     "last_year": {
-      "bn": 118.56,
+      "bn": 127.888,
       "quality": "sourced",
       "source_id": "ons_psf",
-      "vintage": "PSF-2026-11",
-      "method_note": "Sum of the monthly values for April to October 2025 in the ONS release of PSF-2026-11 (series DZLS). ONS revises past months, so this can differ from what it published a year ago."
+      "vintage": "PSF-2026-12",
+      "method_note": "Sum of the monthly values for April to November 2025 in the ONS release of PSF-2026-12 (series DZLS). ONS revises past months, so this can differ from what it published a year ago."
     },
     "profile": {
-      "bn": 108.047,
+      "bn": 121.361,
       "quality": "sourced",
       "source_id": "obr_monthly_profiles",
       "vintage": "EFO-2026-03",
-      "method_note": "Sum of the OBR's monthly profile for April to October 2026, consistent with its March 2026 forecast."
+      "method_note": "Sum of the OBR's monthly profile for April to November 2026, consistent with its March 2026 forecast."
     },
     "difference": {
-      "bn": 3.258,
+      "bn": -4.234,
       "quality": "sourced",
       "source_id": "ons_psf",
-      "vintage": "PSF-2026-11 + EFO-2026-03",
-      "method_note": "ONS borrowing for April to October 2026 minus the OBR's monthly profile for the same months (March 2026 forecast). The ONS bulletin makes the same comparison."
+      "vintage": "PSF-2026-12 + EFO-2026-03",
+      "method_note": "ONS borrowing for April to November 2026 minus the OBR's monthly profile for the same months (March 2026 forecast). The ONS bulletin makes the same comparison."
     }
   },
   "last_year": {
     "fiscal_year": "2025-26",
     "values": [
-      20.171,
-      18.258,
-      24.286,
-      1.502,
-      15.374,
-      22.778,
-      16.191,
-      9.935,
-      12.943,
-      -31.96,
-      12.827,
-      12.022
+      20.196,
+      18.267,
+      24.273,
+      1.376,
+      15.254,
+      22.654,
+      16.062,
+      9.806,
+      12.805,
+      -31.67,
+      10.618,
+      11.05
     ],
     "cumulative": [
-      20.171,
-      38.429,
-      62.715,
-      64.217,
-      79.591,
-      102.369,
-      118.56,
-      128.495,
-      141.438,
-      109.478,
-      122.305,
-      134.327
+      20.196,
+      38.463,
+      62.736,
+      64.112,
+      79.366,
+      102.02,
+      118.082,
+      127.888,
+      140.693,
+      109.023,
+      119.641,
+      130.691
     ],
     "provenance": {
       "quality": "sourced",
       "source_id": "ons_psf",
-      "vintage": "PSF-2026-11",
-      "method_note": "ONS borrowing in each month of 2025-26, as revised in the release of PSF-2026-11 (series DZLS)."
+      "vintage": "PSF-2026-12",
+      "method_note": "ONS borrowing in each month of 2025-26, as revised in the release of PSF-2026-12 (series DZLS)."
     }
   },
   "profile": {
@@ -157,12 +159,12 @@
     "method_note": "The OBR's forecast of borrowing for the whole of 2026-27, from its October 2026 Economic and fiscal outlook."
   },
   "release": {
-    "title": "Public sector finances, UK: October 2026",
-    "url": "https://www.ons.gov.uk/economy/governmentpublicsectorandtaxes/publicsectorfinance/bulletins/publicsectorfinances/october2026",
-    "calendar_url": "https://www.ons.gov.uk/releases/publicsectorfinancesukoctober2026",
-    "released_at": "2026-11-20T07:00:00Z",
-    "next_on": "2026-12-22",
-    "next_at": "2026-12-22T07:00:00Z"
+    "title": "Public sector finances, UK: November 2026",
+    "url": "https://www.ons.gov.uk/economy/governmentpublicsectorandtaxes/publicsectorfinance/bulletins/publicsectorfinances/november2026",
+    "calendar_url": "https://www.ons.gov.uk/releases/publicsectorfinancesuknovember2026",
+    "released_at": "2026-12-22T07:00:00Z",
+    "next_on": "2027-01-22",
+    "next_at": "2027-01-22T07:00:00Z"
   },
   "sources": [
     {
@@ -187,7 +189,7 @@
       "publisher": "ONS",
       "url": "https://www.ons.gov.uk/economy/governmentpublicsectorandtaxes/publicsectorfinance/datasets/publicsectorfinances",
       "licence": "OGL v3",
-      "published_on": "2026-11-20"
+      "published_on": "2026-12-22"
     }
   ]
 }
