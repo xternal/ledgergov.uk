@@ -9,16 +9,16 @@ venue_label:
   en: >-
     Private Parking Code of Practice: government response
 area: economic_affairs
-status: legislated
+status: delivered
 status_note:
   en: >-
     The Code was laid before Parliament on 20 October 2026 for 40 days. The press release and the
     minister's written statement (HCWS393) say it gives drivers 5 minutes to decide whether to park
     and 10 minutes to leave, caps charges at £60 if paid within a fortnight and freezes the maximum
-    at £100, and limits charges for honest mistakes such as a forgotten permit to £20. Issue on 30
-    November 2026 depended on no objection in Parliament. The government's page of 2 December 2026
-    says the Code was issued after the 40 days and will come into force on 21 December 2026. The
-    card moves when it comes into force.
+    at £100, and limits charges for honest mistakes such as a forgotten permit to £20. Delivered on
+    the promised dates: the government's page says the Code was issued on 30 November 2026 and came
+    into force on 21 December 2026, with a short enforcement transition period for some new
+    standards.
 responsible:
   actor_id: hm-government
 origin: llm_intake
@@ -34,6 +34,10 @@ sources:
   - title: >-
       Written ministerial statement HCWS393, 20 Oct 2026: Private Parking Code of Practice
     url: https://questions-statements.parliament.uk/written-statements/detail/2026-10-20/HCWS393
+  - title: >-
+      Ministry of Housing, Communities and Local Government, updated 21 Dec 2026: Private Parking
+      Code of Practice
+    url: https://www.gov.uk/government/publications/private-parking-code-of-practice
 versions:
   - version: 1
     text: >-
@@ -71,6 +75,14 @@ events:
         The government's Private Parking Code of Practice page says the Code was issued under the
         Parking (Code of Practice) Act 2019 after its 40 days before Parliament, and comes into force
         on 21 December 2026
+    evidence_url: https://www.gov.uk/government/publications/private-parking-code-of-practice
+  - date: "2026-12-21"
+    type: delivered
+    text:
+      en: >-
+        The Private Parking Code of Practice comes into force in England, Scotland and Wales,
+        replacing the Single Sector Code, with a short enforcement transition period for some
+        new standards
     evidence_url: https://www.gov.uk/government/publications/private-parking-code-of-practice
 replies: []
 reviews:

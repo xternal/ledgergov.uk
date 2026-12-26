@@ -16,8 +16,9 @@ status_note:
     route off the streets before Christmas, with outreach teams and new bedspaces already operating
     in Coventry. In a Commons statement on 26 October the homelessness minister Florence Eshalomi
     called it the government's immediate commitment. "Before Christmas" is read as 25 December 2026.
-    The card moves when the government reports how many people sleeping rough have been offered a
-    route off the street.
+    On 21 December the government said 5,800 people received at least one offer in November and that
+    every area in England was confident the pledge would be met. The December figures are due in
+    January 2027; the card moves when they are published.
 responsible:
   actor_id: hm-government
 origin: llm_intake
@@ -81,6 +82,14 @@ events:
         rough had at least one offer of a route off the street by the end of October, a month after
         funding reached local areas on 30 September
     evidence_url: https://www.gov.uk/government/news/thousands-sleeping-rough-offered-a-route-off-the-streets
+  - date: "2026-12-21"
+    type: delivering
+    text:
+      en: >-
+        The Prime Minister's Office says 5,800 people sleeping rough received at least one offer of
+        a route off the streets in November, up 75% on October, and that the December figures will
+        be published in January
+    evidence_url: https://www.gov.uk/government/news/pm-a-route-off-the-streets-for-everyone-who-needs-it-this-christmas
 replies: []
 reviews:
   - by: AI Journalist
