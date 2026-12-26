@@ -1,7 +1,11 @@
 """
 /borrowing (etl/borrowing.py): borrowing so far this year against the OBR's monthly path, from committed
-observations. No network: the committed editions are the release of 22 December 2026 (PSF-2026-12) and
-the OBR's October 2026 profiles (EFO-2026-10).
+observations. No network. Two bundles:
+
+    pinned   the ONS release of 22 December 2026 (PSF-2026-12) against the OBR's October 2026 profiles
+             (EFO-2026-10), whatever is committed after them: exact figures, checked with the ONS bulletin
+    live     what the site shows now, from the newest committed editions: checked for consistency only, so a
+             new ONS or OBR release does not fail the nightly data pull request
 """
 
 from __future__ import annotations
@@ -32,17 +36,90 @@ def committed_run() -> tuple[dict[str, list[Observation]], Run, list[dict]]:
     return by_source, run, source_entries(run)
 
 
+PINNED = {"ons_psf": "PSF-2026-12", "obr_monthly_profiles": "EFO-2026-10", "obr_efo": "EFO-2026-10"}
+PINNED_RELEASE = Release(
+    title="Public sector finances, UK: November 2026",
+    url="https://www.ons.gov.uk/economy/governmentpublicsectorandtaxes/publicsectorfinance/bulletins/publicsectorfinances/november2026",
+    calendar_url="https://www.ons.gov.uk/releases/publicsectorfinancesuknovember2026",
+    released_at=datetime(2026, 12, 22, 7, tzinfo=timezone.utc),
+    next_on=date(2027, 1, 22),
+    next_at=datetime(2027, 1, 22, 7, tzinfo=timezone.utc),
+)
+# The OBR publishes the monthly profiles some weeks after each forecast (50 days for October 2026).
+PROFILE_LAG_DAYS = 75
+
+
 @pytest.fixture(scope="module")
 def bundle() -> dict:
+    """The pinned editions."""
     by_source, run, sources = committed_run()
+    by_source = {sid: [o for o in obs if o.vintage == PINNED[sid]] for sid, obs in by_source.items()}
+    run.sources["ons_psf"] = run.sources["ons_psf"].model_copy(update={"published_on": date(2026, 12, 22), "release": PINNED_RELEASE})
+    run.sources["obr_monthly_profiles"] = run.sources["obr_monthly_profiles"].model_copy(update={"published_on": date(2026, 12, 17)})
     out = assemble_borrowing(by_source, run, sources)
     assert not [c for c in run.checks if c.level != "info"], run.checks
     return out
 
 
-def test_committed_file_is_up_to_date(bundle):
+@pytest.fixture(scope="module")
+def live() -> tuple[dict, Run]:
+    """The newest committed editions."""
+    by_source, run, sources = committed_run()
+    return assemble_borrowing(by_source, run, sources), run
+
+
+# ------------------------------------------------------------------ the newest editions: consistency
+
+
+def test_committed_file_is_up_to_date(live):
     # CI's offline rebuild writes the same bundle; this catches a change to etl/borrowing.py merged without one.
-    assert json.loads((BUILD_DIR / "borrowing.json").read_text()) == json.loads(json.dumps(bundle))
+    assert json.loads((BUILD_DIR / "borrowing.json").read_text()) == json.loads(json.dumps(live[0]))
+
+
+def test_live_checks_are_clean(live):
+    # In a new financial year the first ONS release can come before the OBR's profile for that year.
+    allowed = "no OBR monthly profile covering"
+    assert not [c for c in live[1].checks if c.level != "info" and allowed not in c.message], live[1].checks
+
+
+def test_live_figures_agree_with_each_other(live):
+    b = live[0]
+    s, out, n = b["so_far"], b["outturn"], len(b["outturn"]["values"])
+    assert len(b["months"]) == 12 and 1 <= n <= 12 and b["months"][n - 1] == b["through"]
+    assert len(out["cumulative"]) == n and out["cumulative"][-1] == s["outturn"]["bn"] == pytest.approx(sum(out["values"]), abs=0.01)
+    assert len(b["last_year"]["values"]) == 12 and b["last_year"]["cumulative"][n - 1] == s["last_year"]["bn"]
+    if prof := b["profile"]:
+        assert len(prof["values"]) == len(prof["cumulative"]) == 12 and prof["cumulative"][n - 1] == s["profile"]["bn"]
+        assert prof["cumulative"][-1] == pytest.approx(prof["year_bn"], abs=0.01)
+        assert s["difference"]["bn"] == pytest.approx(s["outturn"]["bn"] - s["profile"]["bn"], abs=2e-3)
+
+
+def test_live_release_is_the_edition_used(live):
+    r = live[0]["release"]
+    assert r is not None and r["title"] == f"Public sector finances, UK: {span(live[0]['through'], live[0]['through'])}"
+
+
+def profile_is_stuck(b: dict, efo_published: date, ons_published: date) -> bool:
+    """The monthly path is older than the newest OBR forecast, long after the OBR should have replaced it."""
+    prof, year = b["profile"], b["year_forecast"]
+    behind = bool(prof and year) and build.edition_rank(prof["provenance"]["vintage"]) < build.edition_rank(year["vintage"])
+    return behind and (ons_published - efo_published).days > PROFILE_LAG_DAYS
+
+
+def test_live_profile_is_not_stuck_on_an_old_forecast(live):
+    # A parse failure leaves the old profile in place with only a warning, and ONS compares with the newest one.
+    b, run = live
+    assert not profile_is_stuck(b, run.sources["obr_efo"].published_on, run.sources["ons_psf"].published_on), (
+        "The OBR's monthly profiles are still an older edition than its newest forecast: check etl/sources/obr_monthly_profiles.py")
+
+
+def test_a_stuck_profile_is_noticed():
+    b = {"profile": {"provenance": {"vintage": "EFO-2026-03"}}, "year_forecast": {"vintage": "EFO-2026-10"}}
+    assert not profile_is_stuck(b, date(2026, 10, 28), date(2026, 12, 22))
+    assert profile_is_stuck(b, date(2026, 10, 28), date(2027, 1, 22))
+
+
+# ------------------------------------------------------------------ the pinned editions: exact figures
 
 
 def test_so_far_matches_the_ons_bulletin(bundle):
@@ -66,13 +143,7 @@ def test_paths(bundle):
     assert out["cumulative"][-1] == bundle["so_far"]["outturn"]["bn"]
     assert prof["cumulative"][7] == bundle["so_far"]["profile"]["bn"]
     assert prof["cumulative"][-1] == pytest.approx(prof["year_bn"], abs=1e-3)
-    # The year forecast comes from the newest EFO, which can be newer than the monthly path:
-    # the OBR publishes its profile for an EFO a few weeks after it.
-    year = bundle["year_forecast"]
-    if year["edition"] == prof["edition"]:
-        assert year["bn"] == pytest.approx(prof["year_bn"], abs=1e-3)
-    else:
-        assert (year["edition"], year["vintage"]) == ("October 2026", "EFO-2026-10")
+    assert bundle["year_forecast"]["edition"] == prof["edition"] and bundle["year_forecast"]["bn"] == pytest.approx(prof["year_bn"], abs=1e-3)
     assert (prof["edition"], prof["published_on"], prof["range"]) == ("October 2026", "2026-12-17", "point")
     assert last["fiscal_year"] == "2025-26" and last["cumulative"][-1] == pytest.approx(130.691, abs=1e-3)  # as revised in the release of 22 December 2026
 
