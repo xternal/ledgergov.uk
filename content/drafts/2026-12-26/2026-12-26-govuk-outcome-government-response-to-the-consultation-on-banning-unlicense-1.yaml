@@ -1,0 +1,46 @@
+# Draft from automatic intake. Not published.
+# Editors: check the quote against the source, fill the card, move it to
+# content/promises/ (see content/README.md), or delete it.
+
+# The quote is source_span of sources/govuk-outcome-government-response-to-the-consultation-on-banning-unlicense.txt beside this file
+# (JavaScript string offsets). pnpm validate re-checks it character for character.
+
+draft: llm_intake
+intake_date: "2026-12-26"
+source:
+  id: govuk-outcome-government-response-to-the-consultation-on-banning-unlicense
+  kind: govuk_consultation_outcome
+  url: https://www.gov.uk/government/consultations/consultation-on-banning-unlicensed-gambling-sponsorship/outcome/government-response-to-the-consultation-on-banning-unlicensed-gambling-sponsorship
+  title: >-
+    Government response to the consultation on banning unlicensed gambling sponsorship
+  date: "2026-12-26"
+  venue_label: Consultation outcome (Department for Digital, Culture, Media and Sport)
+quote: >-
+  Having carefully considered the evidence, the government will proceed with a ban on sponsorship
+  and physical advertising by unlicensed gambling companies. The ban will apply across all sectors
+  in Great Britain and will come into force in August 2027.
+source_span: [1232, 1482]
+speaker:
+  name: Vicky Foxcroft
+  role: null
+  party: null
+  member_id: null
+  actor_id: null
+  check: nearby # the name is printed just before the quote; check it
+# Unverified suggestions from the language model. Editors confirm each one at the source.
+suggested:
+  policy_area: public_order
+  who: >-
+    Gambling companies not licensed by the Gambling Commission, and sports clubs, venues and events
+    in Great Britain that they sponsor
+  how_much: null
+  when: August 2027
+  funded_by: null
+  deadline: "2027-08-31"
+why: >-
+  The government will legislate so that sponsorship and physical advertising by gambling companies
+  not licensed by the Gambling Commission is banned across all sectors in Great Britain from August
+  2027.
+confidence: 0.88
+model: claude-opus-5-5
+status: to_review
