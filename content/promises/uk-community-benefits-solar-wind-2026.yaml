@@ -1,0 +1,67 @@
+format: openpromises/1
+id: uk-community-benefits-solar-wind-2026
+headline:
+  en: "Make solar and wind farms pay local areas"
+actor_id: hm-government
+made_on: "2026-12-22"
+venue: press_release
+venue_label:
+  en: >-
+    Press release (Department for Energy Security and Net Zero)
+area: housing_env
+status: promised
+status_note:
+  en: >-
+    Community benefits are funds that developers of energy projects pay to the places that host
+    them. The release puts voluntary commitments and proposals from major projects approved since
+    July 2024 at about £90 million, and says these are not guaranteed payments. It does not say
+    which projects would be eligible, how much they would pay or when the rule would start. The card
+    moves when the Energy Independence Bill becomes law with this duty in it.
+responsible:
+  actor_id: hm-government
+origin: llm_intake
+sources:
+  - title: >-
+      Department for Energy Security and Net Zero press release, 22 Dec 2026: Energy leads
+      government's drive to reindustrialise Britain
+    url: https://www.gov.uk/government/news/energy-leads-governments-drive-to-reindustrialise-britain
+versions:
+  - version: 1
+    text: >-
+      Through the Energy Independence Bill, the government is going further by making community
+      benefits mandatory for eligible new solar and onshore wind farms, ensuring local people get a
+      fair share of the wealth generated on their doorstep.
+    recorded_on: "2026-12-22"
+    source_url: https://www.gov.uk/government/news/energy-leads-governments-drive-to-reindustrialise-britain
+    quote_checked_on: "2026-12-27"
+    parameters:
+      who:
+        en: >-
+          Communities near eligible new solar and onshore wind farms, and the developers who would
+          pay
+      cost:
+        note:
+          en: >-
+            No figure for the mandatory payments has been published.
+      when:
+        en: >-
+          Not stated
+      funded_by:
+        en: >-
+          Developers of eligible new solar and onshore wind farms
+events:
+  - date: "2026-12-22"
+    type: promised
+    text:
+      en: >-
+        The government says the Energy Independence Bill will make community benefits mandatory for
+        eligible new solar and onshore wind farms
+replies: []
+reviews:
+  - by: AI Journalist
+    kind: automated
+    "on": "2026-12-27"
+    note:
+      en: >-
+        Quote checked word for word at the source; dates, figures and links checked against the
+        cited sources.

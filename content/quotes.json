@@ -815,6 +815,12 @@
     "checked_on": "2026-11-15",
     "sha256": "98f5283cb113a03471dfee565f0757f47e09dd6baceb9d25ca474c9251b59e90"
   },
+  "4afd387746e90c6e12e13242b2dcb58cf0d49c2b4ac7493f0f142bdc86bc9528|https://www.gov.uk/government/news/life-saving-overdose-medicine-to-be-available-at-homeless-hostels": {
+    "match": "exact",
+    "url": "https://www.gov.uk/government/news/life-saving-overdose-medicine-to-be-available-at-homeless-hostels",
+    "checked_on": "2026-12-27",
+    "sha256": "4320bbbc509698a590030959e4e3533ff1c795a759ef555fda4761c8ce391020"
+  },
   "4be3ff0eee93e28f679297bc8fef13f076aa496d3490128d960ce2f7bd91733c|https://www.gov.uk/government/news/prime-minister-blocks-hundreds-more-criminals-from-sentencing-changes": {
     "match": "exact",
     "url": "https://www.gov.uk/government/news/prime-minister-blocks-hundreds-more-criminals-from-sentencing-changes",
@@ -2506,6 +2512,12 @@
     "url": "https://www.gov.uk/government/news/failing-water-companies-to-be-brought-into-public-or-not-for-profit-ownership-under-pms-water-overhaul-in-his-10-year-plan-for-britain-17-december-202",
     "checked_on": "2026-12-20",
     "sha256": "5c4309c200871b430e140901ef7f2a7829a9bde42f9b8be66387c8eb84594f93"
+  },
+  "f1aca881c03220256a310264645a4bc111a6f98cd92db087c831cb604e7e1e19|https://www.gov.uk/government/news/energy-leads-governments-drive-to-reindustrialise-britain": {
+    "match": "exact",
+    "url": "https://www.gov.uk/government/news/energy-leads-governments-drive-to-reindustrialise-britain",
+    "checked_on": "2026-12-27",
+    "sha256": "a90f166ec0542b366084430f73e7cb88e3985374e5d5fd1396317fae71b241af"
   },
   "f24b077bd4abe2897bf9cb8dc536e756798117a7ae620bbeb72e809d58e067a4|https://assets.publishing.service.gov.uk/media/6b23ea91151adcdc01d0ca17/Hope_for_Britain.pdf#page=35": {
     "match": "exact",

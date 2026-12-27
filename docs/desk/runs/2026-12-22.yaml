@@ -1,0 +1,35 @@
+# One editor's desk run over one intake pull request (docs/desk/ROUTINE.md, step 7).
+# `candidates` counts quotes (each draft's `quote` and each of its `also`); the outcomes add up to it.
+intake_date: '2026-12-22'
+triaged_on: '2026-12-27'
+by: Claude as AI Journalist (weekly ledger desk, Pavel's Mac)
+pull_request: 301
+drafts: 3
+candidates: 4
+outcomes:
+  card: 2
+  reworded: 0
+  duplicate: 2
+  existing: 0
+  grant: 0
+  done: 0
+  process: 0
+  broad: 0
+  event: 0
+  cap: 0
+  other: 0
+quotes_exact: 2
+new_actors: []
+cards:
+- uk-community-benefits-solar-wind-2026
+- uk-naloxone-homeless-services-2027
+reworded: []
+dropped:
+- draft: 2026-12-22-govuk-life-saving-overdose-medicine-to-be-available-at-homeless-ho-1
+  quote: also[0]
+  code: duplicate
+  note: 'uk-naloxone-homeless-services-2027 (the £500,000 pilot of emergency boxes, in its status note)'
+- draft: 2026-12-22-govuk-outcome-expanding-access-to-naloxone-supply-and-emergency-use-consul-1
+  quote: quote
+  code: duplicate
+  note: 'uk-naloxone-homeless-services-2027 (second source)'
