@@ -1,0 +1,71 @@
+format: openpromises/1
+id: uk-national-river-walks-four-2027
+headline:
+  en: "Create four National River Walks in 2027"
+actor_id: hm-government
+made_on: "2026-12-26"
+venue: press_release
+venue_label:
+  en: >-
+    Press release (Department for Environment, Food & Rural Affairs)
+area: housing_env
+status: promised
+status_note:
+  en: >-
+    The four are on the River Wear in Sunderland (26km), the River Stour in the West Midlands
+    (19km), the River Brent in west London (3.5km) and the River Colne in West Yorkshire (4.98km).
+    The release says the manifesto promised nine, one in every region of England, and that five have
+    now been announced, including the Mersey Valley Way. The card moves when the new routes open.
+responsible:
+  actor_id: hm-government
+origin: llm_intake
+sources:
+  - title: >-
+      Department for Environment, Food & Rural Affairs press release, 26 Dec 2026: Millions of
+      people set to benefit from new National River Walks
+    url: https://www.gov.uk/government/news/millions-of-people-set-to-benefit-from-new-national-river-walks
+versions:
+  - version: 1
+    text: >-
+      More people will enjoy their local rivers and green spaces with four new National River Walks
+      set to be created up and down the country next year.
+    recorded_on: "2026-12-26"
+    source_url: https://www.gov.uk/government/news/millions-of-people-set-to-benefit-from-new-national-river-walks
+    quote_checked_on: "2026-12-27"
+    parameters:
+      who:
+        en: >-
+          Walkers and local people in the North East, Yorkshire, the West Midlands and London
+      cost:
+        note:
+          en: >-
+            £4.4 million for the four routes. The release does not say over what period, so no
+            yearly figure is shown.
+      when:
+        en: >-
+          "Next year" (2027)
+      deadline: "2027-12-31"
+      funded_by:
+        en: >-
+          £4.4 million announced on 26 December 2026
+events:
+  - date: "2026-12-26"
+    type: promised
+    text:
+      en: >-
+        The government says four new National River Walks will be created next year, with £4.4
+        million of funding
+  - date: "2027-12-31"
+    type: deadline
+    text:
+      en: >-
+        Four new National River Walks due to be created in 2027
+replies: []
+reviews:
+  - by: AI Journalist
+    kind: automated
+    "on": "2026-12-27"
+    note:
+      en: >-
+        Quote checked word for word at the source; dates, figures and links checked against the
+        cited sources.
