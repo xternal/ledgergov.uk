@@ -8,13 +8,14 @@ venue: press_release
 venue_label:
   en: "Press release (Ministry of Defence)"
 area: defence
-status: promised
+status: legislated
 status_note:
   en: >-
     From a Ministry of Defence release of 14 December 2026 on new powers against hostile drones.
     It says restricted drone airspace will be extended to a further 155 defence sites by the end
-    of the year, on top of 44 sites restricted in February. The card moves when the MoD or the
-    Civil Aviation Authority confirms the new restrictions are in force.
+    of the year, on top of 44 sites restricted in February. Regulations made on 16 December 2026
+    restrict drone flights over the defence sites they list from 24 December 2026. The card moves
+    when an editor confirms the new restrictions are in force.
 responsible:
   actor_id: hm-government
 origin: llm_intake
@@ -52,6 +53,13 @@ events:
     type: deadline
     text:
       en: "Drone restrictions at 155 more defence sites due by the end of 2026"
+  - date: "2026-12-16"
+    type: legislated
+    text:
+      en: >-
+        The Air Navigation (Restriction of Flying) (Prohibited Places) Regulations 2026 are made,
+        restricting drone flights over the defence sites they list from 24 December 2026
+    evidence_url: https://www.legislation.gov.uk/uksi/2026/1362/made
 replies: []
 reviews:
   - by: AI Journalist
