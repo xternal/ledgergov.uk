@@ -1,0 +1,78 @@
+format: openpromises/1
+id: uk-naloxone-homeless-services-2027
+headline:
+  en: "Overdose antidote at homeless hostels"
+actor_id: hm-government
+made_on: "2026-12-22"
+venue: press_release
+venue_label:
+  en: >-
+    Press release (Department of Health and Social Care)
+area: health
+status: promised
+status_note:
+  en: >-
+    Naloxone can rapidly reverse an opioid overdose. The change covers hostels, day centres,
+    outreach teams and eligible temporary and supported accommodation, and lets the medicine be kept
+    in emergency boxes that anyone can use. A £500,000 pilot of the boxes at around 6 sites in
+    England is expected to launch in early 2027. The consultation outcome says the law will change
+    "as soon as possible", with a UK-wide statutory instrument to be approved by both houses of
+    Parliament and the Northern Ireland Assembly. The card moves when that instrument is made.
+responsible:
+  actor_id: hm-government
+origin: llm_intake
+sources:
+  - title: >-
+      Department of Health and Social Care press release, 22 Dec 2026: Life-saving overdose medicine
+      to be available at homeless hostels
+    url: https://www.gov.uk/government/news/life-saving-overdose-medicine-to-be-available-at-homeless-hostels
+  - title: >-
+      Department of Health and Social Care, 22 Dec 2026: Expanding access to naloxone: supply and
+      emergency use - consultation outcome
+    url: https://www.gov.uk/government/consultations/expanding-access-to-naloxone-supply-and-emergency-use/outcome/expanding-access-to-naloxone-supply-and-emergency-use-consultation-outcome
+versions:
+  - version: 1
+    text: >-
+      Medicine that saves the lives of people suffering an opioid overdose will become more readily
+      available next year thanks to a change in the law.
+
+      Following an extensive consultation, the government will enable eligible services for homeless
+      people to supply naloxone without a prescription.
+    recorded_on: "2026-12-22"
+    source_url: https://www.gov.uk/government/news/life-saving-overdose-medicine-to-be-available-at-homeless-hostels
+    quote_checked_on: "2026-12-27"
+    parameters:
+      who:
+        en: >-
+          People at risk of an opioid overdose, and the homelessness services that support them
+      cost:
+        note:
+          en: >-
+            No cost for the change in the law has been published. The pilot of emergency boxes in
+            England is £500,000.
+      when:
+        en: >-
+          "Next year" (2027), subject to parliamentary approval
+      deadline: "2027-12-31"
+      funded_by: null
+events:
+  - date: "2026-12-22"
+    type: promised
+    text:
+      en: >-
+        The government says it will let eligible services for homeless people supply naloxone
+        without a prescription, with a change in the law next year
+  - date: "2027-12-31"
+    type: deadline
+    text:
+      en: >-
+        Homelessness services due to be able to supply naloxone without a prescription in 2027
+replies: []
+reviews:
+  - by: AI Journalist
+    kind: automated
+    "on": "2026-12-27"
+    note:
+      en: >-
+        Quote checked word for word at the source; dates, figures and links checked against the
+        cited sources.
