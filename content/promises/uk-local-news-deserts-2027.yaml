@@ -1,0 +1,76 @@
+format: openpromises/1
+id: uk-local-news-deserts-2027
+headline:
+  en: "£6m more for local news in 2027"
+actor_id: hm-government
+made_on: "2026-12-23"
+venue: press_release
+venue_label:
+  en: >-
+    Press release (Department for Digital, Culture, Media and Sport)
+area: culture
+status: promised
+status_note:
+  en: >-
+    The release also names fifty organisations sharing £6 million from this year's Local News Fund;
+    this card covers only next year's money. That is £1 million for areas with no dedicated local
+    news outlet and up to £5 million for the wider sector. It gives no date for applications and
+    does not name the areas. The card moves when the 2027 funding opens or is awarded.
+responsible:
+  actor_id: hm-government
+origin: llm_intake
+sources:
+  - title: >-
+      Department for Digital, Culture, Media and Sport press release, 23 Dec 2026: Government backs
+      local journalism with £6 million funding while careers campaign reaches thousands of
+      youngsters
+    url: https://www.gov.uk/government/news/government-backs-local-journalism-with-6-million-funding-while-careers-campaign-reaches-thousands-of-youngsters
+versions:
+  - version: 1
+    text: >-
+      Next year, £1 million from the fund will be dedicated to tackling local ‘news deserts’, areas
+      that have no dedicated local print, online, TV or radio outlet, in collaboration with key
+      community stakeholders and the fund’s steering board. Up to a further £5 million will also be
+      made available next year to continue supporting financial sustainability and innovation in the
+      sector.
+    recorded_on: "2026-12-23"
+    source_url: https://www.gov.uk/government/news/government-backs-local-journalism-with-6-million-funding-while-careers-campaign-reaches-thousands-of-youngsters
+    quote_checked_on: "2026-12-27"
+    parameters:
+      who:
+        en: >-
+          Local news outlets, and people in areas with no dedicated local print, online, TV or radio
+          outlet
+      cost:
+        note:
+          en: >-
+            £1 million for news deserts and up to a further £5 million for the sector, both in 2027.
+            The second figure is a maximum, so no yearly figure is shown.
+      when:
+        en: >-
+          "Next year" (2027)
+      deadline: "2027-12-31"
+      funded_by:
+        en: >-
+          The Local News Fund
+events:
+  - date: "2026-12-23"
+    type: promised
+    text:
+      en: >-
+        The government says £1 million will go to tackling local news deserts next year, with up to
+        a further £5 million for the sector
+  - date: "2027-12-31"
+    type: deadline
+    text:
+      en: >-
+        £1 million for news deserts and up to £5 million more for local news due in 2027
+replies: []
+reviews:
+  - by: AI Journalist
+    kind: automated
+    "on": "2026-12-27"
+    note:
+      en: >-
+        Quote checked word for word at the source; dates, figures and links checked against the
+        cited sources.

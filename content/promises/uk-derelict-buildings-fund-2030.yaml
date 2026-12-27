@@ -1,0 +1,72 @@
+format: openpromises/1
+id: uk-derelict-buildings-fund-2030
+headline:
+  en: "£125m to reopen derelict buildings"
+actor_id: hm-government
+made_on: "2026-12-23"
+venue: press_release
+venue_label:
+  en: >-
+    Press release (Ministry of Housing, Communities and Local Government)
+area: housing_env
+status: promised
+status_note:
+  en: >-
+    The release names the 60 councils in line for money, subject to funding agreements, and says the
+    fund runs until March 2030. First payments of between £1 million and £3 million are expected
+    from early 2027, and councils are to report progress in April 2027. It sets no target for the
+    number of buildings. The card moves when the first payments are made.
+responsible:
+  actor_id: hm-government
+origin: llm_intake
+sources:
+  - title: >-
+      Ministry of Housing, Communities and Local Government press release, 23 Dec 2026: Scourge of
+      boarded-up shops to be tackled under £125 million fund
+    url: https://www.gov.uk/government/news/scourge-of-boarded-up-shops-to-be-tackled-under-125-million-fund
+versions:
+  - version: 1
+    text: >-
+      The Derelict Buildings Fund (DBF) – a £125m government fund that will bring prominent and much
+      loved long-term vacant or derelict buildings back into use – will help 60 councils bring their
+      high streets back to life and restore local pride in their communities.
+    recorded_on: "2026-12-23"
+    source_url: https://www.gov.uk/government/news/scourge-of-boarded-up-shops-to-be-tackled-under-125-million-fund
+    quote_checked_on: "2026-12-27"
+    parameters:
+      who:
+        en: >-
+          60 councils in England, their high streets and the people who use them
+      cost:
+        note:
+          en: >-
+            £125 million in total, running until March 2030. The release gives no split by year and
+            no exact start date, so no yearly figure is shown.
+      when:
+        en: >-
+          First payments expected from early 2027; the fund runs until March 2030
+      deadline: "2030-03-31"
+      funded_by:
+        en: >-
+          The £125 million Derelict Buildings Fund
+events:
+  - date: "2026-12-23"
+    type: promised
+    text:
+      en: >-
+        The government says its £125 million Derelict Buildings Fund will help 60 councils bring
+        long-term vacant or derelict buildings back into use
+  - date: "2030-03-31"
+    type: deadline
+    text:
+      en: >-
+        Derelict Buildings Fund due to finish in March 2030
+replies: []
+reviews:
+  - by: AI Journalist
+    kind: automated
+    "on": "2026-12-27"
+    note:
+      en: >-
+        Quote checked word for word at the source; dates, figures and links checked against the
+        cited sources.

@@ -1457,6 +1457,12 @@
     "checked_on": "2026-10-25",
     "sha256": "10a5c8d720829b8a3086ca68c3390350f74a5cd6b54f67a449a4e43ecf36a88f"
   },
+  "8a4d40230fcf33ec64cb34c6226fe900287390d78dc433b76a5bd6d481b13756|https://www.gov.uk/government/news/scourge-of-boarded-up-shops-to-be-tackled-under-125-million-fund": {
+    "match": "exact",
+    "url": "https://www.gov.uk/government/news/scourge-of-boarded-up-shops-to-be-tackled-under-125-million-fund",
+    "checked_on": "2026-12-27",
+    "sha256": "e172164bb8b23be81b62b6007b954b6332dacbb82998349b256160b86e143a69"
+  },
   "8a8135284cb084c9d73910a7f10b249df76595365fc95498bcf6627753ae156c|https://www.gov.uk/government/news/apache-drone-loyal-wingmen-to-be-delivered-by-anduril-uk-as-defence-signs-latest-uncrewed-contract": {
     "match": "exact",
     "url": "https://www.gov.uk/government/news/apache-drone-loyal-wingmen-to-be-delivered-by-anduril-uk-as-defence-signs-latest-uncrewed-contract",
@@ -1714,6 +1720,12 @@
     "url": "https://www.gov.uk/government/publications/maternity-and-neonatal-action-plan-phase-1/maternity-and-neonatal-action-plan-phase-1",
     "checked_on": "2026-12-13",
     "sha256": "8072253f2f61d6b0a18156e7abc692dc8b5f8cb678758106b992c72382200c2f"
+  },
+  "a36a64be7f5843837bfaf08b88a5759fa113ad54a316fa63ae34e373771c7ac0|https://www.gov.uk/government/news/government-backs-local-journalism-with-6-million-funding-while-careers-campaign-reaches-thousands-of-youngsters": {
+    "match": "exact",
+    "url": "https://www.gov.uk/government/news/government-backs-local-journalism-with-6-million-funding-while-careers-campaign-reaches-thousands-of-youngsters",
+    "checked_on": "2026-12-27",
+    "sha256": "c9907dde939438e8eff473b38661a0fe104348c86fe9494c25b679707fd5566b"
   },
   "a3de48cd6d24ab97fd0c1ef98afcb58f065b64754b38da1a49dd3bae71bf6a3e|https://www.gov.uk/government/publications/vat-electronic-invoicing/e-invoicing-requirements": {
     "match": "exact",
