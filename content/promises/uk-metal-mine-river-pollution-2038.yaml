@@ -1,0 +1,78 @@
+format: openpromises/1
+id: uk-metal-mine-river-pollution-2038
+headline:
+  en: "Halve river pollution from old metal mines"
+actor_id: hm-government
+made_on: "2026-12-21"
+venue: press_release
+venue_label:
+  en: >-
+    Policy paper (Environment Agency): draft Humber River Basin Management Plan 2026
+area: housing_env
+status: delivering
+status_note:
+  en: >-
+    An existing legal target under the Environment Act 2021, restated in a draft plan for the Humber
+    river basin. The paper says metal mines that closed before 2000 pollute about 1,491km of rivers
+    and estuaries in England. It says the programme is on track for 2038, with 5 treatment schemes,
+    20 diffuse interventions and 7 catchment studies delivered, and that up to 40 more treatment
+    schemes are needed. "By 2038" is read as the end of 2038. The card moves when official figures
+    show the polluted length halved.
+responsible:
+  actor_id: hm-government
+origin: llm_intake
+sources:
+  - title: >-
+      Environment Agency, 21 Dec 2026: Draft Humber River Basin Management Plan 2026: summary of the
+      programme of measures
+    url: https://www.gov.uk/government/publications/draft-humber-river-basin-management-plan-2026-summary-of-the-programme-of-measures/draft-humber-river-basin-management-plan-2026-summary-of-the-programme-of-measures
+versions:
+  - version: 1
+    text: >-
+      The Environment Act 2021 target is to halve river and estuary lengths polluted by harmful
+      metals from abandoned metal mines by 2038, against the 2022 baseline of 1,491km.
+    recorded_on: "2026-12-21"
+    source_url: https://www.gov.uk/government/publications/draft-humber-river-basin-management-plan-2026-summary-of-the-programme-of-measures/draft-humber-river-basin-management-plan-2026-summary-of-the-programme-of-measures
+    quote_checked_on: "2026-12-27"
+    parameters:
+      who:
+        en: >-
+          People and wildlife along rivers and estuaries polluted by abandoned metal mines in
+          England
+      cost:
+        note:
+          en: >-
+            No cost has been published.
+      when:
+        en: >-
+          By 2038, against a 2022 baseline
+      deadline: "2038-12-31"
+      funded_by: null
+events:
+  - date: "2026-12-21"
+    type: promised
+    text:
+      en: >-
+        The Environment Agency restates the Environment Act 2021 target to halve the length of
+        rivers and estuaries polluted by abandoned metal mines by 2038
+  - date: "2026-12-21"
+    type: delivering
+    text:
+      en: >-
+        The same paper says the programme has delivered 5 treatment schemes, 20 diffuse
+        interventions and 7 catchment studies
+    evidence_url: https://www.gov.uk/government/publications/draft-humber-river-basin-management-plan-2026-summary-of-the-programme-of-measures/draft-humber-river-basin-management-plan-2026-summary-of-the-programme-of-measures
+  - date: "2038-12-31"
+    type: deadline
+    text:
+      en: >-
+        Length of rivers and estuaries polluted by abandoned metal mines due to be halved by 2038
+replies: []
+reviews:
+  - by: AI Journalist
+    kind: automated
+    "on": "2026-12-27"
+    note:
+      en: >-
+        Quote checked word for word at the source; dates, figures and links checked against the
+        cited sources.

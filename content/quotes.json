@@ -851,6 +851,12 @@
     "checked_on": "2026-10-25",
     "sha256": "c3dd434aaba0bb8f837df0388ddb40a327f32b4bbfb70f18429a6bc9d7d0b381"
   },
+  "4ea8dfda029952d25758c8bc21bd3ec032e69b3bb2a82bc104adcbe5739da05a|https://www.gov.uk/government/publications/draft-humber-river-basin-management-plan-2026-summary-of-the-programme-of-measures/draft-humber-river-basin-management-plan-2026-summary-of-the-programme-of-measures": {
+    "match": "exact",
+    "url": "https://www.gov.uk/government/publications/draft-humber-river-basin-management-plan-2026-summary-of-the-programme-of-measures/draft-humber-river-basin-management-plan-2026-summary-of-the-programme-of-measures",
+    "checked_on": "2026-12-27",
+    "sha256": "b6f6ea8ff538566df33dbb73bf692f2a4bccfe2641a12d47033ab2636fd3d1b7"
+  },
   "4eb10f46fc96b2b094322ca0ffa85587533ed1d4f808ce8c8fad879227b584c2|https://www.gov.uk/government/speeches/pm-speech-launching-the-nhs-long-term-workforce-plan-30-june-2023": {
     "match": "exact",
     "url": "https://www.gov.uk/government/speeches/pm-speech-launching-the-nhs-long-term-workforce-plan-30-june-2023",
@@ -2057,6 +2063,12 @@
     "checked_on": "2026-12-20",
     "sha256": "bfcc8b20d2087c35ca70330a856f7fe95a5ed0c259844059142a6a91ab0b3a96"
   },
+  "c51de2690bab43e6daeff3be5b9a4ec22412a8128c8178b4eef3d665df03167c|https://www.gov.uk/government/news/56-american-leaders-awarded-marshall-scholarships-to-study-in-uk": {
+    "match": "exact",
+    "url": "https://www.gov.uk/government/news/56-american-leaders-awarded-marshall-scholarships-to-study-in-uk",
+    "checked_on": "2026-12-27",
+    "sha256": "df0aaaf4881400de6a5b1514242b58262b5b39912d414814ba2aa0609748e3df"
+  },
   "c758150182e9261b938f8aba9764df755c11aad31b9f87c116748209dfe3db46|https://www.gov.uk/government/news/social-media-to-be-banned-for-under-16s-in-landmark-government-move-to-givekids-their-childhood-back": {
     "match": "exact",
     "url": "https://www.gov.uk/government/news/social-media-to-be-banned-for-under-16s-in-landmark-government-move-to-givekids-their-childhood-back",
@@ -2104,6 +2116,12 @@
     "url": "https://assets.publishing.service.gov.uk/media/6b23ea91151adcdc01d0ca17/Hope_for_Britain.pdf#page=71",
     "checked_on": "2026-12-20",
     "sha256": "e828b057ffa13b0c540d0a60298b7f01c2e7c4407edb5bf1e36a4598fc240c0e"
+  },
+  "cbe857288dbe1802b688dbd5461437e6818dfcb13d5ce243145f4fdfa975a712|https://www.gov.uk/government/news/new-industry-and-lower-bills-for-communities-in-wales-through-ten-year-plan-for-britain": {
+    "match": "exact",
+    "url": "https://www.gov.uk/government/news/new-industry-and-lower-bills-for-communities-in-wales-through-ten-year-plan-for-britain",
+    "checked_on": "2026-12-27",
+    "sha256": "b9acddeb53bc5eee54ceed90abd7f371cc7ffd39cf36d71ca1f94bb80af41d61"
   },
   "cbf18c7c4c7a0a951022e3e6df43cb8d760554b7eb3a670a34779fba1d5aa526|https://www.gov.uk/government/news/first-cut-to-licence-fee-in-history-brings-price-down-for-millions-of-households": {
     "match": "exact",
@@ -2614,6 +2632,12 @@
     "url": "https://www.gov.uk/government/news/government-sets-out-ambition-of-one-million-more-girls-to-be-involved-in-sport-by-fifa-womens-world-cup-2035",
     "checked_on": "2026-11-29",
     "sha256": "ce1ecc11f0808e9ffeb87602c2ab5085f78cd5800c9e61fad5f62310fed1dd07"
+  },
+  "ff1459b6064f3b46223df51d07820daf41a2028497ee333ae239b56b492271ce|https://www.gov.uk/government/publications/salmon-strategy-for-england/salmon-strategy-for-england": {
+    "match": "exact",
+    "url": "https://www.gov.uk/government/publications/salmon-strategy-for-england/salmon-strategy-for-england",
+    "checked_on": "2026-12-27",
+    "sha256": "decc0a5355e5b4ca4f9bbcd075a1461683b46f9a49fb800a408a33a0568fa6ef"
   },
   "ffa062db61fe762b1251f0db17acc204d9fa801da5422f922b718b3615e33fb0|https://www.gov.uk/government/news/jackdaw-gas-field-gets-green-light": {
     "match": "exact",
