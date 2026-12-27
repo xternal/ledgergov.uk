@@ -1,0 +1,65 @@
+format: openpromises/1
+id: uk-marshall-scholarships-extra-10-2026
+headline:
+  en: "10 more Marshall Scholarships a year"
+actor_id: hm-government
+made_on: "2026-12-21"
+venue: press_release
+venue_label:
+  en: >-
+    Press release (Marshall Aid Commemoration Commission)
+area: education
+status: promised
+status_note:
+  en: >-
+    Marshall Scholarships pay for American students to do graduate study at UK universities. The
+    release announces 56 scholars, chosen from more than 1,000 applicants, and says the extra places
+    start with this group. It does not say how many of the 56 are extra, what they cost or who pays.
+    The card moves when a later announcement shows the additional 10 scholarships being awarded.
+responsible:
+  actor_id: hm-government
+origin: llm_intake
+sources:
+  - title: >-
+      Marshall Aid Commemoration Commission press release, 21 Dec 2026: 56 American leaders awarded
+      Marshall Scholarships to study in UK
+    url: https://www.gov.uk/government/news/56-american-leaders-awarded-marshall-scholarships-to-study-in-uk
+versions:
+  - version: 1
+    text: >-
+      Beginning with this cohort, the program will award an additional 10 scholarships annually over
+      the next three years for students pursuing STEM-related fields at universities in Scotland,
+      Wales, and Northern Ireland, investing in future scientists, engineers, researchers, and
+      innovators who will help address many of the most pressing challenges facing both countries.
+    recorded_on: "2026-12-21"
+    source_url: https://www.gov.uk/government/news/56-american-leaders-awarded-marshall-scholarships-to-study-in-uk
+    quote_checked_on: "2026-12-27"
+    parameters:
+      who:
+        en: >-
+          American graduate students of science, technology, engineering and maths, and universities
+          in Scotland, Wales and Northern Ireland
+      cost:
+        note:
+          en: >-
+            No cost has been published.
+      when:
+        en: >-
+          Each year for three years, beginning with the scholars announced in December 2026
+      funded_by: null
+events:
+  - date: "2026-12-21"
+    type: promised
+    text:
+      en: >-
+        The Marshall Aid Commemoration Commission says the programme will award an additional 10
+        scholarships a year over the next three years
+replies: []
+reviews:
+  - by: AI Journalist
+    kind: automated
+    "on": "2026-12-27"
+    note:
+      en: >-
+        Quote checked word for word at the source; dates, figures and links checked against the
+        cited sources.

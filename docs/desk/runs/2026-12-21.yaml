@@ -1,0 +1,65 @@
+# One editor's desk run over one intake pull request (docs/desk/ROUTINE.md, step 7).
+# `candidates` counts quotes (each draft's `quote` and each of its `also`); the outcomes add up to it.
+intake_date: '2026-12-21'
+triaged_on: '2026-12-27'
+by: Claude as AI Journalist (weekly ledger desk, Pavel's Mac)
+pull_request: 300
+drafts: 8
+candidates: 13
+outcomes:
+  card: 4
+  reworded: 0
+  duplicate: 0
+  existing: 9
+  grant: 0
+  done: 0
+  process: 0
+  broad: 0
+  event: 0
+  cap: 0
+  other: 0
+quotes_exact: 4
+new_actors: []
+cards:
+- uk-marshall-scholarships-extra-10-2026
+- uk-gas-bill-tax-scrapped-2028
+- uk-metal-mine-river-pollution-2038
+- uk-salmon-barriers-105-2032
+reworded: []
+dropped:
+- draft: 2026-12-21-govuk-driving-home-for-christmas-new-parking-rules-take-effect-1
+  quote: quote
+  code: existing
+  note: 'uk-private-parking-code-2026, whose delivered event already names the short transition period'
+- draft: 2026-12-21-govuk-environment-secretary-hails-british-farmers-and-food-produce-1
+  quote: quote
+  code: existing
+  note: 'uk-sfi-reopen-2027; the release now says the 2027 scheme will end first come, first served, but the card is Dame Angela Eagle''s and the words are Defra''s, so it is for an editor'
+- draft: 2026-12-21-govuk-new-industry-and-lower-bills-for-communities-in-wales-throug-1
+  quote: also[0]
+  code: existing
+  note: 'uk-gas-standing-charges-2027'
+- draft: 2026-12-21-govuk-new-industry-and-lower-bills-for-communities-in-wales-throug-1
+  quote: also[1]
+  code: existing
+  note: 'uk-energy-costs-neighbours-2036'
+- draft: 2026-12-21-govuk-new-industry-and-lower-bills-for-communities-in-wales-throug-1
+  quote: also[2]
+  code: existing
+  note: 'uk-rail-60p-mile-cap-2027'
+- draft: 2026-12-21-govuk-new-industry-and-lower-bills-for-communities-in-wales-throug-1
+  quote: also[3]
+  code: existing
+  note: 'uk-great-british-railways-2026, uk-gbr-loyalty-scheme-2027 and uk-gbr-performance-standards-2027'
+- draft: 2026-12-21-govuk-new-industry-and-lower-bills-for-communities-in-wales-throug-1
+  quote: also[4]
+  code: existing
+  note: 'uk-lords-elected-senate-2029'
+- draft: 2026-12-21-govuk-pm-a-route-off-the-streets-for-everyone-who-needs-it-this-ch-1
+  quote: quote
+  code: existing
+  note: 'uk-rough-sleepers-route-off-street-2026, which already cites this release'
+- draft: 2026-12-21-govuk-pm-a-route-off-the-streets-for-everyone-who-needs-it-this-ch-2
+  quote: quote
+  code: existing
+  note: 'uk-rough-sleeping-settled-homes-2026'

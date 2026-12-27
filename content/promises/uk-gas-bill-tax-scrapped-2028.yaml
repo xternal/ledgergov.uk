@@ -1,0 +1,68 @@
+format: openpromises/1
+id: uk-gas-bill-tax-scrapped-2028
+headline:
+  en: "Scrap the planned tax on gas bills"
+actor_id: hm-government
+made_on: "2026-12-21"
+venue: press_release
+venue_label:
+  en: >-
+    Press release (Wales Office)
+area: economic_affairs
+status: promised
+status_note:
+  en: >-
+    From a Wales Office release on what the ten-year plan, Hope for Britain, means for Wales; GOV.UK
+    dates it 21 December 2026. It does not say which planned tax it means, what the tax would have
+    raised or how the change will be made. The reform of electricity standing charges in the same
+    sentence has its own card. The card moves when the government names the tax and sets out how it
+    will be dropped.
+responsible:
+  actor_id: hm-government
+origin: llm_intake
+sources:
+  - title: >-
+      Wales Office press release, 21 Dec 2026: New industry and lower bills for communities in Wales
+      through ten-year Plan for Britain
+    url: https://www.gov.uk/government/news/new-industry-and-lower-bills-for-communities-in-wales-through-ten-year-plan-for-britain
+versions:
+  - version: 1
+    text: >-
+      The planned tax on gas bills will be scrapped in 2028, and electricity standing charges
+      reformed so the fixed cost of being connected comes down.
+    recorded_on: "2026-12-21"
+    source_url: https://www.gov.uk/government/news/new-industry-and-lower-bills-for-communities-in-wales-through-ten-year-plan-for-britain
+    quote_checked_on: "2026-12-27"
+    parameters:
+      who:
+        en: >-
+          Households and others who pay gas bills
+      cost:
+        note:
+          en: >-
+            No cost has been published.
+      when:
+        en: >-
+          In 2028
+      deadline: "2028-12-31"
+      funded_by: null
+events:
+  - date: "2026-12-21"
+    type: promised
+    text:
+      en: >-
+        The Wales Office says the planned tax on gas bills will be scrapped in 2028
+  - date: "2028-12-31"
+    type: deadline
+    text:
+      en: >-
+        Planned tax on gas bills due to be scrapped in 2028
+replies: []
+reviews:
+  - by: AI Journalist
+    kind: automated
+    "on": "2026-12-27"
+    note:
+      en: >-
+        Quote checked word for word at the source; dates, figures and links checked against the
+        cited sources.
