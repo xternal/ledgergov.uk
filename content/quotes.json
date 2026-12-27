@@ -203,6 +203,12 @@
     "checked_on": "2026-11-15",
     "sha256": "8a5df5af190488bee820e045d8b86633bb1bbc8dd789b88d0fb08e77a7e5b0a7"
   },
+  "14f1e5f87948702feabade6e7fbab2d56b1af3344c140e274e181fb2b74e4974|https://www.gov.uk/government/news/christmas-comes-early-for-british-food-producers-as-government-announces-new-export-push-to-win-back-europe": {
+    "match": "exact",
+    "url": "https://www.gov.uk/government/news/christmas-comes-early-for-british-food-producers-as-government-announces-new-export-push-to-win-back-europe",
+    "checked_on": "2026-12-27",
+    "sha256": "5c0bccac312fb5ceaba39bc4d42f27d7dee1b87fd1904abcf44cbb6796501075"
+  },
   "15a76df312d196d2030b3912acfcc64ff591f7764b94837c1f1f7ddb6430f44c|https://www.gov.uk/government/news/quantum-firms-backed-to-keep-railways-running-and-cut-waiting-lists-as-uk-harnesses-potential-of-future-tech": {
     "match": "exact",
     "url": "https://www.gov.uk/government/news/quantum-firms-backed-to-keep-railways-running-and-cut-waiting-lists-as-uk-harnesses-potential-of-future-tech",
@@ -2158,6 +2164,12 @@
     "url": "https://www.gov.uk/government/news/technology-to-bolster-justice-for-victims-as-government-responds-to-leveson",
     "checked_on": "2026-10-13",
     "sha256": "524c3b9ea355c8047e01f63575643c78199a3cbb108737371f4143af61278d46"
+  },
+  "cdeafbc533882840f52ac243a011f3a6d58b1fc09ee444ba5c0d40e283761a8d|https://www.gov.uk/government/news/over-150-defence-sites-become-anti-drone-zones-as-part-of-enhanced-base-security-measures": {
+    "match": "exact",
+    "url": "https://www.gov.uk/government/news/over-150-defence-sites-become-anti-drone-zones-as-part-of-enhanced-base-security-measures",
+    "checked_on": "2026-12-27",
+    "sha256": "d30c37e75a2fb18b124d9243b611709f0f3766e7ef3ad2b9e47dc09c5a64900c"
   },
   "ce4609042efa64a1a96eab3509243d9135f4121fff2497dc7a2445dc25a3bb42|https://www.gov.uk/government/news/10000-young-people-to-get-foot-in-the-door-of-britains-tech-sector-as-work-placements-rolled-out-across-the-country": {
     "match": "exact",
