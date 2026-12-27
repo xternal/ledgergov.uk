@@ -8,13 +8,14 @@ venue: parliament
 venue_label:
   en: "Written ministerial statement"
 area: economic_affairs
-status: promised
+status: delivered
 status_note:
   en: >-
     The second government tariff package of 2026, after one in June covering pasta, fruit juice and
     tuna, the Treasury's release of 26 October says. It lists garlic, gherkins, marmalades, sweets,
-    plant-based drinks, kerosene (4%) and fertilisers among the products. Neither source gives the
-    date the suspensions start. The card moves when the suspensions are in force.
+    plant-based drinks, kerosene (4%) and fertilisers among the products. The Treasury said on 26
+    November 2026 that the suspensions were in force from that day; they last until December 2028,
+    and until December 2027 for fertilisers.
 responsible:
   actor_id: hm-government
 origin: llm_intake
@@ -26,6 +27,10 @@ sources:
       HM Treasury press release, 26 Oct 2026: Everyday fixes to make life easier for millions of
       Britons
     url: https://www.gov.uk/government/news/everyday-fixes-to-make-life-easier-for-millions-of-britons
+  - title: >-
+      HM Treasury press release, 26 Nov 2026: Tariffs cut to give breathing space to families with
+      the food shop
+    url: https://www.gov.uk/government/news/tariffs-cut-to-give-breathing-space-to-families-with-the-food-shop
 versions:
   - version: 1
     text: >-
@@ -55,6 +60,13 @@ events:
       en: >-
         The Chancellor says import tariffs will be suspended on over 100 food products, fertilisers
         and kerosene heating oil
+  - date: "2026-11-26"
+    type: delivered
+    text:
+      en: >-
+        The Treasury says tariffs are cut from today on more than 100 products, including food,
+        fertilisers and kerosene heating oil
+    evidence_url: https://www.gov.uk/government/news/tariffs-cut-to-give-breathing-space-to-families-with-the-food-shop
 replies: []
 reviews:
   - by: AI Journalist

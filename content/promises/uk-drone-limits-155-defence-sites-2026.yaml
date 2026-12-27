@@ -8,14 +8,15 @@ venue: press_release
 venue_label:
   en: "Press release (Ministry of Defence)"
 area: defence
-status: legislated
+status: delivered
 status_note:
   en: >-
     From a Ministry of Defence release of 14 December 2026 on new powers against hostile drones.
     It says restricted drone airspace will be extended to a further 155 defence sites by the end
     of the year, on top of 44 sites restricted in February. Regulations made on 16 December 2026
-    restrict drone flights over the defence sites they list from 24 December 2026. The card moves
-    when an editor confirms the new restrictions are in force.
+    restrict drone flights over the defence sites they list from 24 December 2026. On that day the
+    Ministry of Defence said the restrictions had taken effect over 155 new sites, a week before the
+    deadline.
 responsible:
   actor_id: hm-government
 origin: llm_intake
@@ -24,6 +25,10 @@ sources:
       Press release (Ministry of Defence), 14 Dec 2026: New powers to detect, deter and defeat
       hostile drones
     url: https://www.gov.uk/government/news/new-powers-to-detect-deter-and-defeat-hostile-drones
+  - title: >-
+      Press release (Ministry of Defence), 24 Dec 2026: Over 150 defence sites become 'anti-drone
+      zones' as part of enhanced base security measures
+    url: https://www.gov.uk/government/news/over-150-defence-sites-become-anti-drone-zones-as-part-of-enhanced-base-security-measures
 versions:
   - version: 1
     text: >-
@@ -60,6 +65,13 @@ events:
         The Air Navigation (Restriction of Flying) (Prohibited Places) Regulations 2026 are made,
         restricting drone flights over the defence sites they list from 24 December 2026
     evidence_url: https://www.legislation.gov.uk/uksi/2026/1362/made
+  - date: "2026-12-24"
+    type: delivered
+    text:
+      en: >-
+        The Ministry of Defence says restricted airspace is introduced over 155 new sites across
+        the UK, taking effect on 24 December 2026
+    evidence_url: https://www.gov.uk/government/news/over-150-defence-sites-become-anti-drone-zones-as-part-of-enhanced-base-security-measures
 replies: []
 reviews:
   - by: AI Journalist

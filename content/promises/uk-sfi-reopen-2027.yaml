@@ -15,7 +15,9 @@ status_note:
     second 2026 window, for farmers with at least three hectares, closed the day it opened because
     its budget had been allocated; across both 2026 windows £310m went to new agreements. The
     Environment Secretary says the government will learn from this year's windows, including
-    alternatives to first come, first served. The card moves when the 2027 window opens.
+    alternatives to first come, first served. On 21 December 2026 the environment department said
+    the 2027 scheme "will end the first-come, first-served approach". The card moves when the 2027
+    window opens.
 responsible:
   actor_id: hm-government
 origin: llm_intake
@@ -24,6 +26,10 @@ sources:
       Written ministerial statement HCWS354, 12 Oct 2026: Department for Environment, Food and Rural
       Affairs activity during the conference recess
     url: https://questions-statements.parliament.uk/written-statements/detail/2026-10-12/HCWS354
+  - title: >-
+      Department for Environment, Food & Rural Affairs press release, 21 Dec 2026: Environment
+      Secretary hails British farmers and food producers at the "heart of Christmas"
+    url: https://www.gov.uk/government/news/environment-secretary-hails-british-farmers-and-food-producers-at-the-heart-of-christmas
 versions:
   - version: 1
     text: >-
