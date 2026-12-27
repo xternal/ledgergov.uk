@@ -1,0 +1,14 @@
+series_id,period,geography,value,unit,kind,source_id,vintage,quality,method_note
+fiscal.psnb,2026-27,UK,133.196005,gbp_bn,forecast,obr_monthly_profiles,EFO-2026-10,sourced,The 2026-27 total of the OBR's monthly profiles: its October 2026 forecast for the year.
+psf.psnb_ex,2026-04,UK,22.849994,gbp_bn,forecast,obr_monthly_profiles,EFO-2026-10,sourced,OBR monthly profile consistent with its October 2026 forecast for 2026-27; the OBR calls the profiles broad-brush and illustrative.
+psf.psnb_ex,2026-05,UK,18.804399,gbp_bn,forecast,obr_monthly_profiles,EFO-2026-10,sourced,OBR monthly profile consistent with its October 2026 forecast for 2026-27; the OBR calls the profiles broad-brush and illustrative.
+psf.psnb_ex,2026-06,UK,12.92055,gbp_bn,forecast,obr_monthly_profiles,EFO-2026-10,sourced,OBR monthly profile consistent with its October 2026 forecast for 2026-27; the OBR calls the profiles broad-brush and illustrative.
+psf.psnb_ex,2026-07,UK,0.223076,gbp_bn,forecast,obr_monthly_profiles,EFO-2026-10,sourced,OBR monthly profile consistent with its October 2026 forecast for 2026-27; the OBR calls the profiles broad-brush and illustrative.
+psf.psnb_ex,2026-08,UK,16.248343,gbp_bn,forecast,obr_monthly_profiles,EFO-2026-10,sourced,OBR monthly profile consistent with its October 2026 forecast for 2026-27; the OBR calls the profiles broad-brush and illustrative.
+psf.psnb_ex,2026-09,UK,26.238484,gbp_bn,forecast,obr_monthly_profiles,EFO-2026-10,sourced,OBR monthly profile consistent with its October 2026 forecast for 2026-27; the OBR calls the profiles broad-brush and illustrative.
+psf.psnb_ex,2026-10,UK,19.044645,gbp_bn,forecast,obr_monthly_profiles,EFO-2026-10,sourced,OBR monthly profile consistent with its October 2026 forecast for 2026-27; the OBR calls the profiles broad-brush and illustrative.
+psf.psnb_ex,2026-11,UK,9.248161,gbp_bn,forecast,obr_monthly_profiles,EFO-2026-10,sourced,OBR monthly profile consistent with its October 2026 forecast for 2026-27; the OBR calls the profiles broad-brush and illustrative.
+psf.psnb_ex,2026-12,UK,17.433962,gbp_bn,forecast,obr_monthly_profiles,EFO-2026-10,sourced,OBR monthly profile consistent with its October 2026 forecast for 2026-27; the OBR calls the profiles broad-brush and illustrative.
+psf.psnb_ex,2027-01,UK,-34.022741,gbp_bn,forecast,obr_monthly_profiles,EFO-2026-10,sourced,OBR monthly profile consistent with its October 2026 forecast for 2026-27; the OBR calls the profiles broad-brush and illustrative.
+psf.psnb_ex,2027-02,UK,11.793753,gbp_bn,forecast,obr_monthly_profiles,EFO-2026-10,sourced,OBR monthly profile consistent with its October 2026 forecast for 2026-27; the OBR calls the profiles broad-brush and illustrative.
+psf.psnb_ex,2027-03,UK,12.413379,gbp_bn,forecast,obr_monthly_profiles,EFO-2026-10,sourced,OBR monthly profile consistent with its October 2026 forecast for 2026-27; the OBR calls the profiles broad-brush and illustrative.

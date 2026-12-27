@@ -471,6 +471,7 @@ Every actor's page tells their promises as one story, the same for every actor (
 * **A late release** changes nothing: the page keeps the last release and says when the next one was due. The staleness check warns 31 days after the last release and fails CI 10 days later.
 * **A changed ONS file** (a renamed series, a moved file) makes `ons_psf` fail to parse; the run keeps the committed release and logs a `fetch` warning, so no data pull request opens. If no data pull request appears the morning after a release, run `etl/.venv/bin/python -m etl.build --only ons_psf` locally and read the warning.
 * **A new OBR forecast** (the Budget) moves the whole-year figure at once (`obr_efo`); the page says the comparison still uses the older monthly path until the OBR publishes the new one, which `obr_monthly_profiles` then picks up.
+* **The tests** (`etl/tests/test_borrowing.py`) check exact figures on one pinned release (PSF-2026-12) and only consistency on the newest one, so a new release needs no edit to them. They fail if the monthly path is still older than the newest OBR forecast 75 days after it, counted to the latest ONS release: the parser has probably stopped reading the OBR file.
 
 ## 18. Official portraits on actor pages
 
