@@ -8,16 +8,16 @@ venue: parliament
 venue_label:
   en: Written ministerial statement
 area: economic_affairs
-status: promised
+status: legislated
 status_note:
   en: >-
     The Employment Rights Act 2025 puts a new duty on employers to give workers a written statement
     about their right to join a trade union. The government's consultation response, published on 25
     September, provides for a standard statement drafted by the government, covering what trade
     unions do, recognised unions, the Certification Officer's list and statutory rights on
-    membership. The duty is planned to come into force on 1 January 2027 for new workers, with
-    existing workers to receive the statement by 6 April 2027. The card moves when the duty comes
-    into force.
+    membership. Regulations made on 12 November 2026 bring the detail into force on 1 January 2027
+    for new workers and give employers until 5 April 2027 to give the statement to existing workers.
+    The card moves again when the duty is in force.
 responsible:
   actor_id: hm-government
 origin: llm_intake
@@ -25,6 +25,9 @@ sources:
   - title: >-
       Written ministerial statement HCWS372, 13 Oct 2026: Make Work Pay Implementation
     url: https://questions-statements.parliament.uk/written-statements/detail/2026-10-13/HCWS372
+  - title: >-
+      The Statement of Trade Union Rights Regulations 2026 (SI 2026/1193)
+    url: https://www.legislation.gov.uk/uksi/2026/1193/made
 versions:
   - version: 1
     text: >-
@@ -54,6 +57,13 @@ events:
     type: deadline
     text:
       en: Existing workers due to receive the trade union statement by 6 April 2027
+  - date: "2026-11-12"
+    type: legislated
+    text:
+      en: >-
+        The Statement of Trade Union Rights Regulations 2026 are made, coming into force on 1
+        January 2027
+    evidence_url: https://www.legislation.gov.uk/uksi/2026/1193/made
 replies: []
 reviews:
   - by: AI Journalist

@@ -8,15 +8,15 @@ venue: press_release
 venue_label:
   en: Press release (HM Treasury)
 area: economic_affairs
-status: promised
+status: delivered
 status_note:
   en: >-
     One of five "everyday fixes" the Chancellor announced ahead of the Budget. It is the
     government's second cost-of-living tariff package this year; the notes list garlic, gherkins,
     marmalades, sweets, plant-based drinks, kerosene and fertilisers among the products. With the
     suspensions already in place, the release says households could save up to £21 a year on their
-    food shop. It does not say when the cuts take effect. The card moves when the tariff cuts are in
-    force.
+    food shop. The Treasury said on 26 November 2026 that the cuts were in force from that day; they
+    last until December 2028, and until December 2027 for fertilisers.
 responsible:
   actor_id: hm-government
 origin: llm_intake
@@ -25,6 +25,10 @@ sources:
       HM Treasury press release, 26 Oct 2026: Everyday fixes to make life easier for millions of
       Britons
     url: https://www.gov.uk/government/news/everyday-fixes-to-make-life-easier-for-millions-of-britons
+  - title: >-
+      HM Treasury press release, 26 Nov 2026: Tariffs cut to give breathing space to families with
+      the food shop
+    url: https://www.gov.uk/government/news/tariffs-cut-to-give-breathing-space-to-families-with-the-food-shop
 versions:
   - version: 1
     text: >-
@@ -53,6 +57,13 @@ events:
       en: >-
         The Chancellor announces the removal of import tariffs on more than 100 products, including
         food, fertiliser and kerosene
+  - date: "2026-11-26"
+    type: delivered
+    text:
+      en: >-
+        The Treasury says tariffs are cut from today on more than 100 products, including food,
+        fertilisers and kerosene heating oil
+    evidence_url: https://www.gov.uk/government/news/tariffs-cut-to-give-breathing-space-to-families-with-the-food-shop
 replies: []
 reviews:
   - by: AI Journalist
