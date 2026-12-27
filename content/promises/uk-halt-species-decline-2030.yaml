@@ -1,0 +1,75 @@
+format: openpromises/1
+id: uk-halt-species-decline-2030
+headline:
+  en: "Halt the decline of species by 2030"
+actor_id: hm-government
+made_on: "2026-12-23"
+venue: press_release
+venue_label:
+  en: >-
+    Policy paper (Department for Environment, Food & Rural Affairs): Pollinator Action Plan 2026 to
+    2031
+area: housing_env
+status: promised
+status_note:
+  en: >-
+    A legal target under the Environment Act 2021, restated in a plan for bees and other
+    pollinators. "Commitment 15" is its number in the government's Environmental Improvement Plan
+    for England, revised in 2025. The pollinator plan itself was published on 23 December 2026, so
+    this card follows the species target. "By 2030" is read as the end of 2030. The card moves when
+    official figures show whether the decline in species has stopped.
+responsible:
+  actor_id: hm-government
+origin: llm_intake
+sources:
+  - title: >-
+      Department for Environment, Food & Rural Affairs, 23 Dec 2026: Pollinator Action Plan: 2026 to
+      2031 (PDF), introduction
+    url: https://assets.publishing.service.gov.uk/media/6b2bdd9f337626e2f3df8d95/Pollinator_Action_Plan_2026_to_2031.pdf
+  - title: >-
+      Department for Environment, Food & Rural Affairs, 23 Dec 2026: Pollinator Action Plan 2026 to
+      2031 (publication page)
+    url: https://www.gov.uk/government/publications/pollinator-action-plan-2026-to-2031
+versions:
+  - version: 1
+    text: >-
+      Commitment 15 is to halt species decline by 2030 (a statutory target in the Environment Act
+      2021), and within this commitment is an action to produce a new Pollinator Action Plan in
+      2026.
+    recorded_on: "2026-12-23"
+    source_url: https://assets.publishing.service.gov.uk/media/6b2bdd9f337626e2f3df8d95/Pollinator_Action_Plan_2026_to_2031.pdf
+    quote_checked_on: "2026-12-27"
+    parameters:
+      who:
+        en: >-
+          Wildlife in England, and people who depend on it, farmers included
+      cost:
+        note:
+          en: >-
+            No cost has been published.
+      when:
+        en: >-
+          By 2030
+      deadline: "2030-12-31"
+      funded_by: null
+events:
+  - date: "2026-12-23"
+    type: promised
+    text:
+      en: >-
+        The environment department restates the Environment Act 2021 target to halt species decline
+        by 2030
+  - date: "2030-12-31"
+    type: deadline
+    text:
+      en: >-
+        Decline of species due to be halted by 2030
+replies: []
+reviews:
+  - by: AI Journalist
+    kind: automated
+    "on": "2026-12-27"
+    note:
+      en: >-
+        Quote checked word for word at the source; dates, figures and links checked against the
+        cited sources.

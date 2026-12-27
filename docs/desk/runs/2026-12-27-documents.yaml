@@ -1,0 +1,38 @@
+# One weekly editor's desk run over the week's big GOV.UK documents (docs/desk/ROUTINE.md, steps 6 and 7).
+# Counts are of the commitments weighed in the documents read; each has exactly one outcome.
+intake_date: "2026-12-27" # documents published 20 to 27 December 2026 (GOV.UK search, policy and engagement)
+triaged_on: "2026-12-27"
+by: Claude as AI Journalist (weekly ledger desk, Pavel's Mac)
+pull_request: PRNUM
+sources_read: 2
+candidates: 5
+outcomes:
+  card: 1
+  reworded: 0
+  duplicate: 0
+  existing: 1
+  grant: 0
+  done: 0
+  process: 2
+  broad: 1
+  event: 0
+  cap: 0
+  other: 0
+quotes_exact: 1
+new_actors: []
+cards:
+  - uk-halt-species-decline-2030
+reworded: []
+documents:
+  - { title: "Pollinator Action Plan 2026 to 2031 (Defra, 23 Dec, PDF only)", url: "https://www.gov.uk/government/publications/pollinator-action-plan-2026-to-2031", cards: [uk-halt-species-decline-2030] }
+  - { title: "UK National Radon Action Plan, second edition (UKHSA, 23 Dec, PDF only; searched for dates and targets, none found)", url: "https://www.gov.uk/government/publications/uk-national-radon-action-plan-nrap-second-edition", cards: [] }
+skipped: # listed by the search but not read in full
+  - "70 documents listed; 6 were already read by the daily intake or are cited by cards (Hope for Britain, the Salmon strategy, the naloxone and gambling sponsorship outcomes, the Humber programme of measures and the DfT biodiversity duty statement)"
+  - "The other 2026 draft river basin management plan papers (Environment Agency, 21 Dec): consultation drafts and their assessments, for the same programme as the Humber paper"
+  - "Not new this week (older documents updated): the duty to inform workers of the right to join a union (response of 25 September 2026), the Fair Work Agency enforcement policy (April 2026)"
+  - "Open consultations and calls for evidence (proposals, not commitments), and tax, fisheries, prison, trade and committee documents"
+dropped:
+  - { source: pollinator-action-plan-2026-to-2031, code: existing, quote: "effectively conserve and manage 30% of land and sea by 2030", note: "uk-nature-30-by-30-2030" }
+  - { source: pollinator-action-plan-2026-to-2031, code: process, quote: "Incorporate farm wildlife bundles into future Sustainable Farming Incentive (SFI) scheme rounds" }
+  - { source: pollinator-action-plan-2026-to-2031, code: process, quote: "Progress will be reported in the EIP Annual Progress Report, and the full Plan will be reviewed in 2031." }
+  - { source: pollinator-action-plan-2026-to-2031, code: broad, quote: "restore or create more than 500,000 hectares of wildlife-rich habitat", note: "a legal target, but the plan gives no date for it" }

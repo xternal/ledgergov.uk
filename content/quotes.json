@@ -2045,6 +2045,12 @@
     "checked_on": "2026-10-20",
     "sha256": "37a6c05142fab14e815f90a538c6cb7e482726891466366c4fb1fe669d312a8b"
   },
+  "c4b96e435ade2915c4a2ccf91e12d901f7ebc4b7547ed8bc602ad09c51b1d27e|https://assets.publishing.service.gov.uk/media/6b2bdd9f337626e2f3df8d95/Pollinator_Action_Plan_2026_to_2031.pdf": {
+    "match": "exact",
+    "url": "https://assets.publishing.service.gov.uk/media/6b2bdd9f337626e2f3df8d95/Pollinator_Action_Plan_2026_to_2031.pdf",
+    "checked_on": "2026-12-27",
+    "sha256": "10e0ade0f790a3779c1bba404616e408a9c4b355c80bb3a581d7b3e1560669b7"
+  },
   "c4db30b844e12969e586e0c8773038068b74072fb38b919967469ce7ff226bb7|https://www.gov.uk/government/news/millions-more-trees-on-the-way-for-communities-across-the-country": {
     "match": "exact",
     "url": "https://www.gov.uk/government/news/millions-more-trees-on-the-way-for-communities-across-the-country",
