@@ -2,7 +2,7 @@
 OBR monthly profiles: the March 2026 file, end to end from recorded copies (no network).
 
 fixtures/obr_monthly_profiles holds the workbook as OBR serves it (downloaded on 2026-10-12, byte for
-byte) and a verbatim slice of https://obr.uk/monthly-public-finances-briefing/ with the link to it.
+byte), the October 2026 one (downloaded on 2026-12-26), whose year column is headed "Oct 26" and not "Oct26", and a verbatim slice of https://obr.uk/monthly-public-finances-briefing/ with the link to it.
 """
 
 from __future__ import annotations
@@ -49,6 +49,17 @@ def test_borrowing_month_by_month():
     assert (year.period, round(year.value, 3)) == ("2026-27", 115.461)
     assert sum(o.value for o in months.values()) == pytest.approx(year.value, abs=1e-6)
     efo = {o.period: o.value for o in build.read_committed("obr_efo") if o.series_id == "fiscal.psnb" and o.vintage == "EFO-2026-03"}
+    assert year.value == pytest.approx(efo["2026-27"], abs=1e-6)
+
+
+def test_october_2026_file():
+    """Its year column is headed "Oct 26 EFO Forecast", with a space the March file ("Mar26") does not have."""
+    obs = mp.parse([raw(FIX / "October_2026_EFO_monthly_profiles.xlsx", "EFO-2026-10")])
+    months = {o.period: o.value for o in obs if o.series_id == "psf.psnb_ex"}
+    [year] = [o for o in obs if o.series_id == "fiscal.psnb"]
+    assert sorted(months) == MONTHS and mp.SOURCE.published_on == date(2026, 12, 17)
+    assert (year.period, round(year.value, 3)) == ("2026-27", 133.196)
+    efo = {o.period: o.value for o in build.read_committed("obr_efo") if o.series_id == "fiscal.psnb" and o.vintage == "EFO-2026-10"}
     assert year.value == pytest.approx(efo["2026-27"], abs=1e-6)
 
 
@@ -118,9 +129,9 @@ def test_fetch_end_to_end(monkeypatch, tmp_path):
     assert (r.url, r.fetched_url, r.vintage, r.archived_at) == (LINK, FILE, "EFO-2026-03", None)
     assert seen == [mp.PAGE_URL, LINK, FILE]
     assert (mp.SOURCE.url, mp.SOURCE.title) == (LINK, "OBR March 2026 Economic and fiscal outlook monthly profiles")
-    # The same observations as the committed edition.
+    # The same observations as the committed edition (later ones are committed beside it).
     key = lambda o: (o.series_id, o.period, round(o.value, 6), o.kind, o.vintage, o.method_note)
-    assert {key(o) for o in mp.parse([r])} == {key(o) for o in build.read_committed("obr_monthly_profiles")}
+    assert {key(o) for o in mp.parse([r])} == {key(o) for o in build.read_committed("obr_monthly_profiles") if o.vintage == "EFO-2026-03"}
 
 
 def test_fetch_asks_the_archive_when_obr_refuses(monkeypatch):
