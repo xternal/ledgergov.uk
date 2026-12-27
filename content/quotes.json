@@ -1787,6 +1787,12 @@
     "checked_on": "2026-10-27",
     "sha256": "c7089c8baae93b508b00a37c0dab07584b8e76d326e0c914cf6cc5c88cb6b5a4"
   },
+  "a9fd7250d83649b519ca0145b55d067a4828e458495a965e82c384780d5633cd|https://www.gov.uk/government/news/millions-of-people-set-to-benefit-from-new-national-river-walks": {
+    "match": "exact",
+    "url": "https://www.gov.uk/government/news/millions-of-people-set-to-benefit-from-new-national-river-walks",
+    "checked_on": "2026-12-27",
+    "sha256": "9b1aa5df677525b15cd10066f6f9abb1dc0c8904eb6691bb3c420a7aaefbafdc"
+  },
   "ab653f78f6a9a0365041c8acfe7cabbde43711e8be0e474afe8e2c32c1accdd7|https://www.gov.uk/government/news/everyday-fixes-to-make-life-easier-for-millions-of-britons": {
     "match": "exact",
     "url": "https://www.gov.uk/government/news/everyday-fixes-to-make-life-easier-for-millions-of-britons",
@@ -2356,6 +2362,12 @@
     "url": "https://www.gov.uk/government/publications/trees-action-plan-for-england-2026-to-2030/trees-action-plan-for-england-2026-to-2030-html-version",
     "checked_on": "2026-11-29",
     "sha256": "d4d3b2f1562294586e18363ed2eb3a7929de5dab8837cde164677ac611ba0178"
+  },
+  "dd50b65664286bcded94329719f903490d33b7c974785cfab7e0f72387ca05ca|https://www.gov.uk/government/news/unlicensed-gambling-firms-to-be-kicked-out-of-sport-in-time-for-the-202728-football-season": {
+    "match": "exact",
+    "url": "https://www.gov.uk/government/news/unlicensed-gambling-firms-to-be-kicked-out-of-sport-in-time-for-the-202728-football-season",
+    "checked_on": "2026-12-27",
+    "sha256": "def2926ab7a03503d8e3162ca7cf77738bf900a5f69706bd3e1f1ad461c883a9"
   },
   "dd53f760c9a256abcfc28e536e3c61531cfaae56f184b808cdfc60c9570a2a94|https://www.gov.uk/government/news/costs-cut-prime-minister-secures-deal-with-eu-to-cut-costs-keep-prices-down-and-create-opportunities-for-young-people-worth-up-to-17-billion-per-year": {
     "match": "exact",

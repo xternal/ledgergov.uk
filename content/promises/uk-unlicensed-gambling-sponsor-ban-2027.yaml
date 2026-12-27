@@ -1,0 +1,77 @@
+format: openpromises/1
+id: uk-unlicensed-gambling-sponsor-ban-2027
+headline:
+  en: "Ban unlicensed gambling sponsorship"
+actor_id: hm-government
+made_on: "2026-12-26"
+venue: press_release
+venue_label:
+  en: >-
+    Press release (Department for Digital, Culture, Media and Sport)
+area: culture
+status: promised
+status_note:
+  en: >-
+    The ban covers sponsorship, naming rights and physical advertising in Great Britain by gambling
+    firms with no Gambling Commission licence, in every sector and not only sport. The consultation
+    outcome says adverts shown only to audiences outside Great Britain are not covered. Limits on
+    online advertising are to follow "when Parliamentary time allows". "From August 2027" is read as
+    in force by 31 August 2027. The card moves when the secondary legislation is made.
+responsible:
+  actor_id: hm-government
+origin: llm_intake
+sources:
+  - title: >-
+      Department for Digital, Culture, Media and Sport press release, 26 Dec 2026: Unlicensed
+      gambling firms to be kicked out of sport in time for the 2027/28 football season
+    url: https://www.gov.uk/government/news/unlicensed-gambling-firms-to-be-kicked-out-of-sport-in-time-for-the-202728-football-season
+  - title: >-
+      Department for Digital, Culture, Media and Sport, 26 Dec 2026: Government response to the
+      consultation on banning unlicensed gambling sponsorship
+    url: https://www.gov.uk/government/consultations/consultation-on-banning-unlicensed-gambling-sponsorship/outcome/government-response-to-the-consultation-on-banning-unlicensed-gambling-sponsorship
+versions:
+  - version: 1
+    text: >-
+      The Government is moving forward with the ban following a consultation that showed
+      overwhelming support for the proposal. It will come into force from August 2027, before the
+      start of the next football season, with no exemption for existing contracts. Secondary
+      legislation will be brought forward to introduce the ban and breaching it will be a criminal
+      offence.
+    recorded_on: "2026-12-26"
+    source_url: https://www.gov.uk/government/news/unlicensed-gambling-firms-to-be-kicked-out-of-sport-in-time-for-the-202728-football-season
+    quote_checked_on: "2026-12-27"
+    parameters:
+      who:
+        en: >-
+          Gambling firms without a British licence, the sports clubs and events they sponsor, and
+          fans
+      cost:
+        note:
+          en: >-
+            No cost has been published.
+      when:
+        en: >-
+          From August 2027, before the next football season
+      deadline: "2027-08-31"
+      funded_by: null
+events:
+  - date: "2026-12-26"
+    type: promised
+    text:
+      en: >-
+        The government says a ban on sponsorship and physical advertising by unlicensed gambling
+        firms will come into force from August 2027
+  - date: "2027-08-31"
+    type: deadline
+    text:
+      en: >-
+        Ban on sponsorship by unlicensed gambling firms due in force in August 2027
+replies: []
+reviews:
+  - by: AI Journalist
+    kind: automated
+    "on": "2026-12-27"
+    note:
+      en: >-
+        Quote checked word for word at the source; dates, figures and links checked against the
+        cited sources.
