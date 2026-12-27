@@ -1,0 +1,66 @@
+format: openpromises/1
+id: uk-food-export-advisers-2026
+headline:
+  en: "Six more staff to help food exporters"
+actor_id: hm-government
+made_on: "2026-12-24"
+venue: press_release
+venue_label:
+  en: >-
+    Press release (Department for Environment, Food & Rural Affairs)
+area: economic_affairs
+status: promised
+status_note:
+  en: >-
+    Three export advisers would work across England, and three more attachés in Europe would take
+    the environment department's team there from two to five. The release also promises workshops,
+    "Meet the Buyer" events and a "Buy British in Europe" campaign. It gives no start date and no
+    budget. The card moves when the department says the advisers and attachés are in post.
+responsible:
+  actor_id: hm-government
+origin: llm_intake
+sources:
+  - title: >-
+      Department for Environment, Food & Rural Affairs press release, 24 Dec 2026: Christmas comes
+      early for British food producers as government announces new export push to win back Europe
+    url: https://www.gov.uk/government/news/christmas-comes-early-for-british-food-producers-as-government-announces-new-export-push-to-win-back-europe
+versions:
+  - version: 1
+    text: >-
+      The exports package will see three new export advisers work across England, teaming up with
+      regional mayors and local food, drink and farming businesses to champion the best British
+      products in every postcode.
+
+      In Europe, three more attachés take Defra’s team there from two to five, to warm up European
+      buyers and help UK exporters if problems arise at the border.
+    recorded_on: "2026-12-24"
+    source_url: https://www.gov.uk/government/news/christmas-comes-early-for-british-food-producers-as-government-announces-new-export-push-to-win-back-europe
+    quote_checked_on: "2026-12-27"
+    parameters:
+      who:
+        en: >-
+          British food, drink and farming businesses that export or want to
+      cost:
+        note:
+          en: >-
+            No cost has been published.
+      when:
+        en: >-
+          Not stated
+      funded_by: null
+events:
+  - date: "2026-12-24"
+    type: promised
+    text:
+      en: >-
+        The government announces three new export advisers in England and three more food and
+        farming attachés in Europe
+replies: []
+reviews:
+  - by: AI Journalist
+    kind: automated
+    "on": "2026-12-27"
+    note:
+      en: >-
+        Quote checked word for word at the source; dates, figures and links checked against the
+        cited sources.
