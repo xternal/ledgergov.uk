@@ -63,6 +63,11 @@ events:
     text:
       en: >-
         Southampton hub due to begin production (in 2026, read as the end of the year)
+  - date: 2027-01-01
+    type: deadline_missed
+    text:
+      en: The deadline passed with no evidence of delivery recorded. An editor confirms or corrects this within 30 days.
+    auto: true
 replies: []
 reviews:
   - by: AI Journalist
