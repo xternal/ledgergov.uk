@@ -1,0 +1,71 @@
+format: openpromises/1
+id: uk-cadets-180000-2035
+headline:
+  en: Grow the Cadet Forces to 180,000 by 2035
+actor_id: hm-government
+made_on: "2026-11-30"
+venue: press_release
+venue_label:
+  en: Press release (Ministry of Defence)
+area: defence
+status: promised
+status_note:
+  en: >-
+    The Cadet Action Plan sets this as a goal: 10% more cadets by 2030 and 30% more by 2035, from
+    around 137,000. “By 2035” is read as 31 December 2035. The release gives £1.4 million a year
+    more for cyber qualifications, and no cost for the whole plan. The card moves when the Ministry
+    of Defence publishes cadet numbers against the goal.
+responsible:
+  actor_id: hm-government
+origin: llm_intake
+sources:
+  - title: >-
+      Ministry of Defence press release, 30 Nov 2026: Ambitious Cadet Action Plan will grow Cadet
+      Forces and expand opportunities for young people
+    url: https://www.gov.uk/government/news/ambitious-cadet-action-plan-will-grow-cadet-forces-and-expand-opportunities-for-young-people
+versions:
+  - version: 1
+    text: >-
+      The new Cadet Action Plan (CAP) sets out an ambitious programme of expansion and evolution,
+      with a goal of increasing cadet participation by 10% by 2030 and 30% by 2035. This would see
+      cadet numbers rise from around 137,000 today to more than 150,000 by 2030 and up to 180,000 by
+      2035.
+    recorded_on: "2026-11-30"
+    source_url: https://www.gov.uk/government/news/ambitious-cadet-action-plan-will-grow-cadet-forces-and-expand-opportunities-for-young-people
+    quote_checked_on: "2027-01-01"
+    parameters:
+      who:
+        en: >-
+          Young people across the UK, particularly from disadvantaged backgrounds, rural communities
+          and under-represented groups
+      cost:
+        note:
+          en: >-
+            The release gives an extra £1.4 million a year for cadets’ cyber qualifications and no
+            cost for the whole plan.
+      when:
+        en: >-
+          More than 150,000 cadets by 2030 and up to 180,000 by 2035
+      deadline: "2035-12-31"
+      funded_by: null
+events:
+  - date: "2026-11-30"
+    type: promised
+    text:
+      en: >-
+        The Cadet Action Plan sets a goal of more than 150,000 cadets by 2030 and up to 180,000 by
+        2035
+  - date: "2035-12-31"
+    type: deadline
+    text:
+      en: >-
+        Up to 180,000 cadets due by 2035 (end of the year, editorial date)
+replies: []
+reviews:
+  - by: AI Journalist
+    kind: automated
+    "on": "2027-01-01"
+    note:
+      en: >-
+        Quote checked word for word at the source; dates, figures and links checked against the
+        cited sources.

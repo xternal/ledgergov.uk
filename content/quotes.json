@@ -47,6 +47,12 @@
     "checked_on": "2026-10-25",
     "sha256": "0ff07a7f00aec6d4f1f5c566beee3c54e2a28bb3adc0a81e0a11bd12dabba639"
   },
+  "04dbbb70a460f6d875b721e10a8377957c1fcd7155158aa474246b829ca21f19|https://www.gov.uk/government/news/curriculum-overhaul-matched-by-testing-shake-up-to-help-every-child-succeed": {
+    "match": "exact",
+    "url": "https://www.gov.uk/government/news/curriculum-overhaul-matched-by-testing-shake-up-to-help-every-child-succeed",
+    "checked_on": "2027-01-01",
+    "sha256": "244757a352b60e456ef369626301ce1458c68aa9c0c0b3e137cfbd90cca46aed"
+  },
   "054824181a3ef305b7a95efc4b69bbe9f1bee41747cbbf11c04c0a576a8d4529|https://www.gov.uk/government/news/pm-puts-the-brakes-on-rip-off-parking-charges-and-car-scams": {
     "match": "exact",
     "url": "https://www.gov.uk/government/news/pm-puts-the-brakes-on-rip-off-parking-charges-and-car-scams",
@@ -70,6 +76,12 @@
     "url": "https://www.gov.uk/government/speeches/pm-speech-at-the-innovation-nation-summit-9-october-2026",
     "checked_on": "2026-10-20",
     "sha256": "76aaa2380e0d4443fb1c228497d76cb54a390de05ddd4f0ccdf3603ec0759334"
+  },
+  "063ac27d6fa0fb65ab4c6ddb7e07ee853b56321bb67ab11ff800742c3e762dbd|https://www.gov.uk/government/news/new-curriculum-will-make-school-unmissable": {
+    "match": "exact",
+    "url": "https://www.gov.uk/government/news/new-curriculum-will-make-school-unmissable",
+    "checked_on": "2027-01-01",
+    "sha256": "223e4c551eff5172b02e15cf0eab345d0a18bf4841d111ac1090d34a54d09ece"
   },
   "064fec3f3b3921eec1f735431922f532ffa87bf20b8a4bc85fbce1e727d13083|https://hansard.parliament.uk/Commons/2026-10-15/debates/971754D8-183E-459F-8404-390D4E0A0C0E/NationalCareService": {
     "match": "exact",
@@ -107,11 +119,23 @@
     "checked_on": "2026-12-06",
     "sha256": "4eb00113092a612171a9dabc430a009e2b7b6dd0ce81a68a7b89d3784aa091db"
   },
+  "07eb19954c94de6f0f5c4a53098e077559dfc21badcf3f3b596d14c963a726e6|https://www.gov.uk/government/news/curriculum-overhaul-matched-by-testing-shake-up-to-help-every-child-succeed": {
+    "match": "exact",
+    "url": "https://www.gov.uk/government/news/curriculum-overhaul-matched-by-testing-shake-up-to-help-every-child-succeed",
+    "checked_on": "2027-01-01",
+    "sha256": "244757a352b60e456ef369626301ce1458c68aa9c0c0b3e137cfbd90cca46aed"
+  },
   "08716a1b877f172551f1c2db2d40b6f30d28eee44014db390b9b1041e047ee38|https://www.kemibadenoch.org.uk/news/kemi-badenoch-mp-net-zero-has-failed-and-made-your-electricity-more-expensive-heres-my-plan": {
     "match": "exact",
     "url": "https://www.kemibadenoch.org.uk/news/kemi-badenoch-mp-net-zero-has-failed-and-made-your-electricity-more-expensive-heres-my-plan",
     "checked_on": "2026-10-20",
     "sha256": "72e8f4468a5218999e207b9193115e1fb02a92b96cd6ae5379df9b4f8b4a86b5"
+  },
+  "09352fa2a61636ee4e854f7bb1afaaddedd2a0294b8ec12da07698f3d8da2034|https://www.gov.uk/government/news/local-audit-overhaul-to-better-protect-taxpayers-money": {
+    "match": "exact",
+    "url": "https://www.gov.uk/government/news/local-audit-overhaul-to-better-protect-taxpayers-money",
+    "checked_on": "2027-01-01",
+    "sha256": "131dcf79f1452d0cf1e18e20a2cafdd976a092a5f2a377cb9d7cdeceed4c8216"
   },
   "09c5e584556a0b67bea9b91f704e64068bc56d35f350bbe87d89f98974b03885|https://assets.publishing.service.gov.uk/media/6b23ea91151adcdc01d0ca17/Hope_for_Britain.pdf#page=39": {
     "match": "exact",
@@ -178,6 +202,12 @@
     "url": "https://www.gov.uk/government/publications/maternity-and-neonatal-action-plan-phase-1/maternity-and-neonatal-action-plan-phase-1",
     "checked_on": "2026-12-13",
     "sha256": "8072253f2f61d6b0a18156e7abc692dc8b5f8cb678758106b992c72382200c2f"
+  },
+  "12715c039e5cf15e77c0014dfdf507a32826643f51a000f0421bd897bd5f0d12|https://www.gov.uk/government/news/ambitious-cadet-action-plan-will-grow-cadet-forces-and-expand-opportunities-for-young-people": {
+    "match": "exact",
+    "url": "https://www.gov.uk/government/news/ambitious-cadet-action-plan-will-grow-cadet-forces-and-expand-opportunities-for-young-people",
+    "checked_on": "2027-01-01",
+    "sha256": "a3a0dffce8468755c10798a8ca31ac8f78224a34883d140224eb20af8a0abf54"
   },
   "136efbd211b738fb8b4384273f50c0271ade9634531f43522f5aab1a2b2da1bc|https://assets.publishing.service.gov.uk/media/6b23ea91151adcdc01d0ca17/Hope_for_Britain.pdf#page=76": {
     "match": "exact",
@@ -280,6 +310,12 @@
     "url": "https://www.gov.uk/government/news/new-legal-package-to-make-justice-more-affordable",
     "checked_on": "2026-12-13",
     "sha256": "110f71055f119a0559426ef9c1b7dcca0e890ba57d408e25e3d1bc3436458897"
+  },
+  "1c4a15b0348abccdfec68143bb80c59e0c1b544f950ed8df3c00c19049c7701f|https://www.gov.uk/government/news/new-curriculum-will-make-school-unmissable": {
+    "match": "exact",
+    "url": "https://www.gov.uk/government/news/new-curriculum-will-make-school-unmissable",
+    "checked_on": "2027-01-01",
+    "sha256": "223e4c551eff5172b02e15cf0eab345d0a18bf4841d111ac1090d34a54d09ece"
   },
   "1c4df3c381bda807314aaaaa215257cef623400697b8e77f9193afecea1d0849|https://assets.publishing.service.gov.uk/media/6b23ea91151adcdc01d0ca17/Hope_for_Britain.pdf#page=128": {
     "match": "exact",
@@ -863,6 +899,12 @@
     "checked_on": "2026-10-25",
     "sha256": "c3dd434aaba0bb8f837df0388ddb40a327f32b4bbfb70f18429a6bc9d7d0b381"
   },
+  "4e41c0fe500eb008057b927f230335793cac922ab63a40389b64a0aba71bcc08|https://hansard.parliament.uk/Commons/2026-11-30/debates/E991E9C7-DFCA-4A7A-AF37-8015845E3913/CurriculumAndAssessmentReform": {
+    "match": "exact",
+    "url": "https://hansard.parliament.uk/Commons/2026-11-30/debates/E991E9C7-DFCA-4A7A-AF37-8015845E3913/CurriculumAndAssessmentReform",
+    "checked_on": "2027-01-01",
+    "sha256": "812dd071e7ca162e4c15275c569f54ffb129ab7193eae65a957efae9640ba10d"
+  },
   "4ea8dfda029952d25758c8bc21bd3ec032e69b3bb2a82bc104adcbe5739da05a|https://www.gov.uk/government/publications/draft-humber-river-basin-management-plan-2026-summary-of-the-programme-of-measures/draft-humber-river-basin-management-plan-2026-summary-of-the-programme-of-measures": {
     "match": "exact",
     "url": "https://www.gov.uk/government/publications/draft-humber-river-basin-management-plan-2026-summary-of-the-programme-of-measures/draft-humber-river-basin-management-plan-2026-summary-of-the-programme-of-measures",
@@ -904,6 +946,12 @@
     "url": "https://www.gov.uk/government/news/britains-biggest-hospitality-brands-partner-with-government-to-deliver-100000-jobs-for-neet-young-people",
     "checked_on": "2026-10-18",
     "sha256": "e6f59989d21ce10712c6ae4f7a856c5e96d81fd4eb1b5a28601225a907486412"
+  },
+  "5141002060f1d29cd0720dd57edb6b334ec2479b0c66cdbfeb46e038bddba621|https://www.gov.uk/government/news/over-700000-extra-train-seats-every-week-on-publicly-owned-services-from-december": {
+    "match": "exact",
+    "url": "https://www.gov.uk/government/news/over-700000-extra-train-seats-every-week-on-publicly-owned-services-from-december",
+    "checked_on": "2027-01-01",
+    "sha256": "e7631064375fc037e2533ef243e2a81b870788fa2804eb54ce7f3be4622434db"
   },
   "5169ff464154120b1acab0e0bec410651061cb09dc0218cf177162f6f63350ca|https://questions-statements.parliament.uk/written-statements/detail/2026-10-12/HCWS364": {
     "match": "exact",
@@ -976,6 +1024,12 @@
     "url": "https://hansard.parliament.uk/Commons/2026-11-12/debates/920376F3-251F-409D-BD8D-BA5A5B8A3D19/GazaHumanitarianSituation",
     "checked_on": "2026-11-15",
     "sha256": "a8b337137152760fb1cc784746b207e5c00ffc58b2a1494e47f6b0519a7a30a1"
+  },
+  "57dd05aeb2f17b9b98fc7d314bf02548724f70611c327c0291199a995ecd86c5|https://www.gov.uk/government/news/curriculum-overhaul-matched-by-testing-shake-up-to-help-every-child-succeed": {
+    "match": "exact",
+    "url": "https://www.gov.uk/government/news/curriculum-overhaul-matched-by-testing-shake-up-to-help-every-child-succeed",
+    "checked_on": "2027-01-01",
+    "sha256": "244757a352b60e456ef369626301ce1458c68aa9c0c0b3e137cfbd90cca46aed"
   },
   "58565777b30bf34280903b976962c582d0c9e28f7db6ded4247d8d3d83579c68|https://www.gov.uk/government/speeches/prime-ministers-speech-on-ai-26-october-2023": {
     "match": "exact",
@@ -1211,6 +1265,12 @@
     "checked_on": "2026-11-22",
     "sha256": "b22ec8b98dde245c1b97b4813f62b5eebc22d5782d1baaf17a77cd558158c112"
   },
+  "6dc84fc8df352f1c425231512f2bcde002f98915939abd3bafc5a8eb50399119|https://questions-statements.parliament.uk/written-statements/detail/2026-11-30/HCWS515": {
+    "match": "exact",
+    "url": "https://questions-statements.parliament.uk/written-statements/detail/2026-11-30/HCWS515",
+    "checked_on": "2027-01-01",
+    "sha256": "067fd4d071a68a3e52cc2483a9c0b184c5869a5c97352c8efd127ba2b830aead"
+  },
   "6efcbda2900f3ff1be3aabbb03e2e32b1e9b6469198a597518b579bbcd233ce3|https://questions-statements.parliament.uk/written-statements/detail/2026-11-17/HCWS479": {
     "match": "exact",
     "url": "https://questions-statements.parliament.uk/written-statements/detail/2026-11-17/HCWS479",
@@ -1420,6 +1480,12 @@
     "url": "https://assets.publishing.service.gov.uk/media/6b23ea91151adcdc01d0ca17/Hope_for_Britain.pdf#page=170",
     "checked_on": "2026-12-20",
     "sha256": "e828b057ffa13b0c540d0a60298b7f01c2e7c4407edb5bf1e36a4598fc240c0e"
+  },
+  "880a71b33e97e58f972dd9bc5c0e86d0af11ee687c704713f4b05e0680b4421d|https://www.gov.uk/government/news/curriculum-overhaul-matched-by-testing-shake-up-to-help-every-child-succeed": {
+    "match": "exact",
+    "url": "https://www.gov.uk/government/news/curriculum-overhaul-matched-by-testing-shake-up-to-help-every-child-succeed",
+    "checked_on": "2027-01-01",
+    "sha256": "244757a352b60e456ef369626301ce1458c68aa9c0c0b3e137cfbd90cca46aed"
   },
   "8852bc70b128eb3d696e3b6c4462edaf340b14c112b0a96cfb327c2f0b6ca705|https://www.gov.uk/government/publications/our-national-broadcaster-personal-local-universal-the-bbc-royal-charter-review-white-paper/our-national-broadcaster-personal-local-universal-the-bbc-royal-charter-review-white-paper": {
     "match": "exact",
@@ -1793,6 +1859,12 @@
     "checked_on": "2026-12-27",
     "sha256": "9b1aa5df677525b15cd10066f6f9abb1dc0c8904eb6691bb3c420a7aaefbafdc"
   },
+  "aaf5244573b370cce656af0716e98e22cde3db7aa756393b13f3d302c16d258b|https://hansard.parliament.uk/Commons/2026-11-30/debates/4D6FC562-14F0-41C9-AB72-C30012F1A274/CyberIncidentDepartmentForWorkAndPensions": {
+    "match": "exact",
+    "url": "https://hansard.parliament.uk/Commons/2026-11-30/debates/4D6FC562-14F0-41C9-AB72-C30012F1A274/CyberIncidentDepartmentForWorkAndPensions",
+    "checked_on": "2027-01-01",
+    "sha256": "5eeb2c97a68b6bdc661597e723872a035a84019e4a21e1f11e392f535ed0a0de"
+  },
   "ab653f78f6a9a0365041c8acfe7cabbde43711e8be0e474afe8e2c32c1accdd7|https://www.gov.uk/government/news/everyday-fixes-to-make-life-easier-for-millions-of-britons": {
     "match": "exact",
     "url": "https://www.gov.uk/government/news/everyday-fixes-to-make-life-easier-for-millions-of-britons",
@@ -1840,6 +1912,12 @@
     "url": "https://www.gov.uk/government/publications/environment-act-2021-post-legislative-scrutiny-memorandum/environment-act-2021-post-legislative-scrutiny-memorandum",
     "checked_on": "2026-11-08",
     "sha256": "bc55a492e0ed7155866baeaaccb3415b0a54d08b9caaae398a2810373eaa7934"
+  },
+  "b055c1b30a0b353d49e82c35acf05b0e30e16b95050c97d28a3e64344aaae5f5|https://www.gov.uk/government/news/care-leavers-to-be-fast-tracked-into-work-through-guaranteed-jobs-scheme": {
+    "match": "exact",
+    "url": "https://www.gov.uk/government/news/care-leavers-to-be-fast-tracked-into-work-through-guaranteed-jobs-scheme",
+    "checked_on": "2027-01-01",
+    "sha256": "bc6047e4bef49888223f9a0b4c6a9470f4e2b2856f3dbd42320c985481b72cb1"
   },
   "b0570603b00422ba986cc938f3b3897c2e6a717cea142dd17bbe212fa65e35ca|https://www.gov.uk/government/news/great-british-railways-takes-shape-as-hq-and-apprenticeship-scheme-confirmed": {
     "match": "exact",

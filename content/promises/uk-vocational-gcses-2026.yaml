@@ -11,10 +11,11 @@ area: education
 status: promised
 status_note:
   en: >-
-    The release says this is part of the Prime Minister's commitment, made in his first week in the
-    role, to put technical education on an equal footing with the traditional academic path. It
-    gives no date for the first Vocational GCSEs, no subjects and no cost. The card moves when the
-    government publishes the qualifications or the date schools start teaching them.
+    The October release gave no date. On 30 November 2026 the Department for Education said new and
+    reformed vocational GCSEs will begin to be introduced from September 2029, read as 30 September.
+    Its policy paper of the same day calls that an ambition for the first subjects, and says
+    existing technical awards will be defunded subject by subject as the new GCSEs arrive. No cost
+    is given. The card moves when the first subjects’ content is published.
 responsible:
   actor_id: hm-government
 origin: llm_intake
@@ -23,6 +24,14 @@ sources:
       Department for Work and Pensions press release, 15 Oct 2026: Britain's biggest hospitality
       brands partner with Government to deliver 100,000 jobs for NEET young people
     url: https://www.gov.uk/government/news/britains-biggest-hospitality-brands-partner-with-government-to-deliver-100000-jobs-for-neet-young-people
+  - title: >-
+      Department for Education press release, 30 Nov 2026: New curriculum will make school
+      unmissable
+    url: https://www.gov.uk/government/news/new-curriculum-will-make-school-unmissable
+  - title: >-
+      Department for Education policy paper, 30 Nov 2026: Education for all: extending excellence to
+      vocational and technical education at key stage 4
+    url: https://www.gov.uk/government/publications/education-for-all-extending-excellence-to-vocational-and-technical-education-at-key-stage-4/education-for-all-extending-excellence-to-vocational-and-technical-education-at-key-stage-4
 versions:
   - version: 1
     text: >-
@@ -45,6 +54,26 @@ versions:
       when:
         en: Not stated
       funded_by: null
+  - version: 2
+    text: >-
+      From September 2029, new and reformed vocational GCSEs will begin to be introduced. They will
+      sit within the GCSE framework, using the same 9 to 1 grading structure and extending high
+      expectations to technical and vocational education.
+    recorded_on: "2026-11-30"
+    source_url: https://www.gov.uk/government/news/new-curriculum-will-make-school-unmissable
+    quote_checked_on: "2027-01-01"
+    parameters:
+      who:
+        en: >-
+          Pupils aged 14 to 16 choosing vocational subjects; the new qualifications replace the
+          current Technical Awards
+      cost:
+        note:
+          en: No cost has been published.
+      when:
+        en: From September 2029
+      deadline: "2029-09-30"
+      funded_by: null
 events:
   - date: "2026-10-15"
     type: promised
@@ -52,6 +81,17 @@ events:
       en: >-
         The government says new Vocational GCSEs will be created and will replace the current
         Technical Awards
+  - date: "2026-11-30"
+    type: reworded
+    text:
+      en: >-
+        The Department for Education gives a date: new and reformed vocational GCSEs will begin to
+        be introduced from September 2029
+    evidence_url: https://www.gov.uk/government/news/new-curriculum-will-make-school-unmissable
+  - date: "2029-09-30"
+    type: deadline
+    text:
+      en: First new vocational GCSEs due from September 2029
 replies: []
 reviews:
   - by: AI Journalist

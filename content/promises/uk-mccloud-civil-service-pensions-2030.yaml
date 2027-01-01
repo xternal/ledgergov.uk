@@ -1,0 +1,68 @@
+format: openpromises/1
+id: uk-mccloud-civil-service-pensions-2030
+headline:
+  en: Finish the civil service pension remedy by 2030
+actor_id: sally-jameson
+made_on: "2026-11-30"
+venue: parliament
+venue_label:
+  en: Written ministerial statement
+area: social_protection
+status: promised
+status_note:
+  en: >-
+    The McCloud remedy lets members choose their pension benefits for 2015 to 2022, after age
+    discrimination in the 2015 pension reforms. About 98,000 complex cases remain. Statements are to
+    go out from the second quarter of 2027 to August 2029, and each member then has 12 months to
+    choose. The earlier target was to issue the statements by the end of March 2027. Summer 2030 is
+    read as 31 August 2030. The card moves when the first of these statements are issued.
+responsible:
+  actor_id: hm-government
+origin: llm_intake
+sources:
+  - title: >-
+      Written ministerial statement HCWS515, 30 Nov 2026: Civil Service Pension Scheme: McCloud
+      Remedy Update
+    url: https://questions-statements.parliament.uk/written-statements/detail/2026-11-30/HCWS515
+versions:
+  - version: 1
+    text: >-
+      With the final statements due to be issued in summer 2029, we anticipate completing the
+      implementation of the remedy by summer 2030.
+    recorded_on: "2026-11-30"
+    source_url: https://questions-statements.parliament.uk/written-statements/detail/2026-11-30/HCWS515
+    quote_checked_on: "2027-01-01"
+    parameters:
+      who:
+        en: >-
+          About 98,000 members of the Civil Service Pension Scheme
+      cost:
+        note:
+          en: >-
+            The statement gives no cost; it says the work is part of the main contract with Capita.
+      when:
+        en: >-
+          Statements from the second quarter of 2027 to August 2029; finished by summer 2030
+      deadline: "2030-08-31"
+      funded_by: null
+events:
+  - date: "2026-11-30"
+    type: promised
+    text:
+      en: >-
+        The Cabinet Office minister gives a new timetable: final statements in summer 2029 and the
+        remedy finished by summer 2030
+  - date: "2030-08-31"
+    type: deadline
+    text:
+      en: >-
+        McCloud remedy for civil service pensions due to be finished (summer 2030, editorial date)
+replies: []
+reviews:
+  - by: AI Journalist
+    kind: automated
+    "on": "2027-01-01"
+    note:
+      en: >-
+        Quote checked word for word at the source; dates, figures and links checked against the
+        cited sources.

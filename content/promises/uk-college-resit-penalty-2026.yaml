@@ -1,0 +1,61 @@
+format: openpromises/1
+id: uk-college-resit-penalty-2026
+headline:
+  en: End the college penalty for skipped resits
+actor_id: hm-government
+made_on: "2026-11-30"
+venue: press_release
+venue_label:
+  en: Press release (Department for Education)
+area: education
+status: promised
+status_note:
+  en: >-
+    The change is to how colleges are held to account for students without a standard pass in
+    English or maths. The release says the penalty goes for a student’s first year, and gives no
+    start date. The card moves when the department publishes the new accountability rules.
+responsible:
+  actor_id: hm-government
+origin: llm_intake
+sources:
+  - title: >-
+      Department for Education press release, 30 Nov 2026: Curriculum overhaul matched by testing
+      shake-up to help every child succeed
+    url: https://www.gov.uk/government/news/curriculum-overhaul-matched-by-testing-shake-up-to-help-every-child-succeed
+versions:
+  - version: 1
+    text: >-
+      Currently, colleges can be penalised if a student leaves after a year without sitting another
+      English or maths exam; that penalty will be removed in the first year, so students are entered
+      at a time when they can show themselves at their best.
+    recorded_on: "2026-11-30"
+    source_url: https://www.gov.uk/government/news/curriculum-overhaul-matched-by-testing-shake-up-to-help-every-child-succeed
+    quote_checked_on: "2027-01-01"
+    parameters:
+      who:
+        en: >-
+          Colleges, and students resitting GCSE English or maths
+      cost:
+        note:
+          en: >-
+            No cost is given in the source.
+      when:
+        en: >-
+          Not stated
+      funded_by: null
+events:
+  - date: "2026-11-30"
+    type: promised
+    text:
+      en: >-
+        The Department for Education says colleges will no longer be penalised in the first year
+        when a student does not resit English or maths
+replies: []
+reviews:
+  - by: AI Journalist
+    kind: automated
+    "on": "2027-01-01"
+    note:
+      en: >-
+        Quote checked word for word at the source; dates, figures and links checked against the
+        cited sources.

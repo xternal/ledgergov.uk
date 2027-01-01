@@ -1,0 +1,78 @@
+format: openpromises/1
+id: uk-local-audit-office-full-powers-2027
+headline:
+  en: Local Audit Office at full powers by April 2027
+actor_id: hm-government
+made_on: "2026-11-30"
+venue: press_release
+venue_label:
+  en: Press release (Ministry of Housing, Communities and Local Government)
+area: general_services
+status: delivering
+status_note:
+  en: >-
+    The office was launched on 30 November 2026 to oversee the auditors of councils, police and fire
+    bodies. The government’s policy paper of the same day says it is operational and takes on its
+    remaining legal functions, including appointing auditors, from 1 April 2027. The card moves when
+    the office takes on those functions.
+responsible:
+  actor_id: hm-government
+origin: llm_intake
+sources:
+  - title: >-
+      Ministry of Housing, Communities and Local Government press release, 30 Nov 2026: Local audit
+      overhaul to better protect taxpayers’ money
+    url: https://www.gov.uk/government/news/local-audit-overhaul-to-better-protect-taxpayers-money
+  - title: >-
+      Ministry of Housing, Communities and Local Government policy paper, 30 Nov 2026: Overhauling
+      the local audit system: from strategy to delivery
+    url: https://www.gov.uk/government/publications/overhauling-the-local-audit-system-from-strategy-to-delivery/overhauling-the-local-audit-system-from-strategy-to-delivery
+versions:
+  - version: 1
+    text: >-
+      The Local Audit Office will be led by Chair Bill Butler, working with five non-executive
+      directors announced today, and will take on its full responsibilities in stages between now
+      and April 2027.
+    recorded_on: "2026-11-30"
+    source_url: https://www.gov.uk/government/news/local-audit-overhaul-to-better-protect-taxpayers-money
+    quote_checked_on: "2027-01-01"
+    parameters:
+      who:
+        en: >-
+          Councils, police and fire bodies, their auditors and local taxpayers
+      cost:
+        note:
+          en: >-
+            No cost is given in the source.
+      when:
+        en: >-
+          In stages, with the full role from 1 April 2027
+      deadline: "2027-04-01"
+      funded_by: null
+events:
+  - date: "2026-11-30"
+    type: promised
+    text:
+      en: >-
+        The government launches the Local Audit Office and says it will take on its full
+        responsibilities by April 2027
+  - date: "2026-11-30"
+    type: delivering
+    text:
+      en: >-
+        The government’s policy paper on local audit says the Local Audit Office is now operational
+    evidence_url: https://www.gov.uk/government/publications/overhauling-the-local-audit-system-from-strategy-to-delivery/overhauling-the-local-audit-system-from-strategy-to-delivery
+  - date: "2027-04-01"
+    type: deadline
+    text:
+      en: >-
+        Local Audit Office due to take on its remaining legal functions
+replies: []
+reviews:
+  - by: AI Journalist
+    kind: automated
+    "on": "2027-01-01"
+    note:
+      en: >-
+        Quote checked word for word at the source; dates, figures and links checked against the
+        cited sources.

@@ -1,0 +1,72 @@
+format: openpromises/1
+id: uk-care-leavers-jobs-guarantee-2027
+headline:
+  en: Care leavers in the Jobs Guarantee from day one
+actor_id: hm-government
+made_on: "2026-11-30"
+venue: press_release
+venue_label:
+  en: Press release (Department for Work and Pensions)
+area: social_protection
+status: promised
+status_note:
+  en: >-
+    The scheme is a fully funded job of at least 25 hours a week for six months. Other eligible
+    young people can join after 12 months on Universal Credit from the same month, which is a
+    separate card. “From April 2027” is read as by 30 April 2027. The department repeated the
+    commitment on 29 December 2026, for “eligible” care leavers. The card moves when the change
+    takes effect.
+responsible:
+  actor_id: hm-government
+origin: llm_intake
+sources:
+  - title: >-
+      Department for Work and Pensions press release, 30 Nov 2026: Care leavers to be fast-tracked
+      into work through guaranteed jobs scheme
+    url: https://www.gov.uk/government/news/care-leavers-to-be-fast-tracked-into-work-through-guaranteed-jobs-scheme
+  - title: >-
+      Department for Work and Pensions press release, 29 Dec 2026: A year in employment: 400,000
+      more in work, new opportunities for young people and sick pay from day one
+    url: https://www.gov.uk/government/news/a-year-in-employment-400000-more-in-work-new-opportunities-for-young-people-and-sick-pay-from-day-one
+versions:
+  - version: 1
+    text: >-
+      From April 2027, care leavers aged 18 to 24 will be able to opt into the scheme from day one
+      of their claim.
+    recorded_on: "2026-11-30"
+    source_url: https://www.gov.uk/government/news/care-leavers-to-be-fast-tracked-into-work-through-guaranteed-jobs-scheme
+    quote_checked_on: "2027-01-01"
+    parameters:
+      who:
+        en: >-
+          Care leavers aged 18 to 24 who claim Universal Credit
+      cost:
+        note:
+          en: >-
+            No cost is given for this change.
+      when:
+        en: >-
+          From April 2027
+      deadline: "2027-04-30"
+      funded_by: null
+events:
+  - date: "2026-11-30"
+    type: promised
+    text:
+      en: >-
+        The Department for Work and Pensions says care leavers aged 18 to 24 will be able to join
+        the Jobs Guarantee from the first day of their Universal Credit claim
+  - date: "2027-04-30"
+    type: deadline
+    text:
+      en: >-
+        Day-one access to the Jobs Guarantee for care leavers due from April 2027
+replies: []
+reviews:
+  - by: AI Journalist
+    kind: automated
+    "on": "2027-01-01"
+    note:
+      en: >-
+        Quote checked word for word at the source; dates, figures and links checked against the
+        cited sources.

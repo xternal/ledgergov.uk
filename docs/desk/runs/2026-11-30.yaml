@@ -1,0 +1,140 @@
+# One editor's desk run over one intake pull request (docs/desk/ROUTINE.md, step 7).
+# `candidates` counts quotes (each draft's `quote` and each of its `also`); the outcomes add up to it.
+intake_date: "2026-11-30"
+triaged_on: "2027-01-01"
+by: Claude as AI Journalist (asked by Pavel, 1 January 2027)
+pull_request: 316
+sources_read: 40
+drafts: 17
+candidates: 32
+outcomes:
+  card: 12
+  reworded: 1
+  duplicate: 6
+  existing: 7
+  grant: 0
+  done: 2
+  process: 4
+  broad: 0
+  event: 0
+  cap: 0
+  other: 0
+quotes_exact: 13
+new_actors:
+  - sally-jameson
+cards:
+  - uk-cadets-180000-2035
+  - uk-care-leavers-jobs-guarantee-2027
+  - uk-level-1-english-maths-2028
+  - uk-gcse-exam-time-cut-2026
+  - uk-college-resit-penalty-2026
+  - uk-grade-7-measure-2026
+  - uk-local-audit-office-full-powers-2027
+  - uk-refreshed-gcses-2029
+  - uk-birmingham-manchester-airport-trains-2027
+  - uk-dwp-cyber-claims-backdated-2026
+  - uk-triple-science-entitlement-2026
+  - uk-mccloud-civil-service-pensions-2030
+reworded:
+  - uk-vocational-gcses-2026
+dropped:
+  - draft: 2026-11-30-govuk-curriculum-overhaul-matched-by-testing-shake-up-to-help-ever-1
+    quote: also[3]
+    code: existing
+    note: >-
+      uk-year-6-oracy-assessment-2026
+  - draft: 2026-11-30-govuk-education-secretary-sets-out-plans-to-give-new-life-and-prom-1
+    quote: quote
+    code: process
+    note: >-
+      a proposal put out to consultation ("We propose"): the revised Progress 8 measure from
+      September 2028. A card once the government decides
+  - draft: 2026-11-30-govuk-free-training-to-support-seafarers-drive-out-on-board-bullyi-1
+    quote: quote
+    code: done
+    note: >-
+      the training is already available; 31 March 2027 is a deadline for seafarers, not for the
+      government
+  - draft: 2026-11-30-govuk-local-audit-overhaul-to-better-protect-taxpayers-money-1
+    quote: also[0]
+    code: process
+    note: >-
+      an independent member on every council audit committee is already required by the devolution
+      Act; regulations and guidance follow
+  - draft: 2026-11-30-govuk-nearly-100-million-boost-to-tackle-violence-against-women-an-1
+    quote: quote
+    code: existing
+    note: >-
+      uk-halve-vawg-2035, which already cites this release
+  - draft: 2026-11-30-govuk-over-700000-extra-train-seats-every-week-on-publicly-owned-s-1
+    quote: quote
+    code: done
+    note: >-
+      the timetable was due on 13 December 2026, before this run. One web search found no
+      document that counts the extra seats since; for an editor if one appears
+  - draft: 2026-11-30-govuk-paper-education-for-all-extending-excellence-to-vocational-and-tec-1
+    quote: quote
+    code: duplicate
+    note: >-
+      uk-vocational-gcses-2026 (version 2; the paper is now one of its sources)
+  - draft: 2026-11-30-govuk-paper-overhauling-the-local-audit-system-from-strategy-to-delivery-1
+    quote: quote
+    code: duplicate
+    note: >-
+      uk-local-audit-office-full-powers-2027 (second source, which gives the date)
+  - draft: 2026-11-30-govuk-paper-overhauling-the-local-audit-system-from-strategy-to-delivery-2
+    quote: quote
+    code: process
+    note: >-
+      pension fund accounts published apart from a council’s own, by secondary legislation and
+      guidance
+  - draft: 2026-11-30-hansard-4d6fc562-1
+    quote: quote
+    code: duplicate
+    note: >-
+      uk-dwp-cyber-claims-backdated-2026 (in its status note)
+  - draft: 2026-11-30-hansard-e991e9c7-1
+    quote: quote
+    code: existing
+    note: >-
+      uk-national-curriculum-2026 and uk-new-curriculum-taught-2028
+  - draft: 2026-11-30-hansard-e991e9c7-1
+    quote: also[0]
+    code: existing
+    note: >-
+      uk-vocational-gcses-2026
+  - draft: 2026-11-30-hansard-e991e9c7-1
+    quote: also[1]
+    code: process
+    note: >-
+      part of the Progress 8 proposals, which are out to consultation
+  - draft: 2026-11-30-hansard-e991e9c7-1
+    quote: also[3]
+    code: existing
+    note: >-
+      uk-year-8-reading-check-2026
+  - draft: 2026-11-30-wms-hcws515-1
+    quote: also[0]
+    code: duplicate
+    note: >-
+      uk-mccloud-civil-service-pensions-2030 (in its status note)
+  - draft: 2026-11-30-wms-hcws516-1
+    quote: quote
+    code: existing
+    note: >-
+      uk-awaabs-law-all-hazards-2027
+  - draft: 2026-11-30-wms-hcws519-1
+    quote: quote
+    code: duplicate
+    note: >-
+      uk-refreshed-gcses-2029 (second source)
+  - draft: 2026-11-30-wms-hcws519-1
+    quote: also[0]
+    code: existing
+    note: >-
+      uk-vocational-gcses-2026
+  - draft: 2026-11-30-wms-hcws519-1
+    quote: also[1]
+    code: duplicate
+    note: >-
+      uk-grade-7-measure-2026 (second source)

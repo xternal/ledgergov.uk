@@ -1,0 +1,68 @@
+format: openpromises/1
+id: uk-level-1-english-maths-2028
+headline:
+  en: New Level 1 English and maths after 16
+actor_id: hm-government
+made_on: "2026-11-30"
+venue: press_release
+venue_label:
+  en: Press release (Department for Education)
+area: education
+status: promised
+status_note:
+  en: >-
+    The release says the qualifications will help students with the lowest grades at 16 (Grade 2 or
+    below) fill gaps in literacy and numeracy before they try again for a standard pass. September
+    2028 is read as 30 September. The card moves when the qualifications are approved or first
+    taught.
+responsible:
+  actor_id: hm-government
+origin: llm_intake
+sources:
+  - title: >-
+      Department for Education press release, 30 Nov 2026: Curriculum overhaul matched by testing
+      shake-up to help every child succeed
+    url: https://www.gov.uk/government/news/curriculum-overhaul-matched-by-testing-shake-up-to-help-every-child-succeed
+versions:
+  - version: 1
+    text: >-
+      Alongside this, new 16 to 19 Level 1 English and maths qualifications will be introduced from
+      September 2028 to help tackle the demoralising treadmill of unnecessary English and maths
+      resits.
+    recorded_on: "2026-11-30"
+    source_url: https://www.gov.uk/government/news/curriculum-overhaul-matched-by-testing-shake-up-to-help-every-child-succeed
+    quote_checked_on: "2027-01-01"
+    parameters:
+      who:
+        en: >-
+          Students aged 16 to 19 with the lowest grades in English or maths
+      cost:
+        note:
+          en: >-
+            No cost is given in the source.
+      when:
+        en: >-
+          From September 2028
+      deadline: "2028-09-30"
+      funded_by: null
+events:
+  - date: "2026-11-30"
+    type: promised
+    text:
+      en: >-
+        The Department for Education says new Level 1 English and maths qualifications for 16 to 19
+        year olds will start in September 2028
+  - date: "2028-09-30"
+    type: deadline
+    text:
+      en: >-
+        New Level 1 English and maths qualifications due from September 2028
+replies: []
+reviews:
+  - by: AI Journalist
+    kind: automated
+    "on": "2027-01-01"
+    note:
+      en: >-
+        Quote checked word for word at the source; dates, figures and links checked against the
+        cited sources.

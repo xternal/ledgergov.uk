@@ -1,0 +1,60 @@
+format: openpromises/1
+id: uk-triple-science-entitlement-2026
+headline:
+  en: Triple science for every pupil who wants it
+actor_id: lucy-powell
+made_on: "2026-11-30"
+venue: parliament
+venue_label:
+  en: Commons statement
+area: education
+status: promised
+status_note:
+  en: >-
+    Triple science means separate GCSEs in biology, chemistry and physics. The Education Secretary
+    called it a new entitlement for all young people, whatever school they go to. She gave no start
+    date and did not say how schools will be held to it. The card moves when the entitlement is set
+    out in the final curriculum or in guidance to schools.
+responsible:
+  actor_id: hm-government
+origin: llm_intake
+sources:
+  - title: >-
+      Hansard, House of Commons, 30 Nov 2026: Curriculum and Assessment Reform
+    url: https://hansard.parliament.uk/Commons/2026-11-30/debates/E991E9C7-DFCA-4A7A-AF37-8015845E3913/CurriculumAndAssessmentReform
+versions:
+  - version: 1
+    text: >-
+      That is why we will now be asking all schools to ensure that there is provision to allow any
+      child who wants to take triple science to do so.
+    recorded_on: "2026-11-30"
+    source_url: https://hansard.parliament.uk/Commons/2026-11-30/debates/E991E9C7-DFCA-4A7A-AF37-8015845E3913/CurriculumAndAssessmentReform
+    quote_checked_on: "2027-01-01"
+    parameters:
+      who:
+        en: >-
+          Pupils in England choosing their GCSEs
+      cost:
+        note:
+          en: >-
+            No cost is given in the source.
+      when:
+        en: >-
+          Not stated
+      funded_by: null
+events:
+  - date: "2026-11-30"
+    type: promised
+    text:
+      en: >-
+        The Education Secretary tells the Commons that all schools will be asked to provide triple
+        science for any child who wants to take it
+replies: []
+reviews:
+  - by: AI Journalist
+    kind: automated
+    "on": "2027-01-01"
+    note:
+      en: >-
+        Quote checked word for word at the source; dates, figures and links checked against the
+        cited sources.
