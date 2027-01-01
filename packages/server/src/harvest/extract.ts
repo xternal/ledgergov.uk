@@ -57,9 +57,24 @@ export interface ExtractClient {
         body: Anthropic.Beta.MessageCreateParamsNonStreaming,
         options?: { timeout?: number; maxRetries?: number },
       ): PromiseLike<Anthropic.Beta.BetaMessage>;
+      /** The Message Batches API: half the price, answers within the hour as a rule. Absent in most tests. */
+      batches?: BatchClient;
     };
   };
 }
+
+export interface BatchClient {
+  create(body: { requests: { custom_id: string; params: Anthropic.Beta.MessageCreateParamsNonStreaming }[] }): PromiseLike<{ id: string; processing_status: string }>;
+  retrieve(id: string): PromiseLike<{ processing_status: string }>;
+  cancel(id: string): PromiseLike<unknown>;
+  results(id: string): PromiseLike<AsyncIterable<{ custom_id: string; result: { type: string; message?: Anthropic.Beta.BetaMessage } }>>;
+}
+
+/** How long the day's batch may take. What it has not answered by then is asked live, inside the job's 90 minutes. */
+export const BATCH_WAIT_MS = 55 * 60_000;
+const BATCH_POLL_MS = 30_000;
+/** After a cancel, requests already running may still finish. */
+const BATCH_CANCEL_MS = 5 * 60_000;
 
 export interface ExtractOptions {
   /** null = no API key: nothing is extracted and the report says so. */
@@ -68,6 +83,15 @@ export interface ExtractOptions {
   actors: ActorFile[];
   /** Quotes already on cards or in drafts, to skip duplicates. */
   known: string[];
+  /**
+   * Send the day's sources as one batch, at half the price (1 January 2027). Anything the batch does not answer (refused,
+   * failed, expired or too slow) is asked again live, so a day is as complete as before, only later.
+   */
+  batch?: boolean;
+  /** For tests: how to wait, and the clock. */
+  sleep?: (ms: number) => Promise<void>;
+  now?: () => number;
+  log?: (line: string) => void;
 }
 
 export async function createExtractClient(apiKey: string): Promise<ExtractClient> {
@@ -280,17 +304,32 @@ function speakerFor(doc: SourceDoc, span: [number, number], m: ModelCandidate, a
   return { name, role: null, party: null, memberId: null, actorId: actorFor(actors, name, null), check };
 }
 
-async function askModel(client: ExtractClient, model: string, doc: SourceDoc, part: string, partNo: number, parts: number): Promise<ModelCandidate[] | { error: string }> {
+/** One part of one source to read. */
+interface Ask {
+  doc: SourceDoc;
+  part: string;
+  partNo: number;
+  parts: number;
+}
+type Answer = ModelCandidate[] | { error: string };
+
+/** The same request live and in a batch. The instructions are the same for every source, so they are cached across the day's calls. */
+function requestFor(model: string, { doc, part, partNo, parts }: Ask, ttl?: "1h"): Anthropic.Beta.MessageCreateParamsNonStreaming {
+  return {
+    model,
+    max_tokens: 32_000,
+    system: [{ type: "text", text: SYSTEM, cache_control: { type: "ephemeral", ...(ttl ? { ttl } : {}) } }],
+    messages: [{ role: "user", content: userMessage(doc, part, partNo, parts) }],
+    output_config: { effort: "high", format: { type: "json_schema", schema: OUTPUT_SCHEMA as unknown as Record<string, unknown> } },
+  };
+}
+
+async function askModel(client: ExtractClient, model: string, ask: Ask): Promise<Answer> {
   let response: Anthropic.Beta.BetaMessage;
   try {
     response = await client.beta.messages.create(
       {
-        model,
-        max_tokens: 32_000,
-        // The instructions are the same for every source, so they are cached across the day's calls.
-        system: [{ type: "text", text: SYSTEM, cache_control: { type: "ephemeral" } }],
-        messages: [{ role: "user", content: userMessage(doc, part, partNo, parts) }],
-        output_config: { effort: "high", format: { type: "json_schema", schema: OUTPUT_SCHEMA as unknown as Record<string, unknown> } },
+        ...requestFor(model, ask),
         ...(FALLBACK_MODELS.has(model) ? { betas: [FALLBACK_BETA], fallbacks: "default" as const } : {}),
       },
       { timeout: 600_000, maxRetries: 2 },
@@ -299,6 +338,10 @@ async function askModel(client: ExtractClient, model: string, doc: SourceDoc, pa
     const status = (e as { status?: number }).status;
     return { error: status ? `Claude API HTTP ${status}` : `Claude API ${(e as Error).name}` };
   }
+  return readAnswer(response);
+}
+
+function readAnswer(response: Anthropic.Beta.BetaMessage): Answer {
   if (response.stop_reason === "refusal") return { error: `model declined (${response.stop_details?.category ?? "no category"})` };
   if (response.stop_reason === "max_tokens") return { error: "model output cut off (max_tokens)" };
   const text = response.content.flatMap((b) => (b.type === "text" ? [b.text] : [])).join("");
@@ -311,6 +354,52 @@ async function askModel(client: ExtractClient, model: string, doc: SourceDoc, pa
   const parsed = ModelOutput.safeParse(json);
   if (!parsed.success) return { error: `model output did not match the schema (${parsed.error.issues.map((i) => i.path.join(".")).join(", ")})` };
   return parsed.data.candidates;
+}
+
+/**
+ * The day's questions as one batch. Returns the answers it got, by index; anything missing is asked live by the caller.
+ * Batches do not take `fallbacks`, so a refused source is missing here and the live call, which has it, asks again.
+ * Never throws: with no batch there are no answers, and the day is read live as before.
+ */
+async function askBatch(batches: BatchClient, model: string, asks: Ask[], opts: Pick<ExtractOptions, "sleep" | "now" | "log">): Promise<Map<number, Answer>> {
+  const sleep = opts.sleep ?? ((ms: number) => new Promise<void>((resolve) => setTimeout(resolve, ms)));
+  const now = opts.now ?? Date.now;
+  const log = opts.log ?? (() => undefined);
+  const out = new Map<number, Answer>();
+  const why = (e: unknown) => ((e as { status?: number }).status ? `HTTP ${(e as { status?: number }).status}` : (e as Error).name);
+  let id = "";
+  try {
+    const created = await batches.create({ requests: asks.map((a, i) => ({ custom_id: `ask-${i}`, params: requestFor(model, a, "1h") })) });
+    id = created.id;
+    log(`Batch ${id}: ${asks.length} request(s)`);
+    /** Wait for the end; a failed look is tried again until the time is up. */
+    const ended = async (limit: number): Promise<boolean> => {
+      for (const until = now() + limit; ; ) {
+        try {
+          if ((await batches.retrieve(id)).processing_status === "ended") return true;
+        } catch (e) {
+          log(`Batch ${id}: could not look (${why(e)})`);
+        }
+        if (now() >= until) return false;
+        await sleep(BATCH_POLL_MS);
+      }
+    };
+    if (!(await ended(BATCH_WAIT_MS))) {
+      log(`Batch ${id}: not done after ${BATCH_WAIT_MS / 60_000} minutes; cancelled, the rest is asked live`);
+      await batches.cancel(id);
+      if (!(await ended(BATCH_CANCEL_MS))) return out;
+    }
+    for await (const r of await batches.results(id)) {
+      const i = Number(/^ask-(\d+)$/.exec(r.custom_id)?.[1] ?? NaN);
+      if (!asks[i] || r.result.type !== "succeeded" || !r.result.message) continue;
+      const answer = readAnswer(r.result.message);
+      if (!("error" in answer)) out.set(i, answer);
+    }
+  } catch (e) {
+    log(`Batch ${id || "not made"}: ${why(e)}`);
+  }
+  log(`Batch ${id || "not made"}: ${out.size} of ${asks.length} answered; ${asks.length - out.size} asked live`);
+  return out;
 }
 
 /** Decide, for one proposed candidate, whether it survives; never trusts the model's copy of the words. */
@@ -366,21 +455,26 @@ export async function extractFromSources(docs: SourceDoc[], opts: ExtractOptions
   const model = opts.model || DEFAULT_INTAKE_MODEL;
   // Duplicates are judged on normalised text: against cards, earlier drafts, and this run.
   const known = opts.known.map(plain).filter(Boolean);
-  for (const doc of docs) {
+  const asks = docs.flatMap((doc): Ask[] => {
     const parts = chunks(doc.text, doc.kind === "govuk_policy_paper" ? PLAN_CHUNK_CHARS : CHUNK_CHARS);
-    for (let i = 0; i < parts.length; i++) {
-      const out = await askModel(opts.client, model, doc, parts[i]!, i + 1, parts.length);
-      if ("error" in out) {
-        report.errors.push({ sourceId: doc.id, message: out.error });
-        continue;
-      }
-      for (const m of out) {
-        const r = vet(doc, m, { actors: opts.actors, known, model });
-        if ("reason" in r) report.dropped.push({ sourceId: doc.id, reason: r.reason, quote: m.quote.slice(0, 300) });
-        else {
-          report.candidates.push(r.candidate);
-          known.push(plain(r.candidate.quote));
-        }
+    return parts.map((part, i) => ({ doc, part, partNo: i + 1, parts: parts.length }));
+  });
+  const batches = opts.batch ? opts.client.beta.messages.batches : undefined;
+  const batched = batches && asks.length ? await askBatch(batches, model, asks, opts) : new Map<number, Answer>();
+  // Answers are judged in the order of the sources, whichever way they came, so the result does not depend on the batch.
+  for (const [i, ask] of asks.entries()) {
+    const { doc } = ask;
+    const out = batched.get(i) ?? (await askModel(opts.client, model, ask));
+    if ("error" in out) {
+      report.errors.push({ sourceId: doc.id, message: out.error });
+      continue;
+    }
+    for (const m of out) {
+      const r = vet(doc, m, { actors: opts.actors, known, model });
+      if ("reason" in r) report.dropped.push({ sourceId: doc.id, reason: r.reason, quote: m.quote.slice(0, 300) });
+      else {
+        report.candidates.push(r.candidate);
+        known.push(plain(r.candidate.quote));
       }
     }
   }

@@ -1,7 +1,7 @@
 /**
  * Promise intake (M4), run daily by .github/workflows/harvest.yml.
  *
- *   pnpm harvest -- day [--date YYYY-MM-DD] [--dry-run]
+ *   pnpm harvest -- day [--date YYYY-MM-DD] [--dry-run] [--live]
  *       Fetch a day's Commons statements, PMQs, written ministerial statements,
  *       GOV.UK press releases, policy papers and consultation outcomes
  *       (default: yesterday, UK time); Claude proposes candidate promises; only
@@ -10,6 +10,8 @@
  *       content/drafts/<date>/, the source texts in
  *       content/drafts/<date>/sources/, and the PR description in
  *       content/drafts/<date>/PR.md (git-ignored).
+ *       Claude reads the day as one batch, at half the price, which can take an
+ *       hour; --live asks source by source at the full price.
  *
  *   pnpm harvest -- upload --url <u> --title <t> --date <d> --venue <v>
  *                          [--file <path> | --youtube <url>]
@@ -74,7 +76,7 @@ function usage(message?: string): never {
   console.error(
     [
       "Usage:",
-      "  pnpm harvest -- day [--date YYYY-MM-DD] [--dry-run]",
+      "  pnpm harvest -- day [--date YYYY-MM-DD] [--dry-run] [--live]",
       "  pnpm harvest -- upload --url <u> --title <t> --date <YYYY-MM-DD> --venue <venue>",
       "                         [--file <path> | --youtube <url>] [--speaker \"Name\"] [--role \"…\"] [--party \"…\"] [--dry-run]",
       "  pnpm harvest -- stale [--today YYYY-MM-DD] [--days 7]",
@@ -139,7 +141,7 @@ function warnSourceErrors(date: string, errors: HarvestReport["errors"]): void {
   for (const e of errors) console.log(`::warning title=Intake source failed::${esc(`${e.sourceId} on ${date}: ${e.message}. Read it again for this day (docs/OPERATIONS.md §10, "Source errors").`)}`);
 }
 
-async function run(date: string, fetched: { docs: SourceDoc[]; errors: HarvestReport["errors"] }): Promise<void> {
+async function run(date: string, fetched: { docs: SourceDoc[]; errors: HarvestReport["errors"] }, batch = false): Promise<void> {
   const { docs } = fetched;
   warnSourceErrors(date, fetched.errors);
   const client = claudeClient();
@@ -153,6 +155,8 @@ async function run(date: string, fetched: { docs: SourceDoc[]; errors: HarvestRe
     model: process.env.INTAKE_MODEL || undefined,
     actors: actors(),
     known: knownQuotes(root),
+    batch,
+    log: (line) => console.log(line),
   });
   markCloseCards(extracted.candidates, knownCards(root));
   const report: HarvestReport = {
@@ -248,7 +252,7 @@ async function main(): Promise<void> {
     days();
   } else if (command === "day") {
     const date = isoDate(flag("--date") ?? ukYesterday(), "--date");
-    await run(date, await fetchDay(date));
+    await run(date, await fetchDay(date), !args.includes("--live"));
   } else if (command === "upload") {
     const url = flag("--url") ?? usage("upload needs --url");
     const title = flag("--title") ?? usage("upload needs --title");
