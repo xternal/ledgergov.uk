@@ -16,6 +16,11 @@
  *                          [--speaker "Name"] [--role "…"] [--party "…"] [--dry-run]
  *       The same for one transcript (a text file, or a YouTube video's captions).
  *
+ *   pnpm harvest -- days [--last <ISO time>]
+ *       Print, as a JSON list, the days the daily job must read: every day since
+ *       the last successful scheduled run, which started at --last (empty: only
+ *       yesterday). Days missed more than seven days ago are a warning on stderr.
+ *
  *   pnpm harvest -- stale [--today YYYY-MM-DD] [--days 7]
  *       Name every intake branch (origin/intake/<date>, from the last
  *       `git fetch`) more than seven days old whose day has no desk run file
@@ -36,12 +41,15 @@ import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { createRequire } from "node:module";
 import { join } from "node:path";
 import { ActorFile, Venue, legacyActor } from "@ledger/schema";
+import { markCloseCards } from "../packages/server/src/harvest/close";
+import { knownCards } from "../packages/server/src/harvest/drafts";
 import { readYamlDir } from "../packages/schema/src/content-files";
 import {
   DRAFTS_DIR,
   extractFromSources,
   fetchDay,
   intakeDate,
+  intakeDays,
   knownQuotes,
   prBody,
   quoteCount,
@@ -146,6 +154,7 @@ async function run(date: string, fetched: { docs: SourceDoc[]; errors: HarvestRe
     actors: actors(),
     known: knownQuotes(root),
   });
+  markCloseCards(extracted.candidates, knownCards(root));
   const report: HarvestReport = {
     date,
     sources: docs.map((d) => ({ id: d.id, kind: d.kind, title: d.title, url: d.url, candidates: extracted.candidates.filter((c) => c.sourceId === d.id).length })),
@@ -219,9 +228,24 @@ function stale(): void {
   }
 }
 
+/** Only the JSON goes to stdout: the workflow reads it. */
+function days(): void {
+  const last = flag("--last");
+  const lastRun = last ? new Date(last) : null;
+  if (lastRun && Number.isNaN(lastRun.getTime())) usage("--last must be a time, such as 2026-12-30T14:23:27Z");
+  const { read, tooOld } = intakeDays(new Date(), lastRun);
+  if (tooOld.length) {
+    const line = `Not read and too old for this run: ${tooOld.join(", ")}. Run the workflow by hand with each date (docs/OPERATIONS.md §10).`;
+    console.error(process.env.GITHUB_ACTIONS === "true" ? `::warning title=Intake days missed::${line}` : line);
+  }
+  console.log(JSON.stringify(read));
+}
+
 async function main(): Promise<void> {
   if (command === "stale") {
     stale();
+  } else if (command === "days") {
+    days();
   } else if (command === "day") {
     const date = isoDate(flag("--date") ?? ukYesterday(), "--date");
     await run(date, await fetchDay(date));

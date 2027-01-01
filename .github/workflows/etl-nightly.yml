@@ -46,7 +46,17 @@ jobs:
       - run: npm install -g corepack@0.34.5 && corepack enable pnpm
       - run: pnpm install --frozen-lockfile
       # Make silence visible: append deadline_missed events to overdue cards.
-      - run: pnpm deadlines
+      # A card whose evidence of delivery waits in an open pull request is held (20 December 2026: two cards were
+      # marked while #275 held theirs). Without the list of open pull requests nothing is written: the next run does it.
+      - name: Mark deadlines that passed in silence
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if open=$(gh api "repos/$GITHUB_REPOSITORY/pulls?state=open&per_page=100" --paginate --jq '.[] | select(.head.repo.full_name == .base.repo.full_name) | .head.ref'); then
+            pnpm deadlines --open "$(echo $open)"
+          else
+            echo "::warning title=Deadlines not marked::Could not list the open pull requests; the next run tries again."
+          fi
       - run: pnpm test
       - run: pnpm validate -- --base origin/main
       - name: Open a pull request when the data changed

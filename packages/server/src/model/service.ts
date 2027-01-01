@@ -25,8 +25,9 @@ export const T1_DAILY_LIMIT = 30;
  * version are computed again on the next request instead of being served for
  * the rest of their 30 days (column t1_result.version, migration 004).
  * 1: M5. 2: the example households spend (ONS Family spending), so VAT and fuel duty reach them.
+ * 3: a fuel duty change is applied to the simulated year's rate, not added to the rise of 1 January 2027.
  */
-export const T1_CACHE_VERSION = 2;
+export const T1_CACHE_VERSION = 3;
 /** PolicyEngine takes about a minute for a new reform; give up after this. */
 export const PENDING_LIMIT_MS = 10 * 60_000;
 /** An error is answered from the cache for this long, then a new request tries again. */

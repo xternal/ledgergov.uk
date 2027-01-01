@@ -53,6 +53,11 @@ events:
     type: deadline
     text:
       en: Flood Performance Certificate pilot due by the end of 2026
+  - date: 2027-01-01
+    type: deadline_missed
+    text:
+      en: The deadline passed with no evidence of delivery recorded. An editor confirms or corrects this within 30 days.
+    auto: true
 replies: []
 reviews:
   - by: AI Journalist

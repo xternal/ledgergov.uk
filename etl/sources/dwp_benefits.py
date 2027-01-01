@@ -49,11 +49,21 @@ def _content(path: str, name: str) -> dict:
     return json.loads(raw.path.read_text())
 
 
+# The tables' name on GOV.UK: "Outturn and forecast tables: Spring Forecast 2026" until the autumn of 2026, then
+# "Benefit expenditure and caseloads table: autumn 2026". The other tables on the page have names of their own.
+TABLES = re.compile(r"^\s*(outturn and forecast|benefit expenditure and caseloads?) tables?\s*:", re.I)
+
+
 def _vintage(title: str, fallback_year: str) -> str:
-    """'Outturn and forecast tables: Spring Forecast 2026' -> 'DWP-SF-2026'; a trailing '(XLS)' is ignored."""
+    """
+    'Outturn and forecast tables: Spring Forecast 2026' -> 'DWP-SF-2026'; a trailing '(XLS)' is ignored.
+    A bare 'autumn 2026' is that year's Autumn Budget edition: 'DWP-AB-2026'.
+    """
     m = re.search(r":\s*([A-Za-z ]+?)\s+(\d{4})\s*$", _event(title))
     if not m:
         return f"DWP-{fallback_year}"
+    if m.group(1).strip().lower() == "autumn":
+        return f"DWP-AB-{m.group(2)}"
     initials = "".join(w[0].upper() for w in m.group(1).split())
     return f"DWP-{initials}-{m.group(2)}"
 
@@ -65,16 +75,19 @@ def _event(title: str) -> str:
 
 def choose_edition(page: dict) -> tuple[dict, str, date]:
     """
-    The newest 'Outturn and forecast tables' xlsx on a yearly GOV.UK page, its vintage, and the day it appeared.
+    The newest expenditure and caseload tables xlsx on a yearly GOV.UK page, its vintage, and the day it appeared.
+
+    The vintage ends with the month it appeared ('DWP-AB-2026-11'). Without it both editions of a year date to
+    1 January and the label breaks the tie, so 'DWP-SF-2026' (spring) would beat 'DWP-AB-2026' (autumn).
 
     DWP adds the autumn tables to the same yearly page as the spring ones (Autumn Budget 2025 joined the
     2025 page on 18 Dec 2025), so an autumn edition beats a spring one of the same year, and its date is
     the first change note that names it, not the page's first_published_at (the spring edition's date).
     """
     xlsx = [a for a in page.get("details", {}).get("attachments", [])
-            if (a.get("url") or "").lower().endswith(".xlsx") and re.search(r"outturn and forecast", a.get("title") or "", re.I)]
+            if (a.get("url") or "").lower().endswith(".xlsx") and TABLES.match(a.get("title") or "")]
     if not xlsx:
-        raise RuntimeError(f"{page.get('base_path')}: no 'Outturn and forecast tables' xlsx")
+        raise RuntimeError(f"{page.get('base_path')}: no benefit expenditure and caseload tables xlsx")
     # Autumn editions come after spring ones; otherwise keep GOV.UK's order (newest first).
     best = max(enumerate(xlsx), key=lambda ia: ("autumn" in (ia[1].get("title") or "").lower(), -ia[0]))[1]
     title = _event(best.get("title") or "")
@@ -84,7 +97,7 @@ def choose_edition(page: dict) -> tuple[dict, str, date]:
     named = [c["public_timestamp"][:10] for c in page.get("details", {}).get("change_history", [])
              if name and name in " ".join((c.get("note") or "").split()).lower()]
     published = date.fromisoformat(min(named) if named else page["first_published_at"][:10])
-    return best, vintage, published
+    return best, f"{vintage}-{published:%m}" if re.search(r"\d{4}$", vintage) else vintage, published
 
 
 def fetch(since: date | None = None) -> list[RawArtifact]:
