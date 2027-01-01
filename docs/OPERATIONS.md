@@ -197,6 +197,12 @@ candidates becomes one **draft** pull request labelled `intake`, on a branch
   approval is enough (since 17 October 2026; it was two before).
   `.github/workflows/intake-merge.yml` needs one, fixed in the file; it no
   longer reads the repository variable `INTAKE_APPROVALS`, which can be deleted.
+* **Batch API** (since January 2027): Claude reads the day as one batch, at
+  half the price (`askBatch` in `packages/server/src/harvest/extract.ts`). Most
+  batches end within an hour, so the run takes longer than before. What the
+  batch has not answered after 55 minutes, and every source it refused or
+  failed, is asked again live, so a day is as complete as before. The log says
+  how many were asked live. `--live` skips the batch; `upload` never uses it.
 * **PDFs** (since January 2027): a policy paper first published that day with
   no HTML version is read from its PDFs, up to 300 pages each
   (`packages/server/src/harvest/sources/pdf.ts`). Lines are joined into
