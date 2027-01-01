@@ -725,6 +725,12 @@
     "checked_on": "2026-10-30",
     "sha256": "80fd9d265ccd097e0329e35a53cd6c3cc6f93a408ac9c5afd8ffe6a6505c8e32"
   },
+  "447c789694ced024271411e5b71025baf28b8efa9fb871fecf4a96c007a1f0b4|https://www.gov.uk/government/news/government-confirms-75m-for-new-national-forest-in-north-east": {
+    "match": "exact",
+    "url": "https://www.gov.uk/government/news/government-confirms-75m-for-new-national-forest-in-north-east",
+    "checked_on": "2027-01-01",
+    "sha256": "35c6561922e73924e109143675a1b44d8ea5032f1d5d543e5544087eb9ef83a8"
+  },
   "45229b0d6b55d1549684b626020c685ca45738bc04fa9b51e810d4d3d179d702|https://www.gov.uk/government/news/britains-biggest-hospitality-brands-partner-with-government-to-deliver-100000-jobs-for-neet-young-people": {
     "match": "exact",
     "url": "https://www.gov.uk/government/news/britains-biggest-hospitality-brands-partner-with-government-to-deliver-100000-jobs-for-neet-young-people",

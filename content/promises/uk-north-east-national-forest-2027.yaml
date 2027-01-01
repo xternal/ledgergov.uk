@@ -1,0 +1,71 @@
+format: openpromises/1
+id: uk-north-east-national-forest-2027
+headline:
+  en: Launch a North East national forest in May 2027
+actor_id: hm-government
+made_on: "2026-12-30"
+venue: press_release
+venue_label:
+  en: Press release (Department for Environment, Food & Rural Affairs)
+area: housing_env
+status: promised
+status_note:
+  en: >-
+    This would be England’s third new national forest, led by Newcastle City Council and expected to
+    span up to 600 square miles. A separate card tracks the pledge to plant three new national
+    forests. May is read as by 31 May 2027, and the first tree is due in November 2027. The card
+    moves when the forest is launched.
+responsible:
+  actor_id: hm-government
+origin: llm_intake
+sources:
+  - title: >-
+      Department for Environment, Food & Rural Affairs press release, 30 Dec 2026: Government
+      confirms £7.5m for new national forest in North East
+    url: https://www.gov.uk/government/news/government-confirms-75m-for-new-national-forest-in-north-east
+versions:
+  - version: 1
+    text: >-
+      Defra will work with these development partners and the National Forest Company to co-design
+      and develop the third new national forest, which will officially launch in May 2027, with the
+      first tree set to be planted at the start of next year’s tree-planting season in November.
+    recorded_on: "2026-12-30"
+    source_url: https://www.gov.uk/government/news/government-confirms-75m-for-new-national-forest-in-north-east
+    quote_checked_on: "2027-01-01"
+    parameters:
+      who:
+        en: >-
+          Communities across the North East of England, including Durham, Newcastle, Gateshead and
+          Sunderland
+      cost:
+        note:
+          en: >-
+            The release gives up to £7.5 million in total, with no period.
+      when:
+        en: >-
+          Launch in May 2027; first tree in November 2027
+      deadline: "2027-05-31"
+      funded_by:
+        en: >-
+          Up to £7.5 million of government funding
+events:
+  - date: "2026-12-30"
+    type: promised
+    text:
+      en: >-
+        Defra says the third new national forest, in the North East, will launch in May 2027 and its
+        first tree will be planted in November
+  - date: "2027-05-31"
+    type: deadline
+    text:
+      en: >-
+        North East national forest due to launch
+replies: []
+reviews:
+  - by: AI Journalist
+    kind: automated
+    "on": "2027-01-01"
+    note:
+      en: >-
+        Quote checked word for word at the source; dates, figures and links checked against the
+        cited sources.
