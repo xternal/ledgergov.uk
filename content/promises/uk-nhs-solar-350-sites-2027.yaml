@@ -1,0 +1,78 @@
+format: openpromises/1
+id: uk-nhs-solar-350-sites-2027
+headline:
+  en: Solar panels on over 350 NHS sites
+actor_id: hm-government
+made_on: "2026-12-29"
+venue: press_release
+venue_label:
+  en: Press release (Department for Energy Security and Net Zero)
+area: health
+status: delivering
+status_note:
+  en: >-
+    The release says 265 NHS sites already have the panels and another 75, in 43 trusts, will get
+    them from next year. “Next year” is read as by 31 December 2027. It calls its estimate of bill
+    savings highly uncertain. The card moves when the department or Great British Energy reports
+    more than 350 sites with panels.
+responsible:
+  actor_id: hm-government
+origin: llm_intake
+sources:
+  - title: >-
+      Department for Energy Security and Net Zero press release, 29 Dec 2026: Great British Energy
+      solar panels cut bills for NHS
+    url: https://www.gov.uk/government/news/great-british-energy-solar-panels-cut-bills-for-nhs
+versions:
+  - version: 1
+    text: >-
+      NHS England is now revolutionising how healthcare services are powered, backed by a total of
+      £155 million investment from Great British Energy and the government. This will roll out solar
+      power to 60% of Trusts, reaching a total of over 350 NHS sites next year and bringing up to
+      £360 million in total lifetime energy bills savings to the NHS over next 30 years.
+    recorded_on: "2026-12-29"
+    source_url: https://www.gov.uk/government/news/great-british-energy-solar-panels-cut-bills-for-nhs
+    quote_checked_on: "2027-01-01"
+    parameters:
+      who:
+        en: >-
+          NHS trusts and their patients in England
+      cost:
+        note:
+          en: >-
+            The release gives £155 million in total from Great British Energy and the government,
+            with no split by year.
+      when:
+        en: >-
+          During 2027
+      deadline: "2027-12-31"
+      funded_by:
+        en: >-
+          Great British Energy and the government
+events:
+  - date: "2026-12-29"
+    type: promised
+    text:
+      en: >-
+        The Department for Energy Security and Net Zero says solar power will reach over 350 NHS
+        sites next year
+  - date: "2026-12-29"
+    type: delivering
+    text:
+      en: >-
+        The department says 265 NHS sites already have Great British Energy solar panels
+    evidence_url: https://www.gov.uk/government/news/great-british-energy-solar-panels-cut-bills-for-nhs
+  - date: "2027-12-31"
+    type: deadline
+    text:
+      en: >-
+        Solar panels due on over 350 NHS sites
+replies: []
+reviews:
+  - by: AI Journalist
+    kind: automated
+    "on": "2027-01-01"
+    note:
+      en: >-
+        Quote checked word for word at the source; dates, figures and links checked against the
+        cited sources.

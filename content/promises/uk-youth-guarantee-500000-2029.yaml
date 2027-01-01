@@ -1,0 +1,69 @@
+format: openpromises/1
+id: uk-youth-guarantee-500000-2029
+headline:
+  en: Up to 500,000 youth opportunities by 2029
+actor_id: hm-government
+made_on: "2026-12-29"
+venue: press_release
+venue_label:
+  en: Press release (Department for Work and Pensions)
+area: social_protection
+status: promised
+status_note:
+  en: >-
+    The release says the 500,000 includes more Youth Hubs, training and work experience, and support
+    for employers to recruit young people. Separate cards track the Jobs Guarantee, the work
+    experience placements and the Youth Hubs. It gives £2.5 billion for the Youth Guarantee and the
+    Growth and Skills Levy together. “By 2029” is read as 31 December 2029. The card moves when the
+    department reports how many opportunities have been created.
+responsible:
+  actor_id: hm-government
+origin: llm_intake
+sources:
+  - title: >-
+      Department for Work and Pensions press release, 29 Dec 2026: A year in employment: 400,000
+      more in work, new opportunities for young people and sick pay from day one
+    url: https://www.gov.uk/government/news/a-year-in-employment-400000-more-in-work-new-opportunities-for-young-people-and-sick-pay-from-day-one
+versions:
+  - version: 1
+    text: >-
+      The Youth Guarantee will help nearly one million young people into earning or learning,
+      creating up to 500,000 opportunities by 2029.
+    recorded_on: "2026-12-29"
+    source_url: https://www.gov.uk/government/news/a-year-in-employment-400000-more-in-work-new-opportunities-for-young-people-and-sick-pay-from-day-one
+    quote_checked_on: "2027-01-01"
+    parameters:
+      who:
+        en: >-
+          Nearly one million young people, the release says
+      cost:
+        note:
+          en: >-
+            The release gives £2.5 billion for the Youth Guarantee and the Growth and Skills Levy
+            together, with no period and no separate figure.
+      when:
+        en: >-
+          By 2029
+      deadline: "2029-12-31"
+      funded_by: null
+events:
+  - date: "2026-12-29"
+    type: promised
+    text:
+      en: >-
+        The Department for Work and Pensions says the Youth Guarantee will create up to 500,000
+        opportunities by 2029
+  - date: "2029-12-31"
+    type: deadline
+    text:
+      en: >-
+        Up to 500,000 opportunities due by 2029 (end of the year, editorial date)
+replies: []
+reviews:
+  - by: AI Journalist
+    kind: automated
+    "on": "2027-01-01"
+    note:
+      en: >-
+        Quote checked word for word at the source; dates, figures and links checked against the
+        cited sources.
