@@ -4,6 +4,7 @@ import { Document, parse, Scalar, visit, type Node, type Pair, type ToStringOpti
 import { DRAFT_SOURCE_ID, DraftFile, draftViolations, legacyCard } from "@ledger/schema";
 import { quoteCount } from "./fold";
 import { DAY_SOURCES } from "./sources/util";
+import type { KnownCard } from "./close";
 import type { Candidate, CandidateSuggestion, HarvestReport, SourceDoc } from "./types";
 
 /**
@@ -89,13 +90,18 @@ const CHECK_NOTE = {
   unverified: "only the model says so; check who said it",
 } as const;
 
-function render(draft: DraftFile, style: "folded" | "plain" | "quoted"): string {
+/** "quote: may repeat uk-x", one line per quote close to a card (close.ts). */
+const closeLines = (c: Candidate): string[] =>
+  [["quote", c.close] as const, ...(c.also ?? []).map((a, i) => [`also[${i}]`, a.close] as const)].flatMap(([k, id]) => (id ? [`${k}: may repeat ${id}`] : []));
+
+function render(draft: DraftFile, style: "folded" | "plain" | "quoted", notes: string[]): string {
   const doc = new Document(draft);
   doc.commentBefore = [
     ...DRAFT_HEADER,
     "",
     `The quote is source_span of sources/${draft.source.id}.txt beside this file`,
     "(JavaScript string offsets). pnpm validate re-checks it character for character.",
+    ...(notes.length ? ["", "Close to a card on the site, by shared words only. Check each one:", ...notes] : []),
   ]
     .map((l) => (l ? ` ${l}` : ""))
     .join("\n");
@@ -132,10 +138,10 @@ function render(draft: DraftFile, style: "folded" | "plain" | "quoted"): string 
  * output is parsed again; if folding would change a value, plainer styles are
  * used instead, down to double-quoted strings on one line.
  */
-export function draftYaml(draft: DraftFile): string {
+export function draftYaml(draft: DraftFile, notes: string[] = []): string {
   const want = JSON.stringify(draft);
   for (const style of ["folded", "plain", "quoted"] as const) {
-    const out = render(draft, style);
+    const out = render(draft, style, notes);
     if (JSON.stringify(parse(out)) === want) return out;
   }
   throw new Error(`draft for ${draft.source.id} does not survive a YAML round trip`);
@@ -234,7 +240,7 @@ export function writeDrafts(report: HarvestReport, docs: SourceDoc[], opts: { ro
     for (const { c, draft } of ready) {
       const id = draftId(date, doc.id, n++);
       const path = join(dir, `${id}.yaml`);
-      writeFileSync(path, draftYaml(draft), "utf8");
+      writeFileSync(path, draftYaml(draft, closeLines(c)), "utf8");
       written.push(posix(relative(root, path)));
       idsWritten.set(c, id);
       kept.push(c);
@@ -284,6 +290,16 @@ export function knownQuotes(root: string): string[] {
     for (const a of Array.isArray(draft?.also) ? (draft.also as { quote?: unknown }[]) : []) if (typeof a?.quote === "string" && a.quote) out.add(a.quote);
   }
   return [...out];
+}
+
+/** Every published card's id, headline and quotes, for closeCardFinder. Unreadable files are skipped, as above. */
+export function knownCards(root: string): KnownCard[] {
+  return yamlFiles(join(root, "content", "promises"), false).flatMap((path) => {
+    const card = legacyCard(readYaml(path)) as { id?: unknown; headline?: unknown; versions?: { text?: unknown }[] } | null;
+    if (typeof card?.id !== "string") return [];
+    const texts = (Array.isArray(card.versions) ? card.versions : []).flatMap((v) => (typeof v?.text === "string" ? [v.text] : []));
+    return [{ id: card.id, headline: typeof card.headline === "string" ? card.headline : "", texts }];
+  });
 }
 
 /**
@@ -415,6 +431,21 @@ export function prBody(report: HarvestReport, opts: { now?: Date } = {}): string
 
   // Review instructions, dropped and errors go in full; the candidate tables get what room is left.
   const tail: string[] = [];
+  const close = candidates.flatMap((c) => [c, ...(c.also ?? [])].flatMap((q) => (q.close ? [{ quote: q.quote, id: q.close, draft: idsWritten.get(c) ?? c.sourceId }] : [])));
+  if (close.length) {
+    const shown = close.slice(0, 40);
+    tail.push(
+      `### Close to a card on the site: ${close.length}`,
+      "",
+      "These may repeat a promise already published. Found by shared words only, so check each one: the same terms are dropped as `existing`, new terms are a new version of the card.",
+      "",
+      "| Draft | Card | Quote |",
+      "|---|---|---|",
+      ...shown.map((x) => `| \`${mdCell(x.draft)}\` | \`${mdCell(x.id)}\` | “${mdCell(shorten(x.quote, 100))}” |`),
+      ...(close.length > shown.length ? ["", `…and ${close.length - shown.length} more, named in the drafts.`] : []),
+      "",
+    );
+  }
   if (dropped.length) {
     const counts = new Map<string, number>();
     for (const d of dropped) counts.set(d.reason, (counts.get(d.reason) ?? 0) + 1);

@@ -41,6 +41,8 @@ import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { createRequire } from "node:module";
 import { join } from "node:path";
 import { ActorFile, Venue, legacyActor } from "@ledger/schema";
+import { markCloseCards } from "../packages/server/src/harvest/close";
+import { knownCards } from "../packages/server/src/harvest/drafts";
 import { readYamlDir } from "../packages/schema/src/content-files";
 import {
   DRAFTS_DIR,
@@ -152,6 +154,7 @@ async function run(date: string, fetched: { docs: SourceDoc[]; errors: HarvestRe
     actors: actors(),
     known: knownQuotes(root),
   });
+  markCloseCards(extracted.candidates, knownCards(root));
   const report: HarvestReport = {
     date,
     sources: docs.map((d) => ({ id: d.id, kind: d.kind, title: d.title, url: d.url, candidates: extracted.candidates.filter((c) => c.sourceId === d.id).length })),
