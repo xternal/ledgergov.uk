@@ -1313,6 +1313,12 @@
     "checked_on": "2026-10-21",
     "sha256": "5f70fad153ddcf8363e3953402aa24a546ea32c57c1d6f65aa0791126dc4302a"
   },
+  "7a9f26c546cd0bd47eb5f6104ba22c75caa8f5b512c7c47b6a91acc19afd3b53|https://www.gov.uk/government/news/great-british-energy-solar-panels-cut-bills-for-nhs": {
+    "match": "exact",
+    "url": "https://www.gov.uk/government/news/great-british-energy-solar-panels-cut-bills-for-nhs",
+    "checked_on": "2027-01-01",
+    "sha256": "f6cc80f813ed28cfac2c3dfbaa39fefba8f852c84866eb9bee263735afeec956"
+  },
   "7c7b4197b8298cae2bf1b4fa505fdde12b5c2f1f07082557bbc03a060041f9a1|https://questions-statements.parliament.uk/written-statements/detail/2026-11-12/HCWS470": {
     "match": "exact",
     "url": "https://questions-statements.parliament.uk/written-statements/detail/2026-11-12/HCWS470",
@@ -2116,6 +2122,12 @@
     "url": "https://assets.publishing.service.gov.uk/media/6b23ea91151adcdc01d0ca17/Hope_for_Britain.pdf#page=84",
     "checked_on": "2026-12-20",
     "sha256": "e828b057ffa13b0c540d0a60298b7f01c2e7c4407edb5bf1e36a4598fc240c0e"
+  },
+  "c7e1f4a55d0382eae00be7b810796a288877cddf0eba1bc08e0627fcbb7ec30c|https://www.gov.uk/government/news/a-year-in-employment-400000-more-in-work-new-opportunities-for-young-people-and-sick-pay-from-day-one": {
+    "match": "exact",
+    "url": "https://www.gov.uk/government/news/a-year-in-employment-400000-more-in-work-new-opportunities-for-young-people-and-sick-pay-from-day-one",
+    "checked_on": "2027-01-01",
+    "sha256": "63db903ac7c7ada4e43a95b013c3298143fdbb7a20046fe6b4f3b51e60368b70"
   },
   "c8bb28e1e3c3fd07992cfff5eb0076cd12a5e4e3008aa812e3b62011b1b4d16e|https://www.gov.uk/government/news/new-online-tool-to-help-parents-choose-the-right-school": {
     "match": "exact",
