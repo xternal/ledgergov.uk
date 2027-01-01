@@ -44,7 +44,7 @@ def test_state_pension_series(obs):
 
 # ------------------------------------------------------------- edition choice (recorded GOV.UK pages, no network)
 
-def _page(year: int) -> dict:
+def _page(year: int | str) -> dict:
     from pathlib import Path
 
     return json.loads((Path(__file__).parent / "fixtures" / "dwp" / f"govuk_tables_{year}.json").read_text())
@@ -55,7 +55,7 @@ def test_autumn_edition_on_the_same_yearly_page_wins_and_is_dated_when_added():
 
     att, vintage, published = dwp_benefits.choose_edition(_page(2025))
     assert "autumn-budget-2025.xlsx" in att["url"]
-    assert vintage == "DWP-AB-2025"  # the title ends "(XLS)"; it used to fall back to "DWP-2025"
+    assert vintage == "DWP-AB-2025-12"  # the title ends "(XLS)"; it used to fall back to "DWP-2025"
     assert published == date(2025, 12, 18)  # the change note that added it, not the page's 22 Apr 2025
 
 
@@ -64,9 +64,27 @@ def test_spring_only_page_uses_first_published():
 
     att, vintage, published = dwp_benefits.choose_edition(_page(2026))
     assert "spring-forecast-2026.xlsx" in att["url"]
-    assert vintage == "DWP-SF-2026"
+    assert vintage == "DWP-SF-2026-04"
     assert published == date(2026, 4, 14)
 
 
 def test_spring_edition_title_with_xls_suffix():
     assert dwp_benefits._vintage("Outturn and forecast tables: Spring Statement 2025 (XLS)", "2025") == "DWP-SS-2025"
+
+
+def test_autumn_2026_tables_under_their_new_name():
+    """DWP renamed the tables on 24 Nov 2026; the loader kept the spring ones until the staleness check failed on 31 Dec."""
+    from datetime import date
+
+    # Titles, links and dates as on GOV.UK in December 2026; the change note is cut after its first words.
+    att, vintage, published = dwp_benefits.choose_edition(_page("2026_autumn"))
+    assert att["url"].endswith("Benefit-Expenditure-and-Caseloads-Tables-Autumn-2026..xlsx")
+    assert vintage == "DWP-AB-2026-11"
+    assert published == date(2026, 11, 24)
+
+
+def test_the_autumn_edition_outranks_the_committed_spring_one():
+    from etl.build import edition_rank
+
+    assert edition_rank("DWP-AB-2026-11") > edition_rank("DWP-SF-2026")
+    assert edition_rank("DWP-SF-2027-04") > edition_rank("DWP-AB-2026-11")
