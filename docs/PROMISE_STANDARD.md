@@ -65,7 +65,7 @@ Any actor (or their office) may dispute a card's parameters. The reply is publis
 1. Intake (manual or LLM draft from transcript) → draft card in a pull request. LLM drafts (`content/drafts/`) quote only words found exactly in the stored source, are never published, and each one becomes a card or is deleted before the pull request merges.
 2. Editor checks quote against primary source, fills parameters, cites costings.
 3. AI Journalist, our automated reviewer, checks the card against its sources, and an editor approves it. One editor's approval is enough for every merge (since 17 October 2026; it was two editors before).
-4. Publish. Nightly job appends `deadline_missed` where due.
+4. Publish. Nightly job appends `deadline_missed` where due. While an open pull request holds evidence of delivery for the card, the job waits for an editor, for at most 30 days after the deadline.
 5. Quarterly audit: random 5% sample re-checked by an external reviewer.
 
 ## 7. Conflicts of interest
