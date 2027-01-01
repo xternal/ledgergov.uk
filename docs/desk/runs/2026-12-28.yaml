@@ -1,0 +1,32 @@
+# One editor's desk run over one intake pull request (docs/desk/ROUTINE.md, step 7).
+# `candidates` counts quotes (each draft's `quote` and each of its `also`); the outcomes add up to it.
+# Every draft was dropped, so pull request #310 is closed and its branch kept; this file reaches main through the desk's own pull request.
+intake_date: "2026-12-28"
+triaged_on: "2027-01-01"
+by: Claude as AI Journalist (asked by Pavel, 1 January 2027)
+pull_request: 310
+sources_read: 1
+drafts: 1
+candidates: 1
+outcomes:
+  card: 0
+  reworded: 0
+  duplicate: 0
+  existing: 1
+  grant: 0
+  done: 0
+  process: 0
+  broad: 0
+  event: 0
+  cap: 0
+  other: 0
+quotes_exact: 0
+new_actors: []
+cards: []
+reworded: []
+dropped:
+  - draft: 2026-12-28-govuk-a-greener-and-more-resilient-britain-in-2026-new-bathing-wat-1
+    quote: quote
+    code: existing
+    note: >-
+      uk-flood-200k-properties-2029, the same target, dates and £4.2 billion
