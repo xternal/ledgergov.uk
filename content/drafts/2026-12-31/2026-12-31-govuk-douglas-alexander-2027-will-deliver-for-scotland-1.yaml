@@ -1,0 +1,97 @@
+# Draft from automatic intake. Not published.
+# Editors: check the quote against the source, fill the card, move it to
+# content/promises/ (see content/README.md), or delete it.
+
+# The quote is source_span of sources/govuk-douglas-alexander-2027-will-deliver-for-scotland.txt beside this file
+# (JavaScript string offsets). pnpm validate re-checks it character for character.
+
+# Close to a card on the site, by shared words only. Check each one:
+# quote: may repeat uk-sovereign-ai-fund-2026
+# also[0]: may repeat uk-gas-bill-tax-scrapped-2028
+# also[2]: may repeat uk-lords-elected-senate-2029
+
+draft: llm_intake
+intake_date: "2026-12-31"
+source:
+  id: govuk-douglas-alexander-2027-will-deliver-for-scotland
+  kind: govuk_press_release
+  url: https://www.gov.uk/government/news/douglas-alexander-2027-will-deliver-for-scotland
+  title: "Douglas Alexander: 2027 Will Deliver for Scotland"
+  date: "2026-12-31"
+  venue_label: Press release (Scotland Office)
+quote: >-
+  Edinburgh will host a new £18 million UK Advanced Chip Design Academy, and we’re investing £6
+  million into the Scottish Event Campus so we can build on the success of the Commonwealth Games
+  and COP.
+source_span: [2423, 2621]
+speaker:
+  name: Douglas Alexander
+  role: null
+  party: null
+  member_id: null
+  actor_id: douglas-alexander
+  check: unverified # only the model says so; check who said it
+# Unverified suggestions from the language model. Editors confirm each one at the source.
+suggested:
+  policy_area: economic_affairs
+  who: Edinburgh
+  how_much: £18 million
+  when: null
+  funded_by: null
+  deadline: null
+why: >-
+  A new £18 million UK Advanced Chip Design Academy will be established in Edinburgh.
+# The same speaker's other commitments in this source, folded into this draft so one source
+# gives one draft. Each quote is exactly its source_span too. Decide each one: a card of its own,
+# part of another card, or dropped.
+also:
+  - quote: >-
+      We will also abolish the gas standing charge on household energy bills in Great Britain. From
+      2028, the planned tax on gas bills will be scrapped and electricity standing charges reformed.
+    source_span: [1889, 2077]
+    suggested:
+      policy_area: housing_env
+      who: Households in Great Britain
+      how_much: null
+      when: From 2028
+      funded_by: null
+      deadline: null
+    why: >-
+      The gas standing charge on household bills will be abolished, and from 2028 the planned tax on
+      gas bills will be scrapped and electricity standing charges reformed; this restates a
+      commitment in the Prime Minister's Hope for Britain plan.
+    confidence: 0.75
+  - quote: >-
+      And in 2027, the UK will rejoin Erasmus, so that 100,000 of Scotland’s students, apprentices
+      and youth groups can once again learn across Europe.
+    source_span: [4058, 4203]
+    suggested:
+      policy_area: education
+      who: 100,000 of Scotland's students, apprentices and youth groups
+      how_much: null
+      when: "2027"
+      funded_by: null
+      deadline: null
+    why: >-
+      The UK will rejoin the Erasmus exchange programme in 2027, opening it to 100,000 Scottish
+      students, apprentices and youth groups; this likely restates an earlier government commitment
+      under the UK-EU deal.
+    confidence: 0.8
+  - quote: >-
+      Alongside this, through the new Senate of the Nations and Regions which will replace the House
+      of Lords, Scotland will have even more representation at the heart of Parliament.
+    source_span: [5147, 5323]
+    suggested:
+      policy_area: general_services
+      who: Scotland
+      how_much: null
+      when: null
+      funded_by: null
+      deadline: null
+    why: >-
+      The House of Lords will be replaced by a new Senate of the Nations and Regions; this restates
+      an earlier government commitment.
+    confidence: 0.6
+confidence: 0.5
+model: claude-opus-5-5
+status: to_review
