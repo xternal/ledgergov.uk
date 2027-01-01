@@ -197,6 +197,12 @@ candidates becomes one **draft** pull request labelled `intake`, on a branch
   approval is enough (since 17 October 2026; it was two before).
   `.github/workflows/intake-merge.yml` needs one, fixed in the file; it no
   longer reads the repository variable `INTAKE_APPROVALS`, which can be deleted.
+* **PDFs** (since January 2027): a policy paper first published that day with
+  no HTML version is read from its PDFs, up to 300 pages each
+  (`packages/server/src/harvest/sources/pdf.ts`). Lines are joined into
+  paragraphs, and running headers, page numbers and footnote marks are left
+  out; a word the PDF splits with a hyphen at a line end keeps the hyphen. A
+  scan without text, or a longer PDF, is an error in the pull request.
 * **Source errors:** each request is tried again after 5, 20 and 60 seconds
   on HTTP 429, 5xx, a timeout or a network failure (since December 2026: on
   12 November GOV.UK search answered 503 and the run stayed green with the
@@ -204,12 +210,6 @@ candidates becomes one **draft** pull request labelled `intake`, on a branch
   run and a "Read again" line in the pull request's Errors section; there is
   no command to read one source alone, so run the day with `--dry-run`
   locally (below) and add what is missing by hand or with `pnpm harvest -- upload`.
-* **PDFs** (since January 2027): a policy paper first published that day with
-  no HTML version is read from its PDFs, up to 300 pages each
-  (`packages/server/src/harvest/sources/pdf.ts`). Lines are joined into
-  paragraphs, and running headers, page numbers and footnote marks are left
-  out; a word the PDF splits with a hyphen at a line end keeps the hyphen. A
-  scan without text, or a longer PDF, is an error in the pull request.
 * **Running a day again:** the job never overwrites an existing `intake/<date>`
   branch (it may hold editors' work). Close the pull request and delete the
   branch first, then run the workflow with that date.

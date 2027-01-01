@@ -36,15 +36,15 @@ import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { createRequire } from "node:module";
 import { join } from "node:path";
 import { ActorFile, Venue, legacyActor } from "@ledger/schema";
+import { markCloseCards } from "../packages/server/src/harvest/close";
+import { knownCards } from "../packages/server/src/harvest/drafts";
 import { readYamlDir } from "../packages/schema/src/content-files";
 import {
   DRAFTS_DIR,
   extractFromSources,
   fetchDay,
   intakeDate,
-  knownCards,
   knownQuotes,
-  markCloseCards,
   prBody,
   quoteCount,
   sourceFromUpload,
