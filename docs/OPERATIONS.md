@@ -204,6 +204,12 @@ candidates becomes one **draft** pull request labelled `intake`, on a branch
   run and a "Read again" line in the pull request's Errors section; there is
   no command to read one source alone, so run the day with `--dry-run`
   locally (below) and add what is missing by hand or with `pnpm harvest -- upload`.
+* **Days missed:** each run reads every day since the last successful
+  scheduled run, up to seven (since January 2027). GitHub starts scheduled
+  runs hours late; in December 2026 two slipped past midnight, and 30 November
+  and 13 December were never read while every run was green. A failed run is
+  made up the same way. Older days are a `::warning::`: run the workflow by
+  hand with each date.
 * **Running a day again:** the job never overwrites an existing `intake/<date>`
   branch (it may hold editors' work). Close the pull request and delete the
   branch first, then run the workflow with that date.
