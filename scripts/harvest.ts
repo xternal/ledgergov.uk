@@ -42,7 +42,9 @@ import {
   extractFromSources,
   fetchDay,
   intakeDate,
+  knownCards,
   knownQuotes,
+  markCloseCards,
   prBody,
   quoteCount,
   sourceFromUpload,
@@ -146,6 +148,7 @@ async function run(date: string, fetched: { docs: SourceDoc[]; errors: HarvestRe
     actors: actors(),
     known: knownQuotes(root),
   });
+  markCloseCards(extracted.candidates, knownCards(root));
   const report: HarvestReport = {
     date,
     sources: docs.map((d) => ({ id: d.id, kind: d.kind, title: d.title, url: d.url, candidates: extracted.candidates.filter((c) => c.sourceId === d.id).length })),

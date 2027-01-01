@@ -1,4 +1,5 @@
 import type { SourceDoc } from "../types";
+import { fetchPdfText } from "./pdf";
 import { cleanPersonName, errorMessage, DEFAULT_RETRY, getJson, prose, squash, ukDate, type FetchLike, type RetryOptions } from "./util";
 
 /**
@@ -130,8 +131,10 @@ export async function fetchGovukDay(date: string, doFetch: FetchLike, limit = DE
  * (docs/desk/ROUTINE.md, step 6); the daily intake now reads them the next
  * morning. A publication's words are in its HTML attachments, each its own
  * page on GOV.UK, so each new HTML attachment becomes one source and quotes
- * are checked against it like any other. PDFs are not read: there is no page
- * to check a quote against. Only text first published that day is read, so a
+ * are checked against it like any other. A policy paper first published that day
+ * with no HTML version is read from its PDFs (since January 2027, pdf.ts);
+ * a PDF carries no date of its own, so PDFs added later, and a consultation
+ * outcome's, are left to the weekly desk. Only text first published that day is read, so a
  * paper updated today with an older document is not read again.
  */
 
@@ -146,10 +149,12 @@ interface Attachment {
   id?: string | number | null;
   title?: string | null;
   url?: string | null;
+  content_type?: string | null;
 }
 
 interface Publication {
   title?: string | null;
+  first_published_at?: string | null;
   document_type?: string | null;
   details?: { attachments?: Attachment[] | null; final_outcome_attachments?: (string | number)[] | null } | null;
 }
@@ -191,6 +196,21 @@ export function paperParts(kind: PaperKind, pub: Publication): { url: string; ti
   return out.slice(0, MAX_PARTS);
 }
 
+/** The PDFs of a publication that has no HTML version: one per title, without alternates or annexes. */
+export function pdfParts(pub: Publication): { url: string; title: string }[] {
+  const out = new Map<string, { url: string; title: string }>();
+  for (const a of pub.details?.attachments ?? []) {
+    if (a.attachment_type !== "file" || typeof a.url !== "string") continue;
+    if (a.content_type !== "application/pdf" && !/\.pdf$/i.test(a.url)) continue;
+    const title = squash(a.title);
+    if (ALTERNATE.test(title)) continue;
+    // "The plan (print version)" and "The plan (web version)" are the same words.
+    const same = title.replace(/\((?:web|print|accessible|PDF)[^)]*\)/gi, "").trim().toLowerCase();
+    if (!out.has(same)) out.set(same, { url: a.url, title });
+  }
+  return [...out.values()].slice(0, MAX_PARTS);
+}
+
 export async function fetchGovukPapersDay(date: string, doFetch: FetchLike, limit = DEFAULT_GOVUK_PAPER_LIMIT, retry: RetryOptions = DEFAULT_RETRY): Promise<{ docs: SourceDoc[]; errors: Errors }> {
   const errors: Errors = [];
   const search = await getJson<{ results?: (SearchResult & { content_store_document_type?: string | null })[] }>(doFetch, govukPapersSearchUrl(date), retry);
@@ -216,7 +236,23 @@ export async function fetchGovukPapersDay(date: string, doFetch: FetchLike, limi
     }
     const org = (r.organisations ?? []).map(titleOf).find(Boolean);
     const label = `${kind === "policy_paper" ? "Policy paper" : "Consultation outcome"}${org ? ` (${org})` : ""}`;
-    for (const part of paperParts(kind, pub)) {
+    const parts = paperParts(kind, pub);
+    const newToday = typeof pub.first_published_at === "string" && !Number.isNaN(Date.parse(pub.first_published_at)) && ukDate(pub.first_published_at) === date;
+    for (const part of kind === "policy_paper" && !parts.length && newToday ? pdfParts(pub) : []) {
+      if (docs.length >= limit) break;
+      const base = govukPaperId(kind, part.url.replace(/\.pdf$/i, ""));
+      let id = base;
+      for (let n = 2; seen.has(id); n++) id = `${base}-${n}`;
+      try {
+        const title = part.title || squash(pub.title) || id;
+        const text = `${title}\n${await fetchPdfText(doFetch, part.url)}`;
+        seen.add(id);
+        docs.push({ id, kind: "govuk_policy_paper", url: part.url, title, date, venue: "press_release", venueLabel: label, text, segments: [], people: [] });
+      } catch (e) {
+        errors.push({ sourceId: id, message: errorMessage(e) });
+      }
+    }
+    for (const part of parts) {
       if (docs.length >= limit) break;
       let id = govukPaperId(kind, part.url);
       for (let n = 2; seen.has(id); n++) id = `${govukPaperId(kind, part.url)}-${n}`;

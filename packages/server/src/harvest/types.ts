@@ -96,6 +96,8 @@ export interface Candidate {
    * candidate's draft (foldCandidates): one draft per source and speaker.
    */
   also?: FoldedQuote[];
+  /** A card on the site this quote may repeat (close.ts). A pointer for the desk, never a reason to drop. */
+  close?: string;
 }
 
 /** A candidate folded into another one's draft: its own exact quote and span, and what the model said of it. */
@@ -105,6 +107,8 @@ export interface FoldedQuote {
   suggested: CandidateSuggestion;
   why: string;
   confidence: number;
+  /** As on Candidate. */
+  close?: string;
 }
 
 /** What one day's run produced, for the PR body and the run log. */
