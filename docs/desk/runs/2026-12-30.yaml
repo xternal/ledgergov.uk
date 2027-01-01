@@ -1,0 +1,33 @@
+# One editor's desk run over one intake pull request (docs/desk/ROUTINE.md, step 7).
+# `candidates` counts quotes (each draft's `quote` and each of its `also`); the outcomes add up to it.
+intake_date: "2026-12-30"
+triaged_on: "2027-01-01"
+by: Claude as AI Journalist (asked by Pavel, 1 January 2027)
+pull_request: 312
+sources_read: 10
+drafts: 2
+candidates: 2
+outcomes:
+  card: 1
+  reworded: 0
+  duplicate: 0
+  existing: 1
+  grant: 0
+  done: 0
+  process: 0
+  broad: 0
+  event: 0
+  cap: 0
+  other: 0
+quotes_exact: 1
+new_actors: []
+cards:
+  - uk-north-east-national-forest-2027
+reworded: []
+dropped:
+  - draft: 2026-12-30-govuk-100-places-added-to-south-west-prison-to-keep-streets-safe-1
+    quote: quote
+    code: existing
+    note: >-
+      uk-prison-places-14000-2031; the release puts places delivered since July 2024 at more than
+      3,600 and the investment at £4.7 billion
