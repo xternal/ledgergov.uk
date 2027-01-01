@@ -43,6 +43,8 @@ export const MIN_QUOTE_WORDS = 6;
 const MAX_CANDIDATES_PER_CALL = 8;
 /** Longer sources are read in parts split at paragraph breaks (a long debate day). */
 const CHUNK_CHARS = 300_000;
+/** A long plan holds many commitments and each call proposes at most eight, so plans are read in smaller parts (about 20 pages). */
+const PLAN_CHUNK_CHARS = 60_000;
 /** For press releases and uploads: how far before (and after) a quote the speaker's name may appear. */
 const NEARBY_BEFORE = 600;
 const NEARBY_AFTER = 300;
@@ -164,7 +166,7 @@ function userMessage(doc: SourceDoc, part: string, partNo: number, parts: number
     `Kind: ${doc.venueLabel}`,
     `Date: ${doc.date}`,
     `URL: ${doc.url}`,
-    parts > 1 ? `Part ${partNo} of ${parts}.` : "",
+    parts > 1 ? `Part ${partNo} of ${parts}.${doc.kind === "govuk_policy_paper" ? " A long plan: commitments with their own target, date or figure are separate candidates." : ""}` : "",
     doc.segments.length ? "Each contribution starts with a line naming the speaker." : "",
     "",
     "<source>",
@@ -365,7 +367,7 @@ export async function extractFromSources(docs: SourceDoc[], opts: ExtractOptions
   // Duplicates are judged on normalised text: against cards, earlier drafts, and this run.
   const known = opts.known.map(plain).filter(Boolean);
   for (const doc of docs) {
-    const parts = chunks(doc.text);
+    const parts = chunks(doc.text, doc.kind === "govuk_policy_paper" ? PLAN_CHUNK_CHARS : CHUNK_CHARS);
     for (let i = 0; i < parts.length; i++) {
       const out = await askModel(opts.client, model, doc, parts[i]!, i + 1, parts.length);
       if ("error" in out) {
