@@ -1,0 +1,68 @@
+format: openpromises/1
+id: uk-birmingham-manchester-airport-trains-2027
+headline:
+  en: Hourly Birmingham to Manchester Airport trains
+actor_id: hm-government
+made_on: "2026-11-30"
+venue: press_release
+venue_label:
+  en: Press release (Department for Transport)
+area: economic_affairs
+status: promised
+status_note:
+  en: >-
+    The route extends West Midlands Trains’ Crewe to Stafford service, south to Birmingham New
+    Street in December 2026 and north to Manchester Airport from May 2027, read as by 31 May 2027.
+    The card moves when the trains to the airport start.
+responsible:
+  actor_id: hm-government
+origin: llm_intake
+sources:
+  - title: >-
+      Department for Transport press release, 30 Nov 2026: Over 700,000 extra train seats every week
+      on publicly owned services from December
+    url: https://www.gov.uk/government/news/over-700000-extra-train-seats-every-week-on-publicly-owned-services-from-december
+versions:
+  - version: 1
+    text: >-
+      On West Midlands Trains, the Crewe to Stafford service via Stoke-on-Trent will be extended
+      south to Birmingham New Street in December. From May 2027, it will extend north to Manchester
+      Airport, creating a new hourly route and giving thousands more people direct access to the
+      biggest airport outside of London.
+    recorded_on: "2026-11-30"
+    source_url: https://www.gov.uk/government/news/over-700000-extra-train-seats-every-week-on-publicly-owned-services-from-december
+    quote_checked_on: "2027-01-01"
+    parameters:
+      who:
+        en: >-
+          Passengers between Birmingham, Stoke-on-Trent, Crewe and Manchester Airport
+      cost:
+        note:
+          en: >-
+            No cost is given in the source.
+      when:
+        en: >-
+          To Manchester Airport from May 2027
+      deadline: "2027-05-31"
+      funded_by: null
+events:
+  - date: "2026-11-30"
+    type: promised
+    text:
+      en: >-
+        The Department for Transport says a West Midlands Trains service will run hourly to
+        Manchester Airport from May 2027
+  - date: "2027-05-31"
+    type: deadline
+    text:
+      en: >-
+        Hourly trains to Manchester Airport due from May 2027
+replies: []
+reviews:
+  - by: AI Journalist
+    kind: automated
+    "on": "2027-01-01"
+    note:
+      en: >-
+        Quote checked word for word at the source; dates, figures and links checked against the
+        cited sources.

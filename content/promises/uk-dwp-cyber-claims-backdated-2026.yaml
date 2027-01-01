@@ -1,0 +1,60 @@
+format: openpromises/1
+id: uk-dwp-cyber-claims-backdated-2026
+headline:
+  en: Backdate benefit claims held up by cyber-incident
+actor_id: pat-mcfadden
+made_on: "2026-11-30"
+venue: parliament
+venue_label:
+  en: Commons statement
+area: social_protection
+status: promised
+status_note:
+  en: >-
+    The Work and Pensions Secretary was speaking about a cyber-incident at the department that had
+    stopped people making claims online. He also said nobody would be sanctioned for online steps
+    they could not complete while services were down. He gave no date for services to resume. The
+    card moves when the department confirms that claims were backdated.
+responsible:
+  actor_id: hm-government
+origin: llm_intake
+sources:
+  - title: >-
+      Hansard, House of Commons, 30 Nov 2026: Cyber-incident: Department for Work and Pensions
+    url: https://hansard.parliament.uk/Commons/2026-11-30/debates/4D6FC562-14F0-41C9-AB72-C30012F1A274/CyberIncidentDepartmentForWorkAndPensions
+versions:
+  - version: 1
+    text: >-
+      New claims will be backdated so that those who need to claim can wait until online services
+      resume without losing out.
+    recorded_on: "2026-11-30"
+    source_url: https://hansard.parliament.uk/Commons/2026-11-30/debates/4D6FC562-14F0-41C9-AB72-C30012F1A274/CyberIncidentDepartmentForWorkAndPensions
+    quote_checked_on: "2027-01-01"
+    parameters:
+      who:
+        en: >-
+          People who needed to make a new benefit claim while online services were down
+      cost:
+        note:
+          en: >-
+            No cost is given in the source.
+      when:
+        en: >-
+          Once online services resume; no date given
+      funded_by: null
+events:
+  - date: "2026-11-30"
+    type: promised
+    text:
+      en: >-
+        The Work and Pensions Secretary says new claims will be backdated so that people can wait
+        until online services resume without losing out
+replies: []
+reviews:
+  - by: AI Journalist
+    kind: automated
+    "on": "2027-01-01"
+    note:
+      en: >-
+        Quote checked word for word at the source; dates, figures and links checked against the
+        cited sources.

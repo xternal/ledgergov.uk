@@ -1,0 +1,64 @@
+format: openpromises/1
+id: uk-grade-7-measure-2026
+headline:
+  en: Measure schools on Grade 7 or above
+actor_id: hm-government
+made_on: "2026-11-30"
+venue: press_release
+venue_label:
+  en: Press release (Department for Education)
+area: education
+status: promised
+status_note:
+  en: >-
+    The measure covers GCSE English and maths. In a written statement the same day the Education
+    Secretary said the government is introducing it, and will also test a new progress measure for
+    pupils with low prior attainment. Neither source gives a start date. The card moves when school
+    results are first published with the measure.
+responsible:
+  actor_id: hm-government
+origin: llm_intake
+sources:
+  - title: >-
+      Department for Education press release, 30 Nov 2026: Curriculum overhaul matched by testing
+      shake-up to help every child succeed
+    url: https://www.gov.uk/government/news/curriculum-overhaul-matched-by-testing-shake-up-to-help-every-child-succeed
+  - title: >-
+      Written ministerial statement HCWS519, 30 Nov 2026: Curriculum and Assessment Reform
+    url: https://questions-statements.parliament.uk/written-statements/detail/2026-11-30/HCWS519
+versions:
+  - version: 1
+    text: >-
+      Meanwhile, a new 7+ measure for schools will recognise and celebrate the proportion of
+      students achieving Grade 7 or above in GCSE English and maths.
+    recorded_on: "2026-11-30"
+    source_url: https://www.gov.uk/government/news/curriculum-overhaul-matched-by-testing-shake-up-to-help-every-child-succeed
+    quote_checked_on: "2027-01-01"
+    parameters:
+      who:
+        en: >-
+          Secondary schools in England and their pupils
+      cost:
+        note:
+          en: >-
+            No cost is given in the source.
+      when:
+        en: >-
+          Not stated
+      funded_by: null
+events:
+  - date: "2026-11-30"
+    type: promised
+    text:
+      en: >-
+        The Department for Education says a new measure will show the proportion of students
+        achieving Grade 7 or above in GCSE English and maths
+replies: []
+reviews:
+  - by: AI Journalist
+    kind: automated
+    "on": "2027-01-01"
+    note:
+      en: >-
+        Quote checked word for word at the source; dates, figures and links checked against the
+        cited sources.
