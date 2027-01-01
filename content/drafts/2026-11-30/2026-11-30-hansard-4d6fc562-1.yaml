@@ -1,0 +1,59 @@
+# Draft from automatic intake. Not published.
+# Editors: check the quote against the source, fill the card, move it to
+# content/promises/ (see content/README.md), or delete it.
+
+# The quote is source_span of sources/hansard-4d6fc562.txt beside this file
+# (JavaScript string offsets). pnpm validate re-checks it character for character.
+
+draft: llm_intake
+intake_date: "2026-11-30"
+source:
+  id: hansard-4d6fc562
+  kind: hansard_statement
+  url: https://hansard.parliament.uk/Commons/2026-11-30/debates/4D6FC562-14F0-41C9-AB72-C30012F1A274/CyberIncidentDepartmentForWorkAndPensions
+  title: "Cyber-incident: Department for Work and Pensions"
+  date: "2026-11-30"
+  venue_label: Commons statement
+quote: >-
+  No one will be sanctioned for being unable to complete online steps while services are unavailable.
+source_span: [3474, 3573]
+speaker:
+  name: Pat McFadden
+  role: Secretary of State for Work and Pensions
+  party: null
+  member_id: 1587
+  actor_id: pat-mcfadden
+  check: segment # the source's own data (or the uploader) says this person spoke these words
+# Unverified suggestions from the language model. Editors confirm each one at the source.
+suggested:
+  policy_area: social_protection
+  who: benefit claimants unable to complete online steps
+  how_much: null
+  when: while services are unavailable
+  funded_by: null
+  deadline: null
+why: >-
+  DWP claimants will not face benefit sanctions for failing to complete online steps while online
+  services are down after the cyber-attack.
+# The same speaker's other commitments in this source, folded into this draft so one source
+# gives one draft. Each quote is exactly its source_span too. Decide each one: a card of its own,
+# part of another card, or dropped.
+also:
+  - quote: >-
+      New claims will be backdated so that those who need to claim can wait until online services
+      resume without losing out.
+    source_span: [3641, 3759]
+    suggested:
+      policy_area: social_protection
+      who: people needing to make new benefit claims
+      how_much: null
+      when: when online services resume
+      funded_by: null
+      deadline: null
+    why: >-
+      New benefit claims made after online services resume will be backdated so that claimants do
+      not lose money because of the outage.
+    confidence: 0.7
+confidence: 0.7
+model: claude-opus-5-5
+status: to_review
