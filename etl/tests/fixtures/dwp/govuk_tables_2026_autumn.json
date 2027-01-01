@@ -1,0 +1,44 @@
+{
+ "base_path": "/government/publications/benefit-expenditure-and-caseload-tables-2026",
+ "first_published_at": "2026-04-14T09:30:02+01:00",
+ "public_updated_at": "2026-04-14T09:30:02+01:00",
+ "details": {
+  "attachments": [
+   {
+    "title": "Outturn and forecast tables: Spring Forecast 2026",
+    "url": "https://assets.publishing.service.gov.uk/media/69dcdc56d3e08b8871b66628/outturn-and-forecast-tables-spring-forecast-2026.ods",
+    "content_type": "application/vnd.oasis.opendocument.spreadsheet"
+   },
+   {
+    "title": "Outturn and forecast tables: Spring Forecast 2026 ",
+    "url": "https://assets.publishing.service.gov.uk/media/69dcdc8c6b695d635c34dcc4/outturn-and-forecast-tables-spring-forecast-2026.xlsx",
+    "content_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet"
+   },
+   {
+    "title": "Benefit expenditure and caseloads tables: autumn 2026",
+    "url": "https://assets.publishing.service.gov.uk/media/6b0061d507e86cba56db977a/Benefit-Expenditure-and-Caseloads-Tables-Autumn-2026..ods",
+    "content_type": "application/vnd.oasis.opendocument.spreadsheet"
+   },
+   {
+    "title": "Benefit expenditure and caseloads table: autumn 2026 (XLS)",
+    "url": "https://assets.publishing.service.gov.uk/media/6b00617707e86cba56db9779/Benefit-Expenditure-and-Caseloads-Tables-Autumn-2026..xlsx",
+    "content_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet"
+   },
+   {
+    "title": "Housing Benefit and Council Tax Benefit tables: 2025 to 2026",
+    "url": "https://assets.publishing.service.gov.uk/media/6b0066678b4db97a73db9787/Housing-Benefit-and-Council-Tax-Benefit-Tables-to-2025-26..ods",
+    "content_type": "application/vnd.oasis.opendocument.spreadsheet"
+   }
+  ],
+  "change_history": [
+   {
+    "note": "Added the Outturn and forecast tables from Autumn 2026 budget, benefit expenditure breakdowns",
+    "public_timestamp": "2026-11-24T00:00:00Z"
+   },
+   {
+    "note": "First published.",
+    "public_timestamp": "2026-04-14T08:30:02Z"
+   }
+  ]
+ }
+}
