@@ -27,6 +27,11 @@ interface Target {
   path: string;
   /** Lever value → parameter value. */
   convert: (value: number) => number;
+  /**
+   * The lever value PolicyEngine's current law holds for a simulated year (first calendar year → value), when the
+   * rate in force today differs. The lever starts from today's rate, so its change is applied to the year's own rate.
+   */
+  law?: Record<number, number>;
 }
 
 const fraction = (v: number) => v / 100; // percentage points → PolicyEngine rate (/1)
@@ -48,8 +53,9 @@ export const PE_PARAMETERS: Record<T1Lever, Target[]> = {
   personal_allowance: [{ path: "gov.hmrc.income_tax.allowances.personal_allowance.amount", convert: same }],
   nics_main: [{ path: "gov.hmrc.national_insurance.class_1.rates.employee.main", convert: fraction }],
   vat_standard: [{ path: "gov.hmrc.vat.standard_rate", convert: fraction }],
-  // The lever is in pence per litre; PolicyEngine's parameter is £ per litre.
-  fuel_duty: [{ path: "gov.hmrc.fuel_duty.petrol_and_diesel", convert: fraction }],
+  // The lever is in pence per litre; PolicyEngine's parameter is £ per litre. The rate rose from 52.95p to 55.95p on
+  // 1 January 2027, but households are simulated for 2025-26: without `law`, +1p would reach PolicyEngine as +4p.
+  fuel_duty: [{ path: "gov.hmrc.fuel_duty.petrol_and_diesel", convert: fraction, law: { 2025: 52.95 } }],
   // A % change in every State Pension payment. Not the weekly amounts
   // (gov.dwp.state_pension.{new,basic}_state_pension.amount): PolicyEngine UK
   // pays each pensioner their reported pension uprated by the triple lock, so
@@ -90,7 +96,7 @@ export function toPolicyEngineReform(settings: Settings, model: LeverModel, star
     }
     const id = lever.id as T1Lever;
     modelled.push(id);
-    for (const t of PE_PARAMETERS[id]) data[t.path] = { [period]: clean(t.convert(value)) };
+    for (const t of PE_PARAMETERS[id]) data[t.path] = { [period]: clean(t.convert(value + ((t.law?.[startYear] ?? lever.base) - lever.base))) };
   }
   return { data, modelled, not_modelled };
 }

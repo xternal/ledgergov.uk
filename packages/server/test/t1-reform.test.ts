@@ -67,8 +67,14 @@ describe("T1 reform mapping", () => {
   });
 
   it("turns fuel duty pence per litre into pounds, without floating-point dust", () => {
-    const r = toPolicyEngineReform(with_({ fuel_duty: 52.95 + 1 }), model, 2025);
+    const r = toPolicyEngineReform(with_({ fuel_duty: Number(base().fuel_duty) + 1 }), model, 2025);
     expect(r.data).toEqual({ "gov.hmrc.fuel_duty.petrol_and_diesel": { [P]: 0.5395 } });
+  });
+
+  it("sends +1p as +1p on the simulated year's rate after the rise of 1 January 2027", () => {
+    const risen: LeverModel = { levers: [{ id: "fuel_duty", base: 55.95 }] };
+    expect(toPolicyEngineReform({ fuel_duty: 56.95 }, risen, 2025).data).toEqual({ "gov.hmrc.fuel_duty.petrol_and_diesel": { [P]: 0.5395 } });
+    expect(toPolicyEngineReform({ fuel_duty: 55.95 }, risen, 2025).data).toEqual({});
   });
 
   it("raises every State Pension payment by the lever's percentage", () => {
@@ -106,12 +112,12 @@ describe("T1 reform mapping", () => {
   });
 
   it("starts from the same values as PolicyEngine's current law in 2025", () => {
-    // A lever moved to X sets PolicyEngine's parameter to X, so the lever's base must equal PolicyEngine's baseline.
+    // A lever's change is added to PolicyEngine's baseline: the lever's base, or the target's `law` when today's rate differs.
     for (const id of T1_LEVERS) {
       const lever = model.levers.find((l) => l.id === id)!;
       for (const t of PE_PARAMETERS[id]) {
         const pe = peValueOn(t.path, "2025-01-01");
-        expect(t.convert(lever.base), `${id} → ${t.path}`).toBeCloseTo(pe as number, 8);
+        expect(t.convert(t.law?.[2025] ?? lever.base), `${id} → ${t.path}`).toBeCloseTo(pe as number, 8);
       }
     }
   });
