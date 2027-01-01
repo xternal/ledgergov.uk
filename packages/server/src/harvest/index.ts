@@ -6,3 +6,4 @@ export * from "./rules";
 export * from "./fold";
 export * from "./drafts";
 export * from "./stale";
+export * from "./days";
