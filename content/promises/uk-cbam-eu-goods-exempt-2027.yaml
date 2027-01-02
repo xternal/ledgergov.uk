@@ -93,6 +93,11 @@ events:
         exemption will be made by an amendment to the Finance Bill introduced early in 2027, applying
         retrospectively to goods imported from 1 January 2027, subject to parliamentary approval
     evidence_url: https://questions-statements.parliament.uk/written-statements/detail/2026-11-23/HCWS495
+  - date: 2027-01-02
+    type: deadline_missed
+    text:
+      en: The deadline passed with no evidence of delivery recorded. An editor confirms or corrects this within 30 days.
+    auto: true
 replies: []
 reviews:
   - by: AI Journalist
