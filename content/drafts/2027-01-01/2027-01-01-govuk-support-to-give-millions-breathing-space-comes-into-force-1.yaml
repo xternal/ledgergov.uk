@@ -1,0 +1,44 @@
+# Draft from automatic intake. Not published.
+# Editors: check the quote against the source, fill the card, move it to
+# content/promises/ (see content/README.md), or delete it.
+
+# The quote is source_span of sources/govuk-support-to-give-millions-breathing-space-comes-into-force.txt beside this file
+# (JavaScript string offsets). pnpm validate re-checks it character for character.
+
+# Close to a card on the site, by shared words only. Check each one:
+# quote: may repeat uk-free-bus-16-17-2028
+
+draft: llm_intake
+intake_date: "2027-01-01"
+source:
+  id: govuk-support-to-give-millions-breathing-space-comes-into-force
+  kind: govuk_press_release
+  url: https://www.gov.uk/government/news/support-to-give-millions-breathing-space-comes-into-force
+  title: Support to give millions breathing space comes into force
+  date: "2027-01-01"
+  venue_label: Press release (HM Treasury)
+quote: >-
+  We’re also introducing free bus travel for 16- and 17-year-olds, helping young people access
+  education, training and jobs.
+source_span: [2206, 2328]
+speaker:
+  name: Andy Burnham
+  role: null
+  party: null
+  member_id: null
+  actor_id: andy-burnham
+  check: nearby # the name is printed just before the quote; check it
+# Unverified suggestions from the language model. Editors confirm each one at the source.
+suggested:
+  policy_area: economic_affairs
+  who: 16- and 17-year-olds
+  how_much: null
+  when: null
+  funded_by: null
+  deadline: null
+why: >-
+  Free bus travel will be introduced for 16- and 17-year-olds; this restates a commitment from the
+  Plan for Britain.
+confidence: 0.5
+model: claude-opus-5-5
+status: to_review
