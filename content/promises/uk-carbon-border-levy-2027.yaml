@@ -63,6 +63,11 @@ events:
     type: deadline
     text:
       en: The Carbon Border Adjustment Mechanism due to start on 1 January 2027
+  - date: 2027-01-02
+    type: deadline_missed
+    text:
+      en: The deadline passed with no evidence of delivery recorded. An editor confirms or corrects this within 30 days.
+    auto: true
 replies: []
 reviews:
   - by: AI Journalist
